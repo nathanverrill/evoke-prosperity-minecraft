@@ -15,6 +15,7 @@ chat-disabled, free-build survival server with no minigames — see
 
 | Path | What it is | Doc |
 |---|---|---|
+| `builds/` | the three deployment profiles — `sandbox` (disconnected, no minigames), `npc` (+ talking NPCs), `full` (minigames + economy). Each is env + pack list + jar list + notes; one shared image underneath | per-build `NOTES.md` |
 | `server/` | the server image: Dockerfile, boot entrypoint, config, whitelist seed | [docs/SERVER.md](docs/SERVER.md) |
 | `dialog/`, `monitor/` | the two custom Fabric mods (source); built jars committed in `server/mods/` | [docs/MODS.md](docs/MODS.md) |
 | `server/datapacks/` + `datapack-sets/` + `datapack-overlays/` | all world datapacks and the per-world selection mechanism | [docs/DATAPACKS.md](docs/DATAPACKS.md) |

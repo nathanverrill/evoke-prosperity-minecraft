@@ -1,0 +1,7 @@
+# Full jar set — the economy mod joins.
+fabric-api
+geyser-fabric
+floodgate-fabric
+savs-common-economy   # $ balances, sign shops; config in server/config/savs-common-economy/
+evoke-dialog
+evoke-monitor

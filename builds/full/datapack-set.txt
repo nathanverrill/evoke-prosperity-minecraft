@@ -1,0 +1,13 @@
+# The oasis set (mirror of server/datapack-sets/oasis.txt). The omitted
+# packs — coinflip, minecart_ride, mines_room_randomizer, mob_gauntlet,
+# crafting_factory, basin_secrets, restored_shops, hidden_parkour —
+# exist in the oasis world as command blocks; loading both fires twice.
+custom_drops
+halyard_rent_functions
+inventory_save
+mines_lift_precheck
+keel_npcs
+keel_villager_pen
+halyard_mob_arena
+basin_qol
+billbot_hints

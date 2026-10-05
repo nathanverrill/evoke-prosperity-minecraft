@@ -1,0 +1,8 @@
+# Sandbox packs plus the NPC summons.
+# billbot_hints is deliberately OUT: its hints teach the economy loop
+# (mine coal, sell, buy ticket), which this build does not have.
+basin_qol
+inventory_save
+transit
+keel_npcs
+keel_villager_pen

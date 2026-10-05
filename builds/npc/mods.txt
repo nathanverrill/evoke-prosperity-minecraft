@@ -1,0 +1,7 @@
+# Same jar set as sandbox — the difference is config, not mods.
+fabric-api
+geyser-fabric
+floodgate-fabric
+evoke-dialog
+evoke-monitor
+# NO savs-common-economy.

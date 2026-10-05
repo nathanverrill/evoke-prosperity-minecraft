@@ -1,0 +1,6 @@
+# Sandbox pack list. Docker: copy to server/datapack-sets/<LEVEL_NAME>.txt.
+# Managed host: put exactly these packs in <world>/datapacks/.
+# basin_qol: use the oasis OVERLAY version (Halyard-only protection).
+basin_qol
+inventory_save
+transit

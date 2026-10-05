@@ -1,0 +1,7 @@
+# Jar set for this build. Pinned URLs for the first four: server/Dockerfile.
+fabric-api
+geyser-fabric
+floodgate-fabric
+evoke-dialog     # chat kill + NPCs (needs offline mode for true zero coupling)
+evoke-monitor    # whisper kill; dormant otherwise without a key
+# NO savs-common-economy: no $ economy in this build.
