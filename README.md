@@ -1,37 +1,45 @@
 # evoke-prosperity-minecraft
 
-The standalone Minecraft side of EVOKE Prosperity: the server image, the
-two Fabric mods, the datapacks, and the admin tools — and nothing that
-talks to the Prosperity web platform. Extracted from the
-`evoke-prosperity` repo (commit 9b82c23) for the exploration-sandbox
-deployment: a chat-disabled, free-build version of the world with no
-minigames and no web integration.
+A self-contained Minecraft server for the Basin world: a Dockerized
+Fabric server with Bedrock cross-play, two small server-side mods that
+disable player-to-player chat, the world's datapacks, and the admin
+tools. Extracted from the `evoke-prosperity` repo (commit 9b82c23) to
+stand alone — nothing here depends on, or talks to, anything outside
+Minecraft.
+
+The current goal is the **exploration sandbox**: the built world as a
+chat-disabled, free-build survival server with no minigames — see
+[docs/EXPLORATION_SANDBOX.md](docs/EXPLORATION_SANDBOX.md).
 
 ## Layout
 
-| Path | What it is |
-|---|---|
-| `server/` | Dockerfile + entrypoint for the Fabric server: pinned mod downloads, per-world datapack sets, whitelist seeding, `server.properties` templating |
-| `dialog/` | `evoke-dialog` mod source: cancels ALL player chat (fail-closed); chat text instead addresses staged-line NPCs |
-| `monitor/` | `evoke-monitor` mod source: blocks `/msg` `/tell` `/w` `/me` `/teammsg`; its platform reporting and `/evoke link` stay dormant unless `EVOKE_MONITOR_KEY` is set |
-| `server/mods/*.jar` | The two mods, prebuilt and committed (the Dockerfile copies them in, it does not build them) |
-| `server/datapacks/` + `datapack-sets/` | All world datapacks; a `datapack-sets/<level>.txt` names which ones a world loads |
-| `tools/` | `whitelist.py` (RCON whitelist admin, bundled `rcon_client.py`), `world-tools/` (NBT/region scanners used to map the world) |
-| `docs/` | Reference copies of the game reference and world map (coordinates of everything built) |
-| `adventure/` | The exploration-sandbox work (transit datapack, world prep) |
+| Path | What it is | Doc |
+|---|---|---|
+| `server/` | the server image: Dockerfile, boot entrypoint, config, whitelist seed | [docs/SERVER.md](docs/SERVER.md) |
+| `dialog/`, `monitor/` | the two custom Fabric mods (source); built jars committed in `server/mods/` | [docs/MODS.md](docs/MODS.md) |
+| `server/datapacks/` + `datapack-sets/` + `datapack-overlays/` | all world datapacks and the per-world selection mechanism | [docs/DATAPACKS.md](docs/DATAPACKS.md) |
+| `tools/` | `whitelist.py` (RCON whitelist admin) and `world-tools/` (NBT/region scanners) | [docs/WORLD.md](docs/WORLD.md) |
+| `docs/` | the documentation above, plus the world guide with every known coordinate | [docs/WORLD.md](docs/WORLD.md) |
+| `adventure/` | the exploration-sandbox work (transit datapack, world prep) | [docs/EXPLORATION_SANDBOX.md](docs/EXPLORATION_SANDBOX.md) |
 
-## Not copied, on purpose
+World saves are deliberately **not** in this repo (700MB+); see
+`server/world-seed/README.md` for where they live and which is which.
 
-The bridge, the monitor's reporting backend, the test harness, and every
-web/platform service stayed in `evoke-prosperity`. Both mods are safe
-without them: chat and whispers stay blocked with no API reachable.
+## Standing rules
 
-The world saves live outside any repo (700MB+); this repo holds only
-what builds and configures the server around them.
+- **Chat stays off.** Both mods block it unconditionally; removing
+  `evoke-dialog` re-opens chat. See [docs/MODS.md](docs/MODS.md).
+- **No destructive ops on world data.** Copy, verify byte counts, work
+  on the copy; never overwrite a world. World upgrades are one-way.
+- **Version pins are deliberate.** Minecraft/loader/mod versions move
+  together via the Dockerfile `ARG`s, and the custom mods must be
+  rebuilt for a new Minecraft version.
 
-## Known work items for the standalone deployment
+## Known work items
 
-- `dialog/` still defaults its NPC-lines fetch to the live API URL —
-  needs an offline mode (config-file switch) for true zero coupling.
-- The transit datapack (free teleports replacing the ticketed
-  command-block ones) is not written yet.
+- `dialog/` still defaults its NPC-lines fetch to a remote URL — needs
+  an offline mode (config-file switch) so a standalone server never
+  phones anything.
+- The transit datapack (free teleports replacing the command-block
+  ticketed ones) is not written yet; without it the three towns are
+  unreachable from each other when command blocks are off.

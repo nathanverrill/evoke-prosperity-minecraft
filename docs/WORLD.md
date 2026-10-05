@@ -1,0 +1,115 @@
+# The world — what's built and how it plays
+
+The Basin: three settlements on one mountain, themed around water
+scarcity and a company town. Keel (base of the mountain, mining town),
+Halyard (mid-tier city), and the Oasis (summit). A mirror copy of Keel
+exists at roughly +648x with its own live mines entrance and train.
+
+Mechanics exist in two forms, and knowing which is which matters:
+
+- **CB** — raw command blocks in the world save. No source file; they
+  run only when `enable-command-block=true`.
+- **DP** — a datapack in this repo (see [DATAPACKS.md](DATAPACKS.md)).
+
+Depending on the world save's lineage, the *same* mechanic may be CB in
+one save and DP in another — never enable both forms at once.
+
+## The two currencies (do not conflate)
+
+| Currency | Backed by | Earned | Spent |
+|---|---|---|---|
+| `$` | savs-common-economy mod (`balances.json`) | selling coal at `[Admin Shop]` signs ($1/coal), selling arena drops / factory products | pickaxe store, $100 paper train ticket, $1000 Name Tag, `/withdraw` bank notes |
+| `money` | plain vanilla scoreboard | Halyard day-job machine wages; `/trigger claimReward` (+100, mines exit, unadvertised, infinitely claimable) | Halyard rent and late fees; the 500-money Oasis ticket leg |
+
+Useful console/RCON commands from the economy mod: `bal <p>`,
+`givemoney`, `takemoney`, `setmoney`, `resetmoney <p>` (→ $10),
+`baltop`, `/ecolog`. `/sell` is disabled in config — selling is sign
+shops only.
+
+**Known loophole:** the train accepts *any* paper, and `/withdraw 1`
+mints paper — a free ticket for anyone who knows the command.
+
+## The intended arc
+
+**Act 1 — Keel (labor).** Spawn on the ridge above town. Billbot's kiosk
+(CB, one-time whisper) and the worker station's free iron pickaxe (CB)
+start the loop: ride the lift into the mines (DP: pickaxe required, random
+room assignment), mine coal, sell at the in-room signs, repair the pickaxe
+at the entrance station (DP). Save $100, buy a paper ticket at the booth,
+step to the train (CB: consumes the paper, teleports to Halyard). Side
+content: coinflip, the donation bin, the hidden room + parkour shaft.
+
+**Act 2 — Halyard (strategy and time).** Arrival sets respawn to the
+plaza. Income engine 1: the **crafting factory** — being in Halyard
+builds XP levels (+1 per 5s, cap 60), the entry pad requires level 60,
+the floor drains levels, zero ejects you; collect conveyor materials,
+trade emeralds to the villagers, craft non-vanilla recipes, sell at the
+factory shops. Income engine 2: **combat** — the solo Mob Arena or co-op
+Mob Gauntlet, selling the drops. Meanwhile the rent machine (CB stages +
+DP timer) compounds unpaid rent at 1.1×/sec. Goal: a **Name Tag**
+(500 `money` at the machine, or $1000 at the sign) → the lift consumes
+it and raises you to the Oasis.
+
+**Act 3 — Oasis (arrival).** Land at `(57,149,1095)`; a one-time $100
+stipend credits on arrival (DP). The summit build is the showcase; little
+gameplay beyond the overlook.
+
+**Building.** Server default survival; `basin_qol` flips players to
+adventure inside the protected zone. The shared pack protects the whole
+town cuboid `(-214,0,27)→(32,255,306)`; the **oasis overlay** protects
+only Halyard and leaves Keel free to build.
+
+**Easter egg:** drop a diamond onto a bone block (the shrine pedestal at
+`(39,146,501)`) and wait a second.
+
+## Gazetteer
+
+| Location | Coordinates | Notes |
+|---|---|---|
+| Billbot's kiosk | `(-49,63,206)` | golem at `(-49,65,208)` |
+| Villager pen | `(-31.5,65,183.5)` area | chuzz / Ethan / Fredster |
+| Worker station (free pickaxe) | `(-138,63,209-212)` | |
+| Benjamin's tool store | `(-63..-60,66,200)`, signs z=201 | $5/$10/$15 pickaxes |
+| Keel food buyers | `(-92..-90,65,131-137)` | |
+| Coinflip stand | `(-141,66,141)` | 2 gold to play |
+| Donation bin | `(-149,65,166)` | |
+| Mines entrance / lift | `(-141,66,167)`; 2nd entrance `(503,66,269)` | pickaxe-gated |
+| Mines rooms | y≈28-45, `(-137..-98, z -122..-70)` | coal shops at y=36 |
+| Mines exit lobby | `(-105,61,151-153)` | `claimReward` trigger |
+| Pickaxe repair station | `(-138..-134,60-63,164-168)` | hold the pickaxe |
+| Keel train station | train `(-137,65,108-110)`; booths `(-137,67,113)` & `(-137,67,102)` | paper $100 |
+| Hidden room | `(75-82,62-67,145-154)` | teleport-swap trick |
+| Parkour shaft | `(-16..2, y93→119, z93-121)` | prismarine ring at top |
+| Halyard plaza / arrival | `(5,93,96)`, respawn `(6,93,91)` | |
+| Rent / day-job machine | `(0-35,89-94,69-101)` | CB `stage` 0→6 |
+| Factory entry pad | `(2,92,98)` | needs XP level 60 |
+| Crafting factory | `(295-333,118-134,-154..-111)` | conveyor drop `(306,127,-134)` |
+| Factory sell shops | `(320-329,123,-121..-114)` | |
+| Halyard Mob Arena | `(-30..-24,70-76,90-102)` | solo, 5 waves |
+| Mob Gauntlet | `(382,140,769)`+ room | co-op, 7 waves |
+| Arena-drop buyers | `(98,93,128/130/132)` | |
+| Name Tag machine / shop | `(32,94,53)` / `(32,93,56-57)` | 500 money / $1000 |
+| Oasis lift | `(35-38,88-91,57-60)` | consumes name_tag |
+| Oasis arrival | `(57,149,1095)` | stipend box `(86-105,136,1023-1049)` |
+| Oasis overlook | `(58,135,1000)` | |
+| Craig's tunnel + terminal | `(-14..-5,56-63,188-199)`; terminal `(-10,59,194)` | terminal wipes `$` balance |
+| Ritual shrine | `(35-43,142-151,497-505)`; pedestal `(39,146,501)` | easter egg |
+| Admin teleport hub | `(575-576,74,113-121)` | `tag=admin` + `/trigger tphub` |
+| Mirror town (east) | Keel duplicated at ~+648x | |
+
+## Traversal depends on command blocks
+
+The train, the mines lift room teleports, the Halyard→Oasis lift and the
+parkour swaps are all CB (or CB-triggered) teleports. With
+`enable-command-block=false` the three tiers become disconnected — an
+exploration setup needs replacement transit (see
+[EXPLORATION_SANDBOX.md](EXPLORATION_SANDBOX.md)).
+
+## Investigating a world save
+
+`tools/world-tools/` has stdlib-only NBT/region scanners (find command
+blocks, signs, blocks at coordinates, render map slices) — that is how
+this gazetteer was built and verified. Two live-server gotchas: RCON
+`execute if block` is flaky (verify with `data get block`), and the
+packs a save actually has enabled can drift from what you expect (check
+`datapack list` before assuming).

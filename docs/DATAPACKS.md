@@ -1,0 +1,68 @@
+# Datapacks
+
+All packs live in `server/datapacks/` (git is the source of truth) and
+are re-synced into the world by the entrypoint on **every boot** — a
+pack edit ships with a restart, no world surgery. See
+[SERVER.md](SERVER.md) for the sync rules and the set-file trap.
+
+## Sets and overlays
+
+- `server/datapack-sets/<level>.txt` names which packs a world named
+  `<level>` loads. Anything not listed stays out. **No set file = all
+  packs**, so every new level name needs one, even if empty.
+- `server/datapack-overlays/<level>/<pack>/` replaces a pack wholesale
+  for one world — e.g. the `oasis` overlay of `basin_qol` changes the
+  build-protection rules (see below) without forking the shared pack.
+
+**Why a set would exclude packs:** some world saves already contain a
+mechanic as raw command blocks (the original builders worked in-world).
+Loading the datapack rebuild of the same mechanic makes it **fire
+twice**. The `oasis` set excludes eight packs for exactly this reason —
+check what a world actually contains before adding a pack to its set.
+
+## Catalog
+
+### World services (wanted in nearly any setup)
+
+| Pack | What it does |
+|---|---|
+| `basin_qol` | Build protection via gamemode enforcement: players inside the protected box are flipped to adventure, survival outside; creative/spectator never touched. Also mines quality-of-life: pickaxe repair station, void rescue, fall-damage zeroing, one-time spawnpoint on arrival. The **oasis overlay** version protects only Halyard (`x -45..45, z 60..129`, full height) and leaves Keel free to build — pair with `spawn-protection=0` |
+| `inventory_save` | save/restore player inventories (admin functions) |
+| `custom_drops` | loot-table tweaks for a dozen hostile mobs |
+
+### NPCs
+
+| Pack | What it does |
+|---|---|
+| `keel_npcs` | summons the Keel NPCs (copper-golem Billbot, Jim, Beth, Benjamin, Craig) — idempotent via a storage flag |
+| `keel_villager_pen` | the starter villager pen (Ethan; chuzz/Fredster are organic) |
+| `billbot_hints` | Billbot's rotating hint lines near the kiosk |
+
+### Economy / progression mechanics
+
+| Pack | What it does |
+|---|---|
+| `halyard_rent_functions` | the rent timer and the 1.1×/sec compounding late fee |
+| `mines_lift_precheck` | the mines lift refuses players without a pickaxe |
+| `mines_room_randomizer` | assigns miners to one of 4 rooms via occupancy fake-players |
+| `restored_shops` | places the physical shop kiosks/signs (structures); prices live in the savs mod's `shops.json` |
+| `basin_secrets` | Craig's town-hall tunnel + terminal, and the diamond-on-bone-block lightning easter egg (shrine structure) |
+
+### Minigames
+
+| Pack | What it does |
+|---|---|
+| `halyard_mob_arena` | solo 5-wave arena; spider-eye drop economy |
+| `mob_gauntlet` | co-op 7-wave gauntlet with giant mobs; credits everyone within 100 blocks |
+| `coinflip` | 2 gold ingots to play, win pays 3 |
+| `crafting_factory` | the conveyor (60-tick cadence, 40-item cap, occasional emeralds), the XP-time economy (Halyard grants levels, factory floor drains them), trading villagers |
+| `minecart_ride` | chest-minecart dispenser lanes on the factory roof |
+| `hidden_parkour` | the teleport-swap trick for the hidden room |
+
+## Pattern note
+
+Packs that must survive `/reload` use the self-scheduling tick pattern
+(`schedule ... 2t replace`, armed by a `#minecraft:load` starter)
+because `#minecraft:load` / `#minecraft:tick` tags do **not** re-arm on
+`/reload` — only on a real boot. After uploading a pack change to a
+running server, `/reload` then run the pack's `load` function manually.
