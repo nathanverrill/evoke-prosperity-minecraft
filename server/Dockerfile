@@ -43,6 +43,12 @@ ARG FLOODGATE_FABRIC_URL=https://cdn.modrinth.com/data/bWrNNfkb/versions/urOFTrV
 # (recovered from the original server's config, balances deliberately not
 # carried over). Deployed to the live Apex server 2026-07-21.
 ARG SAVS_ECONOMY_URL=https://cdn.modrinth.com/data/NFdebgJ8/versions/VK2nMsOt/savs-common-economy-1.7.1-26.2.jar
+# Geyser extension: broadcasts the server as an Xbox Live game session so
+# console players (no add-server UI) join via the Friends tab. Needs a spare
+# Xbox account signed in once at first boot -- the device-code link prints in
+# the server log; the token then persists in the volume under
+# config/Geyser-Fabric/extensions/MCXboxBroadcast/.
+ARG MCXBOX_BROADCAST_URL=https://github.com/MCXboxBroadcast/Broadcaster/releases/download/159/MCXboxBroadcastExtension.jar
 
 WORKDIR /downloads
 RUN apt-get update && apt-get install -y --no-install-recommends curl ca-certificates \
@@ -54,11 +60,13 @@ RUN curl -fsSL -o fabric-server-launch.jar \
     && curl -fsSL -o mods/geyser-fabric.jar "${GEYSER_FABRIC_URL}" \
     && curl -fsSL -o mods/floodgate-fabric.jar "${FLOODGATE_FABRIC_URL}" \
     && curl -fsSL -o mods/savs-common-economy.jar "${SAVS_ECONOMY_URL}" \
+    && curl -fsSL -o geyser-extensions/MCXboxBroadcastExtension.jar --create-dirs "${MCXBOX_BROADCAST_URL}" \
     && test -s fabric-server-launch.jar \
     && test -s mods/fabric-api.jar \
     && test -s mods/geyser-fabric.jar \
     && test -s mods/floodgate-fabric.jar \
-    && test -s mods/savs-common-economy.jar
+    && test -s mods/savs-common-economy.jar \
+    && test -s geyser-extensions/MCXboxBroadcastExtension.jar
 
 FROM eclipse-temurin:25-jre
 
@@ -70,6 +78,7 @@ COPY --from=downloader /downloads/mods/ /server/mods/
 COPY mods/evoke-dialog-1.0.0.jar /server/mods/evoke-dialog-1.0.0.jar
 COPY mods/evoke-monitor-1.0.0.jar /server/mods/evoke-monitor-1.0.0.jar
 COPY config/ /server/config/
+COPY --from=downloader /downloads/geyser-extensions/ /server/config/Geyser-Fabric/extensions/
 COPY datapacks/ /server/world-datapacks/
 # The deployment's starting whitelist. Baked in, and seeded into the game dir
 # only when the server has none of its own (see entrypoint.sh) -- so a fresh

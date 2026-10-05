@@ -18,3 +18,19 @@ Build-specific points:
 - Walkthrough checklist before opening to players: chat blocked,
   whispers blocked, building works in Keel and not in Halyard,
   every transit pad works, world border holds.
+
+## Xbox / console join (MCXboxBroadcast)
+
+The image ships the MCXboxBroadcast Geyser extension (build pinned in
+the Dockerfile): the server signs into a spare Xbox account and shows
+up as that account's joinable game session, so console players join
+from the Friends tab — consoles have no add-server UI.
+
+- First boot prints a device-code sign-in link in the server log
+  (`https://www.microsoft.com/link` + code). Sign in ONCE with the
+  spare account — never a personal one; the token persists in the
+  volume under `config/Geyser-Fabric/extensions/MCXboxBroadcast/`.
+- Player instructions: friend the spare account's gamertag → Friends
+  tab → Join game. Whitelist still gates entry by their own gamertag.
+- Alternative for one-off tests without the account: BedrockConnect
+  DNS on the console.
