@@ -1,0 +1,6 @@
+{
+  "pack": {
+    "pack_format": 48,
+    "description": "The starter cavern: generated once by cavern:carve + cavern:build (adventure/cavern/generate.py)"
+  }
+}
