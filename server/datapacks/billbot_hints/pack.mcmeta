@@ -1,0 +1,6 @@
+{
+  "pack": {
+    "pack_format": 48,
+    "description": "Billbot as quest giver: the kiosk button tells the player their next step, read from their own scoreboards"
+  }
+}

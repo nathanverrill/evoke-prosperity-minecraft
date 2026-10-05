@@ -1,0 +1,6 @@
+{
+  "pack": {
+    "pack_format": 48,
+    "description": "Keel hidden room: the barrier-wall teleport swap, extracted from raw command blocks (fixes the roomA tag leak). Called per redstone pulse, not ticked."
+  }
+}

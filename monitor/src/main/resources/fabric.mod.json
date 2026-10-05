@@ -1,0 +1,19 @@
+{
+	"schemaVersion": 1,
+	"id": "evoke-monitor",
+	"version": "${version}",
+	"name": "EVOKE Monitor",
+	"description": "Reports raw facts about the world to the EVOKE platform -- scores, regions, joins, and link requests. Knows nothing about quests: the platform decides what facts mean.",
+	"authors": ["Nathan Verrill, EVOKE Network"],
+	"contact": {},
+	"license": "MIT",
+	"environment": "server",
+	"entrypoints": {
+		"main": ["com.evoke.monitor.EvokeMonitor"]
+	},
+	"depends": {
+		"fabricloader": ">=0.16.0",
+		"minecraft": "~1.21.10",
+		"fabric-api": "*"
+	}
+}

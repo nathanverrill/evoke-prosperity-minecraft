@@ -1,0 +1,57 @@
+plugins {
+    id 'fabric-loom' version '1.14-SNAPSHOT'
+    id 'maven-publish'
+}
+
+version = project.mod_version
+group = project.maven_group
+
+base {
+    archivesName = project.archives_base_name
+}
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    minecraft "com.mojang:minecraft:${project.minecraft_version}"
+    mappings "net.fabricmc:yarn:${project.yarn_mappings}:v2"
+    modImplementation "net.fabricmc:fabric-loader:${project.loader_version}"
+    modImplementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_version}"
+    // `include` bundles the exact artifact named as a nested lib -- it does
+    // NOT pull in transitive deps automatically, so jackson-databind's own
+    // requirements (jackson-core, jackson-annotations) need to be listed
+    // explicitly too. ThirdBrain used to provide all three together as a
+    // side effect of its own nested jars; with it removed, billbot needs
+    // its own complete copy, not just the one artifact that crashed first.
+    include 'com.fasterxml.jackson.core:jackson-databind:2.17.2'
+    include 'com.fasterxml.jackson.core:jackson-core:2.17.2'
+    include 'com.fasterxml.jackson.core:jackson-annotations:2.17.2'
+    implementation 'com.fasterxml.jackson.core:jackson-databind:2.17.2'
+}
+
+processResources {
+    inputs.property "version", project.version
+
+    filesMatching("fabric.mod.json") {
+        expand "version": project.version
+    }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    it.options.release = 21
+    it.options.encoding = "UTF-8"
+}
+
+java {
+    withSourcesJar()
+    sourceCompatibility = JavaVersion.VERSION_21
+    targetCompatibility = JavaVersion.VERSION_21
+}
+
+jar {
+    from("LICENSE") {
+        rename { "${it}_${project.archivesName.get()}"}
+    }
+}

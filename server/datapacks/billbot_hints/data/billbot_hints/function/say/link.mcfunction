@@ -1,0 +1,2 @@
+tellraw @s ["",{"text":"B1llbot: ","color":"gold","bold":true},{"text":"First things first. Open your Field Kit on your phone, tap ","color":"white"},{"text":"Continue","color":"aqua"},{"text":", and it hands you a 4-digit code. Type it here as ","color":"white"},{"text":"/evoke link <code>","color":"yellow","click_event":{"action":"suggest_command","command":"/evoke link "},"hover_event":{"action":"show_text","value":"Click to start typing the command"}},{"text":" and I'll know it's you.","color":"white"}]
+tag @s add bb_link_told

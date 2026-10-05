@@ -1,0 +1,27 @@
+motd=__MOTD__
+level-name=__LEVEL_NAME__
+max-players=__MAX_PLAYERS__
+gamemode=__GAMEMODE__
+force-gamemode=__FORCE_GAMEMODE__
+difficulty=__DIFFICULTY__
+enable-command-block=__ENABLE_COMMAND_BLOCK__
+# Carried over from the live Apex server the basin world ran on, so the world
+# behaves the way it was built and playtested. peaceful is deliberate for a
+# middle-school deployment: no hostile mobs, nobody dies to a creeper.
+pvp=__PVP__
+allow-nether=__ALLOW_NETHER__
+spawn-protection=__SPAWN_PROTECTION__
+view-distance=__VIEW_DISTANCE__
+server-port=25565
+online-mode=__ONLINE_MODE__
+enable-rcon=true
+rcon.port=25575
+rcon.password=__RCON_PASSWORD__
+broadcast-rcon-to-ops=false
+# Whitelist ON is the default: WHITELIST.md documents this server being found
+# and joined by strangers when it ran open. Entries are managed by an admin
+# (minecraft/tools/whitelist.py or the admin page) -- nothing auto-whitelists
+# on account link.
+white-list=__WHITE_LIST__
+enforce-whitelist=__ENFORCE_WHITELIST__
+enforce-secure-profile=__ENFORCE_SECURE_PROFILE__

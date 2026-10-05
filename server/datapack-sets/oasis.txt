@@ -1,0 +1,15 @@
+# Datapacks synced into the `oasis` world (the true_oasis May-4 build) at boot.
+# Anything not listed stays out. The omitted packs -- coinflip, minecart_ride,
+# mines_room_randomizer, mob_gauntlet, crafting_factory, basin_secrets,
+# restored_shops, hidden_parkour -- rebuild mechanics this world already has
+# as command blocks (verified block-by-block 2026-09-08, docs/GAPS.md world-swap
+# row); loading both makes them fire twice.
+custom_drops
+halyard_rent_functions
+inventory_save
+mines_lift_precheck
+keel_npcs
+keel_villager_pen
+halyard_mob_arena
+basin_qol
+billbot_hints

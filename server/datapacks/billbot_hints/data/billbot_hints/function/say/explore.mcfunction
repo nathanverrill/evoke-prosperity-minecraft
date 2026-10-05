@@ -1,0 +1,1 @@
+tellraw @s ["",{"text":"B1llbot: ","color":"gold","bold":true},{"text":"Walk the town before you work it. Loop the square, the shops behind me, and the road west toward the hills. Come back when you've seen Keel.","color":"white"}]

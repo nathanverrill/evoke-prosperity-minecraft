@@ -1,0 +1,1 @@
+tellraw @s ["",{"text":"B1llbot: ","color":"gold","bold":true},{"text":"The train to Halyard costs $100. When you've saved it, walk to the ticket booth by the station north of the mine and buy a paper ticket at the ","color":"white"},{"text":"[Admin Shop] Paper","color":"red"},{"text":" sign. Then board.","color":"white"}]

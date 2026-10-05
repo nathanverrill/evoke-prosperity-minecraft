@@ -1,0 +1,1 @@
+tellraw @s ["",{"text":"B1llbot: ","color":"gold","bold":true},{"text":"Alpha buys coal, but only at the company store. Take it down to the ","color":"white"},{"text":"[Admin Shop] Coal","color":"red"},{"text":" sign inside the mine and sell it there. Watch what a day's digging is actually worth.","color":"white"}]

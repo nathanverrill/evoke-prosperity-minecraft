@@ -1,0 +1,1 @@
+tellraw @s ["",{"text":"B1llbot: ","color":"gold","bold":true},{"text":"Down you go. Dig coal. The rooms rotate and the repair station by the entrance fixes your pick for free. Fill your pockets.","color":"white"}]

@@ -1,0 +1,1 @@
+tellraw @s ["",{"text":"B1llbot: ","color":"gold","bold":true},{"text":"Good, the relay's live. Now actually talk to me. Stand right here and type ","color":"white"},{"text":"Hi Bill, what do I do here?","color":"aqua"},{"text":" in chat. Nobody else in Keel will hear it.","color":"white"}]

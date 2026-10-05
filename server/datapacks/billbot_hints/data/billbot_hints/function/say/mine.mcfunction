@@ -1,0 +1,1 @@
+tellraw @s ["",{"text":"B1llbot: ","color":"gold","bold":true},{"text":"Pick in hand? The mine entrance is just north of the worker station, under the big sign. The lift won't take you down without a pickaxe, so keep it on you.","color":"white"}]

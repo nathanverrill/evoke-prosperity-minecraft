@@ -1,0 +1,1 @@
+tellraw @s ["",{"text":"B1llbot: ","color":"gold","bold":true},{"text":"You need a pickaxe. Follow the main road west out of the square, past the shops, to the worker station at the foot of the mine road. Alpha still hands out a free iron pick there.","color":"white"}]
