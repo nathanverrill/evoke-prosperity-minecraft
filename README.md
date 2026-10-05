@@ -38,6 +38,10 @@ World saves are deliberately **not** in this repo (700MB+); see
 
 ## Known work items
 
+- **Version bump to Minecraft 26.2** — the sandbox's target; pins and
+  ordered steps in `builds/sandbox/TARGET.md`. Blocked only by the
+  Yarn→Mojang mappings migration of the two mods (26.3 waits on a
+  Geyser build).
 - `dialog/` still defaults its NPC-lines fetch to a remote URL — needs
   an offline mode (config-file switch) so a standalone server never
   phones anything.
