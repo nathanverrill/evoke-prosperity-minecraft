@@ -31,3 +31,6 @@ build/
 # (server/Dockerfile) and does not build them. Rebuild via gradlew in
 # dialog/ and monitor/, then replace these.
 !server/mods/*.jar
+
+# macOS
+.DS_Store
