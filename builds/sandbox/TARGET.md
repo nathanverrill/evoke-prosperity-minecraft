@@ -1,4 +1,12 @@
-# Version target: Minecraft 26.2 (verified 2026-10-05)
+# Version target: Minecraft 26.2 — DONE and boot-tested (2026-10-05)
+
+Status: the migration below is complete. Both mods build for 26.2
+(Mojang names, loom 1.18, gradle 9.7.1, Java 25 — which 26.2 requires),
+the Dockerfile is on the 26.2 stack, and a local server test passed:
+the oasis world copy upgraded in place, all 9 oasis datapacks enabled
+with zero load errors, `function basin_qol:tick` ran clean, chat and
+whisper blocks active, monitor dormant without its key. Not yet tested:
+a real client join (Java or Bedrock) — needs a human with a launcher.
 
 The sandbox targets **Java 26.2 "Chaos Cubed"** — the newest version the
 whole mod set supports. 26.3 is out (Sept 15) but Geyser has no 26.3

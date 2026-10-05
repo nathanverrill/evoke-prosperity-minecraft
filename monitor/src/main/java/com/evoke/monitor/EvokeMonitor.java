@@ -7,15 +7,15 @@ import net.fabricmc.fabric.api.event.lifecycle.v1.ServerLifecycleEvents;
 import net.fabricmc.fabric.api.event.lifecycle.v1.ServerTickEvents;
 import net.fabricmc.fabric.api.message.v1.ServerMessageEvents;
 import net.fabricmc.fabric.api.networking.v1.ServerPlayConnectionEvents;
-import net.minecraft.scoreboard.ReadableScoreboardScore;
-import net.minecraft.scoreboard.Scoreboard;
-import net.minecraft.scoreboard.ScoreboardObjective;
-import net.minecraft.scoreboard.ScoreHolder;
+import net.minecraft.world.scores.ReadOnlyScoreInfo;
+import net.minecraft.world.scores.Scoreboard;
+import net.minecraft.world.scores.Objective;
+import net.minecraft.world.scores.ScoreHolder;
 import net.minecraft.server.MinecraftServer;
-import net.minecraft.server.command.CommandManager;
-import net.minecraft.server.network.ServerPlayerEntity;
-import net.minecraft.text.Text;
-import net.minecraft.util.Formatting;
+import net.minecraft.commands.Commands;
+import net.minecraft.server.level.ServerPlayer;
+import net.minecraft.network.chat.Component;
+import net.minecraft.ChatFormatting;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
@@ -144,11 +144,10 @@ public class EvokeMonitor implements ModInitializer {
             if (source == null || source.getEntity() == null) {
                 return true;     // console/RCON: server announcements still land
             }
-            ServerPlayerEntity p = source.getPlayer();
+            ServerPlayer p = source.getPlayer();
             if (p != null) {
-                p.sendMessage(
-                        Text.literal("Chat is turned off in the Basin.").formatted(Formatting.RED),
-                        true);
+                p.sendOverlayMessage(
+                        Component.literal("Chat is turned off in the Basin.").withStyle(ChatFormatting.RED));
             }
             return false;
         });
@@ -201,19 +200,19 @@ public class EvokeMonitor implements ModInitializer {
         ServerTickEvents.END_SERVER_TICK.register(this::onTick);
 
         CommandRegistrationCallback.EVENT.register((dispatcher, access, env) ->
-                dispatcher.register(CommandManager.literal("evoke")
-                        .then(CommandManager.literal("link")
-                                .then(CommandManager.argument("code", IntegerArgumentType.integer(1000, 9999))
+                dispatcher.register(Commands.literal("evoke")
+                        .then(Commands.literal("link")
+                                .then(Commands.argument("code", IntegerArgumentType.integer(1000, 9999))
                                         .executes(ctx -> {
                                             int code = IntegerArgumentType.getInteger(ctx, "code");
-                                            ServerPlayerEntity p = ctx.getSource().getPlayerOrThrow();
+                                            ServerPlayer p = ctx.getSource().getPlayerOrException();
                                             emit("link_requested", p.getGameProfile().name(),
                                                     String.valueOf(code), code);
                                             // The platform still owns the decision; this only
                                             // says the code was typed and by whom.
-                                            ctx.getSource().sendFeedback(() -> Text.literal(
+                                            ctx.getSource().sendSuccess(() -> Component.literal(
                                                     "Code sent. Confirm the link on your Field Kit to finish.")
-                                                    .formatted(Formatting.YELLOW), false);
+                                                    .withStyle(ChatFormatting.YELLOW), false);
                                             return 1;
                                         })))));
     }
@@ -221,35 +220,35 @@ public class EvokeMonitor implements ModInitializer {
     private void onTick(MinecraftServer s) {
         if (++tickCounter < CHECK_INTERVAL_TICKS) return;
         tickCounter = 0;
-        if (s.getPlayerManager().getPlayerList().isEmpty()) return;
+        if (s.getPlayerList().getPlayers().isEmpty()) return;
 
         Scoreboard sb = s.getScoreboard();
         Set<String> skip = exclude;
         // Every objective the world actually has, minus the excluded scratch.
         // Falls back to the server-named list only if the exclude list is
         // empty, which means an older platform that doesn't send one yet.
-        List<ScoreboardObjective> objs = new ArrayList<>();
+        List<Objective> objs = new ArrayList<>();
         if (!skip.isEmpty()) {
-            for (ScoreboardObjective o : sb.getObjectives()) {
+            for (Objective o : sb.getObjectives()) {
                 if (!skip.contains(o.getName())) objs.add(o);
             }
         } else {
             for (String name : objectives) {
-                ScoreboardObjective o = sb.getNullableObjective(name);
+                Objective o = sb.getObjective(name);
                 if (o != null) objs.add(o);
             }
         }
         List<Region> regs = regions;
 
-        for (ServerPlayerEntity p : s.getPlayerManager().getPlayerList()) {
+        for (ServerPlayer p : s.getPlayerList().getPlayers()) {
             String name = p.getGameProfile().name();
             String key = name.toLowerCase();
 
-            for (ScoreboardObjective obj : objs) {
+            for (Objective obj : objs) {
                 String objName = obj.getName();
-                ReadableScoreboardScore sc = sb.getScore(ScoreHolder.fromName(name), obj);
+                ReadOnlyScoreInfo sc = sb.getPlayerScoreInfo(ScoreHolder.forNameOnly(name), obj);
                 if (sc == null) continue;
-                int value = sc.getScore();
+                int value = sc.value();
                 Integer prev = lastScore.put(key + " " + objName, value);
                 // Only a change is a fact. An unchanged score is not news, and
                 // re-sending it is exactly the waste this replaces.

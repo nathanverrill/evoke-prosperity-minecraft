@@ -28,21 +28,21 @@
 # MINECRAFT_VERSION, since Geyser/Floodgate support lags new Minecraft
 # releases and often publish other-loader builds under the same project.
 
-FROM eclipse-temurin:21-jre AS downloader
+FROM eclipse-temurin:25-jre AS downloader
 
-ARG MINECRAFT_VERSION=1.21.11
-ARG FABRIC_LOADER_VERSION=0.19.3
-ARG FABRIC_INSTALLER_VERSION=1.1.1
-ARG FABRIC_API_URL=https://cdn.modrinth.com/data/P7dR8mSH/versions/zGF3drOQ/fabric-api-0.141.5%2B1.21.11.jar
-ARG GEYSER_FABRIC_URL=https://cdn.modrinth.com/data/wKkoqHrH/versions/6uw7I3Qj/geyser-fabric-Geyser-Fabric-2.9.6-b1133.jar
-ARG FLOODGATE_FABRIC_URL=https://cdn.modrinth.com/data/bWrNNfkb/versions/81EuNxeZ/Floodgate-Fabric-2.2.6-b60.jar
+ARG MINECRAFT_VERSION=26.2
+ARG FABRIC_LOADER_VERSION=0.19.5
+ARG FABRIC_INSTALLER_VERSION=1.1.2
+ARG FABRIC_API_URL=https://cdn.modrinth.com/data/P7dR8mSH/versions/ewUK83HI/fabric-api-0.161.0%2B26.2.jar
+ARG GEYSER_FABRIC_URL=https://cdn.modrinth.com/data/wKkoqHrH/versions/Bk0AyxjP/Geyser-Fabric-2.11.3-b1248.jar
+ARG FLOODGATE_FABRIC_URL=https://cdn.modrinth.com/data/bWrNNfkb/versions/urOFTrVX/Floodgate-Fabric-2.2.6-b67.jar
 # The original build's economy mod (sign shops, /sell, bank notes) — same
-# 1.5.1 version the CU internship server ran, rebuilt upstream for 1.21.11.
+# v1.7.1 for 26.2 (the 1.5.1 era ended at 1.21.x; config compat unverified).
 # Restores the mines' "[Admin Shop] Coal" signs and the crafting factory's
 # sell shops; shop registrations ship in config/savs-common-economy/shops.json
 # (recovered from the original server's config, balances deliberately not
 # carried over). Deployed to the live Apex server 2026-07-21.
-ARG SAVS_ECONOMY_URL=https://cdn.modrinth.com/data/NFdebgJ8/versions/4VzWg9eL/savs-common-economy-1.5.1-1.21.11.jar
+ARG SAVS_ECONOMY_URL=https://cdn.modrinth.com/data/NFdebgJ8/versions/VK2nMsOt/savs-common-economy-1.7.1-26.2.jar
 
 WORKDIR /downloads
 RUN apt-get update && apt-get install -y --no-install-recommends curl ca-certificates \
@@ -60,7 +60,7 @@ RUN curl -fsSL -o fabric-server-launch.jar \
     && test -s mods/floodgate-fabric.jar \
     && test -s mods/savs-common-economy.jar
 
-FROM eclipse-temurin:21-jre
+FROM eclipse-temurin:25-jre
 
 RUN groupadd -r minecraft && useradd -r -g minecraft -m minecraft
 WORKDIR /server

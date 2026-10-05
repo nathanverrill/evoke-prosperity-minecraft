@@ -4,13 +4,13 @@ import net.fabricmc.api.ModInitializer;
 import net.fabricmc.fabric.api.event.lifecycle.v1.ServerLifecycleEvents;
 import net.fabricmc.fabric.api.message.v1.ServerMessageEvents;
 import net.fabricmc.loader.api.FabricLoader;
-import net.minecraft.scoreboard.Scoreboard;
-import net.minecraft.scoreboard.ScoreboardCriterion;
-import net.minecraft.scoreboard.ScoreboardObjective;
+import net.minecraft.world.scores.Scoreboard;
+import net.minecraft.world.scores.criteria.ObjectiveCriteria;
+import net.minecraft.world.scores.Objective;
 import net.minecraft.server.MinecraftServer;
-import net.minecraft.server.network.ServerPlayerEntity;
-import net.minecraft.text.Text;
-import net.minecraft.util.Formatting;
+import net.minecraft.server.level.ServerPlayer;
+import net.minecraft.network.chat.Component;
+import net.minecraft.ChatFormatting;
 
 import com.fasterxml.jackson.databind.ObjectMapper;
 import com.fasterxml.jackson.databind.JsonNode;
@@ -187,7 +187,7 @@ public void onInitialize() {
             (message, player, params) -> {
 
                 String rawMessage =
-                        message.getContent().getString();
+                        message.signedContent();
 
                 NpcConfig npc;
 
@@ -219,7 +219,7 @@ public void onInitialize() {
 
 /** Closest in-range NPC to the player, or null if none are close enough.
  *  Ties broken by whichever range is tightest (the more specific spot). */
-private NpcConfig findNearbyNpc(ServerPlayerEntity player) {
+private NpcConfig findNearbyNpc(ServerPlayer player) {
     NpcConfig best = null;
     double bestDist = Double.MAX_VALUE;
     for (NpcConfig npc : NPCS.values()) {
@@ -239,18 +239,18 @@ private NpcConfig findNearbyNpc(ServerPlayerEntity player) {
 /** Open chat is down in the Basin (comm towers went dark with Alpha's
  *  withdrawal) -- explains in-narrative why this doesn't reach anyone,
  *  and points to the channel that still works. */
-private void denyWithReminder(ServerPlayerEntity player) {
-    player.sendMessage(
-            Text.literal("[Signal] ")
-                    .formatted(Formatting.DARK_GRAY)
+private void denyWithReminder(ServerPlayer player) {
+    player.sendSystemMessage(
+            Component.literal("[Signal] ")
+                    .withStyle(ChatFormatting.DARK_GRAY)
                     .append(
-                            Text.literal("Open comms are down out here -- have been since the old towers went dark. Your Field Kit still reaches who you need.")
-                                    .formatted(Formatting.GRAY, Formatting.ITALIC)
+                            Component.literal("Open comms are down out here -- have been since the old towers went dark. Your Field Kit still reaches who you need.")
+                                    .withStyle(ChatFormatting.GRAY, ChatFormatting.ITALIC)
                     )
     );
 }
 
-private void speakStagedLine(ServerPlayerEntity player, NpcConfig npc) {
+private void speakStagedLine(ServerPlayer player, NpcConfig npc) {
     String displayName = capitalize(npc.name());
     NpcLines lines = LINES.get(npc.name());
 
@@ -259,7 +259,7 @@ private void speakStagedLine(ServerPlayerEntity player, NpcConfig npc) {
         return;
     }
 
-    String key = player.getUuid() + "|" + npc.name();
+    String key = player.getUUID() + "|" + npc.name();
     String toSay;
 
     if (lines.greeting() != null && GREETED.add(key)) {
@@ -272,12 +272,12 @@ private void speakStagedLine(ServerPlayerEntity player, NpcConfig npc) {
 
     if (toSay == null) return;
 
-    player.sendMessage(
-            Text.literal("[" + displayName + "] ")
-                    .formatted(Formatting.GOLD)
+    player.sendSystemMessage(
+            Component.literal("[" + displayName + "] ")
+                    .withStyle(ChatFormatting.GOLD)
                     .append(
-                            Text.literal(toSay)
-                                    .formatted(Formatting.WHITE)
+                            Component.literal(toSay)
+                                    .withStyle(ChatFormatting.WHITE)
                     )
     );
 
@@ -301,18 +301,18 @@ private void speakStagedLine(ServerPlayerEntity player, NpcConfig npc) {
  *
  *  Incremented rather than set, so the score is a real interaction count.
  *  Safe to emit per talk: these are human-paced, not per-tick. */
-private void recordNpcTalked(ServerPlayerEntity player, NpcConfig npc) {
+private void recordNpcTalked(ServerPlayer player, NpcConfig npc) {
     MinecraftServer server = SERVER;
     if (server == null) return;
     try {
         Scoreboard sb = server.getScoreboard();
         String objName = "talked_" + npc.name();
-        ScoreboardObjective obj = sb.getNullableObjective(objName);
+        Objective obj = sb.getObjective(objName);
         if (obj == null) {
-            obj = sb.addObjective(objName, ScoreboardCriterion.DUMMY,
-                    Text.literal(objName), ScoreboardCriterion.RenderType.INTEGER, false, null);
+            obj = sb.addObjective(objName, ObjectiveCriteria.DUMMY,
+                    Component.literal(objName), ObjectiveCriteria.RenderType.INTEGER, false, null);
         }
-        sb.getOrCreateScore(player, obj).incrementScore();
+        sb.getOrCreatePlayerScore(player, obj).increment();
     } catch (Exception e) {
         // Never let bookkeeping break the conversation the player is having.
         LOGGER.warn("couldn't record npc talk for {}/{}: {}",
