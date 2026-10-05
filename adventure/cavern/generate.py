@@ -164,3 +164,250 @@ for (az_, ax_) in ((-94,-42),(-60,-50),(-78,-87)):
 (FN/"carve.mcfunction").write_text("\n".join(carve) + "\n")
 (FN/"build.mcfunction").write_text("\n".join(build) + "\n")
 print(f"carve: {len(carve)} commands, build: {len(build)} commands")
+
+# ======================================================================
+# v2 — the industrial layer (2026-10-05): brine terraces, water spine,
+# worker spaces, side tunnels, ore veins. Hard-sci-fi rule: everything
+# fantastical gets a maintenance explanation. Emitted as carve2/build2
+# so a world that already ran v1 only runs the additions.
+# ======================================================================
+carve2, build2 = [], []
+
+BRINE = ((-70, -28, 45), (30, 13, 28))   # the Salt Works chamber
+
+# --- carve the Salt Works ---------------------------------------------
+(cx, cy, cz), (rx, ry, rz) = BRINE
+for y in range(cy - ry, cy + ry + 1):
+    dy = (y - cy) / ry
+    s = 1 - dy*dy
+    if s <= 0: continue
+    for z in range(cz - rz, cz + rz + 1):
+        dz = (z - cz) / rz
+        t = s - dz*dz
+        if t <= 0: continue
+        hw = int(rx * math.sqrt(t))
+        if hw < 1: continue
+        carve2.append(f"fill {cx-hw} {y} {z} {cx+hw} {y} {z} minecraft:air")
+
+# garden -> salt works tunnel
+for z in range(8, 26):
+    for y in range(-30, -19):
+        dy = (y + 25) / 5.5
+        t = 1 - dy*dy
+        if t <= 0: continue
+        hw = int(5 * math.sqrt(t))
+        carve2.append(f"fill {-62-hw} {y} {z} {-62+hw} {y} {z} minecraft:air")
+
+def brine_floor(x, z):
+    cf = ceil_floor(*BRINE, x, z)
+    return cf[1] if cf else None
+
+# --- brine terraces: three milky evaporation pools, stepped ----------
+# floor: light blue + white concrete + calcite under 1 block of water =
+# the milky glacial look; rims smooth quartz = salt crust; snow = salt.
+terraces = [((-78, 40), 9, -33), ((-66, 52), 8, -30), ((-57, 38), 6, -27)]
+for (tc, tr, ty) in terraces:
+    tx, tz = tc
+    for z in range(tz-tr, tz+tr+1):
+        hw = int(math.sqrt(max(tr*tr - (z-tz)**2, 0)))
+        if hw < 1: continue
+        build2.append(f"fill {tx-hw} {ty-2} {z} {tx+hw} {ty+2} {z} minecraft:air")
+        build2.append(f"fill {tx-hw} {ty-2} {z} {tx+hw} {ty-2} {z} minecraft:light_blue_concrete")
+        build2.append(f"fill {tx-hw} {ty-1} {z} {tx+hw} {ty-1} {z} minecraft:water")
+    # pool shell + salt-crust rim one block out
+    r2 = tr + 1
+    for z in range(tz-r2, tz+r2+1):
+        hw = int(math.sqrt(max(r2*r2 - (z-tz)**2, 0)))
+        if hw < 1: continue
+        build2.append(f"fill {tx-hw} {ty-3} {z} {tx+hw} {ty-3} {z} minecraft:calcite")
+        build2.append(f"fill {tx-hw} {ty-1} {z} {tx+hw} {ty-1} {z} minecraft:smooth_quartz replace minecraft:air")
+    build2.append(f"fill {tx-2} {ty-2} {tz-2} {tx+2} {ty-2} {tz+2} minecraft:white_concrete")
+    build2.append(f"fill {tx-1} {ty-2} {tz-1} {tx+1} {ty-2} {tz+1} minecraft:calcite")
+    # salt crystals and crust on the rim
+    for _ in range(5):
+        a = random.uniform(0, 6.28)
+        sx = tx + int((tr+1) * math.cos(a)); sz = tz + int((tr+1) * math.sin(a))
+        build2.append(f"setblock {sx} {ty} {sz} minecraft:snow[layers={random.randint(1,3)}] keep")
+    # steam: fumarole pits with campfires sunk at the rim
+    for a in (0.8, 2.9, 4.6):
+        sx = tx + int((tr+2) * math.cos(a)); sz = tz + int((tr+2) * math.sin(a))
+        build2.append(f"fill {sx} {ty-3} {sz} {sx} {ty-1} {sz} minecraft:air")
+        fire = "soul_campfire" if random.random() < 0.3 else "campfire"
+        build2.append(f"setblock {sx} {ty-3} {sz} minecraft:{fire}")
+# roiling pool: bubble column bed in the deepest terrace
+build2.append("fill -80 -36 38 -77 -36 41 minecraft:soul_sand")
+build2.append("fill -80 -35 38 -77 -34 41 minecraft:water")
+# soft invisible light over the pools
+for (tc, tr, ty) in terraces:
+    build2.append(f"setblock {tc[0]} {ty+4} {tc[1]} minecraft:light[level=12]")
+
+# --- the water spine: copper pipe run along the hall's west wall ------
+for z in range(-100, -50):
+    build2.append(f"fill -93 -28 {z} -92 -27 {z} minecraft:copper_block")
+    if z % 8 == 0:
+        build2.append(f"setblock -92 -26 {z} minecraft:lightning_rod")
+        build2.append(f"fill -92 -26 {z+4} -92 -24 {z+4} minecraft:iron_chain")
+# the riser: pipe turns and disappears up a bored shaft toward Keel
+carve2.append("fill -94 -26 -57 -89 20 -52 minecraft:air")
+build2.append("fill -93 -27 -56 -92 20 -55 minecraft:copper_block")
+build2.append("fill -94 -8 -57 -89 -8 -52 minecraft:iron_bars")  # viewing grate
+build2.append("setblock -91 -7 -54 minecraft:light[level=10]")
+# one thin line visibly feeds Keel; the big conduits go up and away
+build2.append("fill -92 -27 -50 -92 -27 -46 minecraft:cut_copper")
+build2.append("setblock -92 -26 -46 minecraft:lever[face=floor]")
+
+# --- pump station, carved into the west wall --------------------------
+carve2.append("fill -102 -32 -78 -93 -25 -67 minecraft:air")
+build2.append("fill -102 -33 -78 -93 -33 -67 minecraft:polished_deepslate")
+build2.append("fill -102 -32 -78 -102 -25 -67 minecraft:oxidized_copper")
+# machinery: pistons as pump heads, observers as sensors, a glass tank
+for pz in (-76, -73, -70):
+    build2.append(f"setblock -101 -32 {pz} minecraft:piston[facing=up]")
+    build2.append(f"setblock -101 -31 {pz} minecraft:observer[facing=up]")
+build2.append("fill -96 -32 -77 -94 -27 -75 minecraft:glass")
+build2.append("fill -95 -32 -76 -95 -32 -76 minecraft:soul_sand")
+build2.append("fill -95 -31 -76 -95 -28 -76 minecraft:water")
+# the status board: a lamp wall that says everything is fine
+build2.append("fill -100 -29 -68 -95 -28 -68 minecraft:weathered_copper")
+for lx in range(-99, -95):
+    build2.append(f"setblock {lx} -29 -68 minecraft:redstone_lamp")
+    build2.append(f"setblock {lx} -29 -67 minecraft:redstone_block")
+build2.append("setblock -97 -27 -68 minecraft:amethyst_cluster")
+build2.append("setblock -98 -32 -70 minecraft:grindstone[face=floor]")
+build2.append("setblock -96 -32 -70 minecraft:anvil")
+build2.append("setblock -99 -25 -72 minecraft:light[level=9]")
+
+# --- worker niche off the stair tunnel --------------------------------
+carve2.append("fill -84 8 -100 -77 12 -94 minecraft:air")
+carve2.append("fill -82 8 -93 -81 11 -93 minecraft:air")   # doorway
+build2.append("fill -84 7 -100 -77 7 -94 minecraft:polished_deepslate")
+build2.append("setblock -83 8 -99 minecraft:red_bed[part=foot,facing=north]")
+build2.append("setblock -83 8 -100 minecraft:red_bed[part=head,facing=north]")
+build2.append("setblock -78 8 -99 minecraft:cyan_bed[part=foot,facing=north]")
+build2.append("setblock -78 8 -100 minecraft:cyan_bed[part=head,facing=north]")
+build2.append("setblock -80 8 -100 minecraft:barrel")
+build2.append("setblock -79 8 -95 minecraft:crafting_table")
+build2.append("setblock -80 8 -95 minecraft:smoker[facing=south]")
+build2.append("setblock -84 11 -97 minecraft:lantern[hanging=false]")
+build2.append("setblock -77 12 -94 minecraft:cobweb")
+build2.append("setblock -84 12 -100 minecraft:cobweb")
+
+# --- abandoned gallery: dead concession off the stair -----------------
+for z in range(-130, -93):
+    carve2.append(f"fill -77 -1 {z} -73 3 {z} minecraft:air")
+build2.append("fill -77 -2 -130 -73 -2 -94 minecraft:gravel")
+for z in range(-128, -96, 2):
+    build2.append(f"setblock -75 -1 {z} minecraft:rail")
+for z in range(-126, -98, 7):
+    build2.append(f"fill -77 -1 {z} -77 2 {z} minecraft:dark_oak_fence")
+    build2.append(f"fill -73 -1 {z} -73 2 {z} minecraft:dark_oak_fence")
+    build2.append(f"fill -77 3 {z} -73 3 {z} minecraft:dark_oak_planks")
+build2.append("setblock -74 -1 -104 minecraft:cobweb")
+build2.append("setblock -76 2 -117 minecraft:cobweb")
+build2.append("setblock -75 -1 -122 minecraft:cauldron")
+build2.append("setblock -76 -1 -126 minecraft:anvil[facing=east]")
+# the collapse that ends it
+build2.append("fill -77 -1 -130 -73 3 -128 minecraft:cobbled_deepslate")
+build2.append("fill -76 -1 -127 -74 0 -127 minecraft:gravel")
+build2.append("summon minecraft:chest_minecart -75.5 0.1 -112.5")
+build2.append("setblock -75 4 -110 minecraft:light[level=7]")
+
+# --- drowned maintenance level, below the hall's NE floor -------------
+carve2.append("fill -38 -50 -104 -30 -38 -98 minecraft:air")   # stairwell pit
+carve2.append("fill -60 -50 -104 -30 -46 -98 minecraft:air")   # corridor
+build2.append("fill -60 -51 -104 -30 -51 -98 minecraft:polished_deepslate")
+build2.append("fill -60 -50 -104 -45 -47 -98 minecraft:water")
+build2.append("fill -47 -50 -101 -45 -48 -101 minecraft:air")  # air pocket
+build2.append("fill -60 -45 -104 -60 -45 -98 minecraft:iron_bars")
+build2.append("setblock -59 -49 -101 minecraft:iron_door[half=lower,facing=east]")
+build2.append("setblock -59 -48 -101 minecraft:iron_door[half=upper,facing=east]")
+build2.append("setblock -58 -49 -100 minecraft:lever[face=wall,facing=east]")
+build2.append("setblock -50 -50 -100 minecraft:soul_sand")
+build2.append("setblock -35 -44 -100 minecraft:glow_lichen[up=true]")
+build2.append("setblock -44 -46 -101 minecraft:light[level=8]")
+
+# --- side tunnel to an ore grotto, east off the garden ----------------
+path, px, py, pz = [], -18, -24, -5
+for i in range(46):
+    px += 1
+    py += random.choice((0, 0, 0, -1))
+    pz += random.choice((-1, 0, 0, 1))
+    path.append((px, py, pz))
+    carve2.append(f"fill {px-1} {py} {pz-1} {px+1} {py+3} {pz+1} minecraft:air")
+    if i % 9 == 4:
+        build2.append(f"setblock {px} {py+4} {pz} minecraft:light[level=8]")
+gx, gy, gz = path[-1]
+for y in range(gy-4, gy+5):
+    dy = (y - gy) / 4.5
+    s = 1 - dy*dy
+    if s <= 0: continue
+    for z in range(gz-5, gz+6):
+        t = s - ((z-gz)/5.5)**2
+        if t <= 0: continue
+        hw = int(6 * math.sqrt(t))
+        if hw < 1: continue
+        carve2.append(f"fill {gx-hw} {y} {z} {gx+hw} {y} {z} minecraft:air")
+build2.append(f"setblock {gx} {gy+3} {gz} minecraft:light[level=11]")
+build2.append(f"setblock {gx} {gy-3} {gz} minecraft:budding_amethyst")
+
+# --- ore veins: the reason to bring a pickaxe -------------------------
+ORES = ["coal_ore"]*6 + ["iron_ore"]*6 + ["copper_ore"]*5 + \
+       ["redstone_ore"]*4 + ["gold_ore"]*3 + ["emerald_ore"]*2
+def vein(c, r, n):
+    (cx, cy, cz), (rx, ry, rz) = c, r
+    out = []
+    for _ in range(n):
+        a = random.uniform(0, 6.28); b = random.uniform(-0.9, 0.3)
+        vx = cx + int((rx+1) * math.cos(a) * math.cos(b))
+        vy = cy + int((ry+1) * math.sin(b))
+        vz = cz + int((rz+1) * math.sin(a) * math.cos(b))
+        ore = random.choice(ORES)
+        name = ("deepslate_" + ore) if vy < -8 else ore
+        out.append(f"fill {vx-1} {vy} {vz-1} {vx+1} {vy+1} {vz+1} "
+                   f"minecraft:{name} replace minecraft:deepslate")
+        out.append(f"fill {vx-1} {vy} {vz-1} {vx+1} {vy+1} {vz+1} "
+                   f"minecraft:{ore} replace minecraft:stone")
+    return out
+build2 += vein(*HALL, 26) + vein(*GARDEN, 18) + vein(*BRINE, 16)
+for (vx, vy, vz) in [p for i, p in enumerate(path) if i % 7 == 3]:
+    ore = random.choice(ORES)
+    build2.append(f"fill {vx-1} {vy-1} {vz-1} {vx+1} {vy} {vz+1} "
+                  f"minecraft:deepslate_{ore} replace minecraft:deepslate")
+# the grotto walls are rich
+for _ in range(14):
+    ox = gx + random.randint(-6, 6); oy = gy + random.randint(-4, 3)
+    oz = gz + random.randint(-5, 5)
+    ore = random.choice(ORES + ["emerald_ore", "gold_ore"])
+    build2.append(f"fill {ox-1} {oy} {oz-1} {ox+1} {oy} {oz+1} "
+                  f"minecraft:deepslate_{ore} replace minecraft:deepslate")
+
+# --- more moss, spore blossoms, natural light everywhere --------------
+for (c, n) in ((HALL, 20), (GARDEN, 14), (BRINE, 12)):
+    (ccx, ccy, ccz), (crx, cry, crz) = c
+    for _ in range(n):
+        mx = ccx + random.randint(-crx+5, crx-5)
+        mz = ccz + random.randint(-crz+5, crz-5)
+        cf = ceil_floor(*c, mx, mz)
+        if not cf: continue
+        cy_, fy = cf
+        roll = random.random()
+        if roll < 0.4:
+            build2.append(f"fill {mx-2} {fy-1} {mz-2} {mx+2} {fy-1} {mz+2} "
+                          "minecraft:moss_block replace minecraft:deepslate")
+            build2.append(f"setblock {mx} {fy} {mz} minecraft:moss_carpet keep")
+        elif roll < 0.65:
+            build2.append(f"setblock {mx} {cy_-1} {mz} minecraft:spore_blossom keep")
+        elif roll < 0.85:
+            build2.append(f"setblock {mx} {fy+5} {mz} minecraft:light[level=9] keep")
+        else:
+            build2.append(f"setblock {mx} {fy} {mz} minecraft:amethyst_cluster keep")
+# tuff veining for geology
+for _ in range(10):
+    tx = random.randint(-95, -20); tz = random.randint(-110, 60)
+    ty = random.randint(-42, -12)
+    build2.append(f"fill {tx-4} {ty} {tz} {tx+4} {ty+1} {tz+1} "
+                  "minecraft:tuff replace minecraft:deepslate")
+
+(FN/"carve2.mcfunction").write_text("\n".join(carve2) + "\n")
+(FN/"build2.mcfunction").write_text("\n".join(build2) + "\n")
+print(f"carve2: {len(carve2)} commands, build2: {len(build2)} commands")
