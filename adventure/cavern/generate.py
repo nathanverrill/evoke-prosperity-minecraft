@@ -496,3 +496,25 @@ build3.append("summon minecraft:minecart -83.5 65 161.5")
 
 (FN/"build3.mcfunction").write_text("\n".join(build3) + "\n")
 print(f"build3: {len(build3)} commands")
+
+# ======================================================================
+# v4 — crafting, loot and the emerald economy (2026-10-05). Coordinates
+# are the live-verified ground spots (placed with air-over-solid
+# detection, then frozen here). Vaults give PER-PLAYER loot and take an
+# emerald as the key — the reason mined emeralds matter. No elytra, by
+# decision. Loot table: data/cavern/loot_table/vault_reward.json.
+# ======================================================================
+build4 = []
+VAULT = ('minecraft:vault{config:{key_item:{id:"minecraft:emerald",count:1},'
+         'loot_table:"cavern:vault_reward"}}')
+for (x,y,z) in [(-34,-37,-88),(-68,-39,-72),(25,-41,2),(-98,-32,-74),
+                (-103,61,153),(555,65,280)]:
+    build4.append(f"setblock {x} {y} {z} minecraft:crafting_table")
+for (x,y,z) in [(-67,-39,-68),(30,-40,-5),(-82,-38,35),(558,65,280)]:
+    build4.append(f"setblock {x} {y} {z} {VAULT}")
+build4.append('setblock -74 1 -127 minecraft:chest{LootTable:"minecraft:chests/abandoned_mineshaft"}')
+build4.append('setblock 37 147 503 minecraft:chest{Items:[{Slot:0,id:"minecraft:diamond",count:1},{Slot:1,id:"minecraft:bone_block",count:1},{Slot:4,id:"minecraft:book",count:1}]}')
+build4.append('setblock -58 -50 -103 minecraft:chest[waterlogged=true]{LootTable:"minecraft:chests/underwater_ruin_big"}')
+build4.append('data merge block -80 8 -100 {Items:[{Slot:0,id:"minecraft:bread",count:12},{Slot:1,id:"minecraft:torch",count:32},{Slot:2,id:"minecraft:oak_boat",count:1},{Slot:3,id:"minecraft:iron_pickaxe",count:1}]}')
+(FN/"build4.mcfunction").write_text("\n".join(build4) + "\n")
+print(f"build4: {len(build4)} commands")
