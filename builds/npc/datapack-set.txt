@@ -7,3 +7,4 @@ transit
 keel_npcs
 keel_villager_pen
 sandbox_hints
+cavern
