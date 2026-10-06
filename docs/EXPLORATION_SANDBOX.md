@@ -46,13 +46,15 @@ hidden workshop and B1llbot in it, the spawn-pen NPC market, the
 Phase-1 story slice (journal -> chip -> Measure -> VERIFY -> beacon),
 and world-owned NPC dialogue (`<world>/npc/`).
 
+DONE since: the world border (center 285 375, size 1700) and the
+sign pass (seven lore/direction signs at the sights) — both live and
+baked into `cavern:build8` for fresh worlds.
+
 Remaining before opening to players:
 
-1. **World border** around the built regions (one console command).
-2. **Full Bedrock/console playtest** of the story chain.
-3. **The Apex rehearsal** — the hosting checklist in
+1. **Full Bedrock/console playtest** of the story chain.
+2. **The Apex rehearsal** — the hosting checklist in
    [../builds/sandbox/TARGET.md](../builds/sandbox/TARGET.md) and NOTES.
-4. In-world sign pass for the remaining sights.
 
 ## What still works with everything off
 

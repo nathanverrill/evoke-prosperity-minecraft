@@ -701,3 +701,21 @@ build7.append("summon minecraft:minecart -141.5 66 166.5")
 build7.append("summon minecraft:minecart -100.5 28 -86.5")
 (FN/"build7.mcfunction").write_text("\n".join(build7) + "\n")
 print(f"build7: {len(build7)} commands")
+
+# ======================================================================
+# v8 — the sign pass + world border (2026-10-06): lore and direction
+# signs at the sights, placed with live ground detection and frozen
+# here; the border keeps play inside the built regions.
+# ======================================================================
+build8 = []
+build8.append("worldborder center 285 375")
+build8.append("worldborder set 1700")
+build8.append("setblock -20 65 189 minecraft:oak_sign[rotation=12]{front_text:{messages:[\"{\\\"text\\\":\\\"KEEL\\\"}\",\"{\\\"text\\\":\\\"preserved town\\\"}\",\"{\\\"text\\\":\\\"dig below it\\\"}\",\"{\\\"text\\\":\\\"build beyond it\\\"}\"]}}")   # trailhead
+build8.append("setblock -143 65 169 minecraft:oak_sign[rotation=4]{front_text:{messages:[\"{\\\"text\\\":\\\"SITE 6 LINE\\\"}\",\"{\\\"text\\\":\\\"two-way carts\\\"}\",\"{\\\"text\\\":\\\"ride down,\\\"}\",\"{\\\"text\\\":\\\"ride home\\\"}\"]}}")   # mines line
+build8.append("setblock -82 65 159 minecraft:oak_sign[rotation=8]{front_text:{messages:[\"{\\\"text\\\":\\\"ORE LINE\\\"}\",\"{\\\"text\\\":\\\"one way down\\\"}\",\"{\\\"text\\\":\\\"to the deep\\\"}\",\"{\\\"text\\\":\\\"gallery\\\"}\"]}}")   # ore line
+build8.append("setblock 550 68 278 minecraft:oak_sign[rotation=12]{front_text:{messages:[\"{\\\"text\\\":\\\"THE KEEL THAT\\\"}\",\"{\\\"text\\\":\\\"COULD BE\\\"}\",\"{\\\"text\\\":\\\"preserved --\\\"}\",\"{\\\"text\\\":\\\"follow the water\\\"}\"]}}")   # ghost town
+build8.append("setblock 60 149 1092 minecraft:oak_sign[rotation=0]{front_text:{messages:[\"{\\\"text\\\":\\\"THE SUMMIT\\\"}\",\"{\\\"text\\\":\\\"a monument now\\\"}\",\"{\\\"text\\\":\\\"the view is yours\\\"}\",\"{\\\"text\\\":\\\"build below\\\"}\"]}}")   # summit
+build8.append("setblock -70 -32 30 minecraft:oak_sign[rotation=0]{front_text:{messages:[\"{\\\"text\\\":\\\"THE SALT WORKS\\\"}\",\"{\\\"text\\\":\\\"still steaming\\\"}\",\"{\\\"text\\\":\\\"after all these\\\"}\",\"{\\\"text\\\":\\\"years. don't drink\\\"}\"]}}")   # salt works
+build8.append("setblock 45 147 501 minecraft:oak_sign[rotation=8]{front_text:{messages:[\"{\\\"text\\\":\\\"the old shrine\\\"}\",\"{\\\"text\\\":\\\"miners left\\\"}\",\"{\\\"text\\\":\\\"offerings here\\\"}\",\"{\\\"text\\\":\\\"once\\\"}\"]}}")   # shrine
+(FN/"build8.mcfunction").write_text("\n".join(build8) + "\n")
+print(f"build8: {len(build8)} commands")
