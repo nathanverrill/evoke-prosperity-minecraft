@@ -124,16 +124,14 @@ public void onInitialize() {
                             .toLowerCase();
                     npc = NPCS.get(rawName);
                     if (npc == null) {
-                        denyWithReminder(player);
-                        return false;
+                        return false;   // silent deny -- no whisper to no one
                     }
                 } else {
                     npc = findNearbyNpc(player);
                     if (npc == null) {
                         // Not an NPC mention and nobody in range -- this
                         // would have been ordinary player-to-player chat.
-                        // Blocked, per the safety decision above.
-                        denyWithReminder(player);
+                        // Blocked, silently, per the safety decision above.
                         return false;
                     }
                 }
@@ -160,19 +158,6 @@ private NpcConfig findNearbyNpc(ServerPlayer player) {
         }
     }
     return best;
-}
-
-/** Open chat is down in the Basin (comm towers went dark with Alpha's
- *  withdrawal) -- explains in-narrative why this doesn't reach anyone. */
-private void denyWithReminder(ServerPlayer player) {
-    player.sendSystemMessage(
-            Component.literal("[Signal] ")
-                    .withStyle(ChatFormatting.DARK_GRAY)
-                    .append(
-                            Component.literal("Open comms are down out here -- have been since the old towers went dark.")
-                                    .withStyle(ChatFormatting.GRAY, ChatFormatting.ITALIC)
-                    )
-    );
 }
 
 private void speakStagedLine(ServerPlayer player, NpcConfig npc) {

@@ -2,7 +2,7 @@
 execute as @a[tag=!story_journal] run function story:give_journal
 
 # --- the chip: carry it to Billbot's kiosk to wake him ---
-execute as @a[tag=story_journal,tag=!story_bb,x=-53,y=63,z=204,dx=8,dy=5,dz=8] if items entity @s container.* minecraft:echo_shard run function story:activate
+execute as @a[tag=story_journal,tag=!story_bb,x=-103,y=64,z=147,dx=9,dy=4,dz=6] if items entity @s container.* minecraft:echo_shard run function story:activate
 
 # --- Measure stations, strictly in order: SENSE -> COMPARE -> TRACE ---
 execute if block -91 -27 -85 #minecraft:buttons[powered=true] positioned -91 -27 -85 as @p[distance=..5,tag=story_bb,tag=!m_sense] run function story:sense

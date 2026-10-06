@@ -1,11 +1,12 @@
 {
   "billbot": {
-    "greeting": "New hands! Keel's preserved as the miners left it. Everything under the towns is open -- the lift at the west gate takes you down. Ring my kiosk button if you lose the thread.",
+    "greeting": "...standby. I am B1llbot. Adrian built me, and built this room around me. If you hold his chip, show it to me and I will wake properly.",
     "lines": [
       "The old workings go deeper than the maps admit. Glowing corners in a mine-room floor -- start there.",
       "Past the crystal garden the brine works still steam. Don't drink it.",
       "There's a second Keel out east, green as a promise. Follow its water and see where it leads.",
-      "An emerald opens the copper vaults. The mountain pays the patient."
+      "An emerald opens the copper vaults. The mountain pays the patient.",
+      "The gauge at Site 6 has lied for eleven years. Adrian knew. Now you can know."
     ]
   },
   "jim": {

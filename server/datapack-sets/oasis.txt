@@ -14,5 +14,4 @@ halyard_mob_arena
 basin_qol
 transit
 cavern
-sandbox_hints
 story

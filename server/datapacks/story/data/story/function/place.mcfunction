@@ -8,25 +8,24 @@ setblock -86 62 158 minecraft:stone
 setblock -86 63 158 minecraft:stone
 setblock -87 62 158 minecraft:stone
 
-# --- Adrian's house: street level, like the rest of Keel ---------------
-# shell
-fill -98 64 146 -88 64 154 minecraft:cut_sandstone
-fill -97 64 147 -89 64 153 minecraft:spruce_planks
-fill -98 65 146 -88 68 146 minecraft:smooth_sandstone
-fill -98 65 154 -88 68 154 minecraft:smooth_sandstone
-fill -98 65 147 -98 68 153 minecraft:smooth_sandstone
+# --- Adrian's house: street level, with the west-wing workshop --------
+# shell (house spans x -104..-88; workshop is everything west of the shelf)
+fill -104 64 146 -88 64 154 minecraft:cut_sandstone
+fill -103 64 147 -89 64 153 minecraft:spruce_planks
+fill -104 65 146 -88 68 146 minecraft:smooth_sandstone
+fill -104 65 154 -88 68 154 minecraft:smooth_sandstone
+fill -104 65 147 -104 68 153 minecraft:smooth_sandstone
 fill -88 65 147 -88 68 153 minecraft:smooth_sandstone
-fill -98 65 146 -98 68 146 minecraft:cut_sandstone
+fill -104 65 146 -104 68 146 minecraft:cut_sandstone
 fill -88 65 146 -88 68 146 minecraft:cut_sandstone
-fill -98 65 154 -98 68 154 minecraft:cut_sandstone
+fill -104 65 154 -104 68 154 minecraft:cut_sandstone
 fill -88 65 154 -88 68 154 minecraft:cut_sandstone
-fill -98 69 146 -88 69 154 minecraft:cut_sandstone
-fill -97 65 147 -89 68 153 minecraft:air
-# door + windows
+fill -104 69 146 -88 69 154 minecraft:cut_sandstone
+fill -103 65 147 -89 68 153 minecraft:air
+# door + windows (east room only; the workshop shows no windows)
 setblock -91 65 154 minecraft:spruce_door[half=lower,facing=north]
 setblock -91 66 154 minecraft:spruce_door[half=upper,facing=north]
-setblock -95 66 154 minecraft:glass_pane
-setblock -94 66 154 minecraft:glass_pane
+setblock -90 66 154 minecraft:glass_pane
 setblock -88 66 150 minecraft:glass_pane
 setblock -88 66 151 minecraft:glass_pane
 # apartment (east room)
@@ -41,14 +40,17 @@ fill -93 65 147 -93 68 153 minecraft:bookshelf
 setblock -93 65 150 minecraft:iron_door[half=lower,facing=east]
 setblock -93 66 150 minecraft:iron_door[half=upper,facing=east]
 setblock -92 67 150 minecraft:lever[face=wall,facing=east]
-# workshop (west room, behind the shelf)
-setblock -97 65 147 minecraft:chest[facing=south]{Items:[{Slot:4,id:"minecraft:echo_shard",count:8,components:{"minecraft:custom_name":'{"text":"The Chip","color":"aqua","italic":false}'}}]}
-setblock -97 65 149 minecraft:crafting_table
-setblock -97 65 151 minecraft:smithing_table
-setblock -97 65 153 minecraft:grindstone[face=floor]
+# the workshop wing, behind the shelf -- B1llbot's room
+setblock -103 65 147 minecraft:chest[facing=south]{Items:[{Slot:4,id:"minecraft:echo_shard",count:8,components:{"minecraft:custom_name":'{"text":"The Chip","color":"aqua","italic":false}'}}]}
+setblock -103 65 149 minecraft:crafting_table
+setblock -103 65 151 minecraft:smithing_table
+setblock -103 65 153 minecraft:grindstone[face=floor]
 setblock -94 65 147 minecraft:cartography_table
-fill -96 65 147 -96 67 147 minecraft:exposed_copper
+fill -103 65 150 -103 67 150 minecraft:exposed_copper
+setblock -99 68 150 minecraft:lantern[hanging=true]
 setblock -95 68 150 minecraft:lantern[hanging=true]
+# B1llbot himself moves in (from wherever keel_npcs stood him)
+execute positioned -49 65 208 run tp @e[type=minecraft:copper_golem,sort=nearest,limit=1,distance=..300] -101.5 65.0 150.5
 
 # --- Measure stations --------------------------------------------------
 setblock -91 -27 -85 minecraft:oak_button[face=wall,facing=east]
