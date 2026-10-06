@@ -64,8 +64,11 @@ every click): Keel "Keel is preserved. Dig via the mines." / Halyard
 "Halyard is preserved. Dig beneath it." / Oasis "The summit is
 preserved. Build below."
 
-World-prep one-off: the street above the mines exit lobby is capped
-with invisible barrier blocks (original build) — looks like walking on
-glass. Fix per world copy:
+World-prep one-off: Keel's builders capped hollows and fenced areas
+with ~1,400 invisible barrier blocks — survival players see "glass
+floors". Replace them per world copy (one fill per y layer, y 58..68):
 
-    /fill -100 62 150 -76 66 172 cobblestone replace barrier
+    /fill -160 <y> 130 30 <y> 240 cobblestone replace barrier
+
+Floors are mostly y63-64; y65-68 includes former invisible fences,
+which become visible cobble — check the villager pen area after.
