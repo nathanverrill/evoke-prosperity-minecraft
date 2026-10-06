@@ -63,3 +63,9 @@ Current texts (set 2026-10-05): Keel "Keel is preserved as the miners
 left it. The ground beneath is yours." / Halyard "Halyard's district
 stands as built. Dig below the foundations instead." / Oasis "The
 summit is a monument now. Everything under it is open to you."
+
+World-prep one-off: the street above the mines exit lobby is capped
+with invisible barrier blocks (original build) — looks like walking on
+glass. Fix per world copy:
+
+    /fill -100 62 150 -76 66 172 cobblestone replace barrier
