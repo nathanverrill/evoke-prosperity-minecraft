@@ -5,7 +5,6 @@
 custom_drops
 halyard_rent_functions
 inventory_save
-mines_lift_precheck
 keel_npcs
 keel_villager_pen
 halyard_mob_arena
