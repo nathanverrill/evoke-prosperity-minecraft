@@ -1,3 +1,7 @@
+# --- everyone respawns at the Keel spawn, set once per player ---
+execute as @a[tag=!spawnset] run spawnpoint @s -9 71 185
+tag @a[tag=!spawnset] add spawnset
+
 # --- first join: the journal and the debt ---
 execute as @a[tag=!story_journal] run function story:give_journal
 

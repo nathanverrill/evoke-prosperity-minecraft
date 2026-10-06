@@ -20,9 +20,9 @@ execute as @a[x=-138,y=60,z=164,dx=4,dy=3,dz=4] at @s if items entity @s weapon.
 execute as @a[x=-138,y=60,z=164,dx=4,dy=3,dz=4] at @s if items entity @s weapon.mainhand minecraft:iron_pickaxe run item replace entity @s weapon.mainhand with minecraft:iron_pickaxe
 execute as @a[x=-138,y=60,z=164,dx=4,dy=3,dz=4] at @s if items entity @s weapon.mainhand minecraft:diamond_pickaxe run item replace entity @s weapon.mainhand with minecraft:diamond_pickaxe
 
-# --- Halyard: arriving by train sets your respawn to the plaza (once) ---
-execute as @a[x=0,y=90,z=90,dx=12,dy=6,dz=12,tag=!halyard_spawned] run spawnpoint @s 6 93 91
-tag @a[x=0,y=90,z=90,dx=12,dy=6,dz=12,tag=!halyard_spawned] add halyard_spawned
+# Halyard spawn-capture REMOVED (2026-10-06): everyone's respawn is the
+# Keel spawn, set once per player by story:tick -- a train ride must not
+# silently move it.
 
 # Oasis lift and Oasis arrival grant: NOT here. In this world both exist as
 # the original command blocks (lift at 36-38,89-90,57-59; grant `givemoney
