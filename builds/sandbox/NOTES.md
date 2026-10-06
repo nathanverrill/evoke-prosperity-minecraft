@@ -54,3 +54,12 @@ region command works; region names reject underscores; the explosion
 flag is `explosions-blocks`. Container/crafting access stays open on
 purpose — just never add those flags. Players keep survival mode
 everywhere now; denial shows as a flag alert instead of a gamemode flip.
+
+Denial messages are customizable per flag:
+
+    /yawp flag local minecraft:overworld <region> <flag> msg set "<text>"
+
+Current texts (set 2026-10-05): Keel "Keel is preserved as the miners
+left it. The ground beneath is yours." / Halyard "Halyard's district
+stands as built. Dig below the foundations instead." / Oasis "The
+summit is a monument now. Everything under it is open to you."
