@@ -706,8 +706,8 @@ build7.append("setblock -142 65 167 minecraft:lantern[hanging=false] keep")
 build7.append("setblock -141 64 166 minecraft:cobbled_deepslate")
 build7.append("setblock -141 65 166 minecraft:rail")
 build7.append("setblock -141 65 167 minecraft:dark_oak_fence")
-build7.append("summon minecraft:minecart -141.5 66 166.5")
-build7.append("summon minecraft:minecart -100.5 28 -86.5")
+build7.append("summon minecraft:minecart -140.5 65.1 166.5")
+build7.append("summon minecraft:minecart -99.5 27.1 -85.5")
 (FN/"build7.mcfunction").write_text("\n".join(build7) + "\n")
 print(f"build7: {len(build7)} commands")
 
@@ -758,3 +758,90 @@ build9.append("setblock -82 65 159 minecraft:air")                       # ORE L
 build9.append("kill @e[type=minecraft:minecart,x=-92,y=60,z=145,dx=12,dy=8,dz=18]")
 (FN/"build9.mcfunction").write_text("\n".join(build9) + "\n")
 print(f"build9: {len(build9)} commands")
+
+# ======================================================================
+# v10 — the Site 6 branch, and launch buttons (2026-10-06). The branch
+# leaves a deck beside the Site 6 buffer, curves south, and rides a
+# powered trestle down x -97 to the cavern floor at z -47. No switch:
+# riders step from the mines-line cart to the branch cart.
+#
+# Every terminus is a launch station: an unpowered powered rail (a brake
+# for arriving carts) against a conductor block, with a floor button
+# beside it. Pressing it pushes the cart away from the block, so nobody
+# has to push a cart from inside (Bedrock riders cannot). The rail next
+# to each launch rail must be a plain rail, or power spreading along the
+# powered line keeps the launch rail live and parked carts leave alone.
+# ======================================================================
+build10 = []
+# --- deck beside the station, and the branch top -----------------------
+build10.append("fill -100 26 -88 -96 26 -85 minecraft:polished_deepslate")
+build10.append("setblock -98 27 -86 minecraft:powered_rail")            # launch
+build10.append("setblock -97 27 -86 minecraft:rail")                    # curve south
+build10.append("setblock -97 27 -85 minecraft:rail")
+build10.append("setblock -98 27 -87 minecraft:stone_button[face=floor]")
+build10.append("fill -96 27 -88 -96 27 -86 minecraft:dark_oak_fence")
+build10.append("fill -99 27 -88 -97 27 -88 minecraft:dark_oak_fence")
+build10.append("setblock -96 28 -88 minecraft:lantern[hanging=false]")
+# --- the trestle: z -84 (y26) down to z -51 (y -7), all powered --------
+for i, z in enumerate(range(-84, -50)):
+    y = 26 - i
+    build10.append(f"setblock -97 {y-1} {z} minecraft:{'redstone_block' if i % 8 == 0 else 'polished_deepslate'}")
+    build10.append(f"setblock -97 {y} {z} minecraft:powered_rail")
+    build10.append(f"setblock -98 {y} {z} minecraft:dark_oak_fence")
+    build10.append(f"setblock -96 {y} {z} minecraft:dark_oak_fence")
+    if i % 8 == 4:
+        build10.append(f"setblock -96 {y+1} {z} minecraft:lantern[hanging=false]")
+# --- floor terminus: plain run, launch rail, buffer, button -------------
+for z in (-50, -49, -48):
+    build10.append(f"setblock -97 -7 {z} minecraft:rail")
+build10.append("setblock -97 -7 -47 minecraft:powered_rail")             # launch
+build10.append("setblock -97 -7 -46 minecraft:polished_deepslate")       # buffer
+build10.append("setblock -96 -7 -47 minecraft:stone_button[face=floor]")
+build10.append("setblock -97 -6 -46 minecraft:lantern[hanging=false]")
+build10.append("summon minecraft:minecart -97.5 27.1 -85.5")
+# --- launch stations on the mines line ----------------------------------
+# top: the slope's last rail goes plain, the end rail becomes the launch
+build10.append("setblock -141 63 165 minecraft:cobbled_deepslate")
+build10.append("setblock -141 64 165 minecraft:rail")
+build10.append("setblock -141 65 166 minecraft:powered_rail")
+build10.append("setblock -141 65 167 minecraft:dark_oak_log")            # buffer
+build10.append("setblock -142 65 166 minecraft:stone_button[face=floor]")
+# Site 6: the dip's last rail goes plain, the station rail is the launch
+build10.append("setblock -101 26 -86 minecraft:cobbled_deepslate")
+build10.append("setblock -101 27 -86 minecraft:rail")
+build10.append("setblock -100 27 -86 minecraft:powered_rail")
+build10.append("setblock -100 27 -85 minecraft:stone_button[face=floor]")
+# --- signs --------------------------------------------------------------
+build10.append('setblock -99 27 -87 minecraft:oak_sign[rotation=0]{front_text:{messages:["{\\"text\\":\\"BRANCH LINE\\"}","{\\"text\\":\\"down to the\\"}","{\\"text\\":\\"cavern floor\\"}","{\\"text\\":\\"button: go\\"}"]}}')
+build10.append('setblock -95 -7 -47 minecraft:oak_sign[rotation=4]{front_text:{messages:["{\\"text\\":\\"BRANCH LINE\\"}","{\\"text\\":\\"up to Site 6\\"}","{\\"text\\":\\"\\"}","{\\"text\\":\\"button: go\\"}"]}}')
+(FN/"build10.mcfunction").write_text("\n".join(build10) + "\n")
+print(f"build10: {len(build10)} commands")
+
+# ======================================================================
+# v11 — the abandoned gallery rebuilt (2026-10-06). v2 carved it assuming
+# rock, but it hangs in the open void above the cavern floor: its gravel
+# floor fell long ago and left frames floating. Now a plank deck on log
+# posts, railed both sides, with a stair down to the floor at z -100 and
+# the old bridge tying in from the west at z -96.
+# ======================================================================
+build11 = []
+build11.append("kill @e[type=minecraft:chest_minecart,x=-80,y=-9,z=-120,dx=10,dy=12,dz=30]")
+build11.append("fill -75 -1 -126 -75 -1 -124 minecraft:air replace #minecraft:rails")
+build11.append("fill -77 -2 -127 -73 -2 -94 minecraft:dark_oak_planks")
+for z in range(-126, -97, 7):
+    for x in (-77, -73):
+        build11.append(f"fill {x} -6 {z} {x} -3 {z} minecraft:dark_oak_log replace minecraft:air")
+    build11.append(f"setblock -75 2 {z} minecraft:lantern[hanging=true]")
+build11.append("fill -73 -1 -127 -73 -1 -94 minecraft:dark_oak_fence replace minecraft:air")
+build11.append("fill -77 -1 -127 -77 -1 -102 minecraft:dark_oak_fence replace minecraft:air")
+build11.append("fill -77 -1 -99 -77 -1 -98 minecraft:dark_oak_fence replace minecraft:air")
+build11.append("fill -77 -1 -94 -77 -1 -94 minecraft:dark_oak_fence replace minecraft:air")
+build11.append("fill -76 -1 -94 -74 -1 -94 minecraft:dark_oak_fence replace minecraft:air")
+# stair down to the cavern floor, two wide, through the opening at z -101..-100
+build11.append("fill -78 -2 -101 -78 -2 -100 minecraft:dark_oak_planks")
+for i, x in enumerate(range(-79, -84, -1)):
+    build11.append(f"fill {x} {-3-i} -101 {x} {-3-i} -100 minecraft:dark_oak_stairs[facing=east]")
+build11.append('summon minecraft:chest_minecart -74.5 -1.0 -112.5 {LootTable:"minecraft:chests/abandoned_mineshaft"}')
+(FN/"build11.mcfunction").write_text("\n".join(build11) + "\n")
+print(f"build11: {len(build11)} commands")
+

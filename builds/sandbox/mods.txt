@@ -1,7 +1,8 @@
-# Jar set for this build. Pinned URLs for the first four: server/Dockerfile.
+# Jar set for this build. Pinned URLs: server/Dockerfile.
 fabric-api
-geyser-fabric
-floodgate-fabric
-evoke-dialog     # chat kill + NPCs (needs offline mode for true zero coupling)
-evoke-monitor    # whisper kill; dormant otherwise without a key
+geyser-fabric                 # Bedrock join
+floodgate-fabric              # Bedrock accounts under online-mode
+mcxboxbroadcast (extension)   # console join via Friends tab
+yawp + forge-config-api-port  # town protection
+evoke-monitor                 # the free-text guard: chat, whispers, signs, books, anvils
 # NO savs-common-economy: no $ economy in this build.

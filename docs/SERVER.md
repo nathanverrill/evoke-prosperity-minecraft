@@ -9,13 +9,14 @@ not carry is a world (see "Worlds" below).
 
 | Piece | Where it comes from |
 |---|---|
-| Minecraft **1.21.11**, Fabric loader **0.19.3** | Fabric meta server (pinned `ARG`s in the Dockerfile) |
-| Fabric API 0.141.5 | Modrinth, URL-pinned |
+| Minecraft **26.2**, Fabric loader **0.19.5**, Java 25 | Fabric meta server (pinned `ARG`s in the Dockerfile) |
+| Fabric API 0.161.0 | Modrinth, URL-pinned |
 | Geyser + Floodgate | Modrinth, URL-pinned — Bedrock (Xbox / iOS / Android / console) cross-play |
-| savs-common-economy 1.5.1 | Modrinth, URL-pinned — the `$` economy and sign shops |
-| `evoke-dialog`, `evoke-monitor` | prebuilt jars committed in `server/mods/` (see [MODS.md](MODS.md)) |
+| MCXboxBroadcast extension | GitHub release, pinned — console join through the Friends tab |
+| yawp + Forge Config API Port | Modrinth, URL-pinned — town protection |
+| `evoke-monitor` | prebuilt jar committed in `server/mods/` — the free-text guard (see [MODS.md](MODS.md)) |
 | All datapacks + per-world sets | `server/datapacks/`, `server/datapack-sets/` (see [DATAPACKS.md](DATAPACKS.md)) |
-| Mod config | `server/config/` (savs shop registrations, NPC personas) |
+| Mod config | `server/config/` |
 | Whitelist seed | `server/whitelist-source/whitelist.json` |
 
 Upgrading the Minecraft version is a deliberate diff: bump the `ARG`s,

@@ -124,6 +124,7 @@ sed \
   -e "s|__ENFORCE_SECURE_PROFILE__|${ENFORCE_SECURE_PROFILE:-${ONLINE_MODE:-false}}|g" \
   -e "s|__WHITE_LIST__|${WHITE_LIST:-false}|g" \
   -e "s|__ENFORCE_WHITELIST__|${ENFORCE_WHITELIST:-false}|g" \
+  -e "s|__PAUSE_WHEN_EMPTY_SECONDS__|${PAUSE_WHEN_EMPTY_SECONDS:-60}|g" \
   /server/server.properties.template > server.properties
 
 # Geyser's config. The path is Geyser-Fabric's own -- config/config.yml is a

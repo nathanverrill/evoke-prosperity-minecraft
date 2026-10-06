@@ -1,16 +1,8 @@
-# Datapacks synced into the `oasis` world at boot. THIS REPO'S COPY is
-# the standalone-sandbox dev set -- it diverged from the platform repo's
-# oasis.txt (which serves the live quest deployment) on 2026-10-05.
-# Build profiles (builds/*/datapack-set.txt) define the per-tier lists;
-# this is the superset the test server boots with. billbot_hints stays
-# out: sandbox_hints replaces it and the two must never load together.
-custom_drops
-halyard_rent_functions
-inventory_save
-keel_npcs
-keel_villager_pen
-halyard_mob_arena
+# Datapacks synced into the `oasis` world at boot: the sandbox build's
+# list, copied from builds/sandbox/datapack-set.txt (that file is the
+# source; re-copy it here when it changes).
 basin_qol
+inventory_save
 transit
 cavern
 story

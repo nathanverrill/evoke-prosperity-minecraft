@@ -1,0 +1,14757 @@
+{
+"note": "Invisible floors removed 2026-10-06. Every position held minecraft:barrier before; 'placed' is what replaced it. Caps on solid surfaces and shallow gaps became air, pits were filled with the surrounding material, and Ghost Keel sheets were copied from real Keel at (-644, 0, -102). Restore one: setblock X Y Z minecraft:barrier.",
+"changes": [
+{
+"pos": [
+611,
+69,
+283
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-59,
+72,
+169
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+54,
+141,
+1040
+],
+"placed": "minecraft:quartz_pillar"
+},
+{
+"pos": [
+-50,
+71,
+247
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+54,
+141,
+1053
+],
+"placed": "minecraft:quartz_pillar"
+},
+{
+"pos": [
+600,
+69,
+318
+],
+"placed": "minecraft:grass_block"
+},
+{
+"pos": [
+136,
+67,
+-147
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+595,
+70,
+359
+],
+"placed": "minecraft:dirt"
+},
+{
+"pos": [
+605,
+69,
+326
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-34,
+71,
+222
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+50,
+152,
+1088
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-32,
+71,
+212
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-27,
+137,
+1026
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+134,
+67,
+-139
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-46,
+71,
+243
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-13,
+71,
+208
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+610,
+69,
+320
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-30,
+71,
+208
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-58,
+72,
+159
+],
+"placed": "minecraft:white_terracotta"
+},
+{
+"pos": [
+126,
+67,
+-150
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-4,
+94,
+80
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-31,
+71,
+207
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+595,
+69,
+323
+],
+"placed": "minecraft:smooth_stone"
+},
+{
+"pos": [
+-28,
+71,
+208
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+598,
+69,
+324
+],
+"placed": "minecraft:grass_block"
+},
+{
+"pos": [
+-59,
+72,
+158
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+130,
+67,
+-133
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-63,
+73,
+189
+],
+"placed": "minecraft:orange_terracotta"
+},
+{
+"pos": [
+-50,
+71,
+249
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-47,
+71,
+250
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+54,
+141,
+1055
+],
+"placed": "minecraft:quartz_pillar"
+},
+{
+"pos": [
+136,
+67,
+-145
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-61,
+73,
+189
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-48,
+71,
+249
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-32,
+71,
+214
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+134,
+67,
+-137
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-46,
+71,
+232
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-57,
+72,
+160
+],
+"placed": "minecraft:white_terracotta"
+},
+{
+"pos": [
+66,
+152,
+1089
+],
+"placed": "minecraft:quartz_pillar"
+},
+{
+"pos": [
+49,
+152,
+1089
+],
+"placed": "minecraft:quartz_pillar"
+},
+{
+"pos": [
+-46,
+71,
+245
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+594,
+70,
+336
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-13,
+71,
+210
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+610,
+69,
+322
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-30,
+71,
+210
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-58,
+72,
+161
+],
+"placed": "minecraft:white_terracotta"
+},
+{
+"pos": [
+126,
+67,
+-148
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+614,
+69,
+282
+],
+"placed": "minecraft:andesite"
+},
+{
+"pos": [
+-4,
+94,
+82
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+126,
+67,
+-135
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-31,
+71,
+209
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+130,
+67,
+-144
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-28,
+71,
+210
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+598,
+69,
+326
+],
+"placed": "minecraft:grass_block"
+},
+{
+"pos": [
+-59,
+72,
+160
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+130,
+67,
+-131
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+128,
+67,
+-152
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-63,
+73,
+191
+],
+"placed": "minecraft:orange_terracotta"
+},
+{
+"pos": [
+54,
+141,
+1044
+],
+"placed": "minecraft:quartz_pillar"
+},
+{
+"pos": [
+594,
+71,
+333
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+136,
+67,
+-143
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-23,
+71,
+207
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+613,
+69,
+283
+],
+"placed": "minecraft:andesite"
+},
+{
+"pos": [
+-61,
+73,
+191
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+134,
+67,
+-148
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-32,
+71,
+216
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+134,
+67,
+-135
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-46,
+71,
+234
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+592,
+68,
+345
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+615,
+69,
+283
+],
+"placed": "minecraft:andesite"
+},
+{
+"pos": [
+-46,
+71,
+247
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+97,
+138,
+1002
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+594,
+68,
+345
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+126,
+67,
+-146
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+614,
+69,
+284
+],
+"placed": "minecraft:stripped_spruce_log"
+},
+{
+"pos": [
+-4,
+94,
+84
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+130,
+67,
+-142
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-44,
+72,
+168
+],
+"placed": "minecraft:white_terracotta"
+},
+{
+"pos": [
+-28,
+71,
+212
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+598,
+69,
+328
+],
+"placed": "minecraft:grass_block"
+},
+{
+"pos": [
+130,
+67,
+-129
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-50,
+71,
+240
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+54,
+141,
+1046
+],
+"placed": "minecraft:quartz_pillar"
+},
+{
+"pos": [
+136,
+67,
+-141
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+605,
+69,
+319
+],
+"placed": "minecraft:grass_block"
+},
+{
+"pos": [
+134,
+67,
+-146
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+608,
+69,
+330
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-46,
+71,
+236
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-46,
+71,
+249
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-52,
+72,
+172
+],
+"placed": "minecraft:white_terracotta"
+},
+{
+"pos": [
+610,
+69,
+326
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+126,
+67,
+-144
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-4,
+94,
+86
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+66,
+150,
+1089
+],
+"placed": "minecraft:quartz_pillar"
+},
+{
+"pos": [
+130,
+67,
+-140
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+62,
+152,
+1086
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-44,
+72,
+170
+],
+"placed": "minecraft:white_terracotta"
+},
+{
+"pos": [
+130,
+67,
+-127
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-50,
+71,
+242
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-47,
+71,
+243
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+54,
+141,
+1048
+],
+"placed": "minecraft:quartz_pillar"
+},
+{
+"pos": [
+136,
+67,
+-152
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-45,
+72,
+169
+],
+"placed": "minecraft:white_terracotta"
+},
+{
+"pos": [
+-17,
+71,
+217
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+136,
+67,
+-139
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+122,
+67,
+-151
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+605,
+69,
+321
+],
+"placed": "minecraft:grass_block"
+},
+{
+"pos": [
+25,
+136,
+941
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+618,
+69,
+282
+],
+"placed": "minecraft:andesite"
+},
+{
+"pos": [
+-32,
+71,
+207
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+621,
+69,
+283
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+134,
+67,
+-144
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-46,
+71,
+238
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+58,
+138,
+941
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+620,
+69,
+282
+],
+"placed": "minecraft:andesite"
+},
+{
+"pos": [
+610,
+69,
+328
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+126,
+67,
+-142
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+595,
+69,
+318
+],
+"placed": "minecraft:smooth_stone"
+},
+{
+"pos": [
+130,
+67,
+-151
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+598,
+69,
+319
+],
+"placed": "minecraft:smooth_stone"
+},
+{
+"pos": [
+130,
+67,
+-138
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+54,
+141,
+1037
+],
+"placed": "minecraft:quartz_pillar"
+},
+{
+"pos": [
+-50,
+71,
+244
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+48,
+152,
+1089
+],
+"placed": "minecraft:quartz_pillar"
+},
+{
+"pos": [
+599,
+72,
+344
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+-47,
+71,
+245
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+606,
+69,
+321
+],
+"placed": "minecraft:grass_block"
+},
+{
+"pos": [
+136,
+67,
+-150
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-48,
+71,
+244
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-32,
+71,
+209
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+621,
+69,
+285
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+-27,
+137,
+1023
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+134,
+67,
+-142
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-46,
+71,
+240
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+602,
+69,
+327
+],
+"placed": "minecraft:grass_block"
+},
+{
+"pos": [
+610,
+69,
+330
+],
+"placed": "minecraft:grass_block"
+},
+{
+"pos": [
+-58,
+72,
+169
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+126,
+67,
+-140
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+130,
+67,
+-149
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+598,
+69,
+321
+],
+"placed": "minecraft:smooth_stone"
+},
+{
+"pos": [
+130,
+67,
+-136
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-50,
+71,
+233
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+54,
+141,
+1039
+],
+"placed": "minecraft:quartz_pillar"
+},
+{
+"pos": [
+611,
+69,
+282
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-50,
+71,
+246
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-47,
+71,
+247
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+606,
+69,
+323
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+136,
+67,
+-148
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+68,
+150,
+1093
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+-34,
+71,
+221
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-48,
+71,
+246
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-32,
+71,
+211
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-27,
+137,
+1025
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+134,
+67,
+-140
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+620,
+66,
+285
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-46,
+71,
+242
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+610,
+69,
+319
+],
+"placed": "minecraft:grass_block"
+},
+{
+"pos": [
+602,
+69,
+329
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+123,
+67,
+-152
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-4,
+94,
+79
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+601,
+69,
+328
+],
+"placed": "minecraft:grass_block"
+},
+{
+"pos": [
+130,
+67,
+-147
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-28,
+71,
+207
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+130,
+67,
+-134
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-50,
+71,
+235
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+611,
+69,
+284
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-50,
+71,
+248
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-47,
+71,
+249
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+606,
+69,
+325
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-17,
+71,
+210
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+136,
+67,
+-146
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+47,
+152,
+1092
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-48,
+71,
+248
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+608,
+69,
+325
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-32,
+71,
+213
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-46,
+71,
+231
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+609,
+69,
+284
+],
+"placed": "minecraft:stripped_spruce_log"
+},
+{
+"pos": [
+49,
+152,
+1088
+],
+"placed": "minecraft:quartz_pillar"
+},
+{
+"pos": [
+-46,
+71,
+244
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+610,
+69,
+321
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-58,
+72,
+160
+],
+"placed": "minecraft:white_terracotta"
+},
+{
+"pos": [
+126,
+67,
+-149
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+132,
+67,
+-130
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-4,
+94,
+81
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+601,
+69,
+330
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+130,
+67,
+-145
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+130,
+67,
+-132
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-50,
+71,
+237
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-63,
+73,
+190
+],
+"placed": "minecraft:orange_terracotta"
+},
+{
+"pos": [
+-47,
+71,
+238
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+54,
+141,
+1043
+],
+"placed": "minecraft:quartz_pillar"
+},
+{
+"pos": [
+-50,
+71,
+250
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+603,
+69,
+330
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+594,
+71,
+332
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-17,
+71,
+212
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+136,
+67,
+-144
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-14,
+71,
+213
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-48,
+71,
+237
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-61,
+73,
+190
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+47,
+152,
+1094
+],
+"placed": "minecraft:quartz_pillar"
+},
+{
+"pos": [
+-48,
+71,
+250
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+134,
+67,
+-149
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+608,
+69,
+327
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-46,
+71,
+233
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+66,
+152,
+1090
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+592,
+68,
+344
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-9,
+94,
+86
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-51,
+71,
+257
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+126,
+67,
+-147
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+614,
+69,
+283
+],
+"placed": "minecraft:andesite"
+},
+{
+"pos": [
+132,
+67,
+-128
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-22,
+71,
+217
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+130,
+67,
+-143
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-50,
+71,
+239
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+137,
+67,
+-144
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-47,
+71,
+240
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+594,
+71,
+334
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+606,
+69,
+329
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-17,
+71,
+214
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-14,
+71,
+215
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-48,
+71,
+239
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+134,
+67,
+-147
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+608,
+69,
+329
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-15,
+71,
+214
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-46,
+71,
+235
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+602,
+69,
+322
+],
+"placed": "minecraft:grass_block"
+},
+{
+"pos": [
+610,
+69,
+325
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+60,
+141,
+1051
+],
+"placed": "minecraft:quartz_pillar"
+},
+{
+"pos": [
+601,
+69,
+321
+],
+"placed": "minecraft:grass_block"
+},
+{
+"pos": [
+594,
+68,
+346
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+132,
+67,
+-126
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+66,
+150,
+1088
+],
+"placed": "minecraft:quartz_pillar"
+},
+{
+"pos": [
+130,
+67,
+-141
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+49,
+150,
+1088
+],
+"placed": "minecraft:quartz_pillar"
+},
+{
+"pos": [
+-50,
+71,
+241
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+137,
+67,
+-142
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-47,
+71,
+242
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+606,
+69,
+318
+],
+"placed": "minecraft:grass_block"
+},
+{
+"pos": [
+-17,
+71,
+216
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+122,
+67,
+-152
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-14,
+71,
+217
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-48,
+71,
+241
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+608,
+69,
+318
+],
+"placed": "minecraft:grass_block"
+},
+{
+"pos": [
+608,
+69,
+331
+],
+"placed": "minecraft:grass_block"
+},
+{
+"pos": [
+-15,
+71,
+216
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-46,
+71,
+237
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+602,
+69,
+324
+],
+"placed": "minecraft:grass_block"
+},
+{
+"pos": [
+47,
+150,
+1094
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+132,
+67,
+-137
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+60,
+141,
+1053
+],
+"placed": "minecraft:quartz_pillar"
+},
+{
+"pos": [
+601,
+69,
+323
+],
+"placed": "minecraft:grass_block"
+},
+{
+"pos": [
+-49,
+71,
+248
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+130,
+67,
+-152
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+132,
+67,
+-124
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-19,
+94,
+85
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+130,
+67,
+-139
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-50,
+71,
+230
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-47,
+71,
+231
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+54,
+141,
+1036
+],
+"placed": "minecraft:quartz_pillar"
+},
+{
+"pos": [
+65,
+152,
+1088
+],
+"placed": "minecraft:quartz_pillar"
+},
+{
+"pos": [
+-50,
+71,
+243
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-36,
+71,
+222
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-62,
+73,
+190
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+137,
+67,
+-140
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-47,
+71,
+244
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+606,
+69,
+320
+],
+"placed": "minecraft:grass_block"
+},
+{
+"pos": [
+136,
+67,
+-151
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-48,
+71,
+230
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-48,
+71,
+243
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-29,
+71,
+213
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+597,
+69,
+329
+],
+"placed": "minecraft:grass_block"
+},
+{
+"pos": [
+608,
+69,
+320
+],
+"placed": "minecraft:grass_block"
+},
+{
+"pos": [
+-32,
+71,
+208
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+621,
+69,
+284
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+-27,
+137,
+1022
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+596,
+69,
+328
+],
+"placed": "minecraft:smooth_stone"
+},
+{
+"pos": [
+602,
+69,
+326
+],
+"placed": "minecraft:grass_block"
+},
+{
+"pos": [
+-21,
+71,
+211
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+132,
+67,
+-135
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+60,
+141,
+1055
+],
+"placed": "minecraft:quartz_pillar"
+},
+{
+"pos": [
+601,
+69,
+325
+],
+"placed": "minecraft:grass_block"
+},
+{
+"pos": [
+-22,
+71,
+210
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-49,
+71,
+250
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+130,
+67,
+-150
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+604,
+69,
+326
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-50,
+71,
+232
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-47,
+71,
+233
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+54,
+141,
+1038
+],
+"placed": "minecraft:quartz_pillar"
+},
+{
+"pos": [
+-50,
+71,
+245
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+603,
+69,
+325
+],
+"placed": "minecraft:grass_block"
+},
+{
+"pos": [
+-62,
+73,
+192
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+137,
+67,
+-138
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+48,
+152,
+1090
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-47,
+71,
+246
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+606,
+69,
+322
+],
+"placed": "minecraft:grass_block"
+},
+{
+"pos": [
+-17,
+71,
+207
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-25,
+71,
+217
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+595,
+69,
+348
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-14,
+71,
+208
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-48,
+71,
+232
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+128,
+67,
+-129
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-48,
+71,
+245
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-29,
+71,
+215
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+597,
+69,
+331
+],
+"placed": "minecraft:grass_block"
+},
+{
+"pos": [
+608,
+69,
+322
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-15,
+71,
+207
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-46,
+72,
+170
+],
+"placed": "minecraft:white_terracotta"
+},
+{
+"pos": [
+596,
+69,
+330
+],
+"placed": "minecraft:grass_block"
+},
+{
+"pos": [
+612,
+69,
+282
+],
+"placed": "minecraft:andesite"
+},
+{
+"pos": [
+599,
+69,
+331
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+610,
+69,
+318
+],
+"placed": "minecraft:grass_block"
+},
+{
+"pos": [
+602,
+69,
+328
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-21,
+71,
+213
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-18,
+71,
+214
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+60,
+141,
+1044
+],
+"placed": "minecraft:quartz_pillar"
+},
+{
+"pos": [
+132,
+67,
+-133
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+601,
+69,
+327
+],
+"placed": "minecraft:grass_block"
+},
+{
+"pos": [
+-33,
+71,
+221
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-22,
+71,
+212
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+130,
+67,
+-148
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+604,
+69,
+328
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+607,
+69,
+329
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-50,
+71,
+234
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+137,
+67,
+-149
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-47,
+71,
+235
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+603,
+69,
+327
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+137,
+67,
+-136
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-47,
+71,
+248
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+606,
+69,
+324
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-17,
+71,
+209
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+595,
+69,
+350
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-14,
+71,
+210
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-48,
+71,
+234
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-48,
+71,
+247
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+128,
+67,
+-127
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-29,
+71,
+217
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+597,
+69,
+333
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+134,
+67,
+-152
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-15,
+71,
+209
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-46,
+71,
+230
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+609,
+69,
+283
+],
+"placed": "minecraft:andesite"
+},
+{
+"pos": [
+596,
+69,
+332
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+612,
+69,
+284
+],
+"placed": "minecraft:stripped_spruce_log"
+},
+{
+"pos": [
+61,
+150,
+1086
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-27,
+71,
+217
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+602,
+69,
+330
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-21,
+71,
+215
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+97,
+138,
+985
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-18,
+71,
+216
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+132,
+67,
+-144
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+60,
+141,
+1046
+],
+"placed": "minecraft:quartz_pillar"
+},
+{
+"pos": [
+-49,
+71,
+241
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+132,
+67,
+-131
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+601,
+69,
+329
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-22,
+71,
+214
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+130,
+67,
+-146
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-19,
+71,
+215
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+607,
+69,
+331
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-50,
+71,
+236
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+137,
+67,
+-147
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-47,
+71,
+237
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+603,
+69,
+329
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+137,
+67,
+-134
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-20,
+71,
+214
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-17,
+71,
+211
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-14,
+71,
+212
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-48,
+71,
+236
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+597,
+69,
+322
+],
+"placed": "minecraft:smooth_stone"
+},
+{
+"pos": [
+47,
+152,
+1093
+],
+"placed": "minecraft:quartz_pillar"
+},
+{
+"pos": [
+608,
+69,
+326
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-15,
+71,
+211
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+596,
+69,
+321
+],
+"placed": "minecraft:smooth_stone"
+},
+{
+"pos": [
+602,
+69,
+319
+],
+"placed": "minecraft:grass_block"
+},
+{
+"pos": [
+-21,
+71,
+217
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+132,
+67,
+-142
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+60,
+141,
+1048
+],
+"placed": "minecraft:quartz_pillar"
+},
+{
+"pos": [
+601,
+69,
+318
+],
+"placed": "minecraft:grass_block"
+},
+{
+"pos": [
+-49,
+71,
+243
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+604,
+69,
+319
+],
+"placed": "minecraft:grass_block"
+},
+{
+"pos": [
+132,
+67,
+-129
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-22,
+71,
+216
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+630,
+65,
+297
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-19,
+71,
+217
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-50,
+71,
+238
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+603,
+69,
+318
+],
+"placed": "minecraft:grass_block"
+},
+{
+"pos": [
+137,
+67,
+-145
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-47,
+71,
+239
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+616,
+69,
+282
+],
+"placed": "minecraft:andesite"
+},
+{
+"pos": [
+26,
+136,
+942
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-20,
+71,
+216
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-17,
+71,
+213
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-53,
+72,
+172
+],
+"placed": "minecraft:white_terracotta"
+},
+{
+"pos": [
+-14,
+71,
+214
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+128,
+67,
+-136
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-48,
+71,
+238
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-29,
+71,
+208
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+597,
+69,
+324
+],
+"placed": "minecraft:grass_block"
+},
+{
+"pos": [
+600,
+69,
+325
+],
+"placed": "minecraft:grass_block"
+},
+{
+"pos": [
+608,
+69,
+328
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-15,
+71,
+213
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+596,
+69,
+323
+],
+"placed": "minecraft:smooth_stone"
+},
+{
+"pos": [
+125,
+67,
+-152
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+127,
+67,
+-124
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+602,
+69,
+321
+],
+"placed": "minecraft:grass_block"
+},
+{
+"pos": [
+595,
+71,
+334
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+132,
+67,
+-140
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+601,
+69,
+320
+],
+"placed": "minecraft:grass_block"
+},
+{
+"pos": [
+-33,
+71,
+214
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-49,
+71,
+245
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+604,
+69,
+321
+],
+"placed": "minecraft:grass_block"
+},
+{
+"pos": [
+132,
+67,
+-127
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+607,
+69,
+322
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+609,
+69,
+329
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+603,
+69,
+320
+],
+"placed": "minecraft:grass_block"
+},
+{
+"pos": [
+137,
+67,
+-143
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-47,
+71,
+241
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-25,
+71,
+212
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-17,
+71,
+215
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-53,
+72,
+174
+],
+"placed": "minecraft:white_terracotta"
+},
+{
+"pos": [
+-14,
+71,
+216
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+128,
+67,
+-134
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-48,
+71,
+240
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-29,
+71,
+210
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+597,
+69,
+326
+],
+"placed": "minecraft:grass_block"
+},
+{
+"pos": [
+596,
+70,
+359
+],
+"placed": "minecraft:dirt"
+},
+{
+"pos": [
+-26,
+71,
+211
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+600,
+69,
+327
+],
+"placed": "minecraft:grass_block"
+},
+{
+"pos": [
+-15,
+71,
+215
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-27,
+71,
+210
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+125,
+67,
+-150
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+599,
+69,
+326
+],
+"placed": "minecraft:grass_block"
+},
+{
+"pos": [
+602,
+69,
+323
+],
+"placed": "minecraft:grass_block"
+},
+{
+"pos": [
+-21,
+71,
+208
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-18,
+71,
+209
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+60,
+141,
+1039
+],
+"placed": "minecraft:quartz_pillar"
+},
+{
+"pos": [
+47,
+150,
+1093
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+132,
+67,
+-138
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+60,
+141,
+1052
+],
+"placed": "minecraft:quartz_pillar"
+},
+{
+"pos": [
+601,
+69,
+322
+],
+"placed": "minecraft:grass_block"
+},
+{
+"pos": [
+-13,
+71,
+217
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-33,
+71,
+216
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-22,
+71,
+207
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-49,
+71,
+247
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+604,
+69,
+323
+],
+"placed": "minecraft:grass_block"
+},
+{
+"pos": [
+-30,
+71,
+217
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+132,
+67,
+-125
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-19,
+71,
+208
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+607,
+69,
+324
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+609,
+69,
+331
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-47,
+71,
+230
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+603,
+69,
+322
+],
+"placed": "minecraft:grass_block"
+},
+{
+"pos": [
+-62,
+73,
+189
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+137,
+67,
+-141
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+606,
+69,
+319
+],
+"placed": "minecraft:grass_block"
+},
+{
+"pos": [
+-20,
+71,
+207
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-59,
+73,
+190
+],
+"placed": "minecraft:orange_terracotta"
+},
+{
+"pos": [
+-25,
+71,
+214
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+128,
+67,
+-132
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-48,
+71,
+242
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-29,
+71,
+212
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+597,
+69,
+328
+],
+"placed": "minecraft:grass_block"
+},
+{
+"pos": [
+-60,
+73,
+189
+],
+"placed": "minecraft:orange_terracotta"
+},
+{
+"pos": [
+608,
+69,
+319
+],
+"placed": "minecraft:grass_block"
+},
+{
+"pos": [
+-26,
+71,
+213
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+600,
+69,
+329
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-23,
+71,
+214
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-15,
+71,
+217
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+596,
+69,
+327
+],
+"placed": "minecraft:smooth_stone"
+},
+{
+"pos": [
+-27,
+71,
+212
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+599,
+69,
+328
+],
+"placed": "minecraft:grass_block"
+},
+{
+"pos": [
+602,
+69,
+325
+],
+"placed": "minecraft:grass_block"
+},
+{
+"pos": [
+-21,
+71,
+210
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-18,
+71,
+211
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+132,
+67,
+-149
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+594,
+70,
+345
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-49,
+71,
+236
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+132,
+67,
+-136
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+60,
+141,
+1054
+],
+"placed": "minecraft:quartz_pillar"
+},
+{
+"pos": [
+601,
+69,
+324
+],
+"placed": "minecraft:grass_block"
+},
+{
+"pos": [
+-33,
+71,
+218
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+135,
+67,
+-135
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-22,
+71,
+209
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-49,
+71,
+249
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+604,
+69,
+325
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-19,
+71,
+210
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+607,
+69,
+326
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-50,
+71,
+231
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-16,
+71,
+211
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+137,
+67,
+-152
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-47,
+71,
+232
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+597,
+70,
+351
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+126,
+67,
+-126
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+603,
+69,
+324
+],
+"placed": "minecraft:grass_block"
+},
+{
+"pos": [
+-62,
+73,
+191
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-20,
+71,
+209
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-59,
+73,
+192
+],
+"placed": "minecraft:orange_terracotta"
+},
+{
+"pos": [
+-25,
+71,
+216
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+595,
+69,
+347
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-14,
+71,
+207
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+128,
+67,
+-143
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-48,
+71,
+231
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+64,
+152,
+1088
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+128,
+67,
+-130
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-29,
+71,
+214
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+597,
+69,
+330
+],
+"placed": "minecraft:grass_block"
+},
+{
+"pos": [
+-60,
+73,
+191
+],
+"placed": "minecraft:orange_terracotta"
+},
+{
+"pos": [
+608,
+69,
+321
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-26,
+71,
+215
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+600,
+69,
+331
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-23,
+71,
+216
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-46,
+72,
+169
+],
+"placed": "minecraft:white_terracotta"
+},
+{
+"pos": [
+596,
+69,
+329
+],
+"placed": "minecraft:smooth_stone"
+},
+{
+"pos": [
+-27,
+71,
+214
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+599,
+69,
+330
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-24,
+71,
+215
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-21,
+71,
+212
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-18,
+71,
+213
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+132,
+67,
+-147
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+60,
+141,
+1043
+],
+"placed": "minecraft:quartz_pillar"
+},
+{
+"pos": [
+-33,
+71,
+207
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-49,
+71,
+238
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+132,
+67,
+-134
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+60,
+141,
+1056
+],
+"placed": "minecraft:quartz_pillar"
+},
+{
+"pos": [
+601,
+69,
+326
+],
+"placed": "minecraft:grass_block"
+},
+{
+"pos": [
+-33,
+71,
+220
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-22,
+71,
+211
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+604,
+69,
+327
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+609,
+69,
+322
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-19,
+71,
+212
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+607,
+69,
+328
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-16,
+71,
+213
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+137,
+67,
+-150
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-47,
+71,
+234
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+126,
+67,
+-124
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+603,
+69,
+326
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-20,
+71,
+211
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-17,
+71,
+208
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+59,
+138,
+941
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+595,
+69,
+349
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-14,
+71,
+209
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+128,
+67,
+-141
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-48,
+71,
+233
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+597,
+69,
+319
+],
+"placed": "minecraft:smooth_stone"
+},
+{
+"pos": [
+600,
+69,
+320
+],
+"placed": "minecraft:grass_block"
+},
+{
+"pos": [
+128,
+67,
+-128
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-29,
+71,
+216
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+597,
+69,
+332
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-26,
+71,
+217
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-15,
+71,
+208
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+605,
+69,
+328
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+596,
+69,
+318
+],
+"placed": "minecraft:smooth_stone"
+},
+{
+"pos": [
+599,
+69,
+319
+],
+"placed": "minecraft:smooth_stone"
+},
+{
+"pos": [
+596,
+69,
+331
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+612,
+69,
+283
+],
+"placed": "minecraft:andesite"
+},
+{
+"pos": [
+-27,
+71,
+216
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-24,
+71,
+217
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-21,
+71,
+214
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-18,
+71,
+215
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+132,
+67,
+-145
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+60,
+141,
+1045
+],
+"placed": "minecraft:quartz_pillar"
+},
+{
+"pos": [
+-33,
+71,
+209
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-49,
+71,
+240
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+132,
+67,
+-132
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-22,
+71,
+213
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+604,
+69,
+329
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-19,
+71,
+214
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+607,
+69,
+330
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-16,
+71,
+215
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+137,
+67,
+-148
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+595,
+69,
+325
+],
+"placed": "minecraft:smooth_stone"
+},
+{
+"pos": [
+-47,
+71,
+236
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-25,
+71,
+207
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+603,
+69,
+328
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-20,
+71,
+213
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-14,
+71,
+211
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+128,
+67,
+-139
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-48,
+71,
+235
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+597,
+69,
+321
+],
+"placed": "minecraft:smooth_stone"
+},
+{
+"pos": [
+600,
+69,
+322
+],
+"placed": "minecraft:grass_block"
+},
+{
+"pos": [
+610,
+69,
+282
+],
+"placed": "minecraft:andesite"
+},
+{
+"pos": [
+593,
+71,
+331
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-15,
+71,
+210
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+596,
+69,
+320
+],
+"placed": "minecraft:smooth_stone"
+},
+{
+"pos": [
+599,
+69,
+321
+],
+"placed": "minecraft:smooth_stone"
+},
+{
+"pos": [
+602,
+69,
+318
+],
+"placed": "minecraft:grass_block"
+},
+{
+"pos": [
+-21,
+71,
+216
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+594,
+70,
+338
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-18,
+71,
+217
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+132,
+67,
+-143
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+60,
+141,
+1047
+],
+"placed": "minecraft:quartz_pillar"
+},
+{
+"pos": [
+-13,
+71,
+212
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-33,
+71,
+211
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-49,
+71,
+242
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+604,
+69,
+318
+],
+"placed": "minecraft:grass_block"
+},
+{
+"pos": [
+-30,
+71,
+212
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+607,
+69,
+319
+],
+"placed": "minecraft:grass_block"
+},
+{
+"pos": [
+-22,
+71,
+215
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+609,
+69,
+326
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-19,
+71,
+216
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-16,
+71,
+217
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+126,
+67,
+-133
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-31,
+71,
+211
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+137,
+67,
+-146
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+595,
+69,
+327
+],
+"placed": "minecraft:smooth_stone"
+},
+{
+"pos": [
+55,
+138,
+941
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-25,
+71,
+209
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+619,
+69,
+282
+],
+"placed": "minecraft:andesite"
+},
+{
+"pos": [
+-20,
+71,
+215
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+68,
+152,
+1093
+],
+"placed": "minecraft:quartz_pillar"
+},
+{
+"pos": [
+128,
+67,
+-150
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-53,
+72,
+171
+],
+"placed": "minecraft:white_terracotta"
+},
+{
+"pos": [
+48,
+150,
+1089
+],
+"placed": "minecraft:quartz_pillar"
+},
+{
+"pos": [
+-29,
+71,
+207
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+597,
+69,
+323
+],
+"placed": "minecraft:smooth_stone"
+},
+{
+"pos": [
+-26,
+71,
+208
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+600,
+69,
+324
+],
+"placed": "minecraft:grass_block"
+},
+{
+"pos": [
+-23,
+71,
+209
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+610,
+69,
+284
+],
+"placed": "minecraft:stripped_spruce_log"
+},
+{
+"pos": [
+-15,
+71,
+212
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+596,
+69,
+322
+],
+"placed": "minecraft:smooth_stone"
+},
+{
+"pos": [
+-54,
+72,
+172
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-27,
+71,
+207
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+599,
+69,
+323
+],
+"placed": "minecraft:grass_block"
+},
+{
+"pos": [
+602,
+69,
+320
+],
+"placed": "minecraft:grass_block"
+},
+{
+"pos": [
+-24,
+71,
+208
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+60,
+141,
+1036
+],
+"placed": "minecraft:quartz_pillar"
+},
+{
+"pos": [
+595,
+71,
+333
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+594,
+70,
+340
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-49,
+71,
+231
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+132,
+67,
+-141
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+601,
+69,
+319
+],
+"placed": "minecraft:grass_block"
+},
+{
+"pos": [
+-13,
+71,
+214
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-33,
+71,
+213
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-64,
+73,
+190
+],
+"placed": "minecraft:orange_terracotta"
+},
+{
+"pos": [
+-49,
+71,
+244
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+604,
+69,
+320
+],
+"placed": "minecraft:grass_block"
+},
+{
+"pos": [
+-30,
+71,
+214
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+607,
+69,
+321
+],
+"placed": "minecraft:grass_block"
+},
+{
+"pos": [
+609,
+69,
+328
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+126,
+67,
+-131
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+603,
+69,
+319
+],
+"placed": "minecraft:grass_block"
+},
+{
+"pos": [
+-31,
+71,
+213
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+595,
+69,
+329
+],
+"placed": "minecraft:smooth_stone"
+},
+{
+"pos": [
+-28,
+71,
+214
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+598,
+69,
+330
+],
+"placed": "minecraft:grass_block"
+},
+{
+"pos": [
+-25,
+71,
+211
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-20,
+71,
+217
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+128,
+67,
+-148
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-53,
+72,
+173
+],
+"placed": "minecraft:white_terracotta"
+},
+{
+"pos": [
+128,
+67,
+-135
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-29,
+71,
+209
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+597,
+69,
+325
+],
+"placed": "minecraft:grass_block"
+},
+{
+"pos": [
+-26,
+71,
+210
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+600,
+69,
+326
+],
+"placed": "minecraft:grass_block"
+},
+{
+"pos": [
+-23,
+71,
+211
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+596,
+69,
+324
+],
+"placed": "minecraft:smooth_stone"
+},
+{
+"pos": [
+-27,
+71,
+209
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+599,
+69,
+325
+],
+"placed": "minecraft:grass_block"
+},
+{
+"pos": [
+-24,
+71,
+210
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-21,
+71,
+207
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-18,
+71,
+208
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+132,
+67,
+-152
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+60,
+141,
+1038
+],
+"placed": "minecraft:quartz_pillar"
+},
+{
+"pos": [
+594,
+70,
+342
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-49,
+71,
+233
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-52,
+72,
+174
+],
+"placed": "minecraft:white_terracotta"
+},
+{
+"pos": [
+132,
+67,
+-139
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-13,
+71,
+216
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-33,
+71,
+215
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-64,
+73,
+192
+],
+"placed": "minecraft:orange_terracotta"
+},
+{
+"pos": [
+-49,
+71,
+246
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+604,
+69,
+322
+],
+"placed": "minecraft:grass_block"
+},
+{
+"pos": [
+-30,
+71,
+216
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-19,
+71,
+207
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+607,
+69,
+323
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+128,
+68,
+-125
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-16,
+71,
+208
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+97,
+138,
+1006
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+609,
+69,
+330
+],
+"placed": "minecraft:grass_block"
+},
+{
+"pos": [
+-65,
+73,
+191
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+126,
+67,
+-129
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-31,
+71,
+215
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+603,
+69,
+321
+],
+"placed": "minecraft:grass_block"
+},
+{
+"pos": [
+595,
+69,
+331
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-28,
+71,
+216
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-59,
+73,
+189
+],
+"placed": "minecraft:orange_terracotta"
+},
+{
+"pos": [
+598,
+69,
+332
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-25,
+71,
+213
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+128,
+67,
+-146
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+128,
+67,
+-133
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-29,
+71,
+211
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+597,
+69,
+327
+],
+"placed": "minecraft:grass_block"
+},
+{
+"pos": [
+-26,
+71,
+212
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+600,
+69,
+328
+],
+"placed": "minecraft:grass_block"
+},
+{
+"pos": [
+56,
+138,
+941
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+605,
+69,
+323
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-23,
+71,
+213
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+596,
+69,
+326
+],
+"placed": "minecraft:smooth_stone"
+},
+{
+"pos": [
+-27,
+71,
+211
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+599,
+69,
+327
+],
+"placed": "minecraft:grass_block"
+},
+{
+"pos": [
+-24,
+71,
+212
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-21,
+71,
+209
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-18,
+71,
+210
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+60,
+141,
+1040
+],
+"placed": "minecraft:quartz_pillar"
+},
+{
+"pos": [
+594,
+70,
+344
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-49,
+71,
+235
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-33,
+71,
+217
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+135,
+67,
+-136
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-22,
+71,
+208
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+604,
+69,
+324
+],
+"placed": "minecraft:grass_block"
+},
+{
+"pos": [
+609,
+69,
+319
+],
+"placed": "minecraft:grass_block"
+},
+{
+"pos": [
+-19,
+71,
+209
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-16,
+71,
+210
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+595,
+69,
+320
+],
+"placed": "minecraft:smooth_stone"
+},
+{
+"pos": [
+127,
+68,
+-137
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+126,
+67,
+-127
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+603,
+69,
+323
+],
+"placed": "minecraft:grass_block"
+},
+{
+"pos": [
+-31,
+71,
+217
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-20,
+71,
+208
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-59,
+73,
+191
+],
+"placed": "minecraft:orange_terracotta"
+},
+{
+"pos": [
+-25,
+71,
+215
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+128,
+67,
+-144
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+54,
+141,
+1052
+],
+"placed": "minecraft:quartz_pillar"
+},
+{
+"pos": [
+128,
+67,
+-131
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-37,
+71,
+223
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-60,
+73,
+190
+],
+"placed": "minecraft:orange_terracotta"
+},
+{
+"pos": [
+-26,
+71,
+214
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+600,
+69,
+330
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+136,
+67,
+-135
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+605,
+69,
+325
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-23,
+71,
+215
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-27,
+71,
+213
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+599,
+69,
+329
+],
+"placed": "minecraft:grass_block"
+},
+{
+"pos": [
+-24,
+71,
+214
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-18,
+71,
+212
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+132,
+67,
+-148
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-13,
+71,
+207
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+594,
+70,
+346
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-49,
+71,
+237
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-30,
+71,
+207
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-33,
+71,
+219
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+609,
+69,
+321
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-19,
+71,
+211
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+607,
+69,
+327
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-16,
+71,
+212
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+126,
+67,
+-138
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+65,
+150,
+1088
+],
+"placed": "minecraft:quartz_pillar"
+},
+{
+"pos": [
+137,
+67,
+-151
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+595,
+69,
+322
+],
+"placed": "minecraft:smooth_stone"
+},
+{
+"pos": [
+598,
+69,
+323
+],
+"placed": "minecraft:grass_block"
+},
+{
+"pos": [
+126,
+67,
+-125
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-20,
+71,
+210
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+128,
+67,
+-142
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+597,
+69,
+318
+],
+"placed": "minecraft:smooth_stone"
+},
+{
+"pos": [
+54,
+141,
+1054
+],
+"placed": "minecraft:quartz_pillar"
+},
+{
+"pos": [
+600,
+69,
+319
+],
+"placed": "minecraft:grass_block"
+},
+{
+"pos": [
+-26,
+71,
+216
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+605,
+69,
+327
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-23,
+71,
+217
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+599,
+69,
+318
+],
+"placed": "minecraft:smooth_stone"
+},
+{
+"pos": [
+-27,
+71,
+215
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+134,
+67,
+-138
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-24,
+71,
+216
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+594,
+70,
+335
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+132,
+67,
+-146
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-13,
+71,
+209
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-33,
+71,
+208
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-49,
+71,
+239
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-30,
+71,
+209
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+609,
+69,
+323
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-19,
+71,
+213
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-16,
+71,
+214
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+126,
+67,
+-136
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-31,
+71,
+208
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+595,
+69,
+324
+],
+"placed": "minecraft:smooth_stone"
+},
+{
+"pos": [
+-28,
+71,
+209
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+598,
+69,
+325
+],
+"placed": "minecraft:grass_block"
+},
+{
+"pos": [
+-20,
+71,
+212
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+131,
+67,
+-152
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+128,
+67,
+-140
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+597,
+69,
+320
+],
+"placed": "minecraft:smooth_stone"
+},
+{
+"pos": [
+54,
+141,
+1056
+],
+"placed": "minecraft:quartz_pillar"
+},
+{
+"pos": [
+600,
+69,
+321
+],
+"placed": "minecraft:grass_block"
+},
+{
+"pos": [
+605,
+69,
+329
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+596,
+69,
+319
+],
+"placed": "minecraft:smooth_stone"
+},
+{
+"pos": [
+599,
+69,
+320
+],
+"placed": "minecraft:smooth_stone"
+},
+{
+"pos": [
+-32,
+71,
+215
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+134,
+67,
+-136
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+615,
+69,
+282
+],
+"placed": "minecraft:andesite"
+},
+{
+"pos": [
+-46,
+71,
+246
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+594,
+70,
+337
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-13,
+71,
+211
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-33,
+71,
+210
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-30,
+71,
+211
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+607,
+69,
+318
+],
+"placed": "minecraft:grass_block"
+},
+{
+"pos": [
+609,
+69,
+325
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-4,
+94,
+83
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-16,
+71,
+216
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+126,
+67,
+-134
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-31,
+71,
+210
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+595,
+69,
+326
+],
+"placed": "minecraft:smooth_stone"
+},
+{
+"pos": [
+-28,
+71,
+211
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+598,
+69,
+327
+],
+"placed": "minecraft:grass_block"
+},
+{
+"pos": [
+-25,
+71,
+208
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+130,
+67,
+-130
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+68,
+152,
+1092
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+128,
+67,
+-151
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-63,
+73,
+192
+],
+"placed": "minecraft:orange_terracotta"
+},
+{
+"pos": [
+54,
+141,
+1045
+],
+"placed": "minecraft:quartz_pillar"
+},
+{
+"pos": [
+128,
+67,
+-138
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-26,
+71,
+207
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+600,
+69,
+323
+],
+"placed": "minecraft:grass_block"
+},
+{
+"pos": [
+136,
+67,
+-142
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+605,
+69,
+318
+],
+"placed": "minecraft:grass_block"
+},
+{
+"pos": [
+-23,
+71,
+208
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+127,
+67,
+-152
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+610,
+69,
+283
+],
+"placed": "minecraft:andesite"
+},
+{
+"pos": [
+613,
+69,
+284
+],
+"placed": "minecraft:stripped_spruce_log"
+},
+{
+"pos": [
+599,
+69,
+322
+],
+"placed": "minecraft:smooth_stone"
+},
+{
+"pos": [
+-24,
+71,
+207
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-32,
+71,
+217
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-46,
+71,
+248
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+594,
+70,
+339
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-49,
+71,
+230
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-13,
+71,
+213
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-33,
+71,
+212
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-64,
+73,
+189
+],
+"placed": "minecraft:orange_terracotta"
+},
+{
+"pos": [
+-30,
+71,
+213
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+607,
+69,
+320
+],
+"placed": "minecraft:grass_block"
+},
+{
+"pos": [
+126,
+67,
+-145
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+609,
+69,
+327
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-4,
+94,
+85
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+126,
+67,
+-132
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-31,
+71,
+212
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+595,
+69,
+328
+],
+"placed": "minecraft:smooth_stone"
+},
+{
+"pos": [
+-44,
+72,
+169
+],
+"placed": "minecraft:white_terracotta"
+},
+{
+"pos": [
+-28,
+71,
+213
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+598,
+69,
+329
+],
+"placed": "minecraft:grass_block"
+},
+{
+"pos": [
+-25,
+71,
+210
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+130,
+67,
+-128
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+68,
+152,
+1094
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+128,
+67,
+-149
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+54,
+141,
+1047
+],
+"placed": "minecraft:quartz_pillar"
+},
+{
+"pos": [
+-45,
+72,
+168
+],
+"placed": "minecraft:white_terracotta"
+},
+{
+"pos": [
+-26,
+71,
+209
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+136,
+67,
+-140
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+595,
+70,
+353
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+605,
+69,
+320
+],
+"placed": "minecraft:grass_block"
+},
+{
+"pos": [
+-23,
+71,
+210
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-27,
+71,
+208
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+61,
+152,
+1086
+],
+"placed": "minecraft:quartz_bricks"
+},
+{
+"pos": [
+599,
+69,
+324
+],
+"placed": "minecraft:grass_block"
+},
+{
+"pos": [
+134,
+67,
+-145
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-24,
+71,
+209
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-18,
+71,
+207
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+60,
+141,
+1037
+],
+"placed": "minecraft:quartz_pillar"
+},
+{
+"pos": [
+-46,
+71,
+250
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+135,
+67,
+-152
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+594,
+70,
+341
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-49,
+71,
+232
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-52,
+72,
+173
+],
+"placed": "minecraft:white_terracotta"
+},
+{
+"pos": [
+-13,
+71,
+215
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+610,
+69,
+327
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-64,
+73,
+191
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-30,
+71,
+215
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-16,
+71,
+207
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+126,
+67,
+-143
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+598,
+69,
+318
+],
+"placed": "minecraft:smooth_stone"
+},
+{
+"pos": [
+126,
+67,
+-130
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-47,
+72,
+170
+],
+"placed": "minecraft:white_terracotta"
+},
+{
+"pos": [
+-31,
+71,
+214
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+595,
+69,
+330
+],
+"placed": "minecraft:smooth_stone"
+},
+{
+"pos": [
+-28,
+71,
+215
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+598,
+69,
+331
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+128,
+67,
+-147
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-45,
+72,
+170
+],
+"placed": "minecraft:white_terracotta"
+},
+{
+"pos": [
+136,
+67,
+-138
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+605,
+69,
+322
+],
+"placed": "minecraft:grass_block"
+},
+{
+"pos": [
+-23,
+71,
+212
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+596,
+71,
+334
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+134,
+67,
+-143
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-24,
+71,
+211
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-46,
+71,
+239
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+594,
+70,
+343
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-49,
+71,
+234
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+610,
+69,
+329
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+609,
+69,
+318
+],
+"placed": "minecraft:grass_block"
+},
+{
+"pos": [
+57,
+138,
+941
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-16,
+71,
+209
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+126,
+67,
+-141
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+595,
+69,
+319
+],
+"placed": "minecraft:smooth_stone"
+},
+{
+"pos": [
+-65,
+73,
+192
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+598,
+69,
+320
+],
+"placed": "minecraft:smooth_stone"
+},
+{
+"pos": [
+126,
+67,
+-128
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-31,
+71,
+216
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+130,
+67,
+-137
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-28,
+71,
+217
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+130,
+67,
+-124
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+128,
+67,
+-145
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+54,
+141,
+1051
+],
+"placed": "minecraft:quartz_pillar"
+},
+{
+"pos": [
+136,
+67,
+-149
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+136,
+67,
+-136
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+605,
+69,
+324
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-32,
+71,
+210
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-27,
+137,
+1024
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+134,
+67,
+-141
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-35,
+71,
+222
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+620,
+66,
+284
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-24,
+71,
+213
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+124,
+67,
+-152
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-46,
+71,
+241
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+610,
+69,
+331
+],
+"placed": "minecraft:grass_block"
+},
+{
+"pos": [
+126,
+67,
+-152
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+609,
+69,
+320
+],
+"placed": "minecraft:grass_block"
+},
+{
+"pos": [
+-4,
+94,
+78
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-58,
+72,
+170
+],
+"placed": "minecraft:white_terracotta"
+},
+{
+"pos": [
+126,
+67,
+-139
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+595,
+69,
+321
+],
+"placed": "minecraft:smooth_stone"
+},
+{
+"pos": [
+598,
+69,
+322
+],
+"placed": "minecraft:smooth_stone"
+},
+{
+"pos": [
+130,
+67,
+-135
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-46,
+71,
+256
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-49,
+70,
+255
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-47,
+70,
+251
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-46,
+69,
+254
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-50,
+71,
+251
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-47,
+71,
+252
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-48,
+71,
+251
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-47,
+70,
+253
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-46,
+69,
+256
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-50,
+71,
+253
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-47,
+71,
+254
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-48,
+71,
+253
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-49,
+69,
+251
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-50,
+71,
+255
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-47,
+71,
+256
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-48,
+71,
+255
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-46,
+70,
+255
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-48,
+69,
+251
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-50,
+71,
+257
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-48,
+71,
+257
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-46,
+70,
+257
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-48,
+69,
+253
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-48,
+69,
+255
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-48,
+69,
+257
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-49,
+71,
+255
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-47,
+71,
+251
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-50,
+69,
+257
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-49,
+71,
+257
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-50,
+70,
+256
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-47,
+71,
+253
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-48,
+71,
+252
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-46,
+70,
+252
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-47,
+71,
+255
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-48,
+71,
+254
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-46,
+70,
+254
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-46,
+70,
+256
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-48,
+69,
+252
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-50,
+69,
+252
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-48,
+69,
+254
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-49,
+71,
+252
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-50,
+70,
+251
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-50,
+69,
+254
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-47,
+69,
+255
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-48,
+69,
+256
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-49,
+71,
+254
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-50,
+70,
+253
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-50,
+69,
+256
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-47,
+69,
+257
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-48,
+70,
+253
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-49,
+71,
+256
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-50,
+70,
+255
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-48,
+70,
+255
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-46,
+70,
+251
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-50,
+70,
+257
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-48,
+70,
+257
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-46,
+70,
+253
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-50,
+69,
+251
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-47,
+69,
+252
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-49,
+71,
+251
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-50,
+69,
+253
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-47,
+69,
+254
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-49,
+71,
+253
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-49,
+70,
+257
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-50,
+70,
+252
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-50,
+69,
+255
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-47,
+69,
+256
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-48,
+70,
+252
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-50,
+70,
+254
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-48,
+70,
+254
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-47,
+70,
+255
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-48,
+70,
+256
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-46,
+71,
+251
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-47,
+70,
+257
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-49,
+69,
+253
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-46,
+71,
+253
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-49,
+70,
+252
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-49,
+69,
+255
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-47,
+69,
+251
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-46,
+71,
+255
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-49,
+70,
+254
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-49,
+69,
+257
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-47,
+69,
+253
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-46,
+71,
+257
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-49,
+70,
+256
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-46,
+69,
+253
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-48,
+70,
+251
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-47,
+70,
+252
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-46,
+69,
+255
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-50,
+71,
+252
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-47,
+70,
+254
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-46,
+69,
+257
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-50,
+71,
+254
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-47,
+70,
+256
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-49,
+69,
+252
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-50,
+71,
+256
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-47,
+71,
+257
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-48,
+71,
+256
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-46,
+71,
+252
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-49,
+70,
+251
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-49,
+69,
+254
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-46,
+71,
+254
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-49,
+70,
+253
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+-49,
+69,
+256
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+622,
+71,
+316
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+627,
+71,
+311
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+626,
+67,
+316
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+617,
+69,
+318
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+625,
+71,
+317
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+620,
+70,
+312
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+610,
+71,
+324
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+616,
+69,
+317
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+628,
+67,
+316
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+619,
+69,
+318
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+631,
+70,
+318
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+611,
+70,
+321
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+618,
+71,
+309
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+630,
+70,
+317
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+629,
+71,
+313
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+613,
+70,
+317
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+618,
+70,
+312
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+616,
+70,
+318
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+612,
+69,
+310
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+629,
+70,
+316
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+610,
+68,
+323
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+623,
+69,
+314
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+615,
+70,
+317
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+626,
+70,
+310
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+622,
+71,
+318
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+627,
+71,
+313
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+626,
+67,
+318
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+625,
+71,
+319
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+620,
+70,
+314
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+625,
+70,
+309
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+628,
+67,
+318
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+611,
+70,
+323
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+618,
+71,
+311
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+630,
+70,
+319
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+629,
+71,
+315
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+613,
+70,
+319
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+618,
+70,
+314
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+621,
+70,
+315
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+612,
+69,
+312
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+629,
+70,
+318
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+615,
+70,
+319
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+631,
+71,
+317
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+614,
+71,
+317
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+626,
+70,
+312
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+617,
+69,
+309
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+627,
+71,
+315
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+630,
+71,
+316
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+620,
+70,
+316
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+613,
+71,
+316
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+625,
+70,
+311
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+628,
+70,
+312
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+619,
+69,
+309
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+631,
+70,
+309
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+608,
+70,
+324
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+618,
+71,
+313
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+621,
+71,
+314
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+629,
+71,
+317
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+610,
+69,
+324
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+616,
+70,
+309
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+618,
+70,
+316
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+621,
+70,
+317
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+612,
+69,
+314
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+620,
+71,
+313
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+631,
+71,
+319
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+622,
+71,
+309
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+614,
+71,
+319
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+626,
+70,
+314
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+617,
+69,
+311
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+625,
+71,
+310
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+627,
+71,
+317
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+630,
+71,
+318
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+613,
+71,
+318
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+625,
+70,
+313
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+616,
+69,
+310
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+616,
+71,
+319
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+628,
+70,
+314
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+619,
+69,
+311
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+631,
+70,
+311
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+611,
+70,
+314
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+611,
+67,
+322
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+627,
+69,
+313
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+618,
+71,
+315
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+630,
+70,
+310
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+621,
+71,
+316
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+613,
+70,
+310
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+616,
+70,
+311
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+618,
+70,
+318
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+609,
+71,
+324
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+629,
+70,
+309
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+621,
+70,
+319
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+612,
+69,
+316
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+620,
+71,
+315
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+623,
+71,
+316
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+615,
+70,
+310
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+622,
+71,
+311
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+623,
+70,
+319
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+626,
+70,
+316
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+625,
+71,
+312
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+627,
+71,
+319
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+625,
+70,
+315
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+628,
+70,
+316
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+619,
+69,
+313
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+631,
+70,
+313
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+611,
+70,
+316
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+611,
+67,
+324
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+627,
+69,
+315
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+618,
+71,
+317
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+630,
+70,
+312
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+621,
+71,
+318
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+613,
+70,
+312
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+616,
+70,
+313
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+629,
+70,
+311
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+612,
+69,
+318
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+620,
+71,
+317
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+623,
+71,
+318
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+615,
+70,
+312
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+631,
+71,
+310
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+614,
+71,
+310
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+622,
+71,
+313
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+622,
+70,
+317
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+626,
+70,
+318
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+625,
+71,
+314
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+630,
+71,
+309
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+614,
+70,
+313
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+620,
+70,
+309
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+613,
+71,
+309
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+625,
+70,
+317
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+628,
+70,
+318
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+619,
+69,
+315
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+611,
+70,
+318
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+627,
+69,
+317
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+618,
+71,
+319
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+630,
+70,
+314
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+630,
+69,
+318
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+629,
+71,
+310
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+613,
+70,
+314
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+613,
+69,
+318
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+618,
+70,
+309
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+616,
+70,
+315
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+621,
+70,
+310
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+629,
+70,
+313
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+629,
+69,
+317
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+620,
+71,
+319
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+615,
+70,
+314
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+631,
+71,
+312
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+614,
+71,
+312
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+622,
+70,
+319
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+627,
+71,
+310
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+626,
+67,
+315
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+625,
+71,
+316
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+630,
+71,
+311
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+614,
+70,
+315
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+620,
+70,
+311
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+613,
+71,
+311
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+610,
+71,
+323
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+617,
+70,
+316
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+625,
+70,
+319
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+628,
+67,
+315
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+611,
+70,
+320
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+621,
+71,
+309
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+627,
+69,
+319
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+626,
+71,
+317
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+618,
+70,
+311
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+616,
+70,
+317
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+621,
+70,
+312
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+612,
+69,
+309
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+624,
+70,
+313
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+629,
+69,
+319
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+615,
+70,
+316
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+627,
+67,
+315
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+631,
+71,
+314
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+614,
+71,
+314
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+623,
+70,
+312
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+626,
+70,
+309
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+627,
+71,
+312
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+625,
+71,
+318
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+630,
+71,
+313
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+614,
+70,
+317
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+613,
+71,
+313
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+617,
+70,
+318
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+616,
+71,
+314
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+628,
+70,
+309
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+611,
+70,
+309
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+628,
+67,
+317
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+611,
+70,
+322
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+615,
+71,
+313
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+618,
+71,
+310
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+621,
+71,
+311
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+626,
+71,
+319
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+618,
+70,
+313
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+621,
+70,
+314
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+612,
+69,
+311
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+620,
+71,
+310
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+624,
+70,
+315
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+623,
+71,
+311
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+628,
+71,
+319
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+627,
+67,
+317
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+631,
+71,
+316
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+611,
+71,
+319
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+614,
+71,
+316
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+623,
+70,
+314
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+626,
+70,
+311
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+627,
+71,
+314
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+630,
+71,
+315
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+622,
+69,
+313
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+614,
+70,
+319
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+613,
+71,
+315
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+625,
+70,
+310
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+616,
+71,
+316
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+628,
+70,
+311
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+619,
+71,
+317
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+611,
+70,
+311
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+615,
+71,
+315
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+627,
+69,
+310
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+618,
+71,
+312
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+630,
+69,
+311
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+621,
+71,
+313
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+613,
+69,
+311
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+610,
+69,
+323
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+618,
+70,
+315
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+629,
+69,
+310
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+621,
+70,
+316
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+620,
+71,
+312
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+624,
+70,
+317
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+623,
+71,
+313
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+631,
+71,
+318
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+611,
+71,
+321
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+622,
+70,
+312
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+614,
+71,
+318
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+623,
+70,
+316
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+626,
+70,
+313
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+625,
+71,
+309
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+627,
+71,
+316
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+630,
+71,
+317
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+622,
+69,
+315
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+613,
+71,
+317
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+625,
+70,
+312
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+616,
+71,
+318
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+628,
+70,
+313
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+619,
+71,
+319
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+611,
+70,
+313
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+615,
+71,
+317
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+627,
+69,
+312
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+618,
+71,
+314
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+630,
+69,
+313
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+621,
+71,
+315
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+626,
+71,
+310
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+613,
+69,
+313
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+616,
+70,
+310
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+618,
+70,
+317
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+629,
+69,
+312
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+621,
+70,
+318
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+620,
+71,
+314
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+624,
+70,
+319
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+623,
+71,
+315
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+615,
+70,
+309
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+611,
+71,
+323
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+622,
+70,
+314
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+623,
+70,
+318
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+626,
+69,
+319
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+625,
+71,
+311
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+614,
+70,
+310
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+630,
+71,
+319
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+617,
+70,
+311
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+622,
+69,
+317
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+613,
+71,
+319
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+625,
+70,
+314
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+625,
+69,
+318
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+628,
+70,
+315
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+611,
+70,
+315
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+611,
+65,
+321
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+615,
+71,
+319
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+627,
+69,
+314
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+630,
+69,
+315
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+621,
+71,
+317
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+626,
+71,
+312
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+613,
+69,
+315
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+629,
+69,
+314
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+620,
+71,
+316
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+623,
+71,
+317
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+615,
+70,
+311
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+615,
+69,
+315
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+631,
+71,
+309
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+612,
+70,
+316
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+614,
+71,
+309
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+608,
+71,
+324
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+622,
+70,
+316
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+614,
+70,
+312
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+617,
+70,
+313
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+610,
+70,
+324
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+616,
+71,
+309
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+622,
+69,
+319
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+619,
+71,
+310
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+628,
+70,
+317
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+611,
+70,
+317
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+611,
+69,
+321
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+611,
+65,
+323
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+619,
+70,
+313
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+627,
+69,
+316
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+630,
+69,
+317
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+611,
+68,
+324
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+626,
+71,
+314
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+613,
+69,
+317
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+621,
+70,
+309
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+612,
+71,
+315
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+624,
+70,
+310
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+629,
+69,
+316
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+620,
+71,
+318
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+623,
+71,
+319
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+628,
+71,
+314
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+615,
+69,
+317
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+631,
+71,
+311
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+612,
+70,
+318
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+611,
+71,
+314
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+614,
+71,
+311
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+623,
+70,
+309
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+622,
+70,
+318
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+627,
+71,
+309
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+630,
+71,
+310
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+614,
+70,
+314
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+613,
+71,
+310
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+617,
+70,
+315
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+616,
+71,
+311
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+619,
+71,
+312
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+611,
+69,
+323
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+615,
+71,
+310
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+619,
+70,
+315
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+627,
+69,
+318
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+630,
+69,
+319
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+626,
+71,
+316
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+613,
+69,
+319
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+618,
+70,
+310
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+618,
+69,
+314
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+621,
+70,
+311
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+612,
+71,
+317
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+624,
+70,
+312
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+629,
+69,
+318
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+628,
+71,
+316
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+615,
+69,
+319
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+627,
+67,
+314
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+631,
+71,
+313
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+611,
+71,
+316
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+614,
+71,
+313
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+623,
+70,
+311
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+626,
+69,
+312
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+627,
+70,
+315
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+630,
+71,
+312
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+622,
+69,
+310
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+614,
+70,
+316
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+613,
+71,
+312
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+625,
+69,
+311
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+617,
+70,
+317
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+616,
+71,
+313
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+619,
+71,
+314
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+608,
+69,
+324
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+615,
+71,
+312
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+619,
+70,
+317
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+621,
+71,
+310
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+626,
+71,
+318
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+618,
+69,
+316
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+621,
+70,
+313
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+620,
+71,
+309
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+612,
+71,
+319
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+624,
+70,
+314
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+623,
+71,
+310
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+628,
+71,
+318
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+627,
+67,
+316
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+631,
+71,
+315
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+611,
+71,
+318
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+622,
+70,
+309
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+614,
+71,
+315
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+623,
+70,
+313
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+626,
+69,
+314
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+627,
+70,
+317
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+630,
+71,
+314
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+622,
+69,
+312
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+614,
+70,
+318
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+629,
+67,
+316
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+613,
+71,
+314
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+625,
+69,
+313
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+617,
+70,
+319
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+616,
+71,
+315
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+628,
+70,
+310
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+619,
+71,
+316
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+611,
+70,
+310
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+615,
+71,
+314
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+627,
+69,
+309
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+619,
+70,
+319
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+630,
+69,
+310
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+621,
+71,
+312
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+613,
+69,
+310
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+618,
+69,
+318
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+629,
+69,
+309
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+621,
+69,
+319
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+620,
+71,
+311
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+624,
+70,
+316
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+623,
+71,
+312
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+615,
+69,
+310
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+612,
+70,
+311
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+627,
+67,
+318
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+620,
+69,
+318
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+611,
+71,
+320
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+622,
+70,
+311
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+623,
+70,
+315
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+626,
+69,
+316
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+627,
+70,
+319
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+622,
+69,
+314
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+625,
+69,
+315
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+616,
+71,
+317
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+628,
+69,
+316
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+619,
+71,
+318
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+611,
+70,
+312
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+611,
+69,
+316
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+615,
+71,
+316
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+627,
+69,
+311
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+630,
+69,
+312
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+626,
+71,
+309
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+613,
+69,
+312
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+612,
+71,
+310
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+629,
+69,
+311
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+617,
+71,
+318
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+624,
+70,
+318
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+623,
+71,
+314
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+628,
+71,
+309
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+615,
+69,
+312
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+612,
+70,
+313
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+611,
+71,
+309
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+611,
+71,
+322
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+622,
+70,
+313
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+623,
+70,
+317
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+626,
+69,
+318
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+614,
+70,
+309
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+617,
+70,
+310
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+622,
+69,
+316
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+625,
+69,
+317
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+628,
+69,
+318
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+624,
+71,
+315
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+611,
+69,
+318
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+619,
+70,
+310
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+615,
+71,
+318
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+630,
+69,
+314
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+611,
+68,
+321
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+626,
+71,
+311
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+613,
+69,
+314
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+618,
+69,
+309
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+612,
+71,
+312
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+629,
+69,
+313
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+628,
+71,
+311
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+615,
+69,
+314
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+612,
+70,
+315
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+611,
+71,
+311
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+622,
+70,
+315
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+627,
+70,
+310
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+631,
+69,
+315
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+614,
+70,
+311
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+614,
+69,
+315
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+617,
+70,
+312
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+610,
+70,
+323
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+622,
+69,
+318
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+619,
+71,
+309
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+625,
+69,
+319
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+624,
+71,
+317
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+611,
+69,
+320
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+611,
+65,
+322
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+619,
+70,
+312
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+630,
+69,
+316
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+611,
+68,
+323
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+626,
+71,
+313
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+613,
+69,
+316
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+618,
+69,
+311
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+625,
+67,
+315
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+621,
+69,
+312
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+612,
+71,
+314
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+624,
+70,
+309
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+629,
+69,
+315
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+628,
+71,
+313
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+615,
+69,
+316
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+620,
+69,
+311
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+612,
+70,
+317
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+611,
+71,
+313
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+626,
+69,
+309
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+627,
+70,
+312
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+631,
+69,
+317
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+614,
+69,
+317
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+617,
+70,
+314
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+616,
+71,
+310
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+628,
+69,
+309
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+619,
+71,
+311
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+611,
+69,
+309
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+624,
+71,
+319
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+611,
+69,
+322
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+611,
+65,
+324
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+615,
+71,
+309
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+619,
+70,
+314
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+626,
+71,
+315
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+618,
+69,
+313
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+625,
+67,
+317
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+621,
+69,
+314
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+612,
+71,
+316
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+617,
+71,
+311
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+624,
+70,
+311
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+624,
+69,
+315
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+628,
+71,
+315
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+615,
+69,
+318
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+620,
+69,
+313
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+612,
+70,
+319
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+611,
+71,
+315
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+623,
+70,
+310
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+611,
+66,
+321
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+626,
+69,
+311
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+627,
+70,
+314
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+631,
+69,
+319
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+622,
+69,
+309
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+614,
+69,
+319
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+625,
+69,
+310
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+616,
+71,
+312
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+628,
+69,
+311
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+619,
+71,
+313
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+611,
+69,
+311
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+611,
+69,
+324
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+616,
+69,
+319
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+615,
+71,
+311
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+619,
+70,
+316
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+618,
+69,
+315
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+621,
+69,
+316
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+612,
+71,
+318
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+617,
+71,
+313
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+624,
+69,
+317
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+623,
+71,
+309
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+628,
+71,
+317
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+609,
+69,
+324
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+620,
+69,
+315
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+611,
+71,
+317
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+623,
+69,
+316
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+611,
+66,
+323
+],
+"placed": "minecraft:soul_soil"
+},
+{
+"pos": [
+626,
+69,
+313
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+627,
+70,
+316
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+622,
+69,
+311
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+629,
+67,
+315
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+625,
+69,
+312
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+628,
+69,
+313
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+619,
+71,
+315
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+624,
+71,
+310
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+611,
+69,
+313
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+619,
+70,
+318
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+630,
+69,
+309
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+613,
+69,
+309
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+618,
+69,
+317
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+621,
+69,
+318
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+617,
+71,
+315
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+624,
+69,
+319
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+615,
+69,
+309
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+612,
+70,
+310
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+620,
+69,
+317
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+622,
+70,
+310
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+623,
+69,
+318
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+626,
+69,
+315
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+631,
+69,
+310
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+627,
+70,
+318
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+614,
+69,
+310
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+629,
+67,
+317
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+625,
+69,
+314
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+628,
+69,
+315
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+624,
+71,
+312
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+620,
+70,
+318
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+611,
+69,
+315
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+612,
+71,
+309
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+618,
+69,
+319
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+629,
+71,
+319
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+617,
+71,
+317
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+615,
+69,
+311
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+612,
+70,
+312
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+620,
+69,
+319
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+626,
+69,
+317
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+631,
+69,
+312
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+614,
+69,
+312
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+617,
+70,
+309
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+617,
+69,
+313
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+625,
+69,
+316
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+628,
+69,
+317
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+624,
+71,
+314
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+611,
+69,
+317
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+616,
+69,
+312
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+619,
+70,
+309
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+611,
+68,
+320
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+621,
+69,
+309
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+612,
+71,
+311
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+624,
+69,
+310
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+617,
+71,
+319
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+628,
+71,
+310
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+615,
+69,
+313
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+612,
+70,
+314
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+611,
+71,
+310
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+623,
+69,
+309
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+627,
+70,
+309
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+631,
+69,
+314
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+614,
+69,
+314
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+617,
+69,
+315
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+628,
+69,
+319
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+624,
+71,
+316
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+611,
+69,
+319
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+616,
+69,
+314
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+619,
+70,
+311
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+631,
+70,
+315
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+611,
+68,
+322
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+618,
+69,
+310
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+621,
+69,
+311
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+612,
+71,
+313
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+624,
+69,
+312
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+628,
+71,
+312
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+620,
+69,
+310
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+611,
+71,
+312
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+623,
+69,
+311
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+627,
+70,
+311
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+631,
+69,
+316
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+614,
+69,
+316
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+622,
+71,
+315
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+617,
+69,
+317
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+624,
+71,
+318
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+616,
+69,
+316
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+619,
+69,
+317
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+631,
+70,
+317
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+618,
+69,
+312
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+625,
+67,
+316
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+630,
+70,
+316
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+621,
+69,
+313
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+629,
+71,
+312
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+617,
+71,
+310
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+613,
+70,
+316
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+624,
+69,
+314
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+629,
+70,
+315
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+620,
+69,
+312
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+623,
+69,
+313
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+626,
+69,
+310
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+627,
+70,
+313
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+631,
+69,
+318
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+614,
+69,
+318
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+622,
+71,
+317
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+626,
+67,
+317
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+625,
+69,
+309
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+617,
+69,
+319
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+628,
+69,
+310
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+620,
+70,
+313
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+611,
+69,
+310
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+616,
+69,
+318
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+619,
+69,
+319
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+631,
+70,
+319
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+630,
+70,
+318
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+621,
+69,
+315
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+629,
+71,
+314
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+617,
+71,
+312
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+613,
+70,
+318
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+624,
+69,
+316
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+616,
+70,
+319
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+629,
+70,
+317
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+620,
+69,
+314
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+623,
+69,
+315
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+611,
+66,
+322
+],
+"placed": "minecraft:soul_soil"
+},
+{
+"pos": [
+615,
+70,
+318
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+622,
+71,
+319
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+628,
+69,
+312
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+609,
+70,
+324
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+624,
+71,
+309
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+620,
+70,
+315
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+611,
+69,
+312
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+621,
+69,
+317
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+629,
+71,
+316
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+617,
+71,
+314
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+624,
+69,
+318
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+612,
+70,
+309
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+612,
+69,
+313
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+629,
+70,
+319
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+620,
+69,
+316
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+623,
+69,
+317
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+611,
+66,
+324
+],
+"placed": "minecraft:soul_soil"
+},
+{
+"pos": [
+631,
+69,
+309
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+614,
+69,
+309
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+617,
+69,
+310
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+628,
+69,
+314
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+624,
+71,
+311
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+620,
+70,
+317
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+611,
+69,
+314
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+616,
+69,
+309
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+619,
+69,
+310
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+631,
+70,
+310
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+630,
+70,
+309
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+613,
+70,
+309
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+629,
+71,
+318
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+617,
+71,
+316
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+612,
+69,
+315
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+623,
+69,
+319
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+631,
+69,
+311
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+614,
+69,
+311
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+622,
+71,
+310
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+626,
+70,
+315
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+617,
+69,
+312
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+627,
+71,
+318
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+624,
+71,
+313
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+620,
+70,
+319
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+616,
+69,
+311
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+619,
+69,
+312
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+631,
+70,
+312
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+611,
+67,
+323
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+618,
+71,
+316
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+630,
+70,
+311
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+613,
+70,
+311
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+624,
+69,
+309
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+616,
+70,
+312
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+618,
+70,
+319
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+629,
+70,
+310
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+612,
+69,
+317
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+631,
+69,
+313
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+614,
+69,
+313
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+622,
+71,
+312
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+626,
+70,
+317
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+617,
+69,
+314
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+625,
+71,
+313
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+625,
+70,
+316
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+616,
+69,
+313
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+619,
+69,
+314
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+631,
+70,
+314
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+618,
+71,
+318
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+630,
+70,
+313
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+621,
+69,
+310
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+629,
+71,
+309
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+621,
+71,
+319
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+613,
+70,
+313
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+624,
+69,
+311
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+616,
+70,
+314
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+629,
+70,
+312
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+620,
+69,
+309
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+612,
+69,
+319
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+623,
+69,
+310
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+615,
+70,
+313
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+622,
+71,
+314
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+626,
+67,
+314
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+626,
+70,
+319
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+617,
+69,
+316
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+625,
+71,
+315
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+620,
+70,
+310
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+625,
+70,
+318
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+616,
+69,
+315
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+628,
+67,
+314
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+628,
+70,
+319
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+619,
+69,
+316
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+631,
+70,
+316
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+611,
+70,
+319
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+630,
+70,
+315
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+629,
+71,
+311
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+617,
+71,
+309
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+613,
+70,
+315
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+624,
+69,
+313
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+616,
+70,
+316
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+629,
+70,
+314
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+623,
+69,
+312
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+615,
+70,
+315
+],
+"placed": "minecraft:cobblestone"
+},
+{
+"pos": [
+636,
+65,
+294
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+631,
+66,
+292
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+631,
+65,
+295
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+636,
+66,
+293
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+632,
+66,
+291
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+636,
+65,
+296
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+634,
+65,
+291
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+631,
+66,
+294
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+631,
+65,
+297
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+636,
+66,
+295
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+634,
+67,
+297
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+631,
+67,
+291
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+636,
+66,
+297
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+631,
+67,
+293
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+632,
+66,
+297
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+631,
+67,
+295
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+634,
+65,
+297
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+635,
+67,
+291
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+636,
+65,
+291
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+633,
+67,
+297
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+631,
+65,
+292
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+636,
+65,
+293
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+633,
+66,
+291
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+636,
+66,
+292
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+635,
+65,
+291
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+636,
+65,
+295
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+636,
+66,
+294
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+636,
+65,
+297
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+636,
+66,
+296
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+631,
+67,
+292
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+632,
+67,
+291
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+635,
+65,
+297
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+631,
+67,
+294
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+631,
+67,
+296
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+636,
+65,
+292
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+632,
+67,
+297
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+633,
+67,
+291
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+636,
+67,
+296
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+635,
+66,
+297
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+633,
+65,
+297
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+636,
+67,
+291
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+631,
+66,
+296
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+636,
+67,
+293
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+634,
+66,
+291
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+636,
+67,
+295
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+636,
+67,
+297
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+632,
+65,
+291
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+634,
+66,
+297
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+631,
+66,
+291
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+631,
+65,
+294
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+631,
+66,
+293
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+635,
+67,
+297
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+631,
+65,
+296
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+632,
+65,
+297
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+631,
+66,
+295
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+636,
+67,
+292
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+635,
+66,
+291
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+631,
+66,
+297
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+633,
+66,
+297
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+636,
+67,
+294
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+633,
+65,
+291
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+631,
+65,
+291
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+634,
+67,
+291
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+631,
+65,
+293
+],
+"placed": "minecraft:air"
+},
+{
+"pos": [
+636,
+66,
+291
+],
+"placed": "minecraft:air"
+}
+]
+}

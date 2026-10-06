@@ -10,11 +10,17 @@ Build-specific points:
 - World: a **copy** of an `oasis` snapshot (get one from the
   `evoke-minecraft-worlds` releases, verify sha256). Delete the copy's
   `datapacks/` dir before first boot on a managed host.
-- `transit` in the pack list does not exist yet — it is the
-  [../../adventure/transit/](../../adventure/transit/) work item. Until
-  it ships, the three towns are not reachable from each other.
-- NPCs will stand silent until the dialog offline mode lands (repo
-  README work item) — chat stays blocked regardless.
+- Copy `datapack-set.txt` to `server/datapack-sets/oasis.txt` before
+  building the image (done 2026-10-06; the test server boots this list).
+- The Nether is closed by the world's gamerule
+  `allow_entering_nether_using_portals=false`, stored in the save; 26.2
+  ignores `allow-nether`. The End portal is left open on purpose.
+- Cart lines: every terminus is a launch station (button beside the end
+  rail). The Site 6 branch runs from the deck beside the Site 6 buffer
+  down to the cavern floor; riders change carts there.
+- `PAUSE_WHEN_EMPTY_SECONDS` (default 60, vanilla) stops ticking when no
+  one is online. Scripted RCON tests need it at 0: carts and mobs freeze
+  otherwise.
 - Walkthrough checklist before opening to players: chat blocked,
   whispers blocked, building works in Keel and not in Halyard,
   every transit pad works, world border holds.

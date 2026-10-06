@@ -25,3 +25,4 @@ broadcast-rcon-to-ops=false
 white-list=__WHITE_LIST__
 enforce-whitelist=__ENFORCE_WHITELIST__
 enforce-secure-profile=__ENFORCE_SECURE_PROFILE__
+pause-when-empty-seconds=__PAUSE_WHEN_EMPTY_SECONDS__

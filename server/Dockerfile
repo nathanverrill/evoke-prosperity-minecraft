@@ -36,13 +36,6 @@ ARG FABRIC_INSTALLER_VERSION=1.1.2
 ARG FABRIC_API_URL=https://cdn.modrinth.com/data/P7dR8mSH/versions/ewUK83HI/fabric-api-0.161.0%2B26.2.jar
 ARG GEYSER_FABRIC_URL=https://cdn.modrinth.com/data/wKkoqHrH/versions/Bk0AyxjP/Geyser-Fabric-2.11.3-b1248.jar
 ARG FLOODGATE_FABRIC_URL=https://cdn.modrinth.com/data/bWrNNfkb/versions/urOFTrVX/Floodgate-Fabric-2.2.6-b67.jar
-# The original build's economy mod (sign shops, /sell, bank notes) — same
-# v1.7.1 for 26.2 (the 1.5.1 era ended at 1.21.x; config compat unverified).
-# Restores the mines' "[Admin Shop] Coal" signs and the crafting factory's
-# sell shops; shop registrations ship in config/savs-common-economy/shops.json
-# (recovered from the original server's config, balances deliberately not
-# carried over). Deployed to the live Apex server 2026-07-21.
-ARG SAVS_ECONOMY_URL=https://cdn.modrinth.com/data/NFdebgJ8/versions/VK2nMsOt/savs-common-economy-1.7.1-26.2.jar
 # Geyser extension: broadcasts the server as an Xbox Live game session so
 # console players (no add-server UI) join via the Friends tab. Needs a spare
 # Xbox account signed in once at first boot -- the device-code link prints in
@@ -66,7 +59,6 @@ RUN curl -fsSL -o fabric-server-launch.jar \
     && curl -fsSL -o mods/fabric-api.jar --create-dirs "${FABRIC_API_URL}" \
     && curl -fsSL -o mods/geyser-fabric.jar "${GEYSER_FABRIC_URL}" \
     && curl -fsSL -o mods/floodgate-fabric.jar "${FLOODGATE_FABRIC_URL}" \
-    && curl -fsSL -o mods/savs-common-economy.jar "${SAVS_ECONOMY_URL}" \
     && curl -fsSL -o geyser-extensions/MCXboxBroadcastExtension.jar --create-dirs "${MCXBOX_BROADCAST_URL}" \
     && curl -fsSL -o mods/yawp.jar "${YAWP_URL}" \
     && curl -fsSL -o mods/forge-config-api-port.jar "${FORGE_CONFIG_PORT_URL}" \
@@ -74,7 +66,6 @@ RUN curl -fsSL -o fabric-server-launch.jar \
     && test -s mods/fabric-api.jar \
     && test -s mods/geyser-fabric.jar \
     && test -s mods/floodgate-fabric.jar \
-    && test -s mods/savs-common-economy.jar \
     && test -s geyser-extensions/MCXboxBroadcastExtension.jar \
     && test -s mods/yawp.jar \
     && test -s mods/forge-config-api-port.jar
