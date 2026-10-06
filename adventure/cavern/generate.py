@@ -411,3 +411,68 @@ for _ in range(10):
 (FN/"carve2.mcfunction").write_text("\n".join(carve2) + "\n")
 (FN/"build2.mcfunction").write_text("\n".join(build2) + "\n")
 print(f"carve2: {len(carve2)} commands, build2: {len(build2)} commands")
+
+# ======================================================================
+# v3 — the ore line (2026-10-05): the dead-end cart spur on the Keel
+# street at (-81, 65, 156..161) becomes a real ride: an open-cut portal,
+# a 1:1 descent under the town, a powered flat run beneath the mines,
+# joining the abandoned gallery at its south mouth. One-way down by
+# design — the return trip is the mines lift. All at x -82..-80, which
+# threads every existing structure (rescue box, cavity, niche, riser).
+# ======================================================================
+build3 = []
+LINE_X = -81
+
+def rail_y(z):          # descent profile: y64 at z155, 1 per block, to y -1 at z90
+    return 65 - (156 - z)
+
+# --- descent, z155 down to z90 ---------------------------------------
+for z in range(155, 89, -1):
+    ry = max(rail_y(z), -1)
+    top = ry + 2
+    build3.append(f"fill {LINE_X-1} {ry} {z} {LINE_X+1} {top} {z} minecraft:air")
+    build3.append(f"fill {LINE_X-1} {ry-1} {z} {LINE_X+1} {ry-1} {z} minecraft:cobbled_deepslate")
+    build3.append(f"setblock {LINE_X} {ry} {z} minecraft:rail")
+    if z % 8 == 3:
+        build3.append(f"setblock {LINE_X-2} {ry+1} {z} minecraft:sea_lantern")
+# portal frame where the roof begins
+build3.append(f"fill {LINE_X-1} 66 151 {LINE_X+1} 66 151 minecraft:dark_oak_planks")
+build3.append(f"setblock {LINE_X-1} 65 151 minecraft:dark_oak_fence")
+build3.append(f"setblock {LINE_X+1} 65 151 minecraft:dark_oak_fence")
+
+# --- flat run, z89 down to z-95, rails at y -1 ------------------------
+for z in range(89, -96, -1):
+    build3.append(f"fill {LINE_X-1} -1 {z} {LINE_X+1} 1 {z} minecraft:air")
+    build3.append(f"fill {LINE_X-1} -2 {z} {LINE_X+1} -2 {z} minecraft:cobbled_deepslate")
+    if z % 8 == 3:
+        build3.append(f"setblock {LINE_X} -2 {z} minecraft:redstone_block")
+        build3.append(f"setblock {LINE_X} -1 {z} minecraft:powered_rail")
+    else:
+        build3.append(f"setblock {LINE_X} -1 {z} minecraft:rail")
+    if z % 14 == 7:   # timber supports, gallery-style
+        build3.append(f"setblock {LINE_X-1} -1 {z} minecraft:dark_oak_fence")
+        build3.append(f"setblock {LINE_X+1} -1 {z} minecraft:dark_oak_fence")
+        build3.append(f"fill {LINE_X-1} 1 {z} {LINE_X+1} 1 {z} minecraft:dark_oak_planks")
+    if z % 8 == 1:
+        build3.append(f"setblock {LINE_X-2} 0 {z} minecraft:sea_lantern")
+
+# --- the curve west into the gallery mouth ----------------------------
+for x in range(-80, -74, 1):
+    build3.append(f"fill {x} -1 -97 {x} 1 -95 minecraft:air")
+    build3.append(f"fill {x} -2 -97 {x} -2 -95 minecraft:cobbled_deepslate")
+build3.append("setblock -81 -1 -96 minecraft:rail")
+build3.append("setblock -80 -1 -96 minecraft:rail")
+build3.append("setblock -79 -1 -96 minecraft:rail")
+build3.append("setblock -78 -1 -96 minecraft:rail")
+build3.append("setblock -77 -1 -96 minecraft:rail")
+build3.append("setblock -76 -1 -96 minecraft:rail")
+build3.append("setblock -75 -1 -96 minecraft:rail")
+build3.append("setblock -76 0 -95 minecraft:lantern[hanging=false] keep")
+
+# --- station dressing + carts at the top ------------------------------
+build3.append("setblock -82 65 158 minecraft:lantern[hanging=false] keep")
+build3.append("summon minecraft:minecart -81.5 66 157.5")
+build3.append("summon minecraft:minecart -81.5 66 159.5")
+
+(FN/"build3.mcfunction").write_text("\n".join(build3) + "\n")
+print(f"build3: {len(build3)} commands")
