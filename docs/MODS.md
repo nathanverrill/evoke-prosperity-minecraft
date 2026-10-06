@@ -42,16 +42,19 @@ NPC nearby gets an in-narrative refusal. NPCs answer with **staged
 lines** — pre-written text, rotated per player, with a one-time greeting.
 There is no AI and no free text generation in the mod.
 
-Where NPCs and lines come from — two JSON files on the server, read
-once at startup, nothing fetched from anywhere:
+Where NPCs and lines come from — two JSON files, read once at server
+start, nothing fetched from anywhere. **The world owns its words**:
 
-- **Roster**: `config/billbot/npcs.json` — who exists, where they
-  stand, trigger range.
-- **Lines**: `config/billbot/npc_lines.json` — one-time greeting plus
-  a rotation per NPC (no back-to-back repeats). Absent file = silent
-  NPCs; chat stays blocked either way (the deny does not depend on
-  any of this). Edit the files, restart (or on Apex, re-upload +
-  restart) to change what anyone says.
+- `<world>/npc/npcs.json` — who exists, where they stand, range.
+- `<world>/npc/npc_lines.json` — one-time greeting plus a rotation
+  per NPC (no back-to-back repeats).
+- `config/billbot/` holds the same two files as fallback defaults for
+  fresh worlds only.
+
+Because the files live in the world save, dialogue travels inside
+world snapshots, survives restarts, and is editable on any host with
+no rebuild — change a file, restart. Absent files = silent NPCs; the
+chat block never depends on any of this.
 
 The mod also increments a `talked_<name>` scoreboard when an NPC speaks.
 Harmless on its own.

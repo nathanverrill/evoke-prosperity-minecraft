@@ -8,6 +8,7 @@ import net.minecraft.world.scores.Scoreboard;
 import net.minecraft.world.scores.criteria.ObjectiveCriteria;
 import net.minecraft.world.scores.Objective;
 import net.minecraft.server.MinecraftServer;
+import net.minecraft.world.level.storage.LevelResource;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.network.chat.Component;
 import net.minecraft.ChatFormatting;
@@ -96,20 +97,14 @@ private record NpcConfig(
 @Override
 public void onInitialize() {
 
-    LOGGER.info("ProsperityDialog initialized -- player chat disabled; NPC roster and lines from config files");
+    LOGGER.info("ProsperityDialog initialized -- player chat disabled; NPC content loads from the world save (npc/), config/billbot as fallback");
 
-    NPCS = loadNpcConfigs();
-    LOGGER.info("Loaded {} NPC(s): {}", NPCS.size(), NPCS.keySet());
-    for (NpcConfig npc : NPCS.values()) {
-        LOGGER.info("  - {}: location={} range={}", npc.name(),
-                npc.hasLocation() ? String.format("(%.0f,%.0f,%.0f)", npc.x(), npc.y(), npc.z()) : "none (mention-only)",
-                npc.range());
-    }
-    loadLines();
-
-    ServerLifecycleEvents.SERVER_STARTED.register(
-            server -> SERVER = server
-    );
+    ServerLifecycleEvents.SERVER_STARTED.register(server -> {
+        SERVER = server;
+        NPCS = loadNpcConfigs(server);
+        LOGGER.info("Loaded {} NPC(s): {}", NPCS.size(), NPCS.keySet());
+        loadLines(server);
+    });
 
     ServerMessageEvents.ALLOW_CHAT_MESSAGE.register(
             (message, player, params) -> {
@@ -226,9 +221,17 @@ private String pickRotatingLine(String key, List<String> pool) {
     return pool.get(next);
 }
 
-/** config/billbot/npc_lines.json: {"jim":{"greeting":"...","lines":["..."]}} */
-private void loadLines() {
-    Path path = FabricLoader.getInstance().getConfigDir().resolve("billbot").resolve("npc_lines.json");
+/** The world owns its words: <world>/npc/<name> wins; the config dir is
+ *  only the fallback default for fresh worlds. */
+private static Path npcFile(MinecraftServer server, String name) {
+    Path w = server.getWorldPath(LevelResource.ROOT).resolve("npc").resolve(name);
+    if (Files.exists(w)) return w;
+    return FabricLoader.getInstance().getConfigDir().resolve("billbot").resolve(name);
+}
+
+/** npc_lines.json: {"jim":{"greeting":"...","lines":["..."]}} */
+private void loadLines(MinecraftServer server) {
+    Path path = npcFile(server, "npc_lines.json");
     if (!Files.exists(path)) {
         LOGGER.warn("no npc_lines.json -- NPCs will be silent (chat stays blocked regardless)");
         return;
@@ -248,7 +251,7 @@ private void loadLines() {
             parsed.put(name, new NpcLines(greeting, lines));
         }
         LINES = parsed;
-        LOGGER.info("Loaded lines for {} NPC(s) from npc_lines.json", parsed.size());
+        LOGGER.info("Loaded lines for {} NPC(s) from {}", parsed.size(), path);
     } catch (IOException e) {
         LOGGER.error("failed to read npc_lines.json -- NPCs will be silent", e);
     }
@@ -256,9 +259,9 @@ private void loadLines() {
 
 /** config/billbot/npcs.json: [{"name":"jim","x":-140,"y":66,"z":170,"range":5}, ...]
  *  x/y/z/range optional -- an NPC without a location only answers @-mentions. */
-private Map<String, NpcConfig> loadNpcConfigs() {
+private Map<String, NpcConfig> loadNpcConfigs(MinecraftServer server) {
     Map<String, NpcConfig> result = new LinkedHashMap<>();
-    Path configPath = FabricLoader.getInstance().getConfigDir().resolve("billbot").resolve("npcs.json");
+    Path configPath = npcFile(server, "npcs.json");
 
     if (Files.exists(configPath)) {
         try {
