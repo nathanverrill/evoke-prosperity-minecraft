@@ -34,7 +34,7 @@ BUTTONS = {
 }
 
 def tellraw(name, text):
-    label = name.capitalize() if name != "billbot" else "Bi11bot"
+    label = LINES[name].get("display", "Bi11bot" if name == "billbot" else name.capitalize())
     payload = json.dumps(["", {"text": f"{label}: ", "color": "gold", "bold": True},
                           {"text": text, "color": "white"}])
     return f"tellraw @s {payload}"
@@ -63,11 +63,11 @@ for name, (x, y, z, state) in BUTTONS.items():
 for x, y, z in ((-34, 66, 181), (-31, 66, 181), (-27, 66, 182), (-34, 65, 182), (-31, 65, 182), (-27, 65, 183)):
     place.append(f"setblock {x} {y} {z} minecraft:air")
 # name signs above each serving window, facing the street
-for name, sx, sy, sz, facing, trade in (("chuzz", -32, 67, 185, "south", "salvaged tools"),
-                                        ("ethan", -26, 67, 185, "south", "food & supplies"),
-                                        ("fredster", -23, 67, 197, "north", "buys ore")):
-    label = name.capitalize()
-    place.append(f'setblock {sx} {sy} {sz} minecraft:oak_wall_sign[facing={facing}]{{front_text:{{messages:["{label}","{trade}","button: talk","click: trade"]}}}}')
+for name, sx, sy, sz, facing in (("chuzz", -32, 67, 185, "south"),
+                                 ("ethan", -26, 67, 185, "south"),
+                                 ("fredster", -23, 67, 197, "north")):
+    label = LINES[name].get("display", name.capitalize())
+    place.append(f'setblock {sx} {sy} {sz} minecraft:oak_wall_sign[facing={facing}]{{front_text:{{messages:["{label}","{LINES[name]['sign']}","button: talk","click: trade"]}}}}')
 
 # Market traders: a body behind each pen button, trades from lines.json.
 # NoAI keeps the profession without a workstation; maxUses is effectively
@@ -86,7 +86,7 @@ for name, (tx, ty, tz, yaw, prof) in TRADERS.items():
         for b, bn, s, sn in LINES[name]["trades"])
     place.append(f"kill @e[type=minecraft:villager,tag=npc_body_{name}]")
     place.append(f'summon minecraft:villager {tx} {ty} {tz} {{Tags:["npc_body_{name}"],'
-                 f'CustomName:"{name.capitalize()}",CustomNameVisible:1b,NoAI:1b,Invulnerable:1b,'
+                 f'CustomName:"{LINES[name].get('display', name.capitalize())}",CustomNameVisible:1b,NoAI:1b,Invulnerable:1b,'
                  f'PersistenceRequired:1b,Silent:1b,Rotation:[{yaw}f,0f],Xp:1,'
                  f'VillagerData:{{profession:"minecraft:{prof}",level:5,type:"minecraft:plains"}},'
                  f'Offers:{{Recipes:[{offers}]}}}}')

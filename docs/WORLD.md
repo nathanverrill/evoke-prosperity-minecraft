@@ -75,7 +75,7 @@ only Halyard and leaves Keel free to build.
 | Location | Coordinates | Notes |
 |---|---|---|
 | Billbot's kiosk | `(-49,63,206)` | golem at `(-49,65,208)` |
-| Villager pen | `(-31.5,65,183.5)` area | chuzz / Ethan / Fredster |
+| Keel Market | stall windows at `(-32,65,183)`, `(-26,65,183)`; Fredster's hut `(-23,65,199)` | Mateo Reed / Lucia Doss / Fredster: street-side button talks, click trades (npc_talk) |
 | Worker station (free pickaxe) | `(-138,63,209-212)` | |
 | Benjamin's tool store | `(-63..-60,66,200)`, signs z=201 | $5/$10/$15 pickaxes |
 | Keel food buyers | `(-92..-90,65,131-137)` | |

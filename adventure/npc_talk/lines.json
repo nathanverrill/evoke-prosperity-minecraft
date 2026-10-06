@@ -41,10 +41,10 @@
     ]
   },
   "chuzz": {
-    "greeting": "Welcome to Keel. Everything's broken -- that's what keeps me in business.",
+    "greeting": "Pickaxes, torches, scrap. Nothing pretty, but it works. My cousin Tomas works down in the mines. Knows every tunnel worth knowing.",
     "lines": [
+      "Looking for Alex's place? West toward the old cart cutting. Sandstone house. Can't miss it. Well, you probably can.",
       "Alex Phantum? Clever kid. Fixed a pump with junk I wouldn't sell.",
-      "Looking for Alex? Try the house past the cutting -- the sandstone one. Door's usually open. Shelves usually aren't.",
       "If it looks valuable, someone from Oasis probably owns it.",
       "Salvaged tools, fair prices. Fair-ish."
     ],
@@ -73,12 +73,14 @@
         "shears",
         1
       ]
-    ]
+    ],
+    "display": "Mateo Reed",
+    "sign": "salvage & tools"
   },
   "ethan": {
-    "greeting": "Fresh supplies! Well. Supplies. Fresh costs extra.",
+    "greeting": "Bread, potatoes, whatever came in this morning. Fresh costs extra. My cousin Mara says I should charge more. She doesn't have to look my customers in the eye.",
     "lines": [
-      "They say there's plenty of water for everyone. Funny -- my bucket's still empty.",
+      "There's plenty of water up in Oasis, apparently. Funny how little of it makes it down here.",
       "Credits don't go far down here. Everything costs more than the sign says.",
       "Heading into the mines? Take food. And bring a friend.",
       "Soup of the day is whatever was soup yesterday."
@@ -114,10 +116,12 @@
         "bucket",
         1
       ]
-    ]
+    ],
+    "display": "Lucia Doss",
+    "sign": "food & water"
   },
   "fredster": {
-    "greeting": "Used to work the old mines. Then Alpha decided I was redundant.",
+    "greeting": "Used to work the old mines. Now I sell whatever I can salvage. Alpha calls it reassignment. I call it unemployment.",
     "lines": [
       "Apparently I'm still responsible for my debts, though.",
       "They sealed the old workings years ago. Still hear machinery down there sometimes.",
@@ -155,6 +159,7 @@
         "lantern",
         2
       ]
-    ]
+    ],
+    "sign": "buys ore"
   }
 }
