@@ -45,7 +45,10 @@ RCON or in-game as an op:
     /yawp global track minecraft:overworld
     /yawp dim minecraft:overworld create local keel    Cuboid -160 48 130  30 320 240
     /yawp dim minecraft:overworld create local halyard Cuboid -45  75 60   45 320 129
-    /yawp dim minecraft:overworld create local oasis   Cuboid 30  130 980 130 320 1110
+    /yawp dim minecraft:overworld create local oasis   Cuboid -200 130 940 220 320 1200
+    # (widened 2026-10-05: the pixel map showed the summit complex is far
+    #  larger than the first guess -- x -180..210, not 30..130. Resize an
+    #  existing region with: /yawp local <dim> <name> area set Cuboid ...)
     # per region: break-blocks, place-blocks, ignite-explosives, explosions-blocks
     /yawp local minecraft:overworld <region> add flag <flag>
 
