@@ -98,10 +98,10 @@ for _ in range(16):  # glowing lake bed
 # --- the Heart: island + grand crystal in the lake --------------------
 build.append("fill -73 -44 -73 -67 -40 -67 minecraft:calcite")
 for y in range(-40, -13):
-    build.append(f"fill -71 {y} -71 -69 {y} -69 minecraft:amethyst_block")
-    if (y + 40) % 6 == 3:
-        for (fx, fz) in ((-72,-70),(-68,-70),(-70,-72),(-70,-68)):
-            build.append(f"setblock {fx} {y} {fz} minecraft:pearlescent_froglight")
+    # industrial shaft (reskinned 2026-10-05): deepslate with copper bands;
+    # the amethyst crown above stays as built.
+    blk = "exposed_copper" if y % 5 == 0 else "polished_deepslate"
+    build.append(f"fill -71 {y} -71 -69 {y} -69 minecraft:{blk}")
 build.append("fill -71 -13 -71 -69 -13 -69 minecraft:budding_amethyst")
 for (ax, az) in ((-71,-70),(-69,-70),(-70,-71),(-70,-69)):
     build.append(f"setblock {ax} -12 {az} minecraft:amethyst_cluster")
@@ -533,7 +533,7 @@ for y in (-37,-31,-25,-19):
 dirs = [(3,0),(2,2),(0,3),(-2,2),(-3,0),(-2,-2),(0,-3),(2,-2)]
 for i in range(27):
     ox, oz = dirs[i % 8]
-    build5.append(f"setblock {-70+ox} {-39+i} {-70+oz} minecraft:pearlescent_froglight")
+    build5.append(f"setblock {-70+ox} {-39+i} {-70+oz} minecraft:ochre_froglight")
 for x in range(-72,-67):
     for z in range(-72,-67):
         if -71 <= x <= -69 and -71 <= z <= -69: continue

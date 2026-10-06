@@ -229,49 +229,33 @@ setblock -59 -44 -79 minecraft:sea_lantern
 setblock -65 -44 -69 minecraft:sea_lantern
 setblock -78 -44 -75 minecraft:sea_lantern
 fill -73 -44 -73 -67 -40 -67 minecraft:calcite
-fill -71 -40 -71 -69 -40 -69 minecraft:amethyst_block
-fill -71 -39 -71 -69 -39 -69 minecraft:amethyst_block
-fill -71 -38 -71 -69 -38 -69 minecraft:amethyst_block
-fill -71 -37 -71 -69 -37 -69 minecraft:amethyst_block
-setblock -72 -37 -70 minecraft:pearlescent_froglight
-setblock -68 -37 -70 minecraft:pearlescent_froglight
-setblock -70 -37 -72 minecraft:pearlescent_froglight
-setblock -70 -37 -68 minecraft:pearlescent_froglight
-fill -71 -36 -71 -69 -36 -69 minecraft:amethyst_block
-fill -71 -35 -71 -69 -35 -69 minecraft:amethyst_block
-fill -71 -34 -71 -69 -34 -69 minecraft:amethyst_block
-fill -71 -33 -71 -69 -33 -69 minecraft:amethyst_block
-fill -71 -32 -71 -69 -32 -69 minecraft:amethyst_block
-fill -71 -31 -71 -69 -31 -69 minecraft:amethyst_block
-setblock -72 -31 -70 minecraft:pearlescent_froglight
-setblock -68 -31 -70 minecraft:pearlescent_froglight
-setblock -70 -31 -72 minecraft:pearlescent_froglight
-setblock -70 -31 -68 minecraft:pearlescent_froglight
-fill -71 -30 -71 -69 -30 -69 minecraft:amethyst_block
-fill -71 -29 -71 -69 -29 -69 minecraft:amethyst_block
-fill -71 -28 -71 -69 -28 -69 minecraft:amethyst_block
-fill -71 -27 -71 -69 -27 -69 minecraft:amethyst_block
-fill -71 -26 -71 -69 -26 -69 minecraft:amethyst_block
-fill -71 -25 -71 -69 -25 -69 minecraft:amethyst_block
-setblock -72 -25 -70 minecraft:pearlescent_froglight
-setblock -68 -25 -70 minecraft:pearlescent_froglight
-setblock -70 -25 -72 minecraft:pearlescent_froglight
-setblock -70 -25 -68 minecraft:pearlescent_froglight
-fill -71 -24 -71 -69 -24 -69 minecraft:amethyst_block
-fill -71 -23 -71 -69 -23 -69 minecraft:amethyst_block
-fill -71 -22 -71 -69 -22 -69 minecraft:amethyst_block
-fill -71 -21 -71 -69 -21 -69 minecraft:amethyst_block
-fill -71 -20 -71 -69 -20 -69 minecraft:amethyst_block
-fill -71 -19 -71 -69 -19 -69 minecraft:amethyst_block
-setblock -72 -19 -70 minecraft:pearlescent_froglight
-setblock -68 -19 -70 minecraft:pearlescent_froglight
-setblock -70 -19 -72 minecraft:pearlescent_froglight
-setblock -70 -19 -68 minecraft:pearlescent_froglight
-fill -71 -18 -71 -69 -18 -69 minecraft:amethyst_block
-fill -71 -17 -71 -69 -17 -69 minecraft:amethyst_block
-fill -71 -16 -71 -69 -16 -69 minecraft:amethyst_block
-fill -71 -15 -71 -69 -15 -69 minecraft:amethyst_block
-fill -71 -14 -71 -69 -14 -69 minecraft:amethyst_block
+fill -71 -40 -71 -69 -40 -69 minecraft:exposed_copper
+fill -71 -39 -71 -69 -39 -69 minecraft:polished_deepslate
+fill -71 -38 -71 -69 -38 -69 minecraft:polished_deepslate
+fill -71 -37 -71 -69 -37 -69 minecraft:polished_deepslate
+fill -71 -36 -71 -69 -36 -69 minecraft:polished_deepslate
+fill -71 -35 -71 -69 -35 -69 minecraft:exposed_copper
+fill -71 -34 -71 -69 -34 -69 minecraft:polished_deepslate
+fill -71 -33 -71 -69 -33 -69 minecraft:polished_deepslate
+fill -71 -32 -71 -69 -32 -69 minecraft:polished_deepslate
+fill -71 -31 -71 -69 -31 -69 minecraft:polished_deepslate
+fill -71 -30 -71 -69 -30 -69 minecraft:exposed_copper
+fill -71 -29 -71 -69 -29 -69 minecraft:polished_deepslate
+fill -71 -28 -71 -69 -28 -69 minecraft:polished_deepslate
+fill -71 -27 -71 -69 -27 -69 minecraft:polished_deepslate
+fill -71 -26 -71 -69 -26 -69 minecraft:polished_deepslate
+fill -71 -25 -71 -69 -25 -69 minecraft:exposed_copper
+fill -71 -24 -71 -69 -24 -69 minecraft:polished_deepslate
+fill -71 -23 -71 -69 -23 -69 minecraft:polished_deepslate
+fill -71 -22 -71 -69 -22 -69 minecraft:polished_deepslate
+fill -71 -21 -71 -69 -21 -69 minecraft:polished_deepslate
+fill -71 -20 -71 -69 -20 -69 minecraft:exposed_copper
+fill -71 -19 -71 -69 -19 -69 minecraft:polished_deepslate
+fill -71 -18 -71 -69 -18 -69 minecraft:polished_deepslate
+fill -71 -17 -71 -69 -17 -69 minecraft:polished_deepslate
+fill -71 -16 -71 -69 -16 -69 minecraft:polished_deepslate
+fill -71 -15 -71 -69 -15 -69 minecraft:exposed_copper
+fill -71 -14 -71 -69 -14 -69 minecraft:polished_deepslate
 fill -71 -13 -71 -69 -13 -69 minecraft:budding_amethyst
 setblock -71 -12 -70 minecraft:amethyst_cluster
 setblock -69 -12 -70 minecraft:amethyst_cluster
