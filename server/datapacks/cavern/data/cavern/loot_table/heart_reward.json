@@ -1,0 +1,30 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {"type": "minecraft:item", "name": "minecraft:diamond_pickaxe", "weight": 5,
+         "functions": [{"function": "minecraft:set_enchantments",
+           "enchantments": {"minecraft:efficiency": 3, "minecraft:unbreaking": 2}}]},
+        {"type": "minecraft:item", "name": "minecraft:diamond_boots", "weight": 4,
+         "functions": [{"function": "minecraft:set_enchantments",
+           "enchantments": {"minecraft:feather_falling": 4}}]},
+        {"type": "minecraft:item", "name": "minecraft:totem_of_undying", "weight": 3},
+        {"type": "minecraft:item", "name": "minecraft:music_disc_pigstep", "weight": 2}
+      ]
+    },
+    {
+      "rolls": 2,
+      "entries": [
+        {"type": "minecraft:item", "name": "minecraft:diamond", "weight": 6,
+         "functions": [{"function": "minecraft:set_count", "count": {"type": "minecraft:uniform", "min": 2, "max": 5}}]},
+        {"type": "minecraft:item", "name": "minecraft:amethyst_block", "weight": 6,
+         "functions": [{"function": "minecraft:set_count", "count": {"type": "minecraft:uniform", "min": 4, "max": 8}}]},
+        {"type": "minecraft:item", "name": "minecraft:golden_apple", "weight": 5,
+         "functions": [{"function": "minecraft:set_count", "count": 2}]},
+        {"type": "minecraft:item", "name": "minecraft:pearlescent_froglight", "weight": 5,
+         "functions": [{"function": "minecraft:set_count", "count": {"type": "minecraft:uniform", "min": 2, "max": 6}}]}
+      ]
+    }
+  ]
+}

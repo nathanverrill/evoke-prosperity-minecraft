@@ -518,3 +518,27 @@ build4.append('setblock -58 -50 -103 minecraft:chest[waterlogged=true]{LootTable
 build4.append('data merge block -80 8 -100 {Items:[{Slot:0,id:"minecraft:bread",count:12},{Slot:1,id:"minecraft:torch",count:32},{Slot:2,id:"minecraft:oak_boat",count:1},{Slot:3,id:"minecraft:iron_pickaxe",count:1}]}')
 (FN/"build4.mcfunction").write_text("\n".join(build4) + "\n")
 print(f"build4: {len(build4)} commands")
+
+# ======================================================================
+# v5 — the Heart spiral (2026-10-05): the froglight rings become a
+# 27-step parkour spiral around the pillar (8 positions per revolution,
+# +1y per step), a 1-deep splash ring on the island so falls land in
+# water, and a crown vault (emerald key, cavern:heart_reward) on the
+# pillar top between the clusters.
+# ======================================================================
+build5 = []
+for y in (-37,-31,-25,-19):
+    for (x,z) in ((-72,-70),(-68,-70),(-70,-72),(-70,-68)):
+        build5.append(f"setblock {x} {y} {z} minecraft:air")
+dirs = [(3,0),(2,2),(0,3),(-2,2),(-3,0),(-2,-2),(0,-3),(2,-2)]
+for i in range(27):
+    ox, oz = dirs[i % 8]
+    build5.append(f"setblock {-70+ox} {-39+i} {-70+oz} minecraft:pearlescent_froglight")
+for x in range(-72,-67):
+    for z in range(-72,-67):
+        if -71 <= x <= -69 and -71 <= z <= -69: continue
+        if (x,z) == (-68,-72): continue
+        build5.append(f"setblock {x} -40 {z} minecraft:water")
+build5.append('setblock -70 -12 -70 minecraft:vault{config:{key_item:{id:"minecraft:emerald",count:1},loot_table:"cavern:heart_reward"}}')
+(FN/"build5.mcfunction").write_text("\n".join(build5) + "\n")
+print(f"build5: {len(build5)} commands")
