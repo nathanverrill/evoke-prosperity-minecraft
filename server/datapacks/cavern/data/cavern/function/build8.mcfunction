@@ -11,3 +11,5 @@ setblock -95 -31 -76 minecraft:oak_sign[rotation=0]{front_text:{messages:["{\"te
 setblock -93 -31 -76 minecraft:oak_sign[rotation=0]{front_text:{messages:["{\"text\":\"MAP ESCAPE -->\"}","{\"text\":\"a quiet route\"}","{\"text\":\"out,\"}","{\"text\":\"alone\"}"]}}
 setblock -99 28 -88 minecraft:oak_sign[rotation=12]{front_text:{messages:["{\"text\":\"<-- CAVERN STAIR\"}","{\"text\":\"glowing corners\"}","{\"text\":\"CARTS HOME -->\"}","{\"text\":\"rooms: ahead\"}"]}}
 setblock -36 -37 -87 minecraft:oak_sign[rotation=4]{front_text:{messages:["{\"text\":\"<-- LAKE &\"}","{\"text\":\"    HEART\"}","{\"text\":\"GARDEN & -->\"}","{\"text\":\"SALT WORKS\"}"]}}
+setblock -7 65 184 minecraft:oak_sign[rotation=8]{front_text:{messages:["{\"text\":\"THE BASIN\"}","{\"text\":\"SIMULATION\"}","{\"text\":\"Explore\"}","{\"text\":\"Prosperity.\"}"]}}
+setblock -6 64 184 minecraft:oak_sign[rotation=8]{front_text:{messages:["{\"text\":\"Find Alex\u0027s\"}","{\"text\":\"home. Or make\"}","{\"text\":\"your own way.\"}","{\"text\":\"\"}"]}}

@@ -1,36 +1,35 @@
 {
   "billbot": {
-    "greeting": "...standby. I am B1llbot. Adrian built me, and built this room around me. If you hold his chip, show it to me and I will wake properly.",
+    "greeting": "...standby. I am Bi11bot. Adrian built me, and built this room around me. If you hold his chip, show it to me and I will wake properly.",
     "lines": [
-      "The old workings go deeper than the maps admit. Glowing corners in a mine-room floor -- start there.",
-      "Past the crystal garden the brine works still steam. Don't drink it.",
-      "There's a second Keel out east, green as a promise. Follow its water and see where it leads.",
-      "An emerald opens the copper vaults. The mountain pays the patient.",
-      "The gauge at Site 6 has lied for eleven years. Adrian knew. Now you can know."
+      "The official maps are wonderfully precise. Accuracy is another matter.",
+      "Your predecessors built quite an extraordinary system. They also made some extraordinary mistakes.",
+      "There's another Keel to the east. Same mountain. Very different possibilities.",
+      "Don't just study what people built. Ask why they built it."
     ]
   },
   "jim": {
-    "greeting": "Back from the deep works. Tired. The coal's still down there if you want it -- nobody's charging for it anymore.",
+    "greeting": "Back from the deep works. Tired. The coal's down there if you want it -- mind, Alpha charges you to sell it back.",
     "lines": [
-      "The lift still runs. That's more than I can say for the company.",
+      "The lift still runs. More than I can say for half this town.",
       "Watch the drops in the old rooms. The floors were never honest.",
       "Found a cavern under the mines once. Lights I couldn't explain. Never told the foreman."
     ]
   },
   "beth": {
-    "greeting": "Mind the walls -- half this town is older than it looks. The quiet's new though. I like the quiet.",
+    "greeting": "Mind the walls -- half this town is older than it looks.",
     "lines": [
       "They say the east town has water in the streets. Imagine that.",
       "If you build, build outside the old blocks. Keel stays as it was.",
-      "The kids dig all day now. Better than the shifts we pulled."
+      "Kids dig all day out past the walls. Better than the shifts, if you ask me."
     ]
   },
   "benjamin": {
-    "greeting": "Alpha Dynamics thanks you for -- ah, who am I kidding. Alpha's gone. Tools are wherever you find them now.",
+    "greeting": "Alpha Dynamics thanks you for your visit. That's the official line. Unofficially: tools cost money, and money's thin.",
     "lines": [
-      "The company kept two sets of maps. Trust the pipes, not the paper.",
+      "The company keeps two sets of maps. Trust the pipes, not the paper.",
       "That summit monument? Built on water they said didn't exist.",
-      "I guarded a terminal once that could zero a man's account. Glad that's over."
+      "I guard a terminal that could zero a man's account. Try not to give me a reason."
     ]
   },
   "craig": {
@@ -54,7 +53,7 @@
     "greeting": "Fresh supplies! Well. Supplies. Fresh costs extra.",
     "lines": [
       "They say there's plenty of water for everyone. Funny -- my bucket's still empty.",
-      "Got anything to trade? Credits don't go far down here.",
+      "Credits don't go far down here. Everything costs more than the sign says.",
       "Heading into the mines? Take food. And bring a friend.",
       "Soup of the day is whatever was soup yesterday."
     ]

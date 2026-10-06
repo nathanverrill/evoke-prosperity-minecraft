@@ -1,7 +1,7 @@
 # Button-driven NPC dialogue. Re-arm after /reload: function npc_talk:load
 scoreboard objectives add rot_billbot dummy
 scoreboard objectives add talked_billbot dummy
-scoreboard players set #n rot_billbot 5
+scoreboard players set #n rot_billbot 4
 scoreboard objectives add rot_jim dummy
 scoreboard objectives add talked_jim dummy
 scoreboard players set #n rot_jim 3
