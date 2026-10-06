@@ -1,0 +1,1 @@
+tellraw @s ["",{"text":"B1llbot: ","color":"gold","bold":true},{"text":"Down in the mine rooms there's a hole with glowing corners. The stairs under it go further than any of us ever dug. Bring torches.","color":"white"}]

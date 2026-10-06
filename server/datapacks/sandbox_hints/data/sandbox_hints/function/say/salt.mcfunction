@@ -1,0 +1,1 @@
+tellraw @s ["",{"text":"B1llbot: ","color":"gold","bold":true},{"text":"Past the crystal garden the old brine works still steam. Blue pools, salt crust, pipes going somewhere. Don't drink it.","color":"white"}]

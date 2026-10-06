@@ -1,0 +1,1 @@
+tellraw @s ["",{"text":"B1llbot: ","color":"gold","bold":true},{"text":"Start at the mines -- the lift by the west gate still runs. Hold your dig button; the rock gives if you're patient.","color":"white"}]

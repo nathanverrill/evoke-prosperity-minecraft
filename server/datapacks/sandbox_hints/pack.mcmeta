@@ -1,0 +1,6 @@
+{
+  "pack": {
+    "pack_format": 48,
+    "description": "B1llbot as the sandbox greeter-guide: the kiosk button serves exploration hints instead of the retired economy loop. Replaces billbot_hints in sandbox builds -- never load both."
+  }
+}

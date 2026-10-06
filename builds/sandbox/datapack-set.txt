@@ -5,3 +5,4 @@ basin_qol
 inventory_save
 transit
 cavern
+sandbox_hints
