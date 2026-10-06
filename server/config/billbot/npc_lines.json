@@ -1,0 +1,43 @@
+{
+  "billbot": {
+    "greeting": "New hands! Keel's preserved as the miners left it. Everything under the towns is open -- the lift at the west gate takes you down. Ring my kiosk button if you lose the thread.",
+    "lines": [
+      "The old workings go deeper than the maps admit. Glowing corners in a mine-room floor -- start there.",
+      "Past the crystal garden the brine works still steam. Don't drink it.",
+      "There's a second Keel out east, green as a promise. Follow its water and see where it leads.",
+      "An emerald opens the copper vaults. The mountain pays the patient."
+    ]
+  },
+  "jim": {
+    "greeting": "Back from the deep works. Tired. The coal's still down there if you want it -- nobody's charging for it anymore.",
+    "lines": [
+      "The lift still runs. That's more than I can say for the company.",
+      "Watch the drops in the old rooms. The floors were never honest.",
+      "Found a cavern under the mines once. Lights I couldn't explain. Never told the foreman."
+    ]
+  },
+  "beth": {
+    "greeting": "Mind the walls -- half this town is older than it looks. The quiet's new though. I like the quiet.",
+    "lines": [
+      "They say the east town has water in the streets. Imagine that.",
+      "If you build, build outside the old blocks. Keel stays as it was.",
+      "The kids dig all day now. Better than the shifts we pulled."
+    ]
+  },
+  "benjamin": {
+    "greeting": "Alpha Dynamics thanks you for -- ah, who am I kidding. Alpha's gone. Tools are wherever you find them now.",
+    "lines": [
+      "The company kept two sets of maps. Trust the pipes, not the paper.",
+      "That summit monument? Built on water they said didn't exist.",
+      "I guarded a terminal once that could zero a man's account. Glad that's over."
+    ]
+  },
+  "craig": {
+    "greeting": "You didn't hear this from me: there's more under the town hall than minutes and ledgers.",
+    "lines": [
+      "Tunnels under everything. Always were.",
+      "The green town east? That was the plan all along. Someone just stopped signing the orders.",
+      "Follow the condensation. Dry stone lies; wet stone remembers."
+    ]
+  }
+}

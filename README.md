@@ -42,9 +42,8 @@ World saves are deliberately **not** in this repo (700MB+); see
   ordered steps in `builds/sandbox/TARGET.md`. Blocked only by the
   Yarn→Mojang mappings migration of the two mods (26.3 waits on a
   Geyser build).
-- `dialog/` still defaults its NPC-lines fetch to a remote URL — needs
-  an offline mode (config-file switch) so a standalone server never
-  phones anything.
-- The transit datapack (free teleports replacing the command-block
-  ticketed ones) is not written yet; without it the three towns are
-  unreachable from each other when command blocks are off.
+- ~~dialog offline mode~~ DONE 2026-10-05: no API URL (env or
+  `config/evoke-dialog.properties`) = fully offline — roster and lines
+  from the config files, zero network. The old phone-home default is
+  gone.
+- ~~transit datapack~~ DONE 2026-10-05 (`server/datapacks/transit`).

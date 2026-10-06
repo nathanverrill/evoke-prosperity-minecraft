@@ -74,22 +74,37 @@ private static MinecraftServer SERVER;
 private static final ObjectMapper MAPPER =
         new ObjectMapper();
 
-/** Where EVOKE lives. Was hardcoded to https://evoke.ngrok.app -- the
- *  PRODUCTION host -- with no way to override it, so any server running this
- *  jar talked to production regardless of where it was itself running. A
- *  local test server's NPC interactions were being reported to the live
- *  deployment. Now an env var, defaulting to the same production host so
- *  existing deployments are unchanged; the local test stack sets
- *  EVOKE_API_URL=http://api:8000. Matches evoke-monitor. (2026-08-19) */
-private static final String EVOKE_API_URL =
-        System.getenv().getOrDefault("EVOKE_API_URL", "https://evoke.ngrok.app");
+/** Where EVOKE lives, or nowhere. Resolution order: the EVOKE_API_URL
+ *  env var (the compose stacks set it); else `api-url` in
+ *  config/evoke-dialog.properties (hand-editable on managed hosts with
+ *  no env vars); else OFFLINE. Offline mode never opens a connection:
+ *  the roster comes from config/billbot/npcs.json and the lines from
+ *  config/billbot/npc_lines.json, and chat stays blocked either way.
+ *  (2026-10-05 -- the old default was the production ngrok URL, which
+ *  made every standalone server phone home. Deliberate change.) */
+private static boolean OFFLINE = true;
+private static String NPC_LINES_URL = "";
+private static String NPC_ROSTER_URL = "";
 
-private static final String NPC_LINES_URL =
-        EVOKE_API_URL + "/api/npc-lines";
-
-
-private static final String NPC_ROSTER_URL =
-        EVOKE_API_URL + "/api/npc-roster";
+private static String resolveApiUrl() {
+    String url = System.getenv().getOrDefault("EVOKE_API_URL", "").trim();
+    if (url.isEmpty()) {
+        Path prop = FabricLoader.getInstance().getConfigDir().resolve("evoke-dialog.properties");
+        if (Files.exists(prop)) {
+            try {
+                for (String line : Files.readAllLines(prop)) {
+                    line = line.trim();
+                    if (line.startsWith("api-url=")) {
+                        url = line.substring("api-url=".length()).trim();
+                    }
+                }
+            } catch (IOException e) {
+                LOGGER.warn("couldn't read evoke-dialog.properties: {}", e.getMessage());
+            }
+        }
+    }
+    return url;
+}
 
 private static final Duration REFRESH_INTERVAL =
         Duration.ofMinutes(5);
@@ -151,7 +166,15 @@ private final ScheduledExecutorService scheduler =
 @Override
 public void onInitialize() {
 
-    LOGGER.info("ProsperityDialog initialized -- player chat disabled, NPC lines served from {}", NPC_LINES_URL);
+    String apiUrl = resolveApiUrl();
+    OFFLINE = apiUrl.isEmpty();
+    if (!OFFLINE) {
+        NPC_LINES_URL = apiUrl + "/api/npc-lines";
+        NPC_ROSTER_URL = apiUrl + "/api/npc-roster";
+        LOGGER.info("ProsperityDialog initialized -- player chat disabled, NPC lines served from {}", NPC_LINES_URL);
+    } else {
+        LOGGER.info("ProsperityDialog initialized -- player chat disabled, OFFLINE mode (no API URL): roster and lines from config files only");
+    }
 
     NPCS = loadNpcConfigs();   // file/default first, so NPCs work even if EVOKE is down
     LOGGER.info("Loaded {} NPC(s): {}", NPCS.size(), NPCS.keySet());
@@ -161,20 +184,25 @@ public void onInitialize() {
                 npc.range());
     }
 
-    refreshNpcLines();
-    refreshNpcRoster();
-    scheduler.scheduleAtFixedRate(
-            this::refreshNpcLines,
-            REFRESH_INTERVAL.toMinutes(), REFRESH_INTERVAL.toMinutes(), TimeUnit.MINUTES
-    );
-    // Same cadence as the lines: who an NPC is and where they stand is now
-    // as editable as what they say (npc_roster / GET /api/npc-roster). The
-    // config file stays a valid offline fallback -- loaded above first, so a
-    // platform outage can never leave the world with no NPCs at all.
-    scheduler.scheduleAtFixedRate(
-            this::refreshNpcRoster,
-            REFRESH_INTERVAL.toMinutes(), REFRESH_INTERVAL.toMinutes(), TimeUnit.MINUTES
-    );
+    if (OFFLINE) {
+        loadOfflineLines();
+    } else {
+        refreshNpcLines();
+        refreshNpcRoster();
+        scheduler.scheduleAtFixedRate(
+                this::refreshNpcLines,
+                REFRESH_INTERVAL.toMinutes(), REFRESH_INTERVAL.toMinutes(), TimeUnit.MINUTES
+        );
+        // Same cadence as the lines: who an NPC is and where they stand is
+        // as editable as what they say (npc_roster / GET /api/npc-roster).
+        // The config file stays a valid offline fallback -- loaded above
+        // first, so a platform outage can never leave the world with no
+        // NPCs at all.
+        scheduler.scheduleAtFixedRate(
+                this::refreshNpcRoster,
+                REFRESH_INTERVAL.toMinutes(), REFRESH_INTERVAL.toMinutes(), TimeUnit.MINUTES
+        );
+    }
 
     ServerLifecycleEvents.SERVER_STARTED.register(
             server -> SERVER = server
@@ -347,19 +375,7 @@ private void refreshNpcLines() {
                     return;
                 }
                 try {
-                    JsonNode root = MAPPER.readTree(response.body());
-                    Map<String, NpcLines> parsed = new LinkedHashMap<>();
-                    Iterator<String> names = root.fieldNames();
-                    while (names.hasNext()) {
-                        String name = names.next();
-                        JsonNode entry = root.path(name);
-                        String greeting = entry.path("greeting").isNull() ? null : entry.path("greeting").asText(null);
-                        List<String> lines = new ArrayList<>();
-                        for (JsonNode line : entry.path("lines")) {
-                            lines.add(line.asText());
-                        }
-                        parsed.put(name, new NpcLines(greeting, lines));
-                    }
+                    Map<String, NpcLines> parsed = parseLines(MAPPER.readTree(response.body()));
                     LINES = parsed;
                     LOGGER.info("Refreshed npc-lines: {} NPC(s)", parsed.size());
                 } catch (Exception e) {
@@ -411,6 +427,40 @@ private void refreshNpcRoster() {
                 LOGGER.warn("npc-roster fetch failed -- keeping previous roster: {}", ex.getMessage());
                 return null;
             });
+}
+
+/** One parse for lines, shared by the API fetch and the offline file. */
+private static Map<String, NpcLines> parseLines(JsonNode root) {
+    Map<String, NpcLines> parsed = new LinkedHashMap<>();
+    Iterator<String> names = root.fieldNames();
+    while (names.hasNext()) {
+        String name = names.next();
+        JsonNode entry = root.path(name);
+        String greeting = entry.path("greeting").isNull() ? null : entry.path("greeting").asText(null);
+        List<String> lines = new ArrayList<>();
+        for (JsonNode line : entry.path("lines")) {
+            lines.add(line.asText());
+        }
+        parsed.put(name, new NpcLines(greeting, lines));
+    }
+    return parsed;
+}
+
+/** Offline lines: config/billbot/npc_lines.json, same shape the API
+ *  returns. Absent file means silent NPCs -- chat stays blocked
+ *  regardless, that deny does not depend on any of this. */
+private void loadOfflineLines() {
+    Path path = FabricLoader.getInstance().getConfigDir().resolve("billbot").resolve("npc_lines.json");
+    if (!Files.exists(path)) {
+        LOGGER.info("offline mode: no npc_lines.json -- NPCs will be silent");
+        return;
+    }
+    try {
+        LINES = parseLines(MAPPER.readTree(Files.readString(path)));
+        LOGGER.info("offline mode: loaded lines for {} NPC(s) from npc_lines.json", LINES.size());
+    } catch (IOException e) {
+        LOGGER.error("offline mode: failed to read npc_lines.json -- NPCs will be silent", e);
+    }
 }
 
 /** Shared by the file loader and the API fetch -- one parse, one meaning. */
