@@ -5,4 +5,4 @@ give @s minecraft:written_book[minecraft:written_book_content={title:"Explorer's
 give @s minecraft:flower_pot[minecraft:custom_name={text:"Water Canister (empty)",italic:false},minecraft:lore=[{text:"Keel household issue.",color:"gray",italic:false},{text:"Never refilled.",color:"gray",italic:false}]] 1
 give @s minecraft:paper[minecraft:item_model="minecraft:glass_bottle",minecraft:max_stack_size=1,minecraft:custom_name={text:"Keel Water Ration",italic:false},minecraft:lore=[{text:"Allotment: 0.0 L",color:"gray",italic:false},{text:"Supply pending.",color:"gray",italic:false}]] 1
 give @s minecraft:emerald 1
-tellraw @s ["",{"text":"An Explorer's Guide, a water canister, a water ration and one emerald have been added to your inventory. The Keel Market is just west of here.","color":"gold","italic":true}]
+tellraw @s ["",{"text":"An Explorer's Guide, a water canister, a water ration and one emerald have been added to your inventory.","color":"gold","italic":true}]
