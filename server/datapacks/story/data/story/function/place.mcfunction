@@ -11,10 +11,12 @@ fill -88 55 160 -84 57 160 minecraft:bookshelf
 setblock -86 57 157 minecraft:lantern[hanging=false]
 setblock -88 55 155 minecraft:crafting_table
 setblock -84 55 155 minecraft:smithing_table
-# the shaft and hatch up to the street
+# the shaft; the entrance is a lit opening in the cart-cutting wall
+# (a street hatch here reads as track decking -- learned with a player)
 fill -86 58 158 -86 63 158 minecraft:air
 fill -86 55 158 -86 63 158 minecraft:ladder[facing=south]
-setblock -86 64 158 minecraft:oak_trapdoor[half=top,facing=north]
+setblock -86 64 158 minecraft:cobblestone
+setblock -87 62 158 minecraft:sea_lantern
 # Adrian's message
 setblock -86 55 155 minecraft:lectern[has_book=true,facing=south]{Book:{id:"minecraft:written_book",count:1,components:{"minecraft:written_book_content":{title:"For Alex",author:"Adrian Vale",pages:['{"text":"The chip in the chest is a key. The copper golem at the kiosk answers to it.\n\nEleven years I measured. Eleven years the record disagreed. I never had the nerve for the last step.\n\nYou might."}']}}},Page:0}
 # the chip
