@@ -65,10 +65,13 @@ every click): Keel "Keel is preserved. Dig via the mines." / Halyard
 preserved. Build below."
 
 World-prep one-off: Keel's builders capped hollows and fenced areas
-with ~1,400 invisible barrier blocks — survival players see "glass
-floors". Replace them per world copy (one fill per y layer, y 58..68):
+with ~3,100 invisible barrier blocks — survival players see "glass
+floors", and they extend past the town bowl (station strip, west
+edge). Replace them per world copy over the WIDE box, one fill per y
+layer, split in two to stay under the fill limit (y 55..70):
 
-    /fill -160 <y> 130 30 <y> 240 cobblestone replace barrier
+    /fill -200 <y> 90 -80 <y> 250 cobblestone replace barrier
+    /fill -79  <y> 90  40 <y> 250 cobblestone replace barrier
 
-Floors are mostly y63-64; y65-68 includes former invisible fences,
-which become visible cobble — check the villager pen area after.
+Floors are mostly y63-64; higher layers include former invisible
+fences, which become visible cobble — check the villager pen after.
