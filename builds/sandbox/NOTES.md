@@ -99,11 +99,11 @@ World prep, once per world (forceload the two areas first):
     /function story:place
     (remove the forceloads after)
 
-The beats: journal + ledger message on first join; Adrian's apartment
-behind a door in the cart-cutting wall (-86 62 158) -- bed, furnace,
-reading stand, and a bookshelf wall whose lever opens the hidden
-workshop (8 chips in the chest for multiplayer); carry a chip to the
-kiosk to wake Billbot; stations S1 on
+The beats: journal + ledger message on first join; Adrian's sandstone
+house at street level beside the cart cutting (door -91 65 154) --
+bed, furnace, reading stand, and a bookshelf wall whose lever opens
+the hidden workshop room (8 chips in the chest for multiplayer);
+carry a chip to the kiosk to wake Billbot; stations S1 on
 the water main (-91 -27 -85), S2 at the record board (-97 -31 -71),
 S3 on the riser grate (-90 -7 -54), strictly in order; the two levers
 in the pump room make the choice -- VERIFY darkens the lying lamp
