@@ -75,3 +75,10 @@ layer, split in two to stay under the fill limit (y 55..70):
 
 Floors are mostly y63-64; higher layers include former invisible
 fences, which become visible cobble — check the villager pen after.
+
+Ghost towns protected too (user decision 2026-10-05, replacing the
+earlier salvage-yard framing): yawp regions `keelghost` (484 48 232 ->
+674 320 342) and `halyardghost` (603 75 60 -> 693 320 129), same four
+flags and raised floors. The two mirrors are the restoration promise,
+not a quarry. Note their offsets differ: ghost Keel is roughly
+(+644, +102) from Keel, ghost Halyard (+648, +0) from Halyard.
