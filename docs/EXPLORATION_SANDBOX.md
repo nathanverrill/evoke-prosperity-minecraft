@@ -35,35 +35,24 @@ Peaceful means no hostile mobs, so no mob drops (gunpowder, ender
 pearls, string…) and hunger never bites. An optional starter chest can
 cover the fun blocks peaceful can't produce.
 
-## Work items (in order)
+## Status (2026-10-06)
 
-1. **World copy.** Copy the world save — never the original — and delete
-   the copy's `datapacks/` directory (on a host without this repo's
-   entrypoint, whatever that directory contains will load). Decide on
-   `playerdata/`: keep it and former players resume where they were;
-   wipe it and everyone spawns fresh.
-2. **Transit datapack** (not written yet; lives in `adventure/` when it
-   is). Free, stateless pressure-plate teleports replacing the
-   command-block ones, or the world is three disconnected dioramas:
-   - Keel train platform `(-137,65,108-110)` → Halyard plaza `(5,93,96)`
-   - Halyard lift `(35-38,88-91,57-60)` → Oasis `(57,149,1095)`
-   - Mines entrance `(-141,66,167)` → rooms (y≈36) and back to the exit
-     lobby `(-105,61,151-153)`
-3. **World border.** The save is trimmed to the regions with built
-   content; beyond them, fresh vanilla terrain generates with visible
-   seams. One console command (`/worldborder`) around the built area
-   hides that and keeps play inside what was made.
-4. **Sign pass, in-world.** Swap dead economy signs for lore and
-   directions; a trailhead board at spawn listing the sights (mines,
-   hidden room + parkour, shrine, factory, summit). Exploration lives on
-   players knowing secrets exist.
-5. **NPC lines.** Either point the dialog mod at a lines source, or do
-   the planned offline-mode change so lines serve from the bundled file
-   (README work item). Silent NPCs are the fallback either way.
-6. **Whitelist + walkthrough.** Add players, then walk the whole loop
-   once as a player: chat blocked, whispers blocked, building works
-   outside Halyard and not inside it, every teleport pad works, border
-   holds.
+Built and verified live, in order of appearance: the 26.2 upgrade,
+the cavern complex and its industrial layer, the ore line, transit,
+yawp protection for all five towns (raised floors, custom messages),
+emerald-vault economy and loot, the Heart spiral, the secret conduit,
+the mines cart line replacing the lift, Adrian's house with the
+hidden workshop and B1llbot in it, the spawn-pen NPC market, the
+Phase-1 story slice (journal -> chip -> Measure -> VERIFY -> beacon),
+and world-owned NPC dialogue (`<world>/npc/`).
+
+Remaining before opening to players:
+
+1. **World border** around the built regions (one console command).
+2. **Full Bedrock/console playtest** of the story chain.
+3. **The Apex rehearsal** — the hosting checklist in
+   [../builds/sandbox/TARGET.md](../builds/sandbox/TARGET.md) and NOTES.
+4. In-world sign pass for the remaining sights.
 
 ## What still works with everything off
 

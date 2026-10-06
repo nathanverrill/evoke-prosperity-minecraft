@@ -8,7 +8,9 @@ pack edit ships with a restart, no world surgery. See
 ## Sets and overlays
 
 - `server/datapack-sets/<level>.txt` names which packs a world named
-  `<level>` loads. Anything not listed stays out. **No set file = all
+  `<level>` loads. THIS repo's `oasis.txt` is the dev superset the
+  test server boots with; the per-tier lists live in
+  `builds/*/datapack-set.txt`. Anything not listed stays out. **No set file = all
   packs**, so every new level name needs one, even if empty.
 - `server/datapack-overlays/<level>/<pack>/` replaces a pack wholesale
   for one world — e.g. the `oasis` overlay of `basin_qol` changes the
@@ -21,6 +23,19 @@ twice**. The `oasis` set excludes eight packs for exactly this reason —
 check what a world actually contains before adding a pack to its set.
 
 ## Catalog
+
+### Sandbox / story packs (this repo's own)
+
+| Pack | What it does |
+|---|---|
+| `transit` | free stateless teleport pads: Keel train <-> Halyard, Halyard lift <-> Oasis summit. The mines lift pads were retired in favor of the cart line |
+| `cavern` | one-shot world generation, run per world (see `adventure/cavern/generate.py`): the cavern complex (v1), industrial layer + Salt Works (v2), the ore-line cart ride (v3), loot + emerald vaults (v4), the Heart spiral (v5), the Oasis-to-ghost-town conduit (v6), the two-way mines cart line (v7) |
+| `story` | Phase 1 vertical slice: journal, Adrian's house + hidden workshop, chip activation, the Measure stations, the VERIFY choice, spawnpoint rule. `story:place` once per world; `story:reset` between groups |
+
+Retired from the sandbox: `billbot_hints` and `sandbox_hints`
+(B1llbot's guidance now lives in his NPC lines), `mines_lift_precheck`
+(vestigial without command blocks; kept for the `full` build whose
+command blocks call it).
 
 ### World services (wanted in nearly any setup)
 

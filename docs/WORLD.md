@@ -97,13 +97,14 @@ only Halyard and leaves Keel free to build.
 | Admin teleport hub | `(575-576,74,113-121)` | `tag=admin` + `/trigger tphub` |
 | Mirror town (east) | Keel duplicated at ~+648x | |
 
-## Traversal depends on command blocks
+## Traversal (sandbox)
 
-The train, the mines lift room teleports, the Halyard→Oasis lift and the
-parkour swaps are all CB (or CB-triggered) teleports. With
-`enable-command-block=false` the three tiers become disconnected — an
-exploration setup needs replacement transit (see
-[EXPLORATION_SANDBOX.md](EXPLORATION_SANDBOX.md)).
+The original CB teleports are replaced: the `transit` pack provides
+free pads (Keel train <-> Halyard plaza, Halyard lift <-> Oasis
+summit), and two REAL minecart lines serve the underground — the ore
+line from the Keel street dip to the abandoned gallery, and the
+two-way mines line from the west gate to the Site 6 station beside
+the cavern stair. Both lines are fully powered where they climb.
 
 ## Investigating a world save
 

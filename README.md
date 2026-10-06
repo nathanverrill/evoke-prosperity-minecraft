@@ -41,8 +41,9 @@ World saves are deliberately **not** in this repo (700MB+); see
 - ~~Version bump to Minecraft 26.2~~ DONE 2026-10-05 and boot-tested;
   pins and history in `builds/sandbox/TARGET.md` (26.3 still waits on
   a Geyser build).
-- ~~dialog offline mode~~ DONE 2026-10-05: no API URL (env or
-  `config/evoke-dialog.properties`) = fully offline — roster and lines
-  from the config files, zero network. The old phone-home default is
-  gone.
-- ~~transit datapack~~ DONE 2026-10-05 (`server/datapacks/transit`).
+- ~~dialog offline~~ superseded: the mods are fully network-free, and
+  NPC dialogue now lives IN the world save (`<world>/npc/`).
+- ~~transit datapack~~ DONE; the mines legs later became a real
+  two-way cart line.
+- Remaining: world border, full Bedrock playtest of the story chain,
+  the Apex rehearsal, the sign pass.
