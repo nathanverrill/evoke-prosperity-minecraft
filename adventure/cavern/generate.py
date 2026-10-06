@@ -112,7 +112,11 @@ for (sx, sz, h) in spires:
     cf = ceil_floor(*GARDEN, sx, sz)
     if not cf: continue
     fy = cf[1]
-    build.append(f"fill {sx-1} {fy} {sz-1} {sx+1} {fy+h} {sz+1} minecraft:amethyst_block")
+    # industrial spires (reskinned 2026-10-05): deepslate with copper
+    # bands, amethyst caps kept -- matching the Heart shaft.
+    for yy in range(fy, fy+h+1):
+        blk = "exposed_copper" if yy % 5 == 0 else "polished_deepslate"
+        build.append(f"fill {sx-1} {yy} {sz-1} {sx+1} {yy} {sz+1} minecraft:{blk}")
     build.append(f"setblock {sx} {fy+h+1} {sz} minecraft:budding_amethyst")
     build.append(f"setblock {sx} {fy+h+2} {sz} minecraft:amethyst_cluster")
     build.append(f"setblock {sx} {fy+h//2} {sz} minecraft:ochre_froglight")

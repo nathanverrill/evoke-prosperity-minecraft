@@ -261,37 +261,101 @@ setblock -71 -12 -70 minecraft:amethyst_cluster
 setblock -69 -12 -70 minecraft:amethyst_cluster
 setblock -70 -12 -71 minecraft:amethyst_cluster
 setblock -70 -12 -69 minecraft:amethyst_cluster
-fill -61 -32 -31 -59 -21 -29 minecraft:amethyst_block
+fill -61 -32 -31 -59 -32 -29 minecraft:polished_deepslate
+fill -61 -31 -31 -59 -31 -29 minecraft:polished_deepslate
+fill -61 -30 -31 -59 -30 -29 minecraft:exposed_copper
+fill -61 -29 -31 -59 -29 -29 minecraft:polished_deepslate
+fill -61 -28 -31 -59 -28 -29 minecraft:polished_deepslate
+fill -61 -27 -31 -59 -27 -29 minecraft:polished_deepslate
+fill -61 -26 -31 -59 -26 -29 minecraft:polished_deepslate
+fill -61 -25 -31 -59 -25 -29 minecraft:exposed_copper
+fill -61 -24 -31 -59 -24 -29 minecraft:polished_deepslate
+fill -61 -23 -31 -59 -23 -29 minecraft:polished_deepslate
+fill -61 -22 -31 -59 -22 -29 minecraft:polished_deepslate
+fill -61 -21 -31 -59 -21 -29 minecraft:polished_deepslate
 setblock -60 -20 -30 minecraft:budding_amethyst
 setblock -60 -19 -30 minecraft:amethyst_cluster
 setblock -60 -27 -30 minecraft:ochre_froglight
 setblock -61 -23 -30 minecraft:verdant_froglight
 fill -63 -33 -33 -57 -33 -27 minecraft:moss_block replace minecraft:deepslate
-fill -31 -33 -29 -29 -24 -27 minecraft:amethyst_block
+fill -31 -33 -29 -29 -33 -27 minecraft:polished_deepslate
+fill -31 -32 -29 -29 -32 -27 minecraft:polished_deepslate
+fill -31 -31 -29 -29 -31 -27 minecraft:polished_deepslate
+fill -31 -30 -29 -29 -30 -27 minecraft:exposed_copper
+fill -31 -29 -29 -29 -29 -27 minecraft:polished_deepslate
+fill -31 -28 -29 -29 -28 -27 minecraft:polished_deepslate
+fill -31 -27 -29 -29 -27 -27 minecraft:polished_deepslate
+fill -31 -26 -29 -29 -26 -27 minecraft:polished_deepslate
+fill -31 -25 -29 -29 -25 -27 minecraft:exposed_copper
+fill -31 -24 -29 -29 -24 -27 minecraft:polished_deepslate
 setblock -30 -23 -28 minecraft:budding_amethyst
 setblock -30 -22 -28 minecraft:amethyst_cluster
 setblock -30 -29 -28 minecraft:ochre_froglight
 setblock -31 -26 -28 minecraft:verdant_froglight
 fill -33 -34 -31 -27 -34 -25 minecraft:moss_block replace minecraft:deepslate
-fill -56 -33 1 -54 -20 3 minecraft:amethyst_block
+fill -56 -33 1 -54 -33 3 minecraft:polished_deepslate
+fill -56 -32 1 -54 -32 3 minecraft:polished_deepslate
+fill -56 -31 1 -54 -31 3 minecraft:polished_deepslate
+fill -56 -30 1 -54 -30 3 minecraft:exposed_copper
+fill -56 -29 1 -54 -29 3 minecraft:polished_deepslate
+fill -56 -28 1 -54 -28 3 minecraft:polished_deepslate
+fill -56 -27 1 -54 -27 3 minecraft:polished_deepslate
+fill -56 -26 1 -54 -26 3 minecraft:polished_deepslate
+fill -56 -25 1 -54 -25 3 minecraft:exposed_copper
+fill -56 -24 1 -54 -24 3 minecraft:polished_deepslate
+fill -56 -23 1 -54 -23 3 minecraft:polished_deepslate
+fill -56 -22 1 -54 -22 3 minecraft:polished_deepslate
+fill -56 -21 1 -54 -21 3 minecraft:polished_deepslate
+fill -56 -20 1 -54 -20 3 minecraft:exposed_copper
 setblock -55 -19 2 minecraft:budding_amethyst
 setblock -55 -18 2 minecraft:amethyst_cluster
 setblock -55 -27 2 minecraft:ochre_froglight
 setblock -56 -22 2 minecraft:verdant_froglight
 fill -58 -34 -1 -52 -34 5 minecraft:moss_block replace minecraft:deepslate
-fill -34 -34 -3 -32 -26 -1 minecraft:amethyst_block
+fill -34 -34 -3 -32 -34 -1 minecraft:polished_deepslate
+fill -34 -33 -3 -32 -33 -1 minecraft:polished_deepslate
+fill -34 -32 -3 -32 -32 -1 minecraft:polished_deepslate
+fill -34 -31 -3 -32 -31 -1 minecraft:polished_deepslate
+fill -34 -30 -3 -32 -30 -1 minecraft:exposed_copper
+fill -34 -29 -3 -32 -29 -1 minecraft:polished_deepslate
+fill -34 -28 -3 -32 -28 -1 minecraft:polished_deepslate
+fill -34 -27 -3 -32 -27 -1 minecraft:polished_deepslate
+fill -34 -26 -3 -32 -26 -1 minecraft:polished_deepslate
 setblock -33 -25 -2 minecraft:budding_amethyst
 setblock -33 -24 -2 minecraft:amethyst_cluster
 setblock -33 -30 -2 minecraft:ochre_froglight
 setblock -34 -28 -2 minecraft:verdant_froglight
 fill -36 -35 -5 -30 -35 1 minecraft:moss_block replace minecraft:deepslate
-fill -46 -36 -15 -44 -20 -13 minecraft:amethyst_block
+fill -46 -36 -15 -44 -36 -13 minecraft:polished_deepslate
+fill -46 -35 -15 -44 -35 -13 minecraft:exposed_copper
+fill -46 -34 -15 -44 -34 -13 minecraft:polished_deepslate
+fill -46 -33 -15 -44 -33 -13 minecraft:polished_deepslate
+fill -46 -32 -15 -44 -32 -13 minecraft:polished_deepslate
+fill -46 -31 -15 -44 -31 -13 minecraft:polished_deepslate
+fill -46 -30 -15 -44 -30 -13 minecraft:exposed_copper
+fill -46 -29 -15 -44 -29 -13 minecraft:polished_deepslate
+fill -46 -28 -15 -44 -28 -13 minecraft:polished_deepslate
+fill -46 -27 -15 -44 -27 -13 minecraft:polished_deepslate
+fill -46 -26 -15 -44 -26 -13 minecraft:polished_deepslate
+fill -46 -25 -15 -44 -25 -13 minecraft:exposed_copper
+fill -46 -24 -15 -44 -24 -13 minecraft:polished_deepslate
+fill -46 -23 -15 -44 -23 -13 minecraft:polished_deepslate
+fill -46 -22 -15 -44 -22 -13 minecraft:polished_deepslate
+fill -46 -21 -15 -44 -21 -13 minecraft:polished_deepslate
+fill -46 -20 -15 -44 -20 -13 minecraft:exposed_copper
 setblock -45 -19 -14 minecraft:budding_amethyst
 setblock -45 -18 -14 minecraft:amethyst_cluster
 setblock -45 -28 -14 minecraft:ochre_froglight
 setblock -46 -22 -14 minecraft:verdant_froglight
 fill -48 -37 -17 -42 -37 -11 minecraft:moss_block replace minecraft:deepslate
-fill -65 -32 -9 -63 -25 -7 minecraft:amethyst_block
+fill -65 -32 -9 -63 -32 -7 minecraft:polished_deepslate
+fill -65 -31 -9 -63 -31 -7 minecraft:polished_deepslate
+fill -65 -30 -9 -63 -30 -7 minecraft:exposed_copper
+fill -65 -29 -9 -63 -29 -7 minecraft:polished_deepslate
+fill -65 -28 -9 -63 -28 -7 minecraft:polished_deepslate
+fill -65 -27 -9 -63 -27 -7 minecraft:polished_deepslate
+fill -65 -26 -9 -63 -26 -7 minecraft:polished_deepslate
+fill -65 -25 -9 -63 -25 -7 minecraft:exposed_copper
 setblock -64 -24 -8 minecraft:budding_amethyst
 setblock -64 -23 -8 minecraft:amethyst_cluster
 setblock -64 -29 -8 minecraft:ochre_froglight
