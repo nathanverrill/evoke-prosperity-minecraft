@@ -38,10 +38,9 @@ World saves are deliberately **not** in this repo (700MB+); see
 
 ## Known work items
 
-- **Version bump to Minecraft 26.2** — the sandbox's target; pins and
-  ordered steps in `builds/sandbox/TARGET.md`. Blocked only by the
-  Yarn→Mojang mappings migration of the two mods (26.3 waits on a
-  Geyser build).
+- ~~Version bump to Minecraft 26.2~~ DONE 2026-10-05 and boot-tested;
+  pins and history in `builds/sandbox/TARGET.md` (26.3 still waits on
+  a Geyser build).
 - ~~dialog offline mode~~ DONE 2026-10-05: no API URL (env or
   `config/evoke-dialog.properties`) = fully offline — roster and lines
   from the config files, zero network. The old phone-home default is
