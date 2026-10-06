@@ -1,0 +1,35 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [{"type": "minecraft:item", "name": "minecraft:heart_of_the_sea"}]
+    },
+    {
+      "rolls": 1,
+      "entries": [{"type": "minecraft:item", "name": "minecraft:nautilus_shell",
+        "functions": [{"function": "minecraft:set_count", "count": 8}]}]
+    },
+    {
+      "rolls": 1,
+      "entries": [{"type": "minecraft:item", "name": "minecraft:trident"}]
+    },
+    {
+      "rolls": 3,
+      "entries": [
+        {"type": "minecraft:item", "name": "minecraft:diamond", "weight": 6,
+         "functions": [{"function": "minecraft:set_count", "count": {"type": "minecraft:uniform", "min": 2, "max": 4}}]},
+        {"type": "minecraft:item", "name": "minecraft:sea_lantern", "weight": 6,
+         "functions": [{"function": "minecraft:set_count", "count": {"type": "minecraft:uniform", "min": 4, "max": 8}}]},
+        {"type": "minecraft:item", "name": "minecraft:golden_apple", "weight": 5,
+         "functions": [{"function": "minecraft:set_count", "count": 2}]},
+        {"type": "minecraft:item", "name": "minecraft:book", "weight": 6,
+         "functions": [{"function": "minecraft:set_enchantments",
+           "enchantments": {"minecraft:respiration": 3}}]},
+        {"type": "minecraft:item", "name": "minecraft:book", "weight": 6,
+         "functions": [{"function": "minecraft:set_enchantments",
+           "enchantments": {"minecraft:aqua_affinity": 1}}]},
+        {"type": "minecraft:item", "name": "minecraft:music_disc_wait", "weight": 3}
+      ]
+    }
+  ]
+}
