@@ -636,3 +636,68 @@ seg_cmds.append(ends)
 for i, cmds in enumerate(seg_cmds):
     (FN/f"pipe_seg{i}.mcfunction").write_text("\n".join(cmds) + "\n")
 print(f"pipe segments: {len(seg_cmds)}, total {sum(len(c) for c in seg_cmds)} commands")
+
+# ======================================================================
+# v7 — the mines cart line (2026-10-06): replaces the lift teleport
+# with a real, TWO-WAY ride. From the old lift at the west gate
+# (-141, 65, 166) the line drops 1:1 to y32, runs north under the town
+# and the workings, turns east above the great cavity, and dips to a
+# station beside the SITE 6 sign and the cavern stair. The slope is
+# fully powered so carts climb home as readily as they descend.
+# Route stays at x -141 (west of the rescue box) and y32 (above the
+# cavity ceiling) until the final dip.
+# ======================================================================
+build7 = []
+def seg(x, ry, z, powered):
+    build7.append(f"fill {x-1} {ry} {z} {x+1} {ry+3} {z} minecraft:air")
+    build7.append(f"fill {x-1} {ry-1} {z} {x+1} {ry-1} {z} minecraft:cobbled_deepslate")
+    if powered:
+        build7.append(f"setblock {x} {ry-1} {z} minecraft:redstone_block")
+        build7.append(f"setblock {x} {ry} {z} minecraft:powered_rail")
+    else:
+        build7.append(f"setblock {x} {ry} {z} minecraft:rail")
+
+# descent: z166 (y65) down to z133 (y32), every slope rail powered
+for i, z in enumerate(range(166, 132, -1)):
+    ry = 65 - i
+    seg(-141, max(ry, 32), z, True)
+    if z % 8 == 3:
+        build7.append(f"setblock -143 {max(ry,32)+1} {z} minecraft:sea_lantern")
+# flat north run at y32, powered every 8
+for z in range(132, -86, -1):
+    seg(-141, 32, z, z % 8 == 3)
+    if z % 14 == 7:
+        build7.append(f"setblock -142 32 {z} minecraft:dark_oak_fence")
+        build7.append(f"setblock -140 32 {z} minecraft:dark_oak_fence")
+        build7.append(f"fill -142 34 {z} -140 34 {z} minecraft:dark_oak_planks")
+    if z % 8 == 1:
+        build7.append(f"setblock -143 33 {z} minecraft:sea_lantern")
+# east leg at z -86, y32
+for x in range(-140, -105):
+    build7.append(f"fill {x} 32 -87 {x} 35 -85 minecraft:air")
+    build7.append(f"fill {x} 31 -87 {x} 31 -85 minecraft:cobbled_deepslate")
+    if x % 8 == -3:
+        build7.append(f"setblock {x} 31 -86 minecraft:redstone_block")
+        build7.append(f"setblock {x} 32 -86 minecraft:powered_rail")
+    else:
+        build7.append(f"setblock {x} 32 -86 minecraft:rail")
+    if x % 8 == 1:
+        build7.append(f"setblock {x} 34 -88 minecraft:sea_lantern")
+# final dip to the Site 6 station, powered
+for i, x in enumerate(range(-105, -100)):
+    ry = 32 - (i + 1)
+    seg_x = x
+    build7.append(f"fill {seg_x} {ry} -87 {seg_x} {ry+3} -85 minecraft:air")
+    build7.append(f"fill {seg_x} {ry-1} -87 {seg_x} {ry-1} -85 minecraft:cobbled_deepslate")
+    build7.append(f"setblock {seg_x} {ry-1} -86 minecraft:redstone_block")
+    build7.append(f"setblock {seg_x} {ry} -86 minecraft:powered_rail")
+# station: buffer, lights, carts at both ends
+build7.append("setblock -100 26 -86 minecraft:cobbled_deepslate")
+build7.append("setblock -100 27 -86 minecraft:rail")
+build7.append("setblock -99 27 -86 minecraft:cobbled_deepslate")
+build7.append("setblock -99 28 -86 minecraft:lantern[hanging=false] keep")
+build7.append("setblock -142 65 167 minecraft:lantern[hanging=false] keep")
+build7.append("summon minecraft:minecart -141.5 66 166.5")
+build7.append("summon minecraft:minecart -100.5 28 -86.5")
+(FN/"build7.mcfunction").write_text("\n".join(build7) + "\n")
+print(f"build7: {len(build7)} commands")

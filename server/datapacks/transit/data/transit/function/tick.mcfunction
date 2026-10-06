@@ -17,10 +17,7 @@ tp @a[x=35,y=88,z=57,dx=3,dy=3,dz=3] 57 149 1095 0 0
 # Oasis, beside the arrival point -> back to Halyard plaza
 tp @a[x=53,y=148,z=1093,dx=1,dy=2,dz=2] 5 93 96 0 0
 
-# Mines entrance lift -> the mine rooms (lands by the cavern stair hole)
-tp @a[x=-143,y=65,z=166,dx=2,dy=2,dz=2] -103 28 -87 180 0
-
-# Mine rooms, return corner -> the mines exit lobby
-tp @a[x=-100,y=26,z=-84,dx=2,dy=4,dz=2] -104 61 152 0 0
+# The mines lift pads are RETIRED (2026-10-06): the lift is now a real
+# two-way cart line to the Site 6 station (cavern:build7).
 
 schedule function transit:tick 2t replace

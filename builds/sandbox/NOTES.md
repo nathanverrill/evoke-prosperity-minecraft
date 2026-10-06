@@ -118,3 +118,12 @@ button presses and lever choice are player-triggered). The test
 server's oasis.txt is now this repo's dev superset -- runtime-copied
 packs do NOT survive a container restart; anything permanent belongs
 in the set file.
+
+## The mines cart line (cavern:build7, 2026-10-06)
+
+The lift teleport pads are retired: the west-gate lift is now a real
+TWO-WAY minecart line -- fully powered slope from (-141 65 166) down
+to y32, a long run north under the town, east above the great cavity,
+dipping to a station beside the SITE 6 sign (-100 27 -86). Carts wait
+at both ends; riding up works as well as down. mines_lift_precheck is
+retired from the sandbox with it.
