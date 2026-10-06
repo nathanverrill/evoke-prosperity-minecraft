@@ -2,6 +2,8 @@
 scoreboard players set #world story_state 0
 tag @a remove story_journal
 tag @a remove story_bb
+tag @a remove story_kit
+clear @a minecraft:echo_shard
 tag @a remove m_sense
 tag @a remove m_compare
 tag @a remove m_trace

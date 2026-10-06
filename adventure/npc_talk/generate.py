@@ -5,7 +5,8 @@ plays the NPC's greeting once per player, then rotates their lines in
 order. Pure datapack -- tellraw from functions, per-player rotation via
 one scoreboard per NPC, greeting via a tag. The runtime has no JSON and
 no mod involvement. Button coordinates are frozen after live ground
-checks. B1llbot's pre-activation line is gated on the story_bb tag.
+checks. Bi11bot is silent until the presser carries a chip; that press
+wakes him (story:activate).
 """
 import json, pathlib
 
@@ -96,8 +97,8 @@ for name, (x, y, z, state) in BUTTONS.items():
     say = []
     say.append(f"scoreboard players add @s talked_{name} 1")
     if name == "billbot":
-        pre = tellraw(name, d["greeting"]).replace("tellraw @s ", "")
-        say.append(f'execute if entity @s[tag=!story_bb] run return run tellraw @s {pre}')
+        say.append("execute if entity @s[tag=!story_bb] unless items entity @s container.* minecraft:echo_shard run return 0")
+        say.append("execute if entity @s[tag=!story_bb] run return run function story:activate")
     else:
         g = tellraw(name, d["greeting"]).replace("tellraw @s ", "")
         say.append(f'execute if entity @s[tag=!met_{name}] run tag @s add met_{name}')

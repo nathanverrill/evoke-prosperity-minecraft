@@ -41,7 +41,7 @@ setblock -93 65 150 minecraft:iron_door[half=lower,facing=east]
 setblock -93 66 150 minecraft:iron_door[half=upper,facing=east]
 setblock -92 67 150 minecraft:lever[face=wall,facing=east]
 # the workshop wing, behind the shelf -- B1llbot's room
-setblock -103 65 147 minecraft:chest[facing=south]{Items:[{Slot:4,id:"minecraft:echo_shard",count:8,components:{"minecraft:custom_name":{text:"The Chip",color:"aqua",italic:0b}}}]}
+setblock -103 65 147 minecraft:chest[facing=south]
 setblock -103 65 149 minecraft:crafting_table
 setblock -103 65 151 minecraft:smithing_table
 setblock -103 65 153 minecraft:grindstone[face=floor]

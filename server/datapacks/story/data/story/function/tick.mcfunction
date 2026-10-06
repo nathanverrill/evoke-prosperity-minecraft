@@ -2,11 +2,12 @@
 execute as @a[tag=!spawnset] run spawnpoint @s -9 71 185
 tag @a[tag=!spawnset] add spawnset
 
-# --- first join: the journal and the debt ---
+# --- first join: welcome, guide, starter kit ---
 execute as @a[tag=!story_journal] run function story:give_journal
 
-# --- the chip: carry it to Billbot's kiosk to wake him ---
-execute as @a[tag=story_journal,tag=!story_bb,x=-103,y=64,z=147,dx=9,dy=4,dz=6] if items entity @s container.* minecraft:echo_shard run function story:activate
+# --- the workshop: each player's own chip and pickaxe, on first entry ---
+# (Bi11bot wakes from his button, npc_talk, when the presser carries a chip)
+execute as @a[tag=!story_kit,x=-103,y=64,z=147,dx=9,dy=4,dz=6] run function story:workshop_kit
 
 # --- Measure stations, strictly in order: SENSE -> COMPARE -> TRACE ---
 execute if block -91 -27 -85 #minecraft:buttons[powered=true] positioned -91 -27 -85 as @p[distance=..5,tag=story_bb,tag=!m_sense] run function story:sense
