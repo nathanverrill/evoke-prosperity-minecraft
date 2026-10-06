@@ -8,3 +8,4 @@ keel_npcs
 keel_villager_pen
 cavern
 story
+npc_talk

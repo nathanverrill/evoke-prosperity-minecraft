@@ -14,3 +14,4 @@ basin_qol
 transit
 cavern
 story
+npc_talk

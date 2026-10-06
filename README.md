@@ -1,8 +1,8 @@
 # evoke-prosperity-minecraft
 
 A self-contained Minecraft server for the Basin world: a Dockerized
-Fabric server with Bedrock cross-play, two small server-side mods that
-disable player-to-player chat, the world's datapacks, and the admin
+Fabric server with Bedrock cross-play, one small server-side guard mod
+that disables all free-text (chat, whispers, signs, quill books, anvils), the world's datapacks, and the admin
 tools. Extracted from the `evoke-prosperity` repo (commit 9b82c23) to
 stand alone — nothing here depends on, or talks to, anything outside
 Minecraft.
@@ -17,7 +17,7 @@ chat-disabled, free-build survival server with no minigames — see
 |---|---|---|
 | `builds/` | the three deployment profiles — `sandbox` (disconnected, no minigames), `npc` (+ talking NPCs), `full` (minigames + economy). Each is env + pack list + jar list + notes; one shared image underneath | per-build `NOTES.md` |
 | `server/` | the server image: Dockerfile, boot entrypoint, config, whitelist seed | [docs/SERVER.md](docs/SERVER.md) |
-| `dialog/`, `monitor/` | the two custom Fabric mods (source); built jars committed in `server/mods/` | [docs/MODS.md](docs/MODS.md) |
+| `monitor/` | the ONE custom mod: the fail-closed free-text guard (chat, whispers, signs, quill books, anvils) | [docs/MODS.md](docs/MODS.md) |
 | `server/datapacks/` + `datapack-sets/` + `datapack-overlays/` | all world datapacks and the per-world selection mechanism | [docs/DATAPACKS.md](docs/DATAPACKS.md) |
 | `tools/` | `whitelist.py` (RCON whitelist admin) and `world-tools/` (NBT/region scanners) | [docs/WORLD.md](docs/WORLD.md) |
 | `docs/` | the documentation above, plus the world guide with every known coordinate | [docs/WORLD.md](docs/WORLD.md) |

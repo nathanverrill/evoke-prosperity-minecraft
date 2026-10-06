@@ -86,7 +86,6 @@ WORKDIR /server
 
 COPY --from=downloader /downloads/fabric-server-launch.jar /server/fabric-server-launch.jar
 COPY --from=downloader /downloads/mods/ /server/mods/
-COPY mods/evoke-dialog-1.0.0.jar /server/mods/evoke-dialog-1.0.0.jar
 COPY mods/evoke-monitor-1.0.0.jar /server/mods/evoke-monitor-1.0.0.jar
 COPY config/ /server/config/
 COPY --from=downloader /downloads/geyser-extensions/ /server/config/Geyser-Fabric/extensions/

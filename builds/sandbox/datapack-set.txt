@@ -6,3 +6,4 @@ inventory_save
 transit
 cavern
 story
+npc_talk

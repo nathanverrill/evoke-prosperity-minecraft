@@ -127,3 +127,13 @@ to y32, a long run north under the town, east above the great cavity,
 dipping to a station beside the SITE 6 sign (-100 27 -86). Carts wait
 at both ends; riding up works as well as down. mines_lift_precheck is
 retired from the sandbox with it.
+
+## Zero free-text (2026-10-06)
+
+evoke-dialog is retired. NPC dialogue = the npc_talk datapack:
+buttons beside all 8 characters (pen trio have name signs), canned
+tellraw, per-player greeting + rotation, talked_<name> scoreboards
+kept. evoke-monitor is now the single guard: public chat, whisper
+commands, sign place/edit, book-and-quill, and anvils all denied for
+non-ops, fail closed. TESTING NOTE: ops are exempt -- deop the test
+player before verifying the blocks, on BOTH editions.
