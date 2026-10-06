@@ -717,5 +717,10 @@ build8.append("setblock 550 68 278 minecraft:oak_sign[rotation=12]{front_text:{m
 build8.append("setblock 60 149 1092 minecraft:oak_sign[rotation=0]{front_text:{messages:[\"{\\\"text\\\":\\\"THE SUMMIT\\\"}\",\"{\\\"text\\\":\\\"a monument now\\\"}\",\"{\\\"text\\\":\\\"the view is yours\\\"}\",\"{\\\"text\\\":\\\"build below\\\"}\"]}}")   # summit
 build8.append("setblock -70 -32 30 minecraft:oak_sign[rotation=0]{front_text:{messages:[\"{\\\"text\\\":\\\"THE SALT WORKS\\\"}\",\"{\\\"text\\\":\\\"still steaming\\\"}\",\"{\\\"text\\\":\\\"after all these\\\"}\",\"{\\\"text\\\":\\\"years. don't drink\\\"}\"]}}")   # salt works
 build8.append("setblock 45 147 501 minecraft:oak_sign[rotation=8]{front_text:{messages:[\"{\\\"text\\\":\\\"the old shrine\\\"}\",\"{\\\"text\\\":\\\"miners left\\\"}\",\"{\\\"text\\\":\\\"offerings here\\\"}\",\"{\\\"text\\\":\\\"once\\\"}\"]}}")   # shrine
+# directional arrow signs at choice points (2026-10-06)
+build8.append('setblock -95 -31 -76 minecraft:oak_sign[rotation=0]{front_text:{messages:["{\\"text\\":\\"<-- VERIFY\\"}","{\\"text\\":\\"publish signed\\"}","{\\"text\\":\\"evidence\\"}","{\\"text\\":\\"for all of Keel\\"}"]}}')
+build8.append('setblock -93 -31 -76 minecraft:oak_sign[rotation=0]{front_text:{messages:["{\\"text\\":\\"MAP ESCAPE -->\\"}","{\\"text\\":\\"a quiet route\\"}","{\\"text\\":\\"out,\\"}","{\\"text\\":\\"alone\\"}"]}}')
+build8.append('setblock -99 28 -88 minecraft:oak_sign[rotation=12]{front_text:{messages:["{\\"text\\":\\"<-- CAVERN STAIR\\"}","{\\"text\\":\\"glowing corners\\"}","{\\"text\\":\\"CARTS HOME -->\\"}","{\\"text\\":\\"rooms: ahead\\"}"]}}')
+build8.append('setblock -36 -37 -87 minecraft:oak_sign[rotation=4]{front_text:{messages:["{\\"text\\":\\"<-- LAKE &\\"}","{\\"text\\":\\"    HEART\\"}","{\\"text\\":\\"GARDEN & -->\\"}","{\\"text\\":\\"SALT WORKS\\"}"]}}')
 (FN/"build8.mcfunction").write_text("\n".join(build8) + "\n")
 print(f"build8: {len(build8)} commands")
