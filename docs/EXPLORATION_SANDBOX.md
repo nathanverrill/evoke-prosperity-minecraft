@@ -38,7 +38,7 @@ cover the fun blocks peaceful can't produce.
 ## Status (2026-10-06)
 
 Built and verified live, in order of appearance: the 26.2 upgrade,
-the cavern complex and its industrial layer, the ore line, transit,
+the cavern complex and its industrial layer, the ore line (retired 2026-10-06), transit,
 yawp protection for all five towns (raised floors, custom messages),
 emerald-vault economy and loot, the Heart spiral, the secret conduit,
 the mines cart line replacing the lift, Adrian's house with the

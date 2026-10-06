@@ -29,7 +29,7 @@ check what a world actually contains before adding a pack to its set.
 | Pack | What it does |
 |---|---|
 | `transit` | free stateless teleport pads: Keel train <-> Halyard, Halyard lift <-> Oasis summit. The mines lift pads were retired in favor of the cart line |
-| `cavern` | one-shot world generation, run per world (see `adventure/cavern/generate.py`): the cavern complex (v1), industrial layer + Salt Works (v2), the ore-line cart ride (v3), loot + emerald vaults (v4), the Heart spiral (v5), the Oasis-to-ghost-town conduit (v6), the two-way mines cart line (v7) |
+| `cavern` | one-shot world generation, run per world (see `adventure/cavern/generate.py`): the cavern complex (v1), industrial layer + Salt Works (v2), the ore-line cart ride (v3, retired by v9 and no longer emitted), loot + emerald vaults (v4), the Heart spiral (v5), the Oasis-to-ghost-town conduit (v6), the two-way mines cart line (v7), the sign pass + world border (v8), the ore-line retirement (v9) |
 | `story` | Phase 1 vertical slice: journal, Adrian's house + hidden workshop, chip activation, the Measure stations, the VERIFY choice, spawnpoint rule. `story:place` once per world; `story:reset` between groups |
 
 Retired from the sandbox: `billbot_hints` and `sandbox_hints`

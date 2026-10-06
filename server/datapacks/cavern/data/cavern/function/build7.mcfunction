@@ -892,12 +892,16 @@ fill -142 32 -85 -140 35 -85 minecraft:air
 fill -142 31 -85 -140 31 -85 minecraft:cobbled_deepslate
 setblock -141 31 -85 minecraft:redstone_block
 setblock -141 32 -85 minecraft:powered_rail
+fill -142 32 -87 -141 35 -86 minecraft:air
+fill -142 31 -87 -141 31 -86 minecraft:cobbled_deepslate
+setblock -141 32 -86 minecraft:rail
 fill -140 32 -87 -140 35 -85 minecraft:air
 fill -140 31 -87 -140 31 -85 minecraft:cobbled_deepslate
 setblock -140 32 -86 minecraft:rail
 fill -139 32 -87 -139 35 -85 minecraft:air
 fill -139 31 -87 -139 31 -85 minecraft:cobbled_deepslate
-setblock -139 32 -86 minecraft:rail
+setblock -139 31 -86 minecraft:redstone_block
+setblock -139 32 -86 minecraft:powered_rail
 fill -138 32 -87 -138 35 -85 minecraft:air
 fill -138 31 -87 -138 31 -85 minecraft:cobbled_deepslate
 setblock -138 32 -86 minecraft:rail
@@ -922,7 +926,8 @@ fill -132 31 -87 -132 31 -85 minecraft:cobbled_deepslate
 setblock -132 32 -86 minecraft:rail
 fill -131 32 -87 -131 35 -85 minecraft:air
 fill -131 31 -87 -131 31 -85 minecraft:cobbled_deepslate
-setblock -131 32 -86 minecraft:rail
+setblock -131 31 -86 minecraft:redstone_block
+setblock -131 32 -86 minecraft:powered_rail
 fill -130 32 -87 -130 35 -85 minecraft:air
 fill -130 31 -87 -130 31 -85 minecraft:cobbled_deepslate
 setblock -130 32 -86 minecraft:rail
@@ -947,7 +952,8 @@ fill -124 31 -87 -124 31 -85 minecraft:cobbled_deepslate
 setblock -124 32 -86 minecraft:rail
 fill -123 32 -87 -123 35 -85 minecraft:air
 fill -123 31 -87 -123 31 -85 minecraft:cobbled_deepslate
-setblock -123 32 -86 minecraft:rail
+setblock -123 31 -86 minecraft:redstone_block
+setblock -123 32 -86 minecraft:powered_rail
 fill -122 32 -87 -122 35 -85 minecraft:air
 fill -122 31 -87 -122 31 -85 minecraft:cobbled_deepslate
 setblock -122 32 -86 minecraft:rail
@@ -972,7 +978,8 @@ fill -116 31 -87 -116 31 -85 minecraft:cobbled_deepslate
 setblock -116 32 -86 minecraft:rail
 fill -115 32 -87 -115 35 -85 minecraft:air
 fill -115 31 -87 -115 31 -85 minecraft:cobbled_deepslate
-setblock -115 32 -86 minecraft:rail
+setblock -115 31 -86 minecraft:redstone_block
+setblock -115 32 -86 minecraft:powered_rail
 fill -114 32 -87 -114 35 -85 minecraft:air
 fill -114 31 -87 -114 31 -85 minecraft:cobbled_deepslate
 setblock -114 32 -86 minecraft:rail
@@ -997,7 +1004,8 @@ fill -108 31 -87 -108 31 -85 minecraft:cobbled_deepslate
 setblock -108 32 -86 minecraft:rail
 fill -107 32 -87 -107 35 -85 minecraft:air
 fill -107 31 -87 -107 31 -85 minecraft:cobbled_deepslate
-setblock -107 32 -86 minecraft:rail
+setblock -107 31 -86 minecraft:redstone_block
+setblock -107 32 -86 minecraft:powered_rail
 fill -106 32 -87 -106 35 -85 minecraft:air
 fill -106 31 -87 -106 31 -85 minecraft:cobbled_deepslate
 setblock -106 32 -86 minecraft:rail
@@ -1026,5 +1034,8 @@ setblock -100 27 -86 minecraft:rail
 setblock -99 27 -86 minecraft:cobbled_deepslate
 setblock -99 28 -86 minecraft:lantern[hanging=false] keep
 setblock -142 65 167 minecraft:lantern[hanging=false] keep
+setblock -141 64 166 minecraft:cobbled_deepslate
+setblock -141 65 166 minecraft:rail
+setblock -141 65 167 minecraft:dark_oak_fence
 summon minecraft:minecart -141.5 66 166.5
 summon minecraft:minecart -100.5 28 -86.5

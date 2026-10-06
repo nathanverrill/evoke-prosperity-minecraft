@@ -455,7 +455,7 @@ build3.append("setblock -91 -1 95 minecraft:rail")
 for x in range(-90, -80, 1):
     build3.append(f"fill {x} -1 94 {x} 1 96 minecraft:air")
     build3.append(f"fill {x} -2 94 {x} -2 96 minecraft:cobbled_deepslate")
-    if x % 8 == -3:
+    if x % 8 == 5:
         build3.append(f"setblock {x} -2 95 minecraft:redstone_block")
         build3.append(f"setblock {x} -1 95 minecraft:powered_rail")
     else:
@@ -492,14 +492,14 @@ for x in range(-80, -74, 1):
 for x in range(-81, -74, 1):
     build3.append(f"setblock {x} -1 -96 minecraft:rail")
 build3.append("setblock -76 0 -95 minecraft:lantern[hanging=false] keep")
+build3.append("setblock -74 -1 -96 minecraft:dark_oak_fence")   # buffer: the line ends at the gallery ledge
 
 # --- station dressing + carts at the dip ------------------------------
 build3.append("setblock -88 64 160 minecraft:lantern[hanging=false] keep")
 build3.append("summon minecraft:minecart -85.5 65 161.5")
 build3.append("summon minecraft:minecart -83.5 65 161.5")
 
-(FN/"build3.mcfunction").write_text("\n".join(build3) + "\n")
-print(f"build3: {len(build3)} commands")
+# retired by v9: build3 is kept as the record of what was built, never emitted
 
 # ======================================================================
 # v4 — crafting, loot and the emerald economy (2026-10-05). Coordinates
@@ -672,11 +672,15 @@ for z in range(132, -86, -1):
         build7.append(f"fill -142 34 {z} -140 34 {z} minecraft:dark_oak_planks")
     if z % 8 == 1:
         build7.append(f"setblock -143 33 {z} minecraft:sea_lantern")
+# corner: the flat run ends at z -85 and the east leg starts at x -140
+build7.append("fill -142 32 -87 -141 35 -86 minecraft:air")
+build7.append("fill -142 31 -87 -141 31 -86 minecraft:cobbled_deepslate")
+build7.append("setblock -141 32 -86 minecraft:rail")
 # east leg at z -86, y32
 for x in range(-140, -105):
     build7.append(f"fill {x} 32 -87 {x} 35 -85 minecraft:air")
     build7.append(f"fill {x} 31 -87 {x} 31 -85 minecraft:cobbled_deepslate")
-    if x % 8 == -3:
+    if x % 8 == 5:
         build7.append(f"setblock {x} 31 -86 minecraft:redstone_block")
         build7.append(f"setblock {x} 32 -86 minecraft:powered_rail")
     else:
@@ -697,6 +701,11 @@ build7.append("setblock -100 27 -86 minecraft:rail")
 build7.append("setblock -99 27 -86 minecraft:cobbled_deepslate")
 build7.append("setblock -99 28 -86 minecraft:lantern[hanging=false] keep")
 build7.append("setblock -142 65 167 minecraft:lantern[hanging=false] keep")
+# buffer at the top: plain end rail (a powered one relaunches a resting
+# cart downhill) against a timber post
+build7.append("setblock -141 64 166 minecraft:cobbled_deepslate")
+build7.append("setblock -141 65 166 minecraft:rail")
+build7.append("setblock -141 65 167 minecraft:dark_oak_fence")
 build7.append("summon minecraft:minecart -141.5 66 166.5")
 build7.append("summon minecraft:minecart -100.5 28 -86.5")
 (FN/"build7.mcfunction").write_text("\n".join(build7) + "\n")
@@ -712,8 +721,7 @@ build8.append("worldborder center 285 375")
 build8.append("worldborder set 1700")
 build8.append("setblock -20 65 189 minecraft:oak_sign[rotation=12]{front_text:{messages:[\"{\\\"text\\\":\\\"KEEL\\\"}\",\"{\\\"text\\\":\\\"preserved town\\\"}\",\"{\\\"text\\\":\\\"dig below it\\\"}\",\"{\\\"text\\\":\\\"build beyond it\\\"}\"]}}")   # trailhead
 build8.append("setblock -143 65 169 minecraft:oak_sign[rotation=4]{front_text:{messages:[\"{\\\"text\\\":\\\"SITE 6 LINE\\\"}\",\"{\\\"text\\\":\\\"two-way carts\\\"}\",\"{\\\"text\\\":\\\"ride down,\\\"}\",\"{\\\"text\\\":\\\"ride home\\\"}\"]}}")   # mines line
-build8.append("setblock -82 65 159 minecraft:oak_sign[rotation=8]{front_text:{messages:[\"{\\\"text\\\":\\\"ORE LINE\\\"}\",\"{\\\"text\\\":\\\"one way down\\\"}\",\"{\\\"text\\\":\\\"to the deep\\\"}\",\"{\\\"text\\\":\\\"gallery\\\"}\"]}}")   # ore line
-build8.append("setblock 550 68 278 minecraft:oak_sign[rotation=12]{front_text:{messages:[\"{\\\"text\\\":\\\"THE KEEL THAT\\\"}\",\"{\\\"text\\\":\\\"COULD BE\\\"}\",\"{\\\"text\\\":\\\"preserved --\\\"}\",\"{\\\"text\\\":\\\"follow the water\\\"}\"]}}")   # ghost town
+build8.append("setblock 550 68 278 minecraft:oak_sign[rotation=12]{front_text:{messages:[\"{\\\"text\\\":\\\"THE KEEL THAT\\\"}\",\"{\\\"text\\\":\\\"COULD BE\\\"}\",\"{\\\"text\\\":\\\"another future.\\\"}\",\"{\\\"text\\\":\\\"what changed?\\\"}\"]}}")   # ghost town
 build8.append("setblock 60 149 1092 minecraft:oak_sign[rotation=0]{front_text:{messages:[\"{\\\"text\\\":\\\"THE SUMMIT\\\"}\",\"{\\\"text\\\":\\\"a monument now\\\"}\",\"{\\\"text\\\":\\\"the view is yours\\\"}\",\"{\\\"text\\\":\\\"build below\\\"}\"]}}")   # summit
 build8.append("setblock -70 -32 30 minecraft:oak_sign[rotation=0]{front_text:{messages:[\"{\\\"text\\\":\\\"THE SALT WORKS\\\"}\",\"{\\\"text\\\":\\\"still steaming\\\"}\",\"{\\\"text\\\":\\\"after all these\\\"}\",\"{\\\"text\\\":\\\"years. don't drink\\\"}\"]}}")   # salt works
 build8.append("setblock 45 147 501 minecraft:oak_sign[rotation=8]{front_text:{messages:[\"{\\\"text\\\":\\\"the old shrine\\\"}\",\"{\\\"text\\\":\\\"miners left\\\"}\",\"{\\\"text\\\":\\\"offerings here\\\"}\",\"{\\\"text\\\":\\\"once\\\"}\"]}}")   # shrine
@@ -727,3 +735,26 @@ build8.append('setblock -7 65 184 minecraft:oak_sign[rotation=8]{front_text:{mes
 build8.append('setblock -6 64 184 minecraft:oak_sign[rotation=8]{front_text:{messages:["{\\"text\\":\\"Find Alex\\u0027s\\"}","{\\"text\\":\\"home. Or make\\"}","{\\"text\\":\\"your own way.\\"}","{\\"text\\":\\"\\"}"]}}')
 (FN/"build8.mcfunction").write_text("\n".join(build8) + "\n")
 print(f"build8: {len(build8)} commands")
+
+# ======================================================================
+# v9 — the ore line retired (2026-10-06): one way down from Keel is the
+# mines line. Every ore-line rail comes up (street spur, descent, dogleg,
+# hall bridge, gallery curve) with the redstone under its powered rails;
+# the street portal is boarded shut. Tunnels and the bridge stay as
+# walkable structure. build3 above is history: never run it again.
+# ======================================================================
+build9 = []
+for a, b in (((-91, 60, 147), (-81, 65, 161)),     # street spur + dip
+             ((-92, -1, 95), (-90, 62, 160)),      # descent
+             ((-90, -1, 94), (-81, -1, 96)),       # dogleg + north leg
+             ((-81, -1, -96), (-81, -1, 94)),      # hall bridge
+             ((-80, -1, -96), (-75, -1, -96))):    # gallery curve
+    build9.append(f"fill {a[0]} {a[1]} {a[2]} {b[0]} {b[1]} {b[2]} minecraft:air replace #minecraft:rails")
+build9.append("fill -81 -2 -96 -81 -2 94 minecraft:cobbled_deepslate replace minecraft:redstone_block")
+build9.append("fill -90 -2 95 -81 -2 95 minecraft:cobbled_deepslate replace minecraft:redstone_block")
+build9.append("setblock -74 -1 -96 minecraft:air")                       # end buffer
+build9.append("fill -91 60 159 -91 63 159 minecraft:dark_oak_planks")    # board up the portal
+build9.append("setblock -82 65 159 minecraft:air")                       # ORE LINE sign
+build9.append("kill @e[type=minecraft:minecart,x=-92,y=60,z=145,dx=12,dy=8,dz=18]")
+(FN/"build9.mcfunction").write_text("\n".join(build9) + "\n")
+print(f"build9: {len(build9)} commands")

@@ -5,6 +5,14 @@ scarcity and a company town. Keel (base of the mountain, mining town),
 Halyard (mid-tier city), and the Oasis (summit). A mirror copy of Keel
 exists at roughly +648x with its own live mines entrance and train.
 
+> **Sandbox status (2026-10-06):** every legacy command block in the
+> sandbox world is blanked except the Keel east booths and their
+> Halyard return, and the shrine offering. The CB mechanics below
+> (economy, rent, badges, train ticket, mine rooms, factory, arena)
+> describe the original world, not the sandbox. Every original command
+> is kept in `adventure/legacy/command_blocks.json`;
+> `tools/world-tools/sweep.py` re-inventories a world save.
+
 Mechanics exist in two forms, and knowing which is which matters:
 
 - **CB** — raw command blocks in the world save. No source file; they

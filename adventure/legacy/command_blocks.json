@@ -1,0 +1,5621 @@
+{
+ "note": "Command blocks inherited from the original world, inventoried 2026-10-06 before the legacy sweep blanked them. kept=true rows were left running. Restore one: data merge block X Y Z {Command:'...',auto:Nb}. Seven earlier-blanked dialogue blocks (pen stands, Bi11Bot at Halyard and its twin) are in world release oasis-sandbox-20261006.",
+ "blocks": [
+  {
+   "pos": [
+    -196,
+    40,
+    -119
+   ],
+   "block": "repeating_command_block",
+   "facing": "east",
+   "auto": 1,
+   "command": "execute as @a[tag=mine_tp] run say assigning_room",
+   "kept": false
+  },
+  {
+   "pos": [
+    -195,
+    40,
+    -119
+   ],
+   "block": "chain_command_block",
+   "facing": "east",
+   "auto": 1,
+   "command": "execute as @a[tag=mine_tp] if score room00 room matches 1 at @s run tp @s -132 40 -83",
+   "kept": false
+  },
+  {
+   "pos": [
+    -195,
+    41,
+    -119
+   ],
+   "block": "chain_command_block",
+   "facing": "up",
+   "auto": 1,
+   "command": "tag @s remove mine_tp",
+   "kept": false
+  },
+  {
+   "pos": [
+    -195,
+    42,
+    -119
+   ],
+   "block": "chain_command_block",
+   "facing": "east",
+   "auto": 1,
+   "command": "execute as @a[tag=mine_tp] if score room10 room matches 1 run tp @s -132 40 -113",
+   "kept": false
+  },
+  {
+   "pos": [
+    -195,
+    43,
+    -119
+   ],
+   "block": "chain_command_block",
+   "facing": "up",
+   "auto": 1,
+   "command": "tag @s remove mine_tp",
+   "kept": false
+  },
+  {
+   "pos": [
+    -194,
+    40,
+    -119
+   ],
+   "block": "chain_command_block",
+   "facing": "east",
+   "auto": 1,
+   "command": "execute as @a[tag=mine_tp] if score room00 room matches 1 run gamemode adventure @s",
+   "kept": false
+  },
+  {
+   "pos": [
+    -194,
+    41,
+    -119
+   ],
+   "block": "chain_command_block",
+   "facing": "west",
+   "auto": 1,
+   "command": "gamemode adventure @s",
+   "kept": false
+  },
+  {
+   "pos": [
+    -194,
+    42,
+    -119
+   ],
+   "block": "chain_command_block",
+   "facing": "east",
+   "auto": 1,
+   "command": "gamemode adventure @s",
+   "kept": false
+  },
+  {
+   "pos": [
+    -194,
+    43,
+    -119
+   ],
+   "block": "chain_command_block",
+   "facing": "west",
+   "auto": 1,
+   "command": "gamemode adventure @s",
+   "kept": false
+  },
+  {
+   "pos": [
+    -193,
+    40,
+    -119
+   ],
+   "block": "chain_command_block",
+   "facing": "up",
+   "auto": 1,
+   "command": "tag @a[tag=mine_tp] remove mine_tp",
+   "kept": false
+  },
+  {
+   "pos": [
+    -193,
+    41,
+    -119
+   ],
+   "block": "chain_command_block",
+   "facing": "west",
+   "auto": 1,
+   "command": "execute as @a[tag=mine_tp] if score room01 room matches 1 run tp @s -104 40 -82",
+   "kept": false
+  },
+  {
+   "pos": [
+    -193,
+    42,
+    -119
+   ],
+   "block": "chain_command_block",
+   "facing": "up",
+   "auto": 1,
+   "command": "tag @s remove mine_tp",
+   "kept": false
+  },
+  {
+   "pos": [
+    -193,
+    43,
+    -119
+   ],
+   "block": "chain_command_block",
+   "facing": "west",
+   "auto": 1,
+   "command": "execute as @a[tag=mine_tp] if score room11 room matches 1 run tp @s -105 40 -113",
+   "kept": false
+  },
+  {
+   "pos": [
+    -150,
+    61,
+    165
+   ],
+   "block": "chain_command_block",
+   "facing": "down",
+   "auto": 1,
+   "command": "tellraw @p {\"text\":\"You gained a Kindness Badge\",\"color\":\"gold\",\"bold\":true}",
+   "kept": false
+  },
+  {
+   "pos": [
+    -150,
+    62,
+    165
+   ],
+   "block": "chain_command_block",
+   "facing": "down",
+   "auto": 1,
+   "command": "tellraw @p {\"text\":\"THANK YOU\",\"color\":\"gold\",\"bold\":true}",
+   "kept": false
+  },
+  {
+   "pos": [
+    -150,
+    63,
+    165
+   ],
+   "block": "chain_command_block",
+   "facing": "down",
+   "auto": 1,
+   "command": "scoreboard players add @p kindness 1",
+   "kept": false
+  },
+  {
+   "pos": [
+    -150,
+    64,
+    165
+   ],
+   "block": "command_block",
+   "facing": "down",
+   "auto": 0,
+   "command": "clear @p minecraft:gold_ingot 1",
+   "kept": false
+  },
+  {
+   "pos": [
+    -147,
+    63,
+    155
+   ],
+   "block": "repeating_command_block",
+   "facing": "east",
+   "auto": 1,
+   "command": "/data modify block -149 65 158 Items append value {Slot:0b,id:\"minecraft:coal_block\",Count:1}",
+   "kept": false
+  },
+  {
+   "pos": [
+    -147,
+    63,
+    156
+   ],
+   "block": "chain_command_block",
+   "facing": "east",
+   "auto": 1,
+   "command": "/data modify block -149 65 158 Items[{Slot:0b}].Count set value 64",
+   "kept": false
+  },
+  {
+   "pos": [
+    -144,
+    63,
+    154
+   ],
+   "block": "repeating_command_block",
+   "facing": "east",
+   "auto": 1,
+   "command": "/data modify block -143 66 164 Items append value {Slot:0b,id:\"minecraft:coal_block\",Count:1}",
+   "kept": false
+  },
+  {
+   "pos": [
+    -144,
+    63,
+    156
+   ],
+   "block": "chain_command_block",
+   "facing": "east",
+   "auto": 0,
+   "command": "/data modify block -143 66 164 Items[{Slot:0b}].Count set value 64",
+   "kept": false
+  },
+  {
+   "pos": [
+    -144,
+    63,
+    158
+   ],
+   "block": "repeating_command_block",
+   "facing": "north",
+   "auto": 1,
+   "command": "/data remove block -144 65 153 Items",
+   "kept": false
+  },
+  {
+   "pos": [
+    -143,
+    63,
+    141
+   ],
+   "block": "command_block",
+   "facing": "east",
+   "auto": 0,
+   "command": "title @p title {\"text\":\"Feeling lucky?\",\"color\":\"gold\"}",
+   "kept": false
+  },
+  {
+   "pos": [
+    -142,
+    62,
+    149
+   ],
+   "block": "command_block",
+   "facing": "east",
+   "auto": 0,
+   "command": "/execute as @p store result score @s hasgold run clear @s minecraft:gold_ingot 0",
+   "kept": false
+  },
+  {
+   "pos": [
+    -141,
+    57,
+    154
+   ],
+   "block": "chain_command_block",
+   "facing": "up",
+   "auto": 1,
+   "command": "tag @s remove mine_tp",
+   "kept": false
+  },
+  {
+   "pos": [
+    -141,
+    58,
+    141
+   ],
+   "block": "chain_command_block",
+   "facing": "down",
+   "auto": 1,
+   "command": "scoreboard players reset",
+   "kept": false
+  },
+  {
+   "pos": [
+    -141,
+    58,
+    154
+   ],
+   "block": "chain_command_block",
+   "facing": "east",
+   "auto": 1,
+   "command": "execute as @a[tag=mine_tp] if score room10 room matches 1 run tp @s -132 40 -113",
+   "kept": false
+  },
+  {
+   "pos": [
+    -141,
+    59,
+    141
+   ],
+   "block": "chain_command_block",
+   "facing": "down",
+   "auto": 1,
+   "command": "execute as @p[scores={detected=1..}] unless entity @e[type=item,nbt={Item:{id:\"minecraft:gold_nugget\",tag:{display:{Name:'{\"text\":\"WIN\"}'}}}}] run summon item -141 65 141 {Item:{id:\"minecraft:gold_ingot\",Count:1b}}",
+   "kept": false
+  },
+  {
+   "pos": [
+    -141,
+    59,
+    154
+   ],
+   "block": "chain_command_block",
+   "facing": "up",
+   "auto": 1,
+   "command": "tag @s remove mine_tp",
+   "kept": false
+  },
+  {
+   "pos": [
+    -141,
+    60,
+    141
+   ],
+   "block": "chain_command_block",
+   "facing": "down",
+   "auto": 1,
+   "command": "execute as @p[scores={detected=1..}] if entity @e[type=item,nbt={Item:{id:\"minecraft:gold_nugget\",tag:{display:{Name:'{\"text\":\"WIN\"}'}}}}] run summon item -141 65 141 {Item:{id:\"minecraft:gold_ingot\",Count:8b}}",
+   "kept": false
+  },
+  {
+   "pos": [
+    -141,
+    61,
+    141
+   ],
+   "block": "chain_command_block",
+   "facing": "down",
+   "auto": 1,
+   "command": "clear @p[scores={detected=1..}] minecraft:gold_ingot",
+   "kept": false
+  },
+  {
+   "pos": [
+    -141,
+    62,
+    141
+   ],
+   "block": "chain_command_block",
+   "facing": "down",
+   "auto": 1,
+   "command": "execute as @p[scores={detected=1..}] store result score @s bet run clear @s minecraft:gold_ingot 0",
+   "kept": false
+  },
+  {
+   "pos": [
+    -141,
+    62,
+    149
+   ],
+   "block": "chain_command_block",
+   "facing": "east",
+   "auto": 1,
+   "command": "/execute if score @p hasgold matches 2.. run clear @p minecraft:gold_ingot 2",
+   "kept": false
+  },
+  {
+   "pos": [
+    -141,
+    63,
+    141
+   ],
+   "block": "repeating_command_block",
+   "facing": "down",
+   "auto": 1,
+   "command": "execute unless score @p detected matches 1 if items block -141 64 141 container.* minecraft:gold_ingot run scoreboard players set @p detected 1",
+   "kept": false
+  },
+  {
+   "pos": [
+    -140,
+    57,
+    154
+   ],
+   "block": "chain_command_block",
+   "facing": "west",
+   "auto": 1,
+   "command": "gamemode adventure @s",
+   "kept": false
+  },
+  {
+   "pos": [
+    -140,
+    58,
+    154
+   ],
+   "block": "chain_command_block",
+   "facing": "east",
+   "auto": 1,
+   "command": "gamemode adventure @s",
+   "kept": false
+  },
+  {
+   "pos": [
+    -140,
+    59,
+    154
+   ],
+   "block": "chain_command_block",
+   "facing": "west",
+   "auto": 1,
+   "command": "gamemode adventure @s",
+   "kept": false
+  },
+  {
+   "pos": [
+    -140,
+    62,
+    149
+   ],
+   "block": "chain_command_block",
+   "facing": "east",
+   "auto": 1,
+   "command": "/execute store result score @p coinflip run random value 0..1",
+   "kept": false
+  },
+  {
+   "pos": [
+    -140,
+    62,
+    210
+   ],
+   "block": "repeating_command_block",
+   "facing": "up",
+   "auto": 1,
+   "command": "/execute as @a run data modify entity @s SelectedItem.tag.Damage set value 0",
+   "kept": false
+  },
+  {
+   "pos": [
+    -139,
+    56,
+    154
+   ],
+   "block": "chain_command_block",
+   "facing": "east",
+   "auto": 1,
+   "command": "execute as @a[tag=mine_tp] if score room01 room matches 1 run tp @s -104 40 -82",
+   "kept": false
+  },
+  {
+   "pos": [
+    -139,
+    57,
+    154
+   ],
+   "block": "chain_command_block",
+   "facing": "west",
+   "auto": 1,
+   "command": "execute as @a[tag=mine_tp] if score room01 room matches 1 run tp @s -104 40 -82",
+   "kept": false
+  },
+  {
+   "pos": [
+    -139,
+    58,
+    154
+   ],
+   "block": "chain_command_block",
+   "facing": "east",
+   "auto": 1,
+   "command": "execute as @a[tag=mine_tp] if score room10 room matches 1 run tp @s -120 40 -113",
+   "kept": false
+  },
+  {
+   "pos": [
+    -139,
+    59,
+    154
+   ],
+   "block": "chain_command_block",
+   "facing": "west",
+   "auto": 1,
+   "command": "execute as @a[tag=mine_tp] if score room11 room matches 1 run tp @s -105 40 -113",
+   "kept": false
+  },
+  {
+   "pos": [
+    -139,
+    62,
+    149
+   ],
+   "block": "chain_command_block",
+   "facing": "east",
+   "auto": 1,
+   "command": "/execute if score @p coinflip matches 1 run give @p minecraft:gold_ingot 3",
+   "kept": false
+  },
+  {
+   "pos": [
+    -139,
+    64,
+    108
+   ],
+   "block": "command_block",
+   "facing": "up",
+   "auto": 0,
+   "command": "execute unless entity @p[nbt={Inventory:[{id:\"minecraft:paper\"}]}] run tellraw @p {\"text\":\"You need a ticket!\",\"color\":\"red\"}",
+   "kept": false
+  },
+  {
+   "pos": [
+    -138,
+    56,
+    154
+   ],
+   "block": "chain_command_block",
+   "facing": "up",
+   "auto": 1,
+   "command": "tag @a[tag=mine_tp] remove mine_tp",
+   "kept": false
+  },
+  {
+   "pos": [
+    -138,
+    57,
+    154
+   ],
+   "block": "chain_command_block",
+   "facing": "west",
+   "auto": 1,
+   "command": "execute as @a[tag=mine_tp] if score room01 room matches 1 run gamemode adventure @s",
+   "kept": false
+  },
+  {
+   "pos": [
+    -138,
+    58,
+    154
+   ],
+   "block": "chain_command_block",
+   "facing": "up",
+   "auto": 1,
+   "command": "tag @s remove mine_tp",
+   "kept": false
+  },
+  {
+   "pos": [
+    -138,
+    59,
+    154
+   ],
+   "block": "chain_command_block",
+   "facing": "west",
+   "auto": 1,
+   "command": "execute as @a[tag=mine_tp] if score room10 room matches 1 run gamemode adventure @s",
+   "kept": false
+  },
+  {
+   "pos": [
+    -138,
+    61,
+    164
+   ],
+   "block": "command_block",
+   "facing": "south",
+   "auto": 0,
+   "command": "execute as @p at @s if entity @s[nbt={SelectedItem:{id:\"minecraft:stone_pickaxe\"}}] run item replace entity @s weapon.mainhand with minecraft:stone_pickaxe[minecraft:can_break={blocks:[\"minecraft:stone\",\"minecraft:cobblestone\", \"minecraft:coal_ore\", \"minecraft:coal_block\"]}] 1",
+   "kept": false
+  },
+  {
+   "pos": [
+    -138,
+    62,
+    149
+   ],
+   "block": "chain_command_block",
+   "facing": "east",
+   "auto": 1,
+   "command": "/execute if score @p coinflip matches 1 run tellraw @p {\"text\":\"You won!\",\"color\":\"gold\"}",
+   "kept": false
+  },
+  {
+   "pos": [
+    -138,
+    63,
+    209
+   ],
+   "block": "chain_command_block",
+   "facing": "north",
+   "auto": 1,
+   "command": "/scoreboard players set @p seenMsg 0",
+   "kept": false
+  },
+  {
+   "pos": [
+    -138,
+    63,
+    210
+   ],
+   "block": "chain_command_block",
+   "facing": "north",
+   "auto": 1,
+   "command": "give @p minecraft:written_book[minecraft:written_book_content={  title:\"Keel's Finest Worker Badge\",  author:\"Game\",  resolved:true,  pages:[    {      raw:{        text:\"Congratulations on starting your first day in Keel\"      }    }  ]}]",
+   "kept": false
+  },
+  {
+   "pos": [
+    -138,
+    63,
+    211
+   ],
+   "block": "chain_command_block",
+   "facing": "north",
+   "auto": 1,
+   "command": "/give @p minecraft:iron_pickaxe 1",
+   "kept": false
+  },
+  {
+   "pos": [
+    -138,
+    63,
+    212
+   ],
+   "block": "command_block",
+   "facing": "north",
+   "auto": 0,
+   "command": "say @p \"Daily Task: Mine some coal.\"",
+   "kept": false
+  },
+  {
+   "pos": [
+    -137,
+    62,
+    149
+   ],
+   "block": "chain_command_block",
+   "facing": "east",
+   "auto": 1,
+   "command": "/execute if score @p coinflip matches 0 run tellraw @p {\"text\":\"You lost! Better luck next time.\",\"color\":\"red\",\"bold\":true}",
+   "kept": false
+  },
+  {
+   "pos": [
+    -137,
+    63,
+    168
+   ],
+   "block": "command_block",
+   "facing": "east",
+   "auto": 0,
+   "command": "execute as @p at @s run function mines:lift_precheck",
+   "kept": false
+  },
+  {
+   "pos": [
+    -137,
+    65,
+    108
+   ],
+   "block": "command_block",
+   "facing": "south",
+   "auto": 0,
+   "command": "execute if entity @p[nbt={Inventory:[{id:\"minecraft:paper\"}]}]",
+   "kept": false
+  },
+  {
+   "pos": [
+    -137,
+    65,
+    109
+   ],
+   "block": "chain_command_block",
+   "facing": "south",
+   "auto": 1,
+   "command": "clear @p minecraft:paper 1",
+   "kept": false
+  },
+  {
+   "pos": [
+    -137,
+    65,
+    110
+   ],
+   "block": "chain_command_block",
+   "facing": "south",
+   "auto": 1,
+   "command": "/spawnpoint @p 6 93 91",
+   "kept": false
+  },
+  {
+   "pos": [
+    -137,
+    65,
+    111
+   ],
+   "block": "chain_command_block",
+   "facing": "south",
+   "auto": 1,
+   "command": "/tp @p 6 93 91",
+   "kept": false
+  },
+  {
+   "pos": [
+    -136,
+    62,
+    167
+   ],
+   "block": "command_block",
+   "facing": "up",
+   "auto": 0,
+   "command": "execute as @p at @s if entity @s[nbt={SelectedItem:{id:\"minecraft:wooden_pickaxe\"}}] run item replace entity @s weapon.mainhand with minecraft:wooden_pickaxe[minecraft:can_break={blocks:[\"minecraft:stone\",\"minecraft:cobblestone\", \"minecraft:coal_ore\", \"minecraft:coal_block\"]}] 1",
+   "kept": false
+  },
+  {
+   "pos": [
+    -136,
+    63,
+    105
+   ],
+   "block": "repeating_command_block",
+   "facing": "up",
+   "auto": 1,
+   "command": "/data merge block -137 67 114 {Items:[{Slot:0b,id:\"minecraft:paper\",Count:1b}]}",
+   "kept": false
+  },
+  {
+   "pos": [
+    -136,
+    63,
+    106
+   ],
+   "block": "repeating_command_block",
+   "facing": "up",
+   "auto": 1,
+   "command": "/data merge block -137 67 101 {Items:[{Slot:0b,id:\"minecraft:paper\",Count:1b}]}",
+   "kept": false
+  },
+  {
+   "pos": [
+    -135,
+    60,
+    166
+   ],
+   "block": "command_block",
+   "facing": "up",
+   "auto": 0,
+   "command": "execute as @p at @s if entity @s[nbt={SelectedItem:{id:\"minecraft:diamond_pickaxe\"}}] run item replace entity @s weapon.mainhand with minecraft:diamond_pickaxe[minecraft:can_break={blocks:[\"minecraft:stone\",\"minecraft:cobblestone\", \"minecraft:coal_ore\", \"minecraft:coal_block\"]}] 1",
+   "kept": false
+  },
+  {
+   "pos": [
+    -135,
+    62,
+    165
+   ],
+   "block": "command_block",
+   "facing": "up",
+   "auto": 0,
+   "command": "execute as @p at @s if entity @s[nbt={SelectedItem:{id:\"minecraft:iron_pickaxe\"}}] run item replace entity @s weapon.mainhand with minecraft:iron_pickaxe[minecraft:can_break={blocks:[\"minecraft:stone\",\"minecraft:cobblestone\", \"minecraft:coal_ore\", \"minecraft:coal_block\"]}] 1",
+   "kept": false
+  },
+  {
+   "pos": [
+    -135,
+    62,
+    169
+   ],
+   "block": "chain_command_block",
+   "facing": "west",
+   "auto": 0,
+   "command": "tp @p -140 66 168",
+   "kept": false
+  },
+  {
+   "pos": [
+    -134,
+    62,
+    169
+   ],
+   "block": "command_block",
+   "facing": "west",
+   "auto": 0,
+   "command": "execute if items entity @p[distance=..6] weapon.mainhand #pickaxes run tellraw @p [\"\",{\"text\":\"<intercom> \"},{\"text\":\"loud buzzer beeps \",\"italic\":true,\"color\":\"gray\"},{\"text\":\"Miner entering lift, ready lift operations\"}]",
+   "kept": false
+  },
+  {
+   "pos": [
+    -132,
+    28,
+    -80
+   ],
+   "block": "command_block",
+   "facing": "up",
+   "auto": 0,
+   "command": "execute unless data block -130 36 -77 Items[{Slot:0b}] run item replace block -130 36 -77 container.0 with iron_pickaxe[minecraft:unbreakable={},minecraft:can_break={blocks:[\"minecraft:stone\",\"minecraft:cobblestone\",\"minecraft:coal_ore\",\"minecraft:coal_block\"]}]",
+   "kept": false
+  },
+  {
+   "pos": [
+    -130,
+    28,
+    -111
+   ],
+   "block": "command_block",
+   "facing": "up",
+   "auto": 0,
+   "command": "execute unless data block -129 36 -108 Items[{Slot:0b}] run item replace block -129 36 -108 container.0 with iron_pickaxe[minecraft:unbreakable={},minecraft:can_break={blocks:[\"minecraft:stone\",\"minecraft:cobblestone\",\"minecraft:coal_ore\",\"minecraft:coal_block\"]}]",
+   "kept": false
+  },
+  {
+   "pos": [
+    -128,
+    28,
+    -113
+   ],
+   "block": "repeating_command_block",
+   "facing": "up",
+   "auto": 1,
+   "command": "scoreboard players set room10 room 1",
+   "kept": false
+  },
+  {
+   "pos": [
+    -128,
+    28,
+    -80
+   ],
+   "block": "repeating_command_block",
+   "facing": "up",
+   "auto": 1,
+   "command": "execute if entity @a[x=-137,y=27,z=-91,dx=14,dy=22,dz=31] run scoreboard players set room00 room 0",
+   "kept": false
+  },
+  {
+   "pos": [
+    -128,
+    29,
+    -113
+   ],
+   "block": "chain_command_block",
+   "facing": "south",
+   "auto": 1,
+   "command": "execute if entity @a[x=-137,y=27,z=-122,dx=14,dy=22,dz=31] run scoreboard players set room10 room 0",
+   "kept": false
+  },
+  {
+   "pos": [
+    -128,
+    29,
+    -80
+   ],
+   "block": "chain_command_block",
+   "facing": "up",
+   "auto": 1,
+   "command": "execute unless entity @a[x=-137,y=27,z=-91,dx=14,dy=22,dz=31] run scoreboard players set room00 room 1",
+   "kept": false
+  },
+  {
+   "pos": [
+    -128,
+    30,
+    -80
+   ],
+   "block": "chain_command_block",
+   "facing": "up",
+   "auto": 1,
+   "command": "execute if entity @a[x=-137,y=27,z=-91,dx=14,dy=22,dz=31] run scoreboard players set room00 room 0",
+   "kept": false
+  },
+  {
+   "pos": [
+    -127,
+    41,
+    -117
+   ],
+   "block": "command_block",
+   "facing": "east",
+   "auto": 0,
+   "command": "/setblock -127 28 -105 minecraft:redstone_block",
+   "kept": false
+  },
+  {
+   "pos": [
+    -127,
+    41,
+    -112
+   ],
+   "block": "command_block",
+   "facing": "east",
+   "auto": 0,
+   "command": "/tp @p -135 68 168",
+   "kept": false
+  },
+  {
+   "pos": [
+    -127,
+    41,
+    -86
+   ],
+   "block": "command_block",
+   "facing": "north",
+   "auto": 0,
+   "command": "/setblock -128 28 -74 minecraft:redstone_block",
+   "kept": false
+  },
+  {
+   "pos": [
+    -127,
+    41,
+    -81
+   ],
+   "block": "command_block",
+   "facing": "east",
+   "auto": 0,
+   "command": "/tp @p -135 68 168",
+   "kept": false
+  },
+  {
+   "pos": [
+    -125,
+    41,
+    -115
+   ],
+   "block": "command_block",
+   "facing": "east",
+   "auto": 0,
+   "command": "/setblock -127 28 -105 air",
+   "kept": false
+  },
+  {
+   "pos": [
+    -125,
+    41,
+    -84
+   ],
+   "block": "command_block",
+   "facing": "east",
+   "auto": 0,
+   "command": "/setblock -128 28 -74 air",
+   "kept": false
+  },
+  {
+   "pos": [
+    -119,
+    10,
+    -115
+   ],
+   "block": "chain_command_block",
+   "facing": "north",
+   "auto": 0,
+   "command": "/tp @p -113 66 37",
+   "kept": false
+  },
+  {
+   "pos": [
+    -119,
+    10,
+    -114
+   ],
+   "block": "command_block",
+   "facing": "north",
+   "auto": 0,
+   "command": "/give @p minecraft:gold_ingot 10",
+   "kept": false
+  },
+  {
+   "pos": [
+    -117,
+    -3,
+    -30
+   ],
+   "block": "repeating_command_block",
+   "facing": "east",
+   "auto": 1,
+   "command": "/effect give @a[x=-131,y=-1,z=-114,dx=24,dy=0,dz=103] minecraft:regeneration 10 4 true",
+   "kept": false
+  },
+  {
+   "pos": [
+    -116,
+    -3,
+    -30
+   ],
+   "block": "chain_command_block",
+   "facing": "east",
+   "auto": 1,
+   "command": "/tp @a[x=-131,y=-1,z=-114,dx=24,dy=0,dz=103] -113 66 37",
+   "kept": false
+  },
+  {
+   "pos": [
+    -116,
+    65,
+    169
+   ],
+   "block": "command_block",
+   "facing": "north",
+   "auto": 0,
+   "command": "give @p minecraft:written_book[minecraft:written_book_content={  title:\"Saver Badge\",  author:\"Game\",  resolved:true,  pages:[    {      raw:{        text:\"You learned budgeting and money planning to save your hard earned money, you got 5 bread to help you along your way.\"      }    }  ]}]",
+   "kept": false
+  },
+  {
+   "pos": [
+    -116,
+    66,
+    37
+   ],
+   "block": "command_block",
+   "facing": "south",
+   "auto": 0,
+   "command": "/tp @p -118 12 -15",
+   "kept": false
+  },
+  {
+   "pos": [
+    -115,
+    -7,
+    -74
+   ],
+   "block": "repeating_command_block",
+   "facing": "east",
+   "auto": 1,
+   "command": "execute as @a[tag=admin,scores={tphub=1..}] run tp @s 583 72 115",
+   "kept": false
+  },
+  {
+   "pos": [
+    -115,
+    -3,
+    -59
+   ],
+   "block": "repeating_command_block",
+   "facing": "east",
+   "auto": 1,
+   "command": "execute as @a[x=-136,y=-2,z=-122,dx=37,dy=25,dz=110] run data merge entity @s {FallDistance:0f}",
+   "kept": false
+  },
+  {
+   "pos": [
+    -114,
+    -7,
+    -74
+   ],
+   "block": "chain_command_block",
+   "facing": "east",
+   "auto": 1,
+   "command": "execute as @a[tag=admin,scores={tphub=1..}] run scoreboard players set @s tphub 0",
+   "kept": false
+  },
+  {
+   "pos": [
+    -113,
+    -7,
+    -74
+   ],
+   "block": "chain_command_block",
+   "facing": "east",
+   "auto": 1,
+   "command": "execute as @a[tag=admin] run scoreboard players enable @s tphub",
+   "kept": false
+  },
+  {
+   "pos": [
+    -111,
+    61,
+    151
+   ],
+   "block": "chain_command_block",
+   "facing": "east",
+   "auto": 1,
+   "command": "/execute as @a[scores={stage=2,t=0}] run tellraw @s {\"text\":\"Late. 500 deducted. Moving to rent.\"}",
+   "kept": false
+  },
+  {
+   "pos": [
+    -111,
+    61,
+    152
+   ],
+   "block": "chain_command_block",
+   "facing": "east",
+   "auto": 1,
+   "command": "/execute as @a[scores={stage=2,t=1}] run scoreboard players remove @s money 500",
+   "kept": false
+  },
+  {
+   "pos": [
+    -111,
+    61,
+    153
+   ],
+   "block": "chain_command_block",
+   "facing": "east",
+   "auto": 1,
+   "command": "/execute as @a[scores={stage=2,t=2}] run scoreboard players set @s late 500",
+   "kept": false
+  },
+  {
+   "pos": [
+    -111,
+    62,
+    151
+   ],
+   "block": "chain_command_block",
+   "facing": "down",
+   "auto": 1,
+   "command": "/execute as @a[scores={stage=1,t=0}] run scoreboard players set @s t 100",
+   "kept": false
+  },
+  {
+   "pos": [
+    -111,
+    62,
+    152
+   ],
+   "block": "chain_command_block",
+   "facing": "down",
+   "auto": 1,
+   "command": "/execute as @a[scores={stage=1,t=0}] run scoreboard players set @s stage 2",
+   "kept": false
+  },
+  {
+   "pos": [
+    -111,
+    62,
+    153
+   ],
+   "block": "chain_command_block",
+   "facing": "down",
+   "auto": 1,
+   "command": "/execute as @a[scores={stage=1,t=0}] run tellraw @s {\"text\":\"Day's over. Clock out now (5 seconds) or incur a 500 late fee.\"}",
+   "kept": false
+  },
+  {
+   "pos": [
+    -111,
+    63,
+    151
+   ],
+   "block": "repeating_command_block",
+   "facing": "down",
+   "auto": 1,
+   "command": "/execute as @a[scores={stage=1..,tick=20..}] run scoreboard players set @s tick 0",
+   "kept": false
+  },
+  {
+   "pos": [
+    -111,
+    63,
+    152
+   ],
+   "block": "repeating_command_block",
+   "facing": "down",
+   "auto": 1,
+   "command": "/execute as @a[scores={stage=1..}] run scoreboard players add @s tick 1",
+   "kept": false
+  },
+  {
+   "pos": [
+    -111,
+    63,
+    153
+   ],
+   "block": "repeating_command_block",
+   "facing": "down",
+   "auto": 1,
+   "command": "/execute as @a[scores={stage=1..,t=1..}] run scoreboard players remove @s t 1",
+   "kept": false
+  },
+  {
+   "pos": [
+    -110,
+    61,
+    151
+   ],
+   "block": "chain_command_block",
+   "facing": "east",
+   "auto": 1,
+   "command": "/execute as @a[scores={stage=2,t=0}] run scoreboard players set @s rent 700",
+   "kept": false
+  },
+  {
+   "pos": [
+    -110,
+    61,
+    152
+   ],
+   "block": "chain_command_block",
+   "facing": "east",
+   "auto": 1,
+   "command": "/execute as @a[scores={stage=2,t=0}] run scoreboard players set @s t 100",
+   "kept": false
+  },
+  {
+   "pos": [
+    -110,
+    61,
+    153
+   ],
+   "block": "chain_command_block",
+   "facing": "east",
+   "auto": 1,
+   "command": "execute as @a[scores={claimReward=1..}] run scoreboard players add @s money 100",
+   "kept": false
+  },
+  {
+   "pos": [
+    -109,
+    61,
+    151
+   ],
+   "block": "chain_command_block",
+   "facing": "east",
+   "auto": 1,
+   "command": "/execute as @a[scores={stage=5,t=0}] run tellraw @s {\"text\":\"Fees overdue. Fees will increase each second (x2/sec).\"}",
+   "kept": false
+  },
+  {
+   "pos": [
+    -109,
+    61,
+    152
+   ],
+   "block": "chain_command_block",
+   "facing": "east",
+   "auto": 1,
+   "command": "/execute as @a[scores={stage=3,t=0}] run scoreboard players set @s stage 4",
+   "kept": false
+  },
+  {
+   "pos": [
+    -109,
+    61,
+    153
+   ],
+   "block": "chain_command_block",
+   "facing": "east",
+   "auto": 1,
+   "command": "/execute as @a[scores={stage=3,t=0}] run tellraw @s {\"text\":\"Rent overdue. Rent will increase each second (x1.5/sec).\"}",
+   "kept": false
+  },
+  {
+   "pos": [
+    -108,
+    61,
+    151
+   ],
+   "block": "chain_command_block",
+   "facing": "east",
+   "auto": 1,
+   "command": "/execute as @a[scores={stage=4,tick=0}] run scoreboard players operation @s rent /= $two tmp",
+   "kept": false
+  },
+  {
+   "pos": [
+    -108,
+    61,
+    152
+   ],
+   "block": "chain_command_block",
+   "facing": "east",
+   "auto": 1,
+   "command": "/execute as @a[scores={stage=4,tick=1}] run scoreboard players operation @s rent *= $three tmp",
+   "kept": false
+  },
+  {
+   "pos": [
+    -108,
+    61,
+    153
+   ],
+   "block": "chain_command_block",
+   "facing": "east",
+   "auto": 1,
+   "command": "/execute as @a[scores={stage=5,t=0}] run scoreboard players set @s stage 6",
+   "kept": false
+  },
+  {
+   "pos": [
+    -107,
+    61,
+    151
+   ],
+   "block": "chain_command_block",
+   "facing": "east",
+   "auto": 1,
+   "command": "/execute as @a[scores={stage=6,tick=0}] run tellraw @s [{\"text\":\"Fees are now \"},{\"score\":{\"name\":\"@s\",\"objective\":\"fees\"}}]",
+   "kept": false
+  },
+  {
+   "pos": [
+    -107,
+    61,
+    152
+   ],
+   "block": "chain_command_block",
+   "facing": "east",
+   "auto": 1,
+   "command": "/execute as @a[scores={stage=6,tick=0}] run scoreboard players operation @s fees *= $two tmp",
+   "kept": false
+  },
+  {
+   "pos": [
+    -107,
+    61,
+    153
+   ],
+   "block": "chain_command_block",
+   "facing": "east",
+   "auto": 1,
+   "command": "/execute as @a[scores={stage=4,tick=0}] run tellraw @s [{\"text\":\"Rent is now \"},{\"score\":{\"name\":\"@s\",\"objective\":\"rent\"}}]",
+   "kept": false
+  },
+  {
+   "pos": [
+    -106,
+    61,
+    151
+   ],
+   "block": "chain_command_block",
+   "facing": "east",
+   "auto": 1,
+   "command": "scoreboard players add @a claimReward 0",
+   "kept": false
+  },
+  {
+   "pos": [
+    -106,
+    61,
+    152
+   ],
+   "block": "chain_command_block",
+   "facing": "east",
+   "auto": 1,
+   "command": "execute as @a[scores={money=200..,moneyBadgeClaimed=0}] run give @s minecraft:written_book[minecraft:written_book_content={  title:\"Monetary Master Badge\",  author:\"Game\",  resolved:true,  pages:[    {      raw:{        text:\"You have been given $100\"      }    }  ]}]",
+   "kept": false
+  },
+  {
+   "pos": [
+    -106,
+    61,
+    153
+   ],
+   "block": "chain_command_block",
+   "facing": "east",
+   "auto": 1,
+   "command": "scoreboard players set @a[scores={claimReward=1..}] claimReward 0",
+   "kept": false
+  },
+  {
+   "pos": [
+    -105,
+    61,
+    151
+   ],
+   "block": "chain_command_block",
+   "facing": "east",
+   "auto": 1,
+   "command": "scoreboard players enable @a claimReward",
+   "kept": false
+  },
+  {
+   "pos": [
+    -105,
+    61,
+    152
+   ],
+   "block": "chain_command_block",
+   "facing": "east",
+   "auto": 1,
+   "command": "execute as @a[scores={money=200..,moneyBadgeClaimed=0}] run scoreboard players add @s money 100",
+   "kept": false
+  },
+  {
+   "pos": [
+    -105,
+    61,
+    153
+   ],
+   "block": "chain_command_block",
+   "facing": "east",
+   "auto": 1,
+   "command": "scoreboard players add @a moneyBadgeClaimed 0",
+   "kept": false
+  },
+  {
+   "pos": [
+    -104,
+    61,
+    152
+   ],
+   "block": "chain_command_block",
+   "facing": "east",
+   "auto": 1,
+   "command": "scoreboard players set @a[scores={money=200..,moneyBadgeClaimed=0}] moneyBadgeClaimed 1",
+   "kept": false
+  },
+  {
+   "pos": [
+    -104,
+    61,
+    153
+   ],
+   "block": "chain_command_block",
+   "facing": "east",
+   "auto": 1,
+   "command": "scoreboard players add @a gotCoal 0",
+   "kept": false
+  },
+  {
+   "pos": [
+    -103,
+    61,
+    152
+   ],
+   "block": "chain_command_block",
+   "facing": "east",
+   "auto": 1,
+   "command": "execute as @a[scores={gotCoal=0}] if items entity @s hotbar.* minecraft:coal run scoreboard players set @s gotCoal 1",
+   "kept": false
+  },
+  {
+   "pos": [
+    -102,
+    61,
+    152
+   ],
+   "block": "chain_command_block",
+   "facing": "east",
+   "auto": 1,
+   "command": "execute as @a[scores={gotCoal=1}] run give @s minecraft:written_book[minecraft:written_book_content={  title:\"Perseverance Badge\",  author:\"Game\",  resolved:true,  pages:[    {      raw:{        text:\"Despite the hard labour conditions, you push through and earn your keep\"      }    }  ]}]",
+   "kept": false
+  },
+  {
+   "pos": [
+    -101,
+    27,
+    -84
+   ],
+   "block": "command_block",
+   "facing": "up",
+   "auto": 0,
+   "command": "execute unless data block -102 36 -76 Items[{Slot:0b}] run item replace block -102 36 -76 container.0 with iron_pickaxe[minecraft:unbreakable={},minecraft:can_break={blocks:[\"minecraft:stone\",\"minecraft:cobblestone\",\"minecraft:coal_ore\",\"minecraft:coal_block\"]}]",
+   "kept": false
+  },
+  {
+   "pos": [
+    -101,
+    61,
+    152
+   ],
+   "block": "chain_command_block",
+   "facing": "east",
+   "auto": 1,
+   "command": "execute as @a[scores={gotCoal=1}] run scoreboard players set @s gotCoal 2",
+   "kept": false
+  },
+  {
+   "pos": [
+    -100,
+    27,
+    -82
+   ],
+   "block": "repeating_command_block",
+   "facing": "up",
+   "auto": 1,
+   "command": "execute if entity @a[x=-110,y=27,z=-90,dx=14,dy=22,dz=31] run scoreboard players set room01 room 0",
+   "kept": false
+  },
+  {
+   "pos": [
+    -100,
+    28,
+    -112
+   ],
+   "block": "repeating_command_block",
+   "facing": "up",
+   "auto": 1,
+   "command": "scoreboard players set room11 room 1",
+   "kept": false
+  },
+  {
+   "pos": [
+    -100,
+    28,
+    -82
+   ],
+   "block": "chain_command_block",
+   "facing": "up",
+   "auto": 1,
+   "command": "execute unless entity @a[x=-110,y=27,z=-90,dx=14,dy=22,dz=31] run scoreboard players set room01 room 1",
+   "kept": false
+  },
+  {
+   "pos": [
+    -100,
+    29,
+    -112
+   ],
+   "block": "chain_command_block",
+   "facing": "up",
+   "auto": 1,
+   "command": "execute if entity @a[x=-109,y=28,z=-120,dx=14,dy=22,dz=31] run scoreboard players set room11 room 0",
+   "kept": false
+  },
+  {
+   "pos": [
+    -100,
+    29,
+    -82
+   ],
+   "block": "chain_command_block",
+   "facing": "up",
+   "auto": 1,
+   "command": "execute if entity @a[x=-110,y=27,z=-90,dx=14,dy=22,dz=31] run scoreboard players set room01 room 0",
+   "kept": false
+  },
+  {
+   "pos": [
+    -100,
+    41,
+    -116
+   ],
+   "block": "command_block",
+   "facing": "up",
+   "auto": 0,
+   "command": "/setblock -100 28 -104 minecraft:redstone_block",
+   "kept": false
+  },
+  {
+   "pos": [
+    -100,
+    41,
+    -112
+   ],
+   "block": "command_block",
+   "facing": "east",
+   "auto": 0,
+   "command": "/tp @p -135 68 168",
+   "kept": false
+  },
+  {
+   "pos": [
+    -100,
+    41,
+    -85
+   ],
+   "block": "command_block",
+   "facing": "east",
+   "auto": 0,
+   "command": "/setblock -100 28 -73 minecraft:redstone_block",
+   "kept": false
+  },
+  {
+   "pos": [
+    -100,
+    41,
+    -81
+   ],
+   "block": "command_block",
+   "facing": "east",
+   "auto": 0,
+   "command": "/tp @p -135 68 168",
+   "kept": false
+  },
+  {
+   "pos": [
+    -98,
+    28,
+    -112
+   ],
+   "block": "command_block",
+   "facing": "south",
+   "auto": 0,
+   "command": "execute unless data block -102 36 -107 Items[{Slot:0b}] run item replace block -102 36 -107 container.0 with iron_pickaxe[minecraft:unbreakable={},minecraft:can_break={blocks:[\"minecraft:stone\",\"minecraft:cobblestone\",\"minecraft:coal_ore\",\"minecraft:coal_block\"]}]",
+   "kept": false
+  },
+  {
+   "pos": [
+    -98,
+    41,
+    -114
+   ],
+   "block": "command_block",
+   "facing": "up",
+   "auto": 0,
+   "command": "/setblock -100 28 -104 air",
+   "kept": false
+  },
+  {
+   "pos": [
+    -98,
+    41,
+    -83
+   ],
+   "block": "command_block",
+   "facing": "east",
+   "auto": 0,
+   "command": "/setblock -100 28 -73 minecraft:air",
+   "kept": false
+  },
+  {
+   "pos": [
+    -50,
+    62,
+    206
+   ],
+   "block": "chain_command_block",
+   "facing": "north",
+   "auto": 1,
+   "command": "execute as @p if entity @s[tag=!billbot_intro] run tag @s add billbot_intro",
+   "kept": false
+  },
+  {
+   "pos": [
+    -48,
+    62,
+    206
+   ],
+   "block": "chain_command_block",
+   "facing": "north",
+   "auto": 1,
+   "command": "execute as @p if entity @s[tag=!billbot_intro] run tag @s add billbot_intro",
+   "kept": false
+  },
+  {
+   "pos": [
+    -45,
+    62,
+    191
+   ],
+   "block": "chain_command_block",
+   "facing": "east",
+   "auto": 1,
+   "command": "kill @e[tag=lootCart]",
+   "kept": false
+  },
+  {
+   "pos": [
+    -45,
+    63,
+    191
+   ],
+   "block": "chain_command_block",
+   "facing": "down",
+   "auto": 1,
+   "command": "data modify entity @e[tag=lootCart,limit=1] Items set from block -44 62 192 Items",
+   "kept": false
+  },
+  {
+   "pos": [
+    -13,
+    135,
+    17
+   ],
+   "block": "chain_command_block",
+   "facing": "down",
+   "auto": 1,
+   "command": "/setblock ~1 ~ ~ minecraft:redstone_block",
+   "kept": false
+  },
+  {
+   "pos": [
+    -13,
+    136,
+    17
+   ],
+   "block": "command_block",
+   "facing": "down",
+   "auto": 0,
+   "command": "/msg @p You want to know more about how the dam works? Ill take you to the office!",
+   "kept": false
+  },
+  {
+   "pos": [
+    -10,
+    59,
+    194
+   ],
+   "block": "command_block",
+   "facing": "west",
+   "auto": 0,
+   "command": "resetmoney @p",
+   "kept": false
+  },
+  {
+   "pos": [
+    -10,
+    80,
+    200
+   ],
+   "block": "command_block",
+   "facing": "up",
+   "auto": 0,
+   "command": "/scoreboard players set @p kindness 0",
+   "kept": false
+  },
+  {
+   "pos": [
+    -10,
+    135,
+    33
+   ],
+   "block": "command_block",
+   "facing": "south",
+   "auto": 0,
+   "command": "/tp @p 58 135 1000",
+   "kept": false
+  },
+  {
+   "pos": [
+    -8,
+    134,
+    16
+   ],
+   "block": "command_block",
+   "facing": "up",
+   "auto": 0,
+   "command": "/tp @p 123 66 -124",
+   "kept": false
+  },
+  {
+   "pos": [
+    -8,
+    135,
+    16
+   ],
+   "block": "chain_command_block",
+   "facing": "west",
+   "auto": 1,
+   "command": "/setblock -12 135 17 air",
+   "kept": false
+  },
+  {
+   "pos": [
+    -5,
+    70,
+    192
+   ],
+   "block": "repeating_command_block",
+   "facing": "up",
+   "auto": 1,
+   "command": "execute as @a[x=-13,y=74,z=186,dx=5,dy=8,dz=15] run effect give @s minecraft:slow_falling 5 0 true",
+   "kept": false
+  },
+  {
+   "pos": [
+    -5,
+    90,
+    69
+   ],
+   "block": "command_block",
+   "facing": "up",
+   "auto": 0,
+   "command": "say @p Geothermal energy works by tapping heat from beneath the Earth\u2019s surface to produce steam or hot water that spins turbines to generate electricity or provides direct heating. -BillBot",
+   "kept": false
+  },
+  {
+   "pos": [
+    -3,
+    138,
+    -18
+   ],
+   "block": "command_block",
+   "facing": "up",
+   "auto": 0,
+   "command": "/tp @p 123 67 -125",
+   "kept": false
+  },
+  {
+   "pos": [
+    -2,
+    89,
+    83
+   ],
+   "block": "command_block",
+   "facing": "up",
+   "auto": 0,
+   "command": "scoreboard players set @p stage 1",
+   "kept": false
+  },
+  {
+   "pos": [
+    -2,
+    90,
+    78
+   ],
+   "block": "command_block",
+   "facing": "south",
+   "auto": 0,
+   "command": "execute as @p if score @s stage matches 2 run scoreboard players set @s tmp 1000",
+   "kept": false
+  },
+  {
+   "pos": [
+    -2,
+    138,
+    -18
+   ],
+   "block": "command_block",
+   "facing": "up",
+   "auto": 0,
+   "command": "/tp @p 123 67 -125",
+   "kept": false
+  },
+  {
+   "pos": [
+    -1,
+    90,
+    78
+   ],
+   "block": "command_block",
+   "facing": "south",
+   "auto": 0,
+   "command": "execute as @p if score @s stage matches 2 run scoreboard players operation @s tmp -= @s late",
+   "kept": false
+  },
+  {
+   "pos": [
+    0,
+    89,
+    83
+   ],
+   "block": "command_block",
+   "facing": "up",
+   "auto": 0,
+   "command": "scoreboard players set @p t 200",
+   "kept": false
+  },
+  {
+   "pos": [
+    0,
+    90,
+    78
+   ],
+   "block": "command_block",
+   "facing": "south",
+   "auto": 0,
+   "command": "execute as @p if score @s stage matches 2 run scoreboard players operation @s money += @s tmp",
+   "kept": false
+  },
+  {
+   "pos": [
+    2,
+    89,
+    83
+   ],
+   "block": "command_block",
+   "facing": "up",
+   "auto": 0,
+   "command": "scoreboard players set @p late 0",
+   "kept": false
+  },
+  {
+   "pos": [
+    2,
+    92,
+    98
+   ],
+   "block": "command_block",
+   "facing": "north",
+   "auto": 0,
+   "command": "tp @p[level=60..] 319 123 -152",
+   "kept": false
+  },
+  {
+   "pos": [
+    4,
+    89,
+    83
+   ],
+   "block": "command_block",
+   "facing": "south",
+   "auto": 0,
+   "command": "tellraw @p {\"text\": \"You clocked in for your day job\"}",
+   "kept": false
+  },
+  {
+   "pos": [
+    4,
+    91,
+    71
+   ],
+   "block": "command_block",
+   "facing": "up",
+   "auto": 0,
+   "command": "say <Bi11Bot> Alex, This factory is more sustainable because it runs on Geothermal energy. ",
+   "kept": false
+  },
+  {
+   "pos": [
+    4,
+    92,
+    100
+   ],
+   "block": "command_block",
+   "facing": "north",
+   "auto": 0,
+   "command": "/execute as @p[scores={xpLevel=..59}] run tellraw @s {\"text\":\"Must wait before entering factory again\",\"color\":\"red\"}",
+   "kept": false
+  },
+  {
+   "pos": [
+    5,
+    90,
+    69
+   ],
+   "block": "repeating_command_block",
+   "facing": "up",
+   "auto": 1,
+   "command": "/data modify block 7 92 69 Items set value [{Slot:0b,id:\"minecraft:coal_block\",Count:64}]",
+   "kept": false
+  },
+  {
+   "pos": [
+    6,
+    90,
+    69
+   ],
+   "block": "chain_command_block",
+   "facing": "up",
+   "auto": 1,
+   "command": "/data modify block 7 92 69 Items[{Slot:0b}].Count set value 64 ",
+   "kept": false
+  },
+  {
+   "pos": [
+    14,
+    77,
+    -54
+   ],
+   "block": "repeating_command_block",
+   "facing": "east",
+   "auto": 1,
+   "command": "execute as @a[tag=admin,scores={tphub=1..}] run tp @s 583 72 115",
+   "kept": false
+  },
+  {
+   "pos": [
+    15,
+    77,
+    -54
+   ],
+   "block": "chain_command_block",
+   "facing": "east",
+   "auto": 1,
+   "command": "execute as @a[tag=admin,scores={tphub=1..}] run scoreboard players set @s tphub 0",
+   "kept": false
+  },
+  {
+   "pos": [
+    15,
+    93,
+    53
+   ],
+   "block": "command_block",
+   "facing": "east",
+   "auto": 0,
+   "command": "/execute as @p if score @s stage matches 3..4 run scoreboard players set @s stage 5",
+   "kept": false
+  },
+  {
+   "pos": [
+    16,
+    77,
+    -54
+   ],
+   "block": "chain_command_block",
+   "facing": "east",
+   "auto": 1,
+   "command": "execute as @a[tag=admin] run scoreboard players enable @s tphub",
+   "kept": false
+  },
+  {
+   "pos": [
+    17,
+    93,
+    51
+   ],
+   "block": "command_block",
+   "facing": "east",
+   "auto": 0,
+   "command": "/execute as @p if score @s stage matches 3..4 run scoreboard players operation @s money -= @s rent",
+   "kept": false
+  },
+  {
+   "pos": [
+    19,
+    93,
+    51
+   ],
+   "block": "command_block",
+   "facing": "south",
+   "auto": 0,
+   "command": "/execute as @p if score @s stage matches 3..4 run scoreboard players set @s t 100",
+   "kept": false
+  },
+  {
+   "pos": [
+    20,
+    93,
+    51
+   ],
+   "block": "command_block",
+   "facing": "south",
+   "auto": 0,
+   "command": "/execute as @p if score @s stage matches 3..4 run scoreboard players set @s fees 100",
+   "kept": false
+  },
+  {
+   "pos": [
+    21,
+    93,
+    51
+   ],
+   "block": "command_block",
+   "facing": "south",
+   "auto": 0,
+   "command": "/execute as @p if score @s stage matches 3..4 run tellraw @s {\"text\":\"Rent paid. Now pay other fees in 5 seconds.\"}",
+   "kept": false
+  },
+  {
+   "pos": [
+    27,
+    90,
+    55
+   ],
+   "block": "chain_command_block",
+   "facing": "up",
+   "auto": 1,
+   "command": "/give @p minecraft:cake 1",
+   "kept": false
+  },
+  {
+   "pos": [
+    28,
+    90,
+    55
+   ],
+   "block": "command_block",
+   "facing": "west",
+   "auto": 0,
+   "command": "execute as @p if score @s money matches 100.. run scoreboard players remove @s money 100",
+   "kept": false
+  },
+  {
+   "pos": [
+    30,
+    93,
+    52
+   ],
+   "block": "repeating_command_block",
+   "facing": "up",
+   "auto": 1,
+   "command": "/data merge block 32 93 56 {Items:[{Slot:0b,id:\"minecraft:name_tag\",Count:1b}]}",
+   "kept": false
+  },
+  {
+   "pos": [
+    31,
+    91,
+    74
+   ],
+   "block": "command_block",
+   "facing": "east",
+   "auto": 0,
+   "command": "/execute as @p if score @s stage matches 5..6 run scoreboard players set @s stage 0",
+   "kept": false
+  },
+  {
+   "pos": [
+    33,
+    91,
+    72
+   ],
+   "block": "command_block",
+   "facing": "up",
+   "auto": 0,
+   "command": "/execute as @p if score @s stage matches 5..6 run tellraw @s {\"text\":\"Fees paid. Day complete.\"}",
+   "kept": false
+  },
+  {
+   "pos": [
+    34,
+    91,
+    72
+   ],
+   "block": "command_block",
+   "facing": "south",
+   "auto": 0,
+   "command": "/execute as @p if score @s stage matches 5..6 run scoreboard players set @s t 0",
+   "kept": false
+  },
+  {
+   "pos": [
+    35,
+    91,
+    72
+   ],
+   "block": "command_block",
+   "facing": "south",
+   "auto": 0,
+   "command": "/execute as @p if score @s stage matches 5..6 run scoreboard players operation @s money -= @s fees",
+   "kept": false
+  },
+  {
+   "pos": [
+    35,
+    147,
+    501
+   ],
+   "block": "command_block",
+   "facing": "south",
+   "auto": 0,
+   "command": "scoreboard objectives add lightning dummy",
+   "kept": true
+  },
+  {
+   "pos": [
+    36,
+    89,
+    59
+   ],
+   "block": "chain_command_block",
+   "facing": "west",
+   "auto": 1,
+   "command": "/tp @p 57 149 1095",
+   "kept": false
+  },
+  {
+   "pos": [
+    36,
+    90,
+    57
+   ],
+   "block": "command_block",
+   "facing": "south",
+   "auto": 0,
+   "command": "execute as @p unless entity @s[nbt={Inventory:[{id:\"minecraft:name_tag\"}]}] run tellraw @s {\"text\":\"You need a ticket!\",\"color\":\"red\"}",
+   "kept": false
+  },
+  {
+   "pos": [
+    36,
+    91,
+    101
+   ],
+   "block": "command_block",
+   "facing": "west",
+   "auto": 0,
+   "command": "execute as @p run tellraw @s {\"text\":\"THE OLD OAK \u2014 For generations, this tree stood tall\u2014a canopy of shade, a home for countless creatures, and a landmark of quiet beauty.\",\"color\":\"gold\"}",
+   "kept": false
+  },
+  {
+   "pos": [
+    37,
+    89,
+    59
+   ],
+   "block": "chain_command_block",
+   "facing": "west",
+   "auto": 1,
+   "command": "clear @p minecraft:name_tag 1",
+   "kept": false
+  },
+  {
+   "pos": [
+    37,
+    147,
+    501
+   ],
+   "block": "command_block",
+   "facing": "south",
+   "auto": 0,
+   "command": "scoreboard objectives add skelly dummy",
+   "kept": true
+  },
+  {
+   "pos": [
+    38,
+    89,
+    59
+   ],
+   "block": "command_block",
+   "facing": "west",
+   "auto": 0,
+   "command": "execute as @p if entity @s[nbt={Inventory:[{id:\"minecraft:name_tag\"}]}]",
+   "kept": false
+  },
+  {
+   "pos": [
+    38,
+    95,
+    118
+   ],
+   "block": "command_block",
+   "facing": "up",
+   "auto": 0,
+   "command": "tp Billbot 38 96 117",
+   "kept": false
+  },
+  {
+   "pos": [
+    39,
+    147,
+    501
+   ],
+   "block": "repeating_command_block",
+   "facing": "up",
+   "auto": 1,
+   "command": "execute as @e[type=item,nbt={Item:{id:\"minecraft:diamond\"}}] at @s if block ~ ~-1 ~ minecraft:bone_block run scoreboard players add @s skelly 1",
+   "kept": true
+  },
+  {
+   "pos": [
+    39,
+    148,
+    501
+   ],
+   "block": "chain_command_block",
+   "facing": "up",
+   "auto": 1,
+   "command": "execute at @e[name=diamond,scores={skelly=1..10}] run particle minecraft:crit ~ ~ ~ 0.2 0.2 0.2 0.1 10",
+   "kept": true
+  },
+  {
+   "pos": [
+    39,
+    149,
+    501
+   ],
+   "block": "chain_command_block",
+   "facing": "up",
+   "auto": 1,
+   "command": "execute at @e[type=item,nbt={Item:{id:\"minecraft:diamond\"}},scores={skelly=1..10}] run playsound minecraft:block.fire.extinguish master @a ~ ~ ~",
+   "kept": true
+  },
+  {
+   "pos": [
+    39,
+    150,
+    501
+   ],
+   "block": "chain_command_block",
+   "facing": "up",
+   "auto": 1,
+   "command": "execute as @e[type=item,nbt={Item:{id:\"minecraft:diamond\"}},scores={skelly=11},tag=!struck] at @s run summon minecraft:lightning_bolt",
+   "kept": true
+  },
+  {
+   "pos": [
+    40,
+    89,
+    104
+   ],
+   "block": "command_block",
+   "facing": "east",
+   "auto": 0,
+   "command": "/xp add @a[x=-26,y=92,z=52,dx=137,dy=30,dz=138] 1 levels",
+   "kept": false
+  },
+  {
+   "pos": [
+    41,
+    89,
+    104
+   ],
+   "block": "chain_command_block",
+   "facing": "east",
+   "auto": 0,
+   "command": "/xp set @a[x=-26,y=92,z=52,dx=137,dy=30,dz=138,level=61..] 60 levels",
+   "kept": false
+  },
+  {
+   "pos": [
+    50,
+    122,
+    1034
+   ],
+   "block": "repeating_command_block",
+   "facing": "east",
+   "auto": 1,
+   "command": "execute as @a[tag=admin,scores={tphub=1..}] run tp @s 583 72 115",
+   "kept": false
+  },
+  {
+   "pos": [
+    51,
+    122,
+    1034
+   ],
+   "block": "chain_command_block",
+   "facing": "east",
+   "auto": 1,
+   "command": "execute as @a[tag=admin,scores={tphub=1..}] run scoreboard players set @s tphub 0",
+   "kept": false
+  },
+  {
+   "pos": [
+    52,
+    122,
+    1034
+   ],
+   "block": "chain_command_block",
+   "facing": "east",
+   "auto": 1,
+   "command": "execute as @a[tag=admin] run scoreboard players enable @s tphub",
+   "kept": false
+  },
+  {
+   "pos": [
+    68,
+    65,
+    153
+   ],
+   "block": "repeating_command_block",
+   "facing": "up",
+   "auto": 1,
+   "command": "execute if entity @a[x=78,y=64,z=147,dx=1,dy=3,dz=5] run setblock 79 63 152 minecraft:redstone_torch",
+   "kept": true
+  },
+  {
+   "pos": [
+    68,
+    65,
+    154
+   ],
+   "block": "repeating_command_block",
+   "facing": "up",
+   "auto": 1,
+   "command": "execute if entity @a[x=75,y=64,z=147,dx=1,dy=3,dz=4] run setblock 75 63 152 minecraft:redstone_torch",
+   "kept": true
+  },
+  {
+   "pos": [
+    68,
+    66,
+    153
+   ],
+   "block": "chain_command_block",
+   "facing": "east",
+   "auto": 1,
+   "command": "execute unless entity @a[x=78,y=64,z=147,dx=1,dy=3,dz=5] run setblock 79 63 152 air",
+   "kept": true
+  },
+  {
+   "pos": [
+    68,
+    66,
+    154
+   ],
+   "block": "chain_command_block",
+   "facing": "east",
+   "auto": 1,
+   "command": "execute unless entity @a[x=75,y=64,z=147,dx=1,dy=3,dz=4] run setblock 75 63 152 air",
+   "kept": true
+  },
+  {
+   "pos": [
+    72,
+    79,
+    93
+   ],
+   "block": "repeating_command_block",
+   "facing": "east",
+   "auto": 1,
+   "command": "execute as @a[tag=admin,scores={tphub=1..}] run tp @s 583 72 115",
+   "kept": false
+  },
+  {
+   "pos": [
+    73,
+    79,
+    93
+   ],
+   "block": "chain_command_block",
+   "facing": "east",
+   "auto": 1,
+   "command": "execute as @a[tag=admin,scores={tphub=1..}] run scoreboard players set @s tphub 0",
+   "kept": false
+  },
+  {
+   "pos": [
+    74,
+    79,
+    93
+   ],
+   "block": "chain_command_block",
+   "facing": "east",
+   "auto": 1,
+   "command": "execute as @a[tag=admin] run scoreboard players enable @s tphub",
+   "kept": false
+  },
+  {
+   "pos": [
+    74,
+    92,
+    130
+   ],
+   "block": "command_block",
+   "facing": "up",
+   "auto": 0,
+   "command": "tp @p 394 142 778",
+   "kept": false
+  },
+  {
+   "pos": [
+    75,
+    66,
+    145
+   ],
+   "block": "command_block",
+   "facing": "down",
+   "auto": 0,
+   "command": "/tp @p 92 93 112",
+   "kept": true
+  },
+  {
+   "pos": [
+    79,
+    66,
+    145
+   ],
+   "block": "command_block",
+   "facing": "west",
+   "auto": 0,
+   "command": "/tp @p 92 93 112",
+   "kept": true
+  },
+  {
+   "pos": [
+    81,
+    63,
+    153
+   ],
+   "block": "chain_command_block",
+   "facing": "north",
+   "auto": 1,
+   "command": "tag @a[tag=roomB] remove roomB",
+   "kept": true
+  },
+  {
+   "pos": [
+    81,
+    63,
+    154
+   ],
+   "block": "chain_command_block",
+   "facing": "north",
+   "auto": 1,
+   "command": "tag @a[tag=roomA] remove roomAtag ",
+   "kept": true
+  },
+  {
+   "pos": [
+    82,
+    62,
+    152
+   ],
+   "block": "command_block",
+   "facing": "south",
+   "auto": 0,
+   "command": "tag @a[x=75,y=64,z=147,dx=1,dy=3,dz=4] add roomA",
+   "kept": true
+  },
+  {
+   "pos": [
+    82,
+    62,
+    153
+   ],
+   "block": "chain_command_block",
+   "facing": "south",
+   "auto": 1,
+   "command": "tag @a[x=78,y=64,z=146,dx=1,dy=3,dz=5] add roomB",
+   "kept": true
+  },
+  {
+   "pos": [
+    82,
+    62,
+    154
+   ],
+   "block": "chain_command_block",
+   "facing": "up",
+   "auto": 1,
+   "command": "tp @a[tag=roomA] 79 65 151",
+   "kept": true
+  },
+  {
+   "pos": [
+    82,
+    63,
+    154
+   ],
+   "block": "chain_command_block",
+   "facing": "west",
+   "auto": 1,
+   "command": "tp @a[tag=roomB] 76 65 147",
+   "kept": true
+  },
+  {
+   "pos": [
+    86,
+    89,
+    93
+   ],
+   "block": "chain_command_block",
+   "facing": "south",
+   "auto": 1,
+   "command": "data remove block 86 90 91 Items[0]",
+   "kept": false
+  },
+  {
+   "pos": [
+    87,
+    89,
+    93
+   ],
+   "block": "repeating_command_block",
+   "facing": "west",
+   "auto": 1,
+   "command": "execute if data block 86 90 91 Items[0] run scoreboard players add @p kindness 1",
+   "kept": false
+  },
+  {
+   "pos": [
+    87,
+    134,
+    1039
+   ],
+   "block": "command_block",
+   "facing": "north",
+   "auto": 0,
+   "command": "/tp @p 123 66 -125",
+   "kept": false
+  },
+  {
+   "pos": [
+    92,
+    92,
+    115
+   ],
+   "block": "command_block",
+   "facing": "down",
+   "auto": 0,
+   "command": "/tp @p 77 65 155",
+   "kept": true
+  },
+  {
+   "pos": [
+    97,
+    133,
+    1030
+   ],
+   "block": "command_block",
+   "facing": "up",
+   "auto": 0,
+   "command": "execute as @a[x=86,y=136,z=1023,dx=19,dy=5,dz=26] run givemoney @s 100",
+   "kept": false
+  },
+  {
+   "pos": [
+    106,
+    138,
+    1035
+   ],
+   "block": "command_block",
+   "facing": "west",
+   "auto": 0,
+   "command": "/tp @p -10 81 193",
+   "kept": false
+  },
+  {
+   "pos": [
+    106,
+    138,
+    1037
+   ],
+   "block": "command_block",
+   "facing": "west",
+   "auto": 0,
+   "command": "/tp @p 634 65 294",
+   "kept": false
+  },
+  {
+   "pos": [
+    123,
+    64,
+    -151
+   ],
+   "block": "command_block",
+   "facing": "up",
+   "auto": 0,
+   "command": "say Is this the Alpha Dynamics headquarters?",
+   "kept": false
+  },
+  {
+   "pos": [
+    123,
+    64,
+    -125
+   ],
+   "block": "command_block",
+   "facing": "up",
+   "auto": 0,
+   "command": "say Woah! How did I get here?",
+   "kept": false
+  },
+  {
+   "pos": [
+    127,
+    64,
+    -137
+   ],
+   "block": "command_block",
+   "facing": "up",
+   "auto": 0,
+   "command": "say It feels familiar for some reason...",
+   "kept": false
+  },
+  {
+   "pos": [
+    129,
+    64,
+    -125
+   ],
+   "block": "command_block",
+   "facing": "up",
+   "auto": 0,
+   "command": "say Wait a minute, it's all coming back to me now!",
+   "kept": false
+  },
+  {
+   "pos": [
+    131,
+    64,
+    -151
+   ],
+   "block": "command_block",
+   "facing": "up",
+   "auto": 0,
+   "command": "say I used to walk these halls everyday!",
+   "kept": false
+  },
+  {
+   "pos": [
+    135,
+    64,
+    -137
+   ],
+   "block": "command_block",
+   "facing": "up",
+   "auto": 0,
+   "command": "say This is MY office",
+   "kept": false
+  },
+  {
+   "pos": [
+    137,
+    64,
+    -137
+   ],
+   "block": "command_block",
+   "facing": "up",
+   "auto": 0,
+   "command": "say I am the CEO of Alpha Dynamics....",
+   "kept": false
+  },
+  {
+   "pos": [
+    138,
+    78,
+    -219
+   ],
+   "block": "repeating_command_block",
+   "facing": "east",
+   "auto": 1,
+   "command": "execute as @a[tag=admin,scores={tphub=1..}] run tp @s 583 72 115",
+   "kept": false
+  },
+  {
+   "pos": [
+    139,
+    78,
+    -219
+   ],
+   "block": "chain_command_block",
+   "facing": "east",
+   "auto": 1,
+   "command": "execute as @a[tag=admin,scores={tphub=1..}] run scoreboard players set @s tphub 0",
+   "kept": false
+  },
+  {
+   "pos": [
+    140,
+    78,
+    -219
+   ],
+   "block": "chain_command_block",
+   "facing": "east",
+   "auto": 1,
+   "command": "execute as @a[tag=admin] run scoreboard players enable @s tphub",
+   "kept": false
+  },
+  {
+   "pos": [
+    141,
+    63,
+    -137
+   ],
+   "block": "chain_command_block",
+   "facing": "down",
+   "auto": 1,
+   "command": "/tp @p 97 137 1036",
+   "kept": false
+  },
+  {
+   "pos": [
+    141,
+    64,
+    -137
+   ],
+   "block": "command_block",
+   "facing": "down",
+   "auto": 0,
+   "command": "/say I have to do something",
+   "kept": false
+  },
+  {
+   "pos": [
+    295,
+    128,
+    -125
+   ],
+   "block": "command_block",
+   "facing": "up",
+   "auto": 0,
+   "command": "/summon minecraft:item 306.89 127.00 -134.04 {Item:{id:\"minecraft:red_sand\",Count:1b}}",
+   "kept": false
+  },
+  {
+   "pos": [
+    295,
+    128,
+    -118
+   ],
+   "block": "command_block",
+   "facing": "up",
+   "auto": 0,
+   "command": "/summon minecraft:item 306.89 127.00 -134.04 {Item:{id:\"minecraft:obsidian\",Count:1b}}",
+   "kept": false
+  },
+  {
+   "pos": [
+    297,
+    74,
+    -241
+   ],
+   "block": "repeating_command_block",
+   "facing": "east",
+   "auto": 1,
+   "command": "execute as @a[tag=admin,scores={tphub=1..}] run tp @s 583 72 115",
+   "kept": false
+  },
+  {
+   "pos": [
+    297,
+    128,
+    -132
+   ],
+   "block": "command_block",
+   "facing": "east",
+   "auto": 0,
+   "command": "/summon minecraft:item 306.89 127.00 -134.04 {Item:{id:\"minecraft:oak_log\",Count:1b}}",
+   "kept": false
+  },
+  {
+   "pos": [
+    298,
+    74,
+    -241
+   ],
+   "block": "chain_command_block",
+   "facing": "east",
+   "auto": 1,
+   "command": "execute as @a[tag=admin,scores={tphub=1..}] run scoreboard players set @s tphub 0",
+   "kept": false
+  },
+  {
+   "pos": [
+    298,
+    128,
+    -111
+   ],
+   "block": "command_block",
+   "facing": "east",
+   "auto": 0,
+   "command": "/summon minecraft:item 306.89 127.00 -134.04 {Item:{id:\"minecraft:cobblestone\",Count:1b}}",
+   "kept": false
+  },
+  {
+   "pos": [
+    299,
+    74,
+    -241
+   ],
+   "block": "chain_command_block",
+   "facing": "east",
+   "auto": 1,
+   "command": "execute as @a[tag=admin] run scoreboard players enable @s tphub",
+   "kept": false
+  },
+  {
+   "pos": [
+    304,
+    132,
+    -142
+   ],
+   "block": "repeating_command_block",
+   "facing": "up",
+   "auto": 1,
+   "command": "scoreboard players add rail1 cartTimer 1",
+   "kept": false
+  },
+  {
+   "pos": [
+    304,
+    133,
+    -142
+   ],
+   "block": "chain_command_block",
+   "facing": "up",
+   "auto": 1,
+   "command": "execute if score rail1 cartTimer matches 80 run summon minecraft:chest_minecart ~ ~-2 ~",
+   "kept": false
+  },
+  {
+   "pos": [
+    304,
+    134,
+    -142
+   ],
+   "block": "chain_command_block",
+   "facing": "up",
+   "auto": 1,
+   "command": "execute if score rail1 cartTimer matches 80.. run scoreboard players set rail1 cartTimer 0",
+   "kept": false
+  },
+  {
+   "pos": [
+    305,
+    132,
+    -143
+   ],
+   "block": "repeating_command_block",
+   "facing": "up",
+   "auto": 1,
+   "command": "scoreboard players add rail1 cartTimer 1",
+   "kept": false
+  },
+  {
+   "pos": [
+    305,
+    133,
+    -143
+   ],
+   "block": "chain_command_block",
+   "facing": "up",
+   "auto": 1,
+   "command": "execute if score rail1 cartTimer matches 80 run summon minecraft:chest_minecart ~ ~-2 ~",
+   "kept": false
+  },
+  {
+   "pos": [
+    305,
+    134,
+    -143
+   ],
+   "block": "chain_command_block",
+   "facing": "up",
+   "auto": 1,
+   "command": "execute if score rail1 cartTimer matches 80.. run scoreboard players set rail1 cartTimer 0",
+   "kept": false
+  },
+  {
+   "pos": [
+    306,
+    132,
+    -144
+   ],
+   "block": "repeating_command_block",
+   "facing": "up",
+   "auto": 1,
+   "command": "scoreboard players add rail1 cartTimer 1",
+   "kept": false
+  },
+  {
+   "pos": [
+    306,
+    133,
+    -144
+   ],
+   "block": "chain_command_block",
+   "facing": "up",
+   "auto": 1,
+   "command": "execute if score rail1 cartTimer matches 80 run summon minecraft:chest_minecart ~ ~-2 ~",
+   "kept": false
+  },
+  {
+   "pos": [
+    306,
+    134,
+    -144
+   ],
+   "block": "chain_command_block",
+   "facing": "up",
+   "auto": 1,
+   "command": "execute if score rail1 cartTimer matches 80.. run scoreboard players set rail1 cartTimer 0",
+   "kept": false
+  },
+  {
+   "pos": [
+    309,
+    127,
+    -144
+   ],
+   "block": "repeating_command_block",
+   "facing": "up",
+   "auto": 1,
+   "command": "execute unless data block ~-1 ~ ~ {Items:[{}]} store result score #roll rng run random value 1..5",
+   "kept": false
+  },
+  {
+   "pos": [
+    309,
+    127,
+    -143
+   ],
+   "block": "repeating_command_block",
+   "facing": "up",
+   "auto": 1,
+   "command": "execute unless data block ~-1 ~ ~ {Items:[{}]} store result score #roll rng run random value 1..5",
+   "kept": false
+  },
+  {
+   "pos": [
+    309,
+    127,
+    -142
+   ],
+   "block": "repeating_command_block",
+   "facing": "up",
+   "auto": 1,
+   "command": "execute unless data block ~-1 ~ ~ {Items:[{}]} store result score #roll rng run random value 1..5",
+   "kept": false
+  },
+  {
+   "pos": [
+    309,
+    128,
+    -144
+   ],
+   "block": "chain_command_block",
+   "facing": "up",
+   "auto": 1,
+   "command": "execute if score #roll rng matches 1 run item replace block ~-1 ~-1 ~ container.0 with minecraft:emerald 1",
+   "kept": false
+  },
+  {
+   "pos": [
+    309,
+    128,
+    -143
+   ],
+   "block": "chain_command_block",
+   "facing": "up",
+   "auto": 1,
+   "command": "execute if score #roll rng matches 1 run item replace block ~-1 ~-1 ~ container.0 with minecraft:iron_ingot 1",
+   "kept": false
+  },
+  {
+   "pos": [
+    309,
+    128,
+    -142
+   ],
+   "block": "chain_command_block",
+   "facing": "up",
+   "auto": 1,
+   "command": "execute if score #roll rng matches 1 run item replace block ~-1 ~-1 ~ container.0 with minecraft:iron_ingot 1",
+   "kept": false
+  },
+  {
+   "pos": [
+    309,
+    129,
+    -144
+   ],
+   "block": "chain_command_block",
+   "facing": "up",
+   "auto": 1,
+   "command": "execute if score #roll rng matches 2 run item replace block ~-1 ~-2 ~ container.0 with minecraft:gold_ingot 1",
+   "kept": false
+  },
+  {
+   "pos": [
+    309,
+    129,
+    -143
+   ],
+   "block": "chain_command_block",
+   "facing": "up",
+   "auto": 1,
+   "command": "execute if score #roll rng matches 2 run item replace block ~-1 ~-2 ~ container.0 with minecraft:emerald 1",
+   "kept": false
+  },
+  {
+   "pos": [
+    309,
+    129,
+    -142
+   ],
+   "block": "chain_command_block",
+   "facing": "up",
+   "auto": 1,
+   "command": "execute if score #roll rng matches 2 run item replace block ~-1 ~-2 ~ container.0 with minecraft:gold_ingot 1",
+   "kept": false
+  },
+  {
+   "pos": [
+    309,
+    130,
+    -144
+   ],
+   "block": "chain_command_block",
+   "facing": "up",
+   "auto": 1,
+   "command": "execute if score #roll rng matches 3 run item replace block ~-1 ~-3 ~ container.0 with minecraft:diamond 1",
+   "kept": false
+  },
+  {
+   "pos": [
+    309,
+    130,
+    -143
+   ],
+   "block": "chain_command_block",
+   "facing": "up",
+   "auto": 1,
+   "command": "execute if score #roll rng matches 3 run item replace block ~-1 ~-3 ~ container.0 with minecraft:diamond 1",
+   "kept": false
+  },
+  {
+   "pos": [
+    309,
+    130,
+    -142
+   ],
+   "block": "chain_command_block",
+   "facing": "up",
+   "auto": 1,
+   "command": "execute if score #roll rng matches 3 run item replace block ~-1 ~-3 ~ container.0 with minecraft:emerald 1",
+   "kept": false
+  },
+  {
+   "pos": [
+    309,
+    131,
+    -144
+   ],
+   "block": "chain_command_block",
+   "facing": "up",
+   "auto": 1,
+   "command": "execute if score #roll rng matches 4 run item replace block ~-1 ~-4 ~ container.0 with minecraft:coal 1",
+   "kept": false
+  },
+  {
+   "pos": [
+    309,
+    131,
+    -143
+   ],
+   "block": "chain_command_block",
+   "facing": "up",
+   "auto": 1,
+   "command": "execute if score #roll rng matches 4 run item replace block ~-1 ~-4 ~ container.0 with minecraft:coal 1",
+   "kept": false
+  },
+  {
+   "pos": [
+    309,
+    131,
+    -142
+   ],
+   "block": "chain_command_block",
+   "facing": "up",
+   "auto": 1,
+   "command": "execute if score #roll rng matches 4 run item replace block ~-1 ~-4 ~ container.0 with minecraft:coal 1",
+   "kept": false
+  },
+  {
+   "pos": [
+    309,
+    132,
+    -144
+   ],
+   "block": "chain_command_block",
+   "facing": "up",
+   "auto": 1,
+   "command": "execute if score #roll rng matches 5 run item replace block ~-1 ~-5 ~ container.0 with minecraft:bone 1",
+   "kept": false
+  },
+  {
+   "pos": [
+    309,
+    132,
+    -143
+   ],
+   "block": "chain_command_block",
+   "facing": "up",
+   "auto": 1,
+   "command": "execute if score #roll rng matches 5 run item replace block ~-1 ~-5 ~ container.0 with minecraft:bone 1",
+   "kept": false
+  },
+  {
+   "pos": [
+    309,
+    132,
+    -142
+   ],
+   "block": "chain_command_block",
+   "facing": "up",
+   "auto": 1,
+   "command": "execute if score #roll rng matches 5 run item replace block ~-1 ~-5 ~ container.0 with minecraft:bone 1",
+   "kept": false
+  },
+  {
+   "pos": [
+    313,
+    121,
+    -153
+   ],
+   "block": "command_block",
+   "facing": "north",
+   "auto": 0,
+   "command": "tp @p 6 94 98",
+   "kept": false
+  },
+  {
+   "pos": [
+    324,
+    118,
+    -152
+   ],
+   "block": "repeating_command_block",
+   "facing": "west",
+   "auto": 1,
+   "command": "/tp @a[scores={xpLevel=..0},distance=..200,gamemode=!creative] 6 94 98",
+   "kept": false
+  },
+  {
+   "pos": [
+    324,
+    118,
+    -150
+   ],
+   "block": "command_block",
+   "facing": "up",
+   "auto": 0,
+   "command": "/xp add @a[distance=..200] -1 levels",
+   "kept": false
+  },
+  {
+   "pos": [
+    326,
+    118,
+    -153
+   ],
+   "block": "command_block",
+   "facing": "up",
+   "auto": 0,
+   "command": "/execute as @a[scores={xpLevel=..5},distance=..200,gamemode=!creative] run say Time to go!",
+   "kept": false
+  },
+  {
+   "pos": [
+    329,
+    118,
+    -151
+   ],
+   "block": "command_block",
+   "facing": "up",
+   "auto": 0,
+   "command": "/execute as @a[scores={xpLevel=..1},distance=..200,gamemode=!creative] run say I warned you!",
+   "kept": false
+  },
+  {
+   "pos": [
+    333,
+    121,
+    -154
+   ],
+   "block": "command_block",
+   "facing": "up",
+   "auto": 0,
+   "command": "/summon villager ~ ~2 ~ {VillagerData:{profession:farmer,level:2,type:plains},PersistenceRequired:1,CustomName:\"Overworld Villager\",Offers:{Recipes:[{buy:{id:emerald,count:6},sell:{id:rabbit_hide,count:1},rewardExp:0b,maxUses:9999999},{buy:{id:emerald,count:3},sell:{id:slime_ball,count:1},rewardExp:0b,maxUses:9999999}]}}",
+   "kept": false
+  },
+  {
+   "pos": [
+    333,
+    121,
+    -152
+   ],
+   "block": "command_block",
+   "facing": "west",
+   "auto": 0,
+   "command": "/summon villager ~ ~2 ~ {VillagerData:{profession:mason,level:2,type:plains},PersistenceRequired:1,CustomName:\"Nether Villager\",Offers:{Recipes:[{buy:{id:emerald,count:5},sell:{id:blaze_rod,count:1},rewardExp:0b,maxUses:9999999},{buy:{id:emerald,count:10},sell:{id:nether_star,count:1},rewardExp:0b,maxUses:9999999}]}}",
+   "kept": false
+  },
+  {
+   "pos": [
+    333,
+    121,
+    -150
+   ],
+   "block": "command_block",
+   "facing": "west",
+   "auto": 0,
+   "command": "/summon villager ~ ~2 ~ {VillagerData:{profession:butcher,level:2,type:plains},PersistenceRequired:1,CustomName:\"Ender Villager\",Offers:{Recipes:[{buy:{id:emerald,count:4},sell:{id:ender_pearl,count:1},rewardExp:0b,maxUses:9999999},{buy:{id:emerald,count:4},buyB:{id:cobblestone,count:1},sell:{id:chorus_fruit,count:1},rewardExp:0b,maxUses:9999999}]}}",
+   "kept": false
+  },
+  {
+   "pos": [
+    369,
+    141,
+    828
+   ],
+   "block": "repeating_command_block",
+   "facing": "south",
+   "auto": 0,
+   "command": "execute at @e[tag=marker.spawn] run particle flame ~ ~ ~ 0.1 0.1 0.1 0 1",
+   "kept": false
+  },
+  {
+   "pos": [
+    371,
+    141,
+    828
+   ],
+   "block": "command_block",
+   "facing": "south",
+   "auto": 0,
+   "command": "kill @e[tag=marker.spawn]",
+   "kept": false
+  },
+  {
+   "pos": [
+    373,
+    141,
+    828
+   ],
+   "block": "command_block",
+   "facing": "south",
+   "auto": 0,
+   "command": "summon marker 401 140 798 {Tags:[\"marker.spawn\"]}",
+   "kept": false
+  },
+  {
+   "pos": [
+    373,
+    141,
+    829
+   ],
+   "block": "chain_command_block",
+   "facing": "south",
+   "auto": 1,
+   "command": "summon marker 394 140 798 {Tags:[\"marker.spawn\"]}",
+   "kept": false
+  },
+  {
+   "pos": [
+    373,
+    141,
+    830
+   ],
+   "block": "chain_command_block",
+   "facing": "south",
+   "auto": 1,
+   "command": "summon marker 394 140 798 {Tags:[\"marker.spawn\"]}",
+   "kept": false
+  },
+  {
+   "pos": [
+    373,
+    141,
+    831
+   ],
+   "block": "chain_command_block",
+   "facing": "south",
+   "auto": 1,
+   "command": "summon marker 394 140 798 {Tags:[\"marker.spawn\"]}",
+   "kept": false
+  },
+  {
+   "pos": [
+    373,
+    141,
+    832
+   ],
+   "block": "chain_command_block",
+   "facing": "south",
+   "auto": 1,
+   "command": "summon marker 394 140 798 {Tags:[\"marker.spawn\"]}",
+   "kept": false
+  },
+  {
+   "pos": [
+    373,
+    141,
+    833
+   ],
+   "block": "chain_command_block",
+   "facing": "south",
+   "auto": 1,
+   "command": "summon marker 394 140 798 {Tags:[\"marker.spawn\"]}",
+   "kept": false
+  },
+  {
+   "pos": [
+    373,
+    141,
+    834
+   ],
+   "block": "chain_command_block",
+   "facing": "south",
+   "auto": 1,
+   "command": "summon marker 394 140 798 {Tags:[\"marker.spawn\"]}",
+   "kept": false
+  },
+  {
+   "pos": [
+    373,
+    141,
+    835
+   ],
+   "block": "chain_command_block",
+   "facing": "south",
+   "auto": 1,
+   "command": "summon marker 394 140 798 {Tags:[\"marker.spawn\"]}",
+   "kept": false
+  },
+  {
+   "pos": [
+    373,
+    141,
+    836
+   ],
+   "block": "chain_command_block",
+   "facing": "south",
+   "auto": 1,
+   "command": "summon marker 394 140 798 {Tags:[\"marker.spawn\"]}",
+   "kept": false
+  },
+  {
+   "pos": [
+    373,
+    141,
+    837
+   ],
+   "block": "chain_command_block",
+   "facing": "south",
+   "auto": 1,
+   "command": "summon marker 394 140 798 {Tags:[\"marker.spawn\"]}",
+   "kept": false
+  },
+  {
+   "pos": [
+    373,
+    141,
+    838
+   ],
+   "block": "chain_command_block",
+   "facing": "south",
+   "auto": 1,
+   "command": "summon marker 394 140 798 {Tags:[\"marker.spawn\"]}",
+   "kept": false
+  },
+  {
+   "pos": [
+    373,
+    141,
+    839
+   ],
+   "block": "chain_command_block",
+   "facing": "south",
+   "auto": 1,
+   "command": "summon marker 394 140 798 {Tags:[\"marker.spawn\"]}",
+   "kept": false
+  },
+  {
+   "pos": [
+    373,
+    141,
+    840
+   ],
+   "block": "chain_command_block",
+   "facing": "south",
+   "auto": 1,
+   "command": "summon marker 394 140 798 {Tags:[\"marker.spawn\"]}",
+   "kept": false
+  },
+  {
+   "pos": [
+    373,
+    141,
+    841
+   ],
+   "block": "chain_command_block",
+   "facing": "south",
+   "auto": 1,
+   "command": "summon marker 394 140 798 {Tags:[\"marker.spawn\"]}",
+   "kept": false
+  },
+  {
+   "pos": [
+    373,
+    141,
+    842
+   ],
+   "block": "chain_command_block",
+   "facing": "south",
+   "auto": 1,
+   "command": "summon marker 394 140 798 {Tags:[\"marker.spawn\"]}",
+   "kept": false
+  },
+  {
+   "pos": [
+    373,
+    141,
+    843
+   ],
+   "block": "chain_command_block",
+   "facing": "south",
+   "auto": 1,
+   "command": "summon marker 394 140 798 {Tags:[\"marker.spawn\"]}",
+   "kept": false
+  },
+  {
+   "pos": [
+    373,
+    141,
+    844
+   ],
+   "block": "chain_command_block",
+   "facing": "south",
+   "auto": 1,
+   "command": "summon marker 394 140 798 {Tags:[\"marker.spawn\"]}",
+   "kept": false
+  },
+  {
+   "pos": [
+    373,
+    141,
+    845
+   ],
+   "block": "chain_command_block",
+   "facing": "south",
+   "auto": 1,
+   "command": "summon marker 394 140 798 {Tags:[\"marker.spawn\"]}",
+   "kept": false
+  },
+  {
+   "pos": [
+    373,
+    141,
+    846
+   ],
+   "block": "chain_command_block",
+   "facing": "south",
+   "auto": 1,
+   "command": "summon marker 394 140 798 {Tags:[\"marker.spawn\"]}",
+   "kept": false
+  },
+  {
+   "pos": [
+    373,
+    141,
+    847
+   ],
+   "block": "chain_command_block",
+   "facing": "south",
+   "auto": 1,
+   "command": "summon marker 394 140 798 {Tags:[\"marker.spawn\"]}",
+   "kept": false
+  },
+  {
+   "pos": [
+    373,
+    141,
+    848
+   ],
+   "block": "chain_command_block",
+   "facing": "south",
+   "auto": 1,
+   "command": "summon marker 394 140 798 {Tags:[\"marker.spawn\"]}",
+   "kept": false
+  },
+  {
+   "pos": [
+    373,
+    141,
+    849
+   ],
+   "block": "chain_command_block",
+   "facing": "south",
+   "auto": 1,
+   "command": "summon marker 394 140 798 {Tags:[\"marker.spawn\"]}",
+   "kept": false
+  },
+  {
+   "pos": [
+    373,
+    141,
+    850
+   ],
+   "block": "chain_command_block",
+   "facing": "south",
+   "auto": 1,
+   "command": "summon marker 394 140 798 {Tags:[\"marker.spawn\"]}",
+   "kept": false
+  },
+  {
+   "pos": [
+    373,
+    141,
+    851
+   ],
+   "block": "chain_command_block",
+   "facing": "south",
+   "auto": 1,
+   "command": "summon marker 394 140 798 {Tags:[\"marker.spawn\"]}",
+   "kept": false
+  },
+  {
+   "pos": [
+    373,
+    141,
+    852
+   ],
+   "block": "chain_command_block",
+   "facing": "south",
+   "auto": 1,
+   "command": "summon marker 394 140 798 {Tags:[\"marker.spawn\"]}",
+   "kept": false
+  },
+  {
+   "pos": [
+    373,
+    141,
+    853
+   ],
+   "block": "chain_command_block",
+   "facing": "south",
+   "auto": 1,
+   "command": "summon marker 394 140 798 {Tags:[\"marker.spawn\"]}",
+   "kept": false
+  },
+  {
+   "pos": [
+    373,
+    141,
+    854
+   ],
+   "block": "chain_command_block",
+   "facing": "south",
+   "auto": 1,
+   "command": "summon marker 394 140 798 {Tags:[\"marker.spawn\"]}",
+   "kept": false
+  },
+  {
+   "pos": [
+    373,
+    141,
+    855
+   ],
+   "block": "chain_command_block",
+   "facing": "south",
+   "auto": 1,
+   "command": "summon marker 394 140 798 {Tags:[\"marker.spawn\"]}",
+   "kept": false
+  },
+  {
+   "pos": [
+    373,
+    141,
+    856
+   ],
+   "block": "chain_command_block",
+   "facing": "south",
+   "auto": 1,
+   "command": "summon marker 394 140 798 {Tags:[\"marker.spawn\"]}",
+   "kept": false
+  },
+  {
+   "pos": [
+    373,
+    141,
+    857
+   ],
+   "block": "chain_command_block",
+   "facing": "south",
+   "auto": 1,
+   "command": "summon marker 394 140 798 {Tags:[\"marker.spawn\"]}",
+   "kept": false
+  },
+  {
+   "pos": [
+    373,
+    141,
+    858
+   ],
+   "block": "chain_command_block",
+   "facing": "south",
+   "auto": 1,
+   "command": "summon marker 394 140 798 {Tags:[\"marker.spawn\"]}",
+   "kept": false
+  },
+  {
+   "pos": [
+    373,
+    141,
+    859
+   ],
+   "block": "chain_command_block",
+   "facing": "south",
+   "auto": 1,
+   "command": "spreadplayers 394 798 1 10 under 143 false @e[tag=marker.spawn]",
+   "kept": false
+  },
+  {
+   "pos": [
+    375,
+    141,
+    825
+   ],
+   "block": "repeating_command_block",
+   "facing": "south",
+   "auto": 1,
+   "command": "/execute unless entity @a[distance=..50] ",
+   "kept": false
+  },
+  {
+   "pos": [
+    375,
+    141,
+    826
+   ],
+   "block": "chain_command_block",
+   "facing": "south",
+   "auto": 1,
+   "command": "/kill @e[tag=mob.wave]",
+   "kept": false
+  },
+  {
+   "pos": [
+    377,
+    141,
+    826
+   ],
+   "block": "repeating_command_block",
+   "facing": "south",
+   "auto": 0,
+   "command": "scoreboard players add timer timer 1",
+   "kept": false
+  },
+  {
+   "pos": [
+    377,
+    141,
+    827
+   ],
+   "block": "chain_command_block",
+   "facing": "south",
+   "auto": 1,
+   "command": "execute if score timer timer matches 100 run setblock 387 141 824 minecraft:redstone_block replace",
+   "kept": false
+  },
+  {
+   "pos": [
+    379,
+    140,
+    825
+   ],
+   "block": "command_block",
+   "facing": "east",
+   "auto": 0,
+   "command": "setblock ~ ~1 ~ white_wool replace",
+   "kept": false
+  },
+  {
+   "pos": [
+    379,
+    141,
+    826
+   ],
+   "block": "command_block",
+   "facing": "south",
+   "auto": 0,
+   "command": "setblock 409 141 824 white_wool replace",
+   "kept": false
+  },
+  {
+   "pos": [
+    379,
+    141,
+    827
+   ],
+   "block": "chain_command_block",
+   "facing": "south",
+   "auto": 1,
+   "command": "setblock 407 141 824 white_wool replace",
+   "kept": false
+  },
+  {
+   "pos": [
+    379,
+    141,
+    828
+   ],
+   "block": "chain_command_block",
+   "facing": "south",
+   "auto": 1,
+   "command": "setblock 411 141 824 redstone_block replace",
+   "kept": false
+  },
+  {
+   "pos": [
+    379,
+    141,
+    829
+   ],
+   "block": "chain_command_block",
+   "facing": "south",
+   "auto": 1,
+   "command": "setblock 389 141 824 white_wool replace",
+   "kept": false
+  },
+  {
+   "pos": [
+    382,
+    141,
+    824
+   ],
+   "block": "command_block",
+   "facing": "up",
+   "auto": 0,
+   "command": "/setblock 381 139 769 minecraft:air",
+   "kept": false
+  },
+  {
+   "pos": [
+    382,
+    142,
+    824
+   ],
+   "block": "chain_command_block",
+   "facing": "up",
+   "auto": 1,
+   "command": "kill @e[tag=mob.wave]",
+   "kept": false
+  },
+  {
+   "pos": [
+    382,
+    143,
+    824
+   ],
+   "block": "chain_command_block",
+   "facing": "up",
+   "auto": 1,
+   "command": "setblock 389 141 824 minecraft:white_wool replace",
+   "kept": false
+  },
+  {
+   "pos": [
+    382,
+    144,
+    824
+   ],
+   "block": "chain_command_block",
+   "facing": "up",
+   "auto": 1,
+   "command": "setblock 379 141 825 minecraft:redstone_block replace",
+   "kept": false
+  },
+  {
+   "pos": [
+    383,
+    141,
+    824
+   ],
+   "block": "command_block",
+   "facing": "up",
+   "auto": 0,
+   "command": "/setblock 381 139 769 minecraft:redstone_block",
+   "kept": false
+  },
+  {
+   "pos": [
+    387,
+    140,
+    824
+   ],
+   "block": "command_block",
+   "facing": "north",
+   "auto": 0,
+   "command": "setblock ~ ~1 ~ white_wool replace",
+   "kept": false
+  },
+  {
+   "pos": [
+    387,
+    141,
+    825
+   ],
+   "block": "command_block",
+   "facing": "south",
+   "auto": 0,
+   "command": "/fill 383 140 785 404 155 808 air",
+   "kept": false
+  },
+  {
+   "pos": [
+    387,
+    141,
+    826
+   ],
+   "block": "chain_command_block",
+   "facing": "south",
+   "auto": 1,
+   "command": "/fill 388 140 784 400 147 776 air",
+   "kept": false
+  },
+  {
+   "pos": [
+    389,
+    141,
+    825
+   ],
+   "block": "command_block",
+   "facing": "south",
+   "auto": 0,
+   "command": "title @a[distance=..100] title {\"text\":\"Thanks for playing...\", \"color\":\"green\"}",
+   "kept": false
+  },
+  {
+   "pos": [
+    389,
+    141,
+    826
+   ],
+   "block": "chain_command_block",
+   "facing": "south",
+   "auto": 1,
+   "command": "execute at @e[tag=marker.spawn, sort=random, limit=1] run summon minecraft:villager ~ ~ ~ {Size:3, Tags:[\"mob.wave\"], DeathLootTable:\"empty\"}",
+   "kept": false
+  },
+  {
+   "pos": [
+    389,
+    141,
+    827
+   ],
+   "block": "chain_command_block",
+   "facing": "south",
+   "auto": 1,
+   "command": "scoreboard objectives add timer dummy",
+   "kept": false
+  },
+  {
+   "pos": [
+    389,
+    141,
+    845
+   ],
+   "block": "command_block",
+   "facing": "south",
+   "auto": 0,
+   "command": "title @a[distance=..100] title {\"text\":\"Goodbye\", \"color\":\"red\"}",
+   "kept": false
+  },
+  {
+   "pos": [
+    389,
+    141,
+    846
+   ],
+   "block": "chain_command_block",
+   "facing": "south",
+   "auto": 1,
+   "command": "execute as @e[tag=marker.wave] at @s run tp @s ~-2 ~ ~",
+   "kept": false
+  },
+  {
+   "pos": [
+    389,
+    141,
+    847
+   ],
+   "block": "chain_command_block",
+   "facing": "south",
+   "auto": 1,
+   "command": "scoreboard players add #global wave.count 1",
+   "kept": false
+  },
+  {
+   "pos": [
+    391,
+    140,
+    824
+   ],
+   "block": "command_block",
+   "facing": "up",
+   "auto": 0,
+   "command": "setblock ~ ~1 ~ white_wool replace",
+   "kept": false
+  },
+  {
+   "pos": [
+    391,
+    141,
+    825
+   ],
+   "block": "command_block",
+   "facing": "south",
+   "auto": 0,
+   "command": "execute at @e[tag=marker.spawn, sort=random, limit=1] run summon minecraft:cow ~ ~ ~ {Size:3, Tags:[\"mob.wave\"], DeathLootTable:\"\"}",
+   "kept": false
+  },
+  {
+   "pos": [
+    391,
+    141,
+    826
+   ],
+   "block": "chain_command_block",
+   "facing": "south",
+   "auto": 1,
+   "command": "execute as @e[tag=marker.wave] at @s run tp @s ~-2 ~ ~",
+   "kept": false
+  },
+  {
+   "pos": [
+    391,
+    141,
+    827
+   ],
+   "block": "chain_command_block",
+   "facing": "south",
+   "auto": 1,
+   "command": "title @a[distance=..100] title {\"text\":\"Wave Cow\", \"color\":\"gray\"}",
+   "kept": false
+  },
+  {
+   "pos": [
+    391,
+    141,
+    828
+   ],
+   "block": "chain_command_block",
+   "facing": "south",
+   "auto": 1,
+   "command": "scoreboard players add #global wave.count 1",
+   "kept": false
+  },
+  {
+   "pos": [
+    393,
+    140,
+    824
+   ],
+   "block": "command_block",
+   "facing": "north",
+   "auto": 0,
+   "command": "setblock ~ ~1 ~ white_wool replace",
+   "kept": false
+  },
+  {
+   "pos": [
+    393,
+    141,
+    825
+   ],
+   "block": "command_block",
+   "facing": "south",
+   "auto": 0,
+   "command": "execute at @e[tag=marker.spawn, sort=random, limit=12] run summon minecraft:ravager ~ ~ ~ {Size:3, Tags:[\"mob.wave\"], DeathLootTable:\"\"}",
+   "kept": false
+  },
+  {
+   "pos": [
+    393,
+    141,
+    826
+   ],
+   "block": "chain_command_block",
+   "facing": "south",
+   "auto": 1,
+   "command": "execute at @e[tag=marker.spawn, sort=random, limit=16] run summon minecraft:zombie ~ ~ ~ {IsBaby:1,Size:3, Tags:[\"mob.wave\"], DeathLootTable:\"\"}",
+   "kept": false
+  },
+  {
+   "pos": [
+    393,
+    141,
+    827
+   ],
+   "block": "chain_command_block",
+   "facing": "south",
+   "auto": 1,
+   "command": "execute as @e[tag=marker.wave] at @s run tp @s ~-2 ~ ~",
+   "kept": false
+  },
+  {
+   "pos": [
+    393,
+    141,
+    828
+   ],
+   "block": "chain_command_block",
+   "facing": "south",
+   "auto": 1,
+   "command": "title @a[distance=..100] title {\"text\":\"Wave 7 (Final Wave)\", \"color\":\"gray\"}",
+   "kept": false
+  },
+  {
+   "pos": [
+    393,
+    141,
+    829
+   ],
+   "block": "chain_command_block",
+   "facing": "south",
+   "auto": 1,
+   "command": "scoreboard players add #global wave.count 1",
+   "kept": false
+  },
+  {
+   "pos": [
+    394,
+    139,
+    776
+   ],
+   "block": "chain_command_block",
+   "facing": "down",
+   "auto": 1,
+   "command": "tp @p 74 93 128",
+   "kept": false
+  },
+  {
+   "pos": [
+    394,
+    140,
+    776
+   ],
+   "block": "command_block",
+   "facing": "down",
+   "auto": 0,
+   "command": "kill @e[tag=mob.wave]",
+   "kept": false
+  },
+  {
+   "pos": [
+    395,
+    140,
+    824
+   ],
+   "block": "command_block",
+   "facing": "up",
+   "auto": 0,
+   "command": "setblock ~ ~1 ~ white_wool replace",
+   "kept": false
+  },
+  {
+   "pos": [
+    395,
+    141,
+    825
+   ],
+   "block": "command_block",
+   "facing": "south",
+   "auto": 0,
+   "command": "execute at @e[tag=marker.spawn, sort=random, limit=10] run summon minecraft:pillager ~ ~ ~ {Size:3, Tags:[\"mob.wave\"], DeathLootTable:\"\"}",
+   "kept": false
+  },
+  {
+   "pos": [
+    395,
+    141,
+    826
+   ],
+   "block": "chain_command_block",
+   "facing": "south",
+   "auto": 1,
+   "command": "execute at @e[tag=marker.spawn, sort=random, limit=6] run summon minecraft:stray ~ ~ ~ {Size:3, Tags:[\"mob.wave\"], DeathLootTable:\"\"}",
+   "kept": false
+  },
+  {
+   "pos": [
+    395,
+    141,
+    827
+   ],
+   "block": "chain_command_block",
+   "facing": "south",
+   "auto": 1,
+   "command": "execute at @e[tag=marker.spawn, sort=random, limit=1] run summon minecraft:ravager ~ ~ ~ {Size:3, Tags:[\"mob.wave\"], DeathLootTable:\"\"}",
+   "kept": false
+  },
+  {
+   "pos": [
+    395,
+    141,
+    828
+   ],
+   "block": "chain_command_block",
+   "facing": "south",
+   "auto": 1,
+   "command": "execute as @e[tag=marker.wave] at @s run tp @s ~-2 ~ ~",
+   "kept": false
+  },
+  {
+   "pos": [
+    395,
+    141,
+    829
+   ],
+   "block": "chain_command_block",
+   "facing": "south",
+   "auto": 1,
+   "command": "title @a[distance=..100] title {\"text\":\"Wave 6\", \"color\":\"gray\"}",
+   "kept": false
+  },
+  {
+   "pos": [
+    395,
+    141,
+    830
+   ],
+   "block": "chain_command_block",
+   "facing": "south",
+   "auto": 1,
+   "command": "scoreboard players add #global wave.count 1",
+   "kept": false
+  },
+  {
+   "pos": [
+    397,
+    140,
+    824
+   ],
+   "block": "command_block",
+   "facing": "north",
+   "auto": 0,
+   "command": "setblock ~ ~1 ~ white_wool replace",
+   "kept": false
+  },
+  {
+   "pos": [
+    397,
+    141,
+    825
+   ],
+   "block": "command_block",
+   "facing": "south",
+   "auto": 0,
+   "command": "execute at @e[tag=marker.spawn, sort=random, limit=16] run summon minecraft:piglin_brute ~ ~ ~ {Size:3, Tags:[\"mob.wave\"], DeathLootTable:\"\"}",
+   "kept": false
+  },
+  {
+   "pos": [
+    397,
+    141,
+    826
+   ],
+   "block": "chain_command_block",
+   "facing": "south",
+   "auto": 1,
+   "command": "execute as @e[tag=marker.wave] at @s run tp @s ~-2 ~ ~",
+   "kept": false
+  },
+  {
+   "pos": [
+    397,
+    141,
+    827
+   ],
+   "block": "chain_command_block",
+   "facing": "south",
+   "auto": 1,
+   "command": "title @a[distance=..100] title {\"text\":\"Wave 5\", \"color\":\"gray\"}",
+   "kept": false
+  },
+  {
+   "pos": [
+    397,
+    141,
+    828
+   ],
+   "block": "chain_command_block",
+   "facing": "south",
+   "auto": 1,
+   "command": "scoreboard players add #global wave.count 1",
+   "kept": false
+  },
+  {
+   "pos": [
+    399,
+    140,
+    824
+   ],
+   "block": "command_block",
+   "facing": "north",
+   "auto": 0,
+   "command": "setblock ~ ~1 ~ white_wool replace",
+   "kept": false
+  },
+  {
+   "pos": [
+    399,
+    141,
+    825
+   ],
+   "block": "command_block",
+   "facing": "south",
+   "auto": 0,
+   "command": "execute at @e[tag=marker.spawn, sort=random, limit=6] run summon minecraft:blaze ~ ~ ~ {Size:3, Tags:[\"mob.wave\"], DeathLootTable:\"\"}",
+   "kept": false
+  },
+  {
+   "pos": [
+    399,
+    141,
+    826
+   ],
+   "block": "chain_command_block",
+   "facing": "south",
+   "auto": 1,
+   "command": "execute at @e[tag=marker.spawn, sort=random, limit=7] run summon minecraft:wither_skeleton ~ ~ ~ {Tags:[\"mob.wave\"], DeathLootTable:\"\"}",
+   "kept": false
+  },
+  {
+   "pos": [
+    399,
+    141,
+    827
+   ],
+   "block": "chain_command_block",
+   "facing": "south",
+   "auto": 1,
+   "command": "execute at @e[tag=marker.spawn, sort=random, limit=4] run summon minecraft:magma_cube ~ ~ ~ {Size:3,Tags:[\"mob.wave\"], DeathLootTable:\"\"}",
+   "kept": false
+  },
+  {
+   "pos": [
+    399,
+    141,
+    828
+   ],
+   "block": "chain_command_block",
+   "facing": "south",
+   "auto": 1,
+   "command": "execute as @e[tag=marker.wave] at @s run tp @s ~-2 ~ ~",
+   "kept": false
+  },
+  {
+   "pos": [
+    399,
+    141,
+    829
+   ],
+   "block": "chain_command_block",
+   "facing": "south",
+   "auto": 1,
+   "command": "title @a[distance=..100] title {\"text\":\"Wave 4\", \"color\":\"gray\"}",
+   "kept": false
+  },
+  {
+   "pos": [
+    399,
+    141,
+    830
+   ],
+   "block": "chain_command_block",
+   "facing": "south",
+   "auto": 1,
+   "command": "scoreboard players add #global wave.count 1",
+   "kept": false
+  },
+  {
+   "pos": [
+    401,
+    140,
+    824
+   ],
+   "block": "command_block",
+   "facing": "north",
+   "auto": 0,
+   "command": "setblock ~ ~1 ~ white_wool replace",
+   "kept": false
+  },
+  {
+   "pos": [
+    401,
+    141,
+    825
+   ],
+   "block": "command_block",
+   "facing": "south",
+   "auto": 0,
+   "command": "execute at @e[tag=marker.spawn, sort=random, limit=3] run summon minecraft:slime ~ ~ ~ {Size:3, Tags:[\"mob.wave\"], DeathLootTable:\"\"}",
+   "kept": false
+  },
+  {
+   "pos": [
+    401,
+    141,
+    826
+   ],
+   "block": "chain_command_block",
+   "facing": "south",
+   "auto": 1,
+   "command": "execute at @e[tag=marker.spawn, sort=random, limit=4] run summon minecraft:skeleton ~ ~ ~ {Tags:[\"mob.wave\"], DeathLootTable:\"\"}",
+   "kept": false
+  },
+  {
+   "pos": [
+    401,
+    141,
+    827
+   ],
+   "block": "chain_command_block",
+   "facing": "south",
+   "auto": 1,
+   "command": "execute as @e[tag=marker.wave] at @s run tp @s ~-2 ~ ~",
+   "kept": false
+  },
+  {
+   "pos": [
+    401,
+    141,
+    828
+   ],
+   "block": "chain_command_block",
+   "facing": "south",
+   "auto": 1,
+   "command": "title @a[distance=..100] title {\"text\":\"Wave 3\", \"color\":\"gray\"}",
+   "kept": false
+  },
+  {
+   "pos": [
+    401,
+    141,
+    829
+   ],
+   "block": "chain_command_block",
+   "facing": "south",
+   "auto": 1,
+   "command": "scoreboard players add #global wave.count 1",
+   "kept": false
+  },
+  {
+   "pos": [
+    403,
+    140,
+    824
+   ],
+   "block": "command_block",
+   "facing": "up",
+   "auto": 0,
+   "command": "setblock ~ ~1 ~ white_wool replace",
+   "kept": false
+  },
+  {
+   "pos": [
+    403,
+    141,
+    825
+   ],
+   "block": "command_block",
+   "facing": "south",
+   "auto": 0,
+   "command": "execute at @e[tag=marker.spawn, sort=random, limit=15] run summon minecraft:silverfish ~ ~ ~ {Tags:[\"mob.wave\"],DeathLootTable:\"\"}",
+   "kept": false
+  },
+  {
+   "pos": [
+    403,
+    141,
+    826
+   ],
+   "block": "chain_command_block",
+   "facing": "south",
+   "auto": 1,
+   "command": "execute as @e[tag=marker.wave] at @s run tp @s ~-2 ~ ~",
+   "kept": false
+  },
+  {
+   "pos": [
+    403,
+    141,
+    827
+   ],
+   "block": "chain_command_block",
+   "facing": "south",
+   "auto": 1,
+   "command": "title @a[distance=..100] title {\"text\":\"Wave 2\", \"color\":\"gray\"}",
+   "kept": false
+  },
+  {
+   "pos": [
+    403,
+    141,
+    828
+   ],
+   "block": "chain_command_block",
+   "facing": "south",
+   "auto": 1,
+   "command": "scoreboard players add #global wave.count 1",
+   "kept": false
+  },
+  {
+   "pos": [
+    405,
+    140,
+    824
+   ],
+   "block": "command_block",
+   "facing": "up",
+   "auto": 0,
+   "command": "setblock ~ ~1 ~ white_wool replace",
+   "kept": false
+  },
+  {
+   "pos": [
+    405,
+    141,
+    825
+   ],
+   "block": "command_block",
+   "facing": "south",
+   "auto": 0,
+   "command": "execute at @e[tag=marker.spawn, sort=random, limit=5] run summon husk ~ ~ ~ {Tags:[\"mob.wave\"], DeathLootTable:\"minecraft:entities/husk\"}",
+   "kept": false
+  },
+  {
+   "pos": [
+    405,
+    141,
+    826
+   ],
+   "block": "chain_command_block",
+   "facing": "south",
+   "auto": 1,
+   "command": "execute as @e[tag=marker.wave] at @s run tp @s ~-2 ~ ~",
+   "kept": false
+  },
+  {
+   "pos": [
+    405,
+    141,
+    827
+   ],
+   "block": "chain_command_block",
+   "facing": "south",
+   "auto": 1,
+   "command": "title @a[distance=..100] title {\"text\":\"Wave 1\", \"color\":\"gray\"}",
+   "kept": false
+  },
+  {
+   "pos": [
+    405,
+    141,
+    828
+   ],
+   "block": "chain_command_block",
+   "facing": "south",
+   "auto": 1,
+   "command": "scoreboard players add #global wave.count 1",
+   "kept": false
+  },
+  {
+   "pos": [
+    407,
+    141,
+    825
+   ],
+   "block": "repeating_command_block",
+   "facing": "south",
+   "auto": 0,
+   "command": "execute store result score #global enemy.count if entity @e[tag=mob.wave]",
+   "kept": false
+  },
+  {
+   "pos": [
+    407,
+    141,
+    826
+   ],
+   "block": "chain_command_block",
+   "facing": "south",
+   "auto": 1,
+   "command": "execute if score #global enemy.count matches 0 if score #global wave.count matches 10 run setblock 379 141 825 redstone_block replace",
+   "kept": false
+  },
+  {
+   "pos": [
+    407,
+    141,
+    827
+   ],
+   "block": "chain_command_block",
+   "facing": "south",
+   "auto": 1,
+   "command": "execute if score #global enemy.count matches 0 if score #global wave.count matches 1..9 run setblock 409 141 824 redstone_block replace",
+   "kept": false
+  },
+  {
+   "pos": [
+    407,
+    141,
+    828
+   ],
+   "block": "chain_command_block",
+   "facing": "south",
+   "auto": 1,
+   "command": "execute if score #global enemy.count matches 0 run setblock 407 141 824 white_wool replace",
+   "kept": false
+  },
+  {
+   "pos": [
+    409,
+    141,
+    825
+   ],
+   "block": "repeating_command_block",
+   "facing": "south",
+   "auto": 0,
+   "command": "scoreboard players add #countdown timer 1",
+   "kept": false
+  },
+  {
+   "pos": [
+    409,
+    141,
+    826
+   ],
+   "block": "chain_command_block",
+   "facing": "south",
+   "auto": 1,
+   "command": "execute if score #countdown timer matches 1 run title @a[distance=..100] title {\"text\":\"3\", \"color\":\"green\"}",
+   "kept": false
+  },
+  {
+   "pos": [
+    409,
+    141,
+    827
+   ],
+   "block": "chain_command_block",
+   "facing": "south",
+   "auto": 1,
+   "command": "execute if score #countdown timer matches 21 run title @a[distance=..100] title {\"text\":\"2\", \"color\":\"gold\"}",
+   "kept": false
+  },
+  {
+   "pos": [
+    409,
+    141,
+    828
+   ],
+   "block": "chain_command_block",
+   "facing": "south",
+   "auto": 1,
+   "command": "execute if score #countdown timer matches 41 run title @a[distance=..100] title {\"text\":\"1\", \"color\":\"red\"}",
+   "kept": false
+  },
+  {
+   "pos": [
+    409,
+    141,
+    829
+   ],
+   "block": "chain_command_block",
+   "facing": "south",
+   "auto": 1,
+   "command": "execute if score #countdown timer matches 61 at @e[tag=marker.wave] run setblock ~ ~ ~ redstone_block replace",
+   "kept": false
+  },
+  {
+   "pos": [
+    409,
+    141,
+    830
+   ],
+   "block": "chain_command_block",
+   "facing": "south",
+   "auto": 1,
+   "command": "setblock 409 141 824 white_wool",
+   "kept": false
+  },
+  {
+   "pos": [
+    409,
+    141,
+    831
+   ],
+   "block": "chain_command_block",
+   "facing": "south",
+   "auto": 1,
+   "command": "scoreboard players reset #countdown timer",
+   "kept": false
+  },
+  {
+   "pos": [
+    409,
+    141,
+    832
+   ],
+   "block": "chain_command_block",
+   "facing": "south",
+   "auto": 1,
+   "command": "setblock 407 141 824 redstone_block replace",
+   "kept": false
+  },
+  {
+   "pos": [
+    411,
+    140,
+    824
+   ],
+   "block": "command_block",
+   "facing": "north",
+   "auto": 0,
+   "command": "setblock ~ ~1 ~ white_wool replace",
+   "kept": false
+  },
+  {
+   "pos": [
+    411,
+    141,
+    825
+   ],
+   "block": "command_block",
+   "facing": "south",
+   "auto": 0,
+   "command": "scoreboard players reset #global wave.count",
+   "kept": false
+  },
+  {
+   "pos": [
+    411,
+    141,
+    826
+   ],
+   "block": "chain_command_block",
+   "facing": "south",
+   "auto": 1,
+   "command": "kill @e[tag=marker.wave]",
+   "kept": false
+  },
+  {
+   "pos": [
+    411,
+    141,
+    827
+   ],
+   "block": "chain_command_block",
+   "facing": "south",
+   "auto": 1,
+   "command": "summon marker 405 141 824 {Tags:[\"marker.wave\"]}",
+   "kept": false
+  },
+  {
+   "pos": [
+    411,
+    141,
+    828
+   ],
+   "block": "chain_command_block",
+   "facing": "south",
+   "auto": 1,
+   "command": "setblock 409 141 824 white_wool replace",
+   "kept": false
+  },
+  {
+   "pos": [
+    411,
+    141,
+    829
+   ],
+   "block": "chain_command_block",
+   "facing": "south",
+   "auto": 1,
+   "command": "setblock 407 141 824 white_wool replace",
+   "kept": false
+  },
+  {
+   "pos": [
+    411,
+    141,
+    830
+   ],
+   "block": "chain_command_block",
+   "facing": "south",
+   "auto": 1,
+   "command": "scoreboard players reset #countdown timer",
+   "kept": false
+  },
+  {
+   "pos": [
+    411,
+    141,
+    831
+   ],
+   "block": "chain_command_block",
+   "facing": "south",
+   "auto": 1,
+   "command": "scoreboard players reset #global enemy.count",
+   "kept": false
+  },
+  {
+   "pos": [
+    413,
+    141,
+    824
+   ],
+   "block": "command_block",
+   "facing": "south",
+   "auto": 0,
+   "command": "scoreboard players set #global wave.count 1",
+   "kept": false
+  },
+  {
+   "pos": [
+    413,
+    141,
+    825
+   ],
+   "block": "chain_command_block",
+   "facing": "south",
+   "auto": 1,
+   "command": "setblock 409 141 824 redstone_block replace",
+   "kept": false
+  },
+  {
+   "pos": [
+    415,
+    141,
+    824
+   ],
+   "block": "command_block",
+   "facing": "south",
+   "auto": 0,
+   "command": "scoreboard objectives add enemy.count dummy",
+   "kept": false
+  },
+  {
+   "pos": [
+    415,
+    141,
+    825
+   ],
+   "block": "chain_command_block",
+   "facing": "south",
+   "auto": 1,
+   "command": "scoreboard objectives add wave.count dummy",
+   "kept": false
+  },
+  {
+   "pos": [
+    415,
+    141,
+    826
+   ],
+   "block": "chain_command_block",
+   "facing": "south",
+   "auto": 1,
+   "command": "scoreboard objectives add timer dummy",
+   "kept": false
+  },
+  {
+   "pos": [
+    415,
+    141,
+    827
+   ],
+   "block": "chain_command_block",
+   "facing": "south",
+   "auto": 1,
+   "command": "title @a times 5 10 5",
+   "kept": false
+  },
+  {
+   "pos": [
+    463,
+    66,
+    897
+   ],
+   "block": "command_block",
+   "facing": "down",
+   "auto": 0,
+   "command": "kill @e[tag=mob.wave]",
+   "kept": false
+  },
+  {
+   "pos": [
+    503,
+    65,
+    266
+   ],
+   "block": "command_block",
+   "facing": "east",
+   "auto": 0,
+   "command": "tag @p add mine_tp",
+   "kept": false
+  },
+  {
+   "pos": [
+    505,
+    64,
+    210
+   ],
+   "block": "command_block",
+   "facing": "up",
+   "auto": 0,
+   "command": "execute unless entity @p[nbt={Inventory:[{id:\"minecraft:paper\"}]}] run tellraw @p {\"text\":\"You need a ticket!\",\"color\":\"red\"}",
+   "kept": false
+  },
+  {
+   "pos": [
+    507,
+    65,
+    210
+   ],
+   "block": "command_block",
+   "facing": "south",
+   "auto": 0,
+   "command": "execute if entity @p[nbt={Inventory:[{id:\"minecraft:paper\"}]}]",
+   "kept": false
+  },
+  {
+   "pos": [
+    507,
+    65,
+    211
+   ],
+   "block": "chain_command_block",
+   "facing": "south",
+   "auto": 1,
+   "command": "clear @p minecraft:paper 1",
+   "kept": false
+  },
+  {
+   "pos": [
+    507,
+    65,
+    212
+   ],
+   "block": "chain_command_block",
+   "facing": "south",
+   "auto": 1,
+   "command": "/tp @p 5 93 96",
+   "kept": false
+  },
+  {
+   "pos": [
+    528,
+    65,
+    271
+   ],
+   "block": "command_block",
+   "facing": "north",
+   "auto": 0,
+   "command": "give @p minecraft:written_book[minecraft:written_book_content={  title:\"Saver Badge\",  author:\"Game\",  resolved:true,  pages:[    {      raw:{        text:\"You learned budgeting and money planning to save your hard earned money, you got 5 bread to help you along your way.\"      }    }  ]}]",
+   "kept": false
+  },
+  {
+   "pos": [
+    571,
+    74,
+    111
+   ],
+   "block": "chain_command_block",
+   "facing": "west",
+   "auto": 1,
+   "command": "tp Jim -140 66 170",
+   "kept": false
+  },
+  {
+   "pos": [
+    572,
+    74,
+    111
+   ],
+   "block": "chain_command_block",
+   "facing": "west",
+   "auto": 1,
+   "command": "tp Beth -47 69 158",
+   "kept": false
+  },
+  {
+   "pos": [
+    573,
+    74,
+    111
+   ],
+   "block": "chain_command_block",
+   "facing": "west",
+   "auto": 1,
+   "command": "tp Craig -68 65 218",
+   "kept": false
+  },
+  {
+   "pos": [
+    574,
+    74,
+    111
+   ],
+   "block": "chain_command_block",
+   "facing": "west",
+   "auto": 1,
+   "command": "tp Billbot -49 65 208",
+   "kept": false
+  },
+  {
+   "pos": [
+    575,
+    74,
+    111
+   ],
+   "block": "command_block",
+   "facing": "west",
+   "auto": 0,
+   "command": "tp Benjamin -63 65 205",
+   "kept": false
+  },
+  {
+   "pos": [
+    575,
+    74,
+    113
+   ],
+   "block": "command_block",
+   "facing": "east",
+   "auto": 0,
+   "command": "/tp @p 662 106 216",
+   "kept": false
+  },
+  {
+   "pos": [
+    575,
+    74,
+    115
+   ],
+   "block": "command_block",
+   "facing": "east",
+   "auto": 0,
+   "command": "/tp @p 58 135 1000",
+   "kept": false
+  },
+  {
+   "pos": [
+    575,
+    74,
+    117
+   ],
+   "block": "command_block",
+   "facing": "east",
+   "auto": 0,
+   "command": "/tp @p -122 28 -79",
+   "kept": false
+  },
+  {
+   "pos": [
+    575,
+    74,
+    119
+   ],
+   "block": "command_block",
+   "facing": "east",
+   "auto": 0,
+   "command": "/tp @p 37 93 130",
+   "kept": false
+  },
+  {
+   "pos": [
+    575,
+    74,
+    121
+   ],
+   "block": "command_block",
+   "facing": "east",
+   "auto": 0,
+   "command": "/tp @p 331 123 -169",
+   "kept": false
+  },
+  {
+   "pos": [
+    575,
+    74,
+    123
+   ],
+   "block": "command_block",
+   "facing": "east",
+   "auto": 0,
+   "command": "/tp @p 756 131 -367",
+   "kept": false
+  },
+  {
+   "pos": [
+    581,
+    74,
+    117
+   ],
+   "block": "command_block",
+   "facing": "west",
+   "auto": 0,
+   "command": "/tp @p 420 141 833",
+   "kept": false
+  },
+  {
+   "pos": [
+    595,
+    72,
+    112
+   ],
+   "block": "repeating_command_block",
+   "facing": "east",
+   "auto": 1,
+   "command": "execute as @a[tag=admin,scores={tphub=1..}] run tp @s 583 72 115",
+   "kept": false
+  },
+  {
+   "pos": [
+    596,
+    72,
+    112
+   ],
+   "block": "chain_command_block",
+   "facing": "east",
+   "auto": 1,
+   "command": "execute as @a[tag=admin,scores={tphub=1..}] run scoreboard players set @s tphub 0",
+   "kept": false
+  },
+  {
+   "pos": [
+    597,
+    72,
+    112
+   ],
+   "block": "chain_command_block",
+   "facing": "east",
+   "auto": 1,
+   "command": "execute as @a[tag=admin] run scoreboard players enable @s tphub",
+   "kept": false
+  },
+  {
+   "pos": [
+    631,
+    135,
+    119
+   ],
+   "block": "chain_command_block",
+   "facing": "down",
+   "auto": 1,
+   "command": "/setblock ~1 ~ ~ minecraft:redstone_block",
+   "kept": false
+  },
+  {
+   "pos": [
+    631,
+    136,
+    119
+   ],
+   "block": "command_block",
+   "facing": "down",
+   "auto": 0,
+   "command": "/msg @p You want to know more about how the dam works? Ill take you to the office!",
+   "kept": false
+  },
+  {
+   "pos": [
+    632,
+    63,
+    294
+   ],
+   "block": "command_block",
+   "facing": "east",
+   "auto": 0,
+   "command": "tellraw @a {\"text\":\"Player \",\"color\":\"gold\",\"extra\":[{\"selector\":\"@p\",\"color\":\"aqua\"},{\"text\":\" has learned that Water Is Life! Look to the future with hope in your eyes!\",\"color\":\"gold\"}]}",
+   "kept": false
+  },
+  {
+   "pos": [
+    633,
+    63,
+    293
+   ],
+   "block": "chain_command_block",
+   "facing": "north",
+   "auto": 1,
+   "command": "tp @p 628 65 294",
+   "kept": false
+  },
+  {
+   "pos": [
+    633,
+    63,
+    294
+   ],
+   "block": "chain_command_block",
+   "facing": "north",
+   "auto": 1,
+   "command": "give @p oak_sign[block_entity_data={id:\"minecraft:sign\",is_waxed:1b,front_text:{messages:[{\"text\":\"Water Is Life\",\"color\":\"gold\",\"bold\":true},{\"text\":\"Follow the path\",\"color\":\"green\"},{\"text\":\"to prosperity\",\"color\":\"aqua\"},{\"text\":\"\u2192\",\"bold\":true}]}}]",
+   "kept": false
+  },
+  {
+   "pos": [
+    634,
+    135,
+    135
+   ],
+   "block": "command_block",
+   "facing": "south",
+   "auto": 0,
+   "command": "/tp @p 58 135 1000",
+   "kept": false
+  },
+  {
+   "pos": [
+    636,
+    134,
+    118
+   ],
+   "block": "command_block",
+   "facing": "up",
+   "auto": 0,
+   "command": "/tp @p 123 66 -124",
+   "kept": false
+  },
+  {
+   "pos": [
+    636,
+    135,
+    118
+   ],
+   "block": "chain_command_block",
+   "facing": "west",
+   "auto": 1,
+   "command": "/setblock -12 135 17 air",
+   "kept": false
+  },
+  {
+   "pos": [
+    639,
+    90,
+    171
+   ],
+   "block": "command_block",
+   "facing": "up",
+   "auto": 0,
+   "command": "say @p Geothermal energy works by tapping heat from beneath the Earth\u2019s surface to produce steam or hot water that spins turbines to generate electricity or provides direct heating. -BillBot",
+   "kept": false
+  },
+  {
+   "pos": [
+    639,
+    142,
+    58
+   ],
+   "block": "command_block",
+   "facing": "south",
+   "auto": 0,
+   "command": "/fill -55 109 51 -48 108 55 minecraft:air replace minecraft:iron_block",
+   "kept": false
+  },
+  {
+   "pos": [
+    641,
+    138,
+    84
+   ],
+   "block": "command_block",
+   "facing": "up",
+   "auto": 0,
+   "command": "/tp @p 123 67 -125",
+   "kept": false
+  },
+  {
+   "pos": [
+    642,
+    89,
+    185
+   ],
+   "block": "command_block",
+   "facing": "up",
+   "auto": 0,
+   "command": "scoreboard players set @p stage 1",
+   "kept": false
+  },
+  {
+   "pos": [
+    642,
+    90,
+    180
+   ],
+   "block": "command_block",
+   "facing": "south",
+   "auto": 0,
+   "command": "execute as @p if score @s stage matches 2 run scoreboard players set @s tmp 1000",
+   "kept": false
+  },
+  {
+   "pos": [
+    642,
+    138,
+    84
+   ],
+   "block": "command_block",
+   "facing": "up",
+   "auto": 0,
+   "command": "/tp @p 123 67 -125",
+   "kept": false
+  },
+  {
+   "pos": [
+    643,
+    90,
+    180
+   ],
+   "block": "command_block",
+   "facing": "south",
+   "auto": 0,
+   "command": "execute as @p if score @s stage matches 2 run scoreboard players operation @s tmp -= @s late",
+   "kept": false
+  },
+  {
+   "pos": [
+    644,
+    89,
+    185
+   ],
+   "block": "command_block",
+   "facing": "up",
+   "auto": 0,
+   "command": "scoreboard players set @p t 200",
+   "kept": false
+  },
+  {
+   "pos": [
+    644,
+    90,
+    180
+   ],
+   "block": "command_block",
+   "facing": "south",
+   "auto": 0,
+   "command": "execute as @p if score @s stage matches 2 run scoreboard players operation @s money += @s tmp",
+   "kept": false
+  },
+  {
+   "pos": [
+    645,
+    142,
+    58
+   ],
+   "block": "command_block",
+   "facing": "south",
+   "auto": 0,
+   "command": "/scoreboard players set @a money 100",
+   "kept": false
+  },
+  {
+   "pos": [
+    646,
+    89,
+    185
+   ],
+   "block": "command_block",
+   "facing": "up",
+   "auto": 0,
+   "command": "scoreboard players set @p late 0",
+   "kept": false
+  },
+  {
+   "pos": [
+    648,
+    89,
+    185
+   ],
+   "block": "command_block",
+   "facing": "south",
+   "auto": 0,
+   "command": "tellraw @p {\"text\": \"You clocked in for your day job\"}",
+   "kept": false
+  },
+  {
+   "pos": [
+    648,
+    91,
+    173
+   ],
+   "block": "command_block",
+   "facing": "up",
+   "auto": 0,
+   "command": "say <Bi11Bot> Alex, This factory is more sustainable because it runs on Geothermal energy. ",
+   "kept": false
+  },
+  {
+   "pos": [
+    649,
+    90,
+    171
+   ],
+   "block": "repeating_command_block",
+   "facing": "up",
+   "auto": 1,
+   "command": "/data modify block 7 92 69 Items set value [{Slot:0b,id:\"minecraft:coal_block\",Count:64}]",
+   "kept": false
+  },
+  {
+   "pos": [
+    650,
+    90,
+    171
+   ],
+   "block": "chain_command_block",
+   "facing": "up",
+   "auto": 1,
+   "command": "/data modify block 7 92 69 Items[{Slot:0b}].Count set value 64 ",
+   "kept": false
+  },
+  {
+   "pos": [
+    659,
+    93,
+    155
+   ],
+   "block": "command_block",
+   "facing": "east",
+   "auto": 0,
+   "command": "/execute as @p if score @s stage matches 3..4 run scoreboard players set @s stage 5",
+   "kept": false
+  },
+  {
+   "pos": [
+    661,
+    93,
+    153
+   ],
+   "block": "command_block",
+   "facing": "east",
+   "auto": 0,
+   "command": "/execute as @p if score @s stage matches 3..4 run scoreboard players operation @s money -= @s rent",
+   "kept": false
+  },
+  {
+   "pos": [
+    663,
+    93,
+    153
+   ],
+   "block": "command_block",
+   "facing": "south",
+   "auto": 0,
+   "command": "/execute as @p if score @s stage matches 3..4 run scoreboard players set @s t 100",
+   "kept": false
+  },
+  {
+   "pos": [
+    664,
+    93,
+    153
+   ],
+   "block": "command_block",
+   "facing": "south",
+   "auto": 0,
+   "command": "/execute as @p if score @s stage matches 3..4 run scoreboard players set @s fees 100",
+   "kept": false
+  },
+  {
+   "pos": [
+    665,
+    93,
+    153
+   ],
+   "block": "command_block",
+   "facing": "south",
+   "auto": 0,
+   "command": "/execute as @p if score @s stage matches 3..4 run tellraw @s {\"text\":\"Rent paid. Now pay other fees in 5 seconds.\"}",
+   "kept": false
+  },
+  {
+   "pos": [
+    671,
+    90,
+    157
+   ],
+   "block": "chain_command_block",
+   "facing": "up",
+   "auto": 1,
+   "command": "/give @p minecraft:cake 1",
+   "kept": false
+  },
+  {
+   "pos": [
+    672,
+    90,
+    157
+   ],
+   "block": "command_block",
+   "facing": "west",
+   "auto": 0,
+   "command": "execute as @p if score @s money matches 100.. run scoreboard players remove @s money 100",
+   "kept": false
+  },
+  {
+   "pos": [
+    675,
+    91,
+    176
+   ],
+   "block": "command_block",
+   "facing": "east",
+   "auto": 0,
+   "command": "/execute as @p if score @s stage matches 5..6 run scoreboard players set @s stage 0",
+   "kept": false
+  },
+  {
+   "pos": [
+    676,
+    94,
+    155
+   ],
+   "block": "chain_command_block",
+   "facing": "north",
+   "auto": 1,
+   "command": "give @p minecraft:name_tag 1",
+   "kept": false
+  },
+  {
+   "pos": [
+    676,
+    94,
+    156
+   ],
+   "block": "command_block",
+   "facing": "north",
+   "auto": 0,
+   "command": "execute as @p if score @s money matches 500.. run scoreboard players remove @s money 500",
+   "kept": false
+  },
+  {
+   "pos": [
+    677,
+    91,
+    174
+   ],
+   "block": "command_block",
+   "facing": "up",
+   "auto": 0,
+   "command": "/execute as @p if score @s stage matches 5..6 run tellraw @s {\"text\":\"Fees paid. Day complete.\"}",
+   "kept": false
+  },
+  {
+   "pos": [
+    678,
+    91,
+    174
+   ],
+   "block": "command_block",
+   "facing": "south",
+   "auto": 0,
+   "command": "/execute as @p if score @s stage matches 5..6 run scoreboard players set @s t 0",
+   "kept": false
+  },
+  {
+   "pos": [
+    679,
+    91,
+    174
+   ],
+   "block": "command_block",
+   "facing": "south",
+   "auto": 0,
+   "command": "/execute as @p if score @s stage matches 5..6 run scoreboard players operation @s money -= @s fees",
+   "kept": false
+  },
+  {
+   "pos": [
+    680,
+    89,
+    161
+   ],
+   "block": "chain_command_block",
+   "facing": "west",
+   "auto": 1,
+   "command": "/tp @p -14 132 44",
+   "kept": false
+  },
+  {
+   "pos": [
+    680,
+    90,
+    159
+   ],
+   "block": "command_block",
+   "facing": "south",
+   "auto": 0,
+   "command": "execute as @p unless entity @s[nbt={Inventory:[{id:\"minecraft:name_tag\"}]}] run tellraw @s {\"text\":\"You need a ticket!\",\"color\":\"red\"}",
+   "kept": false
+  },
+  {
+   "pos": [
+    681,
+    89,
+    161
+   ],
+   "block": "chain_command_block",
+   "facing": "west",
+   "auto": 1,
+   "command": "clear @p minecraft:name_tag 1",
+   "kept": false
+  },
+  {
+   "pos": [
+    681,
+    91,
+    203
+   ],
+   "block": "command_block",
+   "facing": "west",
+   "auto": 0,
+   "command": "execute as @p run tellraw @s {\"text\":\"Thanks to the help of a hopeful adventurer and the cooperation between those above the earth and those who controlled its depths, old divisions began to fade. Alex\u2019s journey revealed a shared truth: water is precious, and only by protecting it together can any community thrive.\",\"color\":\"gold\"}",
+   "kept": false
+  },
+  {
+   "pos": [
+    682,
+    89,
+    161
+   ],
+   "block": "command_block",
+   "facing": "west",
+   "auto": 0,
+   "command": "execute as @p if entity @s[nbt={Inventory:[{id:\"minecraft:name_tag\"}]}]",
+   "kept": false
+  },
+  {
+   "pos": [
+    684,
+    133,
+    91
+   ],
+   "block": "repeating_command_block",
+   "facing": "east",
+   "auto": 1,
+   "command": "/data modify block 42 133 -9 Items set value [{Slot:0b,id:\"minecraft:coal_block\",Count:64}]",
+   "kept": false
+  },
+  {
+   "pos": [
+    684,
+    133,
+    92
+   ],
+   "block": "chain_command_block",
+   "facing": "east",
+   "auto": 1,
+   "command": "/data modify block 42 133 -9 Items[].Count set value 64",
+   "kept": false
+  }
+ ]
+}
