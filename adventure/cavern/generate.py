@@ -719,20 +719,20 @@ print(f"build7: {len(build7)} commands")
 build8 = []
 build8.append("worldborder center 285 375")
 build8.append("worldborder set 1700")
-build8.append("setblock -20 65 189 minecraft:oak_sign[rotation=12]{front_text:{messages:[\"{\\\"text\\\":\\\"KEEL\\\"}\",\"{\\\"text\\\":\\\"preserved town\\\"}\",\"{\\\"text\\\":\\\"dig below it\\\"}\",\"{\\\"text\\\":\\\"build beyond it\\\"}\"]}}")   # trailhead
-build8.append("setblock -143 65 169 minecraft:oak_sign[rotation=4]{front_text:{messages:[\"{\\\"text\\\":\\\"SITE 6 LINE\\\"}\",\"{\\\"text\\\":\\\"two-way carts\\\"}\",\"{\\\"text\\\":\\\"ride down,\\\"}\",\"{\\\"text\\\":\\\"ride home\\\"}\"]}}")   # mines line
-build8.append("setblock 550 68 278 minecraft:oak_sign[rotation=12]{front_text:{messages:[\"{\\\"text\\\":\\\"THE KEEL THAT\\\"}\",\"{\\\"text\\\":\\\"COULD BE\\\"}\",\"{\\\"text\\\":\\\"another future.\\\"}\",\"{\\\"text\\\":\\\"what changed?\\\"}\"]}}")   # ghost town
-build8.append("setblock 60 149 1092 minecraft:oak_sign[rotation=0]{front_text:{messages:[\"{\\\"text\\\":\\\"THE SUMMIT\\\"}\",\"{\\\"text\\\":\\\"a monument now\\\"}\",\"{\\\"text\\\":\\\"the view is yours\\\"}\",\"{\\\"text\\\":\\\"build below\\\"}\"]}}")   # summit
-build8.append("setblock -70 -32 30 minecraft:oak_sign[rotation=0]{front_text:{messages:[\"{\\\"text\\\":\\\"THE SALT WORKS\\\"}\",\"{\\\"text\\\":\\\"still steaming\\\"}\",\"{\\\"text\\\":\\\"after all these\\\"}\",\"{\\\"text\\\":\\\"years. don't drink\\\"}\"]}}")   # salt works
-build8.append("setblock 45 147 501 minecraft:oak_sign[rotation=8]{front_text:{messages:[\"{\\\"text\\\":\\\"the old shrine\\\"}\",\"{\\\"text\\\":\\\"miners left\\\"}\",\"{\\\"text\\\":\\\"offerings here\\\"}\",\"{\\\"text\\\":\\\"once\\\"}\"]}}")   # shrine
+build8.append("setblock -20 65 189 minecraft:oak_sign[rotation=12]{front_text:{messages:[\"KEEL\",\"preserved town\",\"dig below it\",\"build beyond it\"]}}")   # trailhead
+build8.append("setblock -143 65 169 minecraft:oak_sign[rotation=4]{front_text:{messages:[\"SITE 6 LINE\",\"two-way carts\",\"ride down,\",\"ride home\"]}}")   # mines line
+build8.append("setblock 550 68 278 minecraft:oak_sign[rotation=12]{front_text:{messages:[\"THE KEEL THAT\",\"COULD BE\",\"another future.\",\"what changed?\"]}}")   # ghost town
+build8.append("setblock 60 149 1092 minecraft:oak_sign[rotation=0]{front_text:{messages:[\"THE SUMMIT\",\"a monument now\",\"the view is yours\",\"build below\"]}}")   # summit
+build8.append("setblock -70 -32 30 minecraft:oak_sign[rotation=0]{front_text:{messages:[\"THE SALT WORKS\",\"still steaming\",\"after all these\",\"years. don't drink\"]}}")   # salt works
+build8.append("setblock 45 147 501 minecraft:oak_sign[rotation=8]{front_text:{messages:[\"the old shrine\",\"miners left\",\"offerings here\",\"once\"]}}")   # shrine
 # directional arrow signs at choice points (2026-10-06)
-build8.append('setblock -95 -31 -76 minecraft:oak_sign[rotation=0]{front_text:{messages:["{\\"text\\":\\"<-- VERIFY\\"}","{\\"text\\":\\"publish signed\\"}","{\\"text\\":\\"evidence\\"}","{\\"text\\":\\"for all of Keel\\"}"]}}')
-build8.append('setblock -93 -31 -76 minecraft:oak_sign[rotation=0]{front_text:{messages:["{\\"text\\":\\"MAP ESCAPE -->\\"}","{\\"text\\":\\"a quiet route\\"}","{\\"text\\":\\"out,\\"}","{\\"text\\":\\"alone\\"}"]}}')
-build8.append('setblock -99 28 -88 minecraft:oak_sign[rotation=12]{front_text:{messages:["{\\"text\\":\\"<-- CAVERN STAIR\\"}","{\\"text\\":\\"glowing corners\\"}","{\\"text\\":\\"CARTS HOME -->\\"}","{\\"text\\":\\"rooms: ahead\\"}"]}}')
-build8.append('setblock -36 -37 -87 minecraft:oak_sign[rotation=4]{front_text:{messages:["{\\"text\\":\\"<-- LAKE &\\"}","{\\"text\\":\\"    HEART\\"}","{\\"text\\":\\"GARDEN & -->\\"}","{\\"text\\":\\"SALT WORKS\\"}"]}}')
+build8.append('setblock -95 -31 -76 minecraft:oak_sign[rotation=0]{front_text:{messages:["<-- VERIFY","publish signed","evidence","for all of Keel"]}}')
+build8.append('setblock -93 -31 -76 minecraft:oak_sign[rotation=0]{front_text:{messages:["MAP ESCAPE -->","a quiet route","out,","alone"]}}')
+build8.append('setblock -99 28 -88 minecraft:oak_sign[rotation=12]{front_text:{messages:["<-- CAVERN STAIR","glowing corners","CARTS HOME -->","rooms: ahead"]}}')
+build8.append('setblock -36 -37 -87 minecraft:oak_sign[rotation=4]{front_text:{messages:["<-- LAKE &","    HEART","GARDEN & -->","SALT WORKS"]}}')
 # the spawn signpost (simulation framing)
-build8.append('setblock -7 65 184 minecraft:oak_sign[rotation=8]{front_text:{messages:["{\\"text\\":\\"THE BASIN\\"}","{\\"text\\":\\"SIMULATION\\"}","{\\"text\\":\\"Explore\\"}","{\\"text\\":\\"Prosperity.\\"}"]}}')
-build8.append('setblock -6 64 184 minecraft:oak_sign[rotation=8]{front_text:{messages:["{\\"text\\":\\"Find Alex\\u0027s\\"}","{\\"text\\":\\"home. Or make\\"}","{\\"text\\":\\"your own way.\\"}","{\\"text\\":\\"\\"}"]}}')
+build8.append('setblock -7 65 184 minecraft:oak_sign[rotation=8]{front_text:{messages:["","Keel Market","",""]}}')
+build8.append('setblock -6 64 184 minecraft:oak_sign[rotation=8]{front_text:{messages:["Find Alex\'s","home. Or make","your own way.",""]}}')
 (FN/"build8.mcfunction").write_text("\n".join(build8) + "\n")
 print(f"build8: {len(build8)} commands")
 
@@ -812,8 +812,8 @@ build10.append("setblock -101 27 -86 minecraft:rail")
 build10.append("setblock -100 27 -86 minecraft:powered_rail")
 build10.append("setblock -100 27 -85 minecraft:stone_button[face=floor]")
 # --- signs --------------------------------------------------------------
-build10.append('setblock -99 27 -87 minecraft:oak_sign[rotation=0]{front_text:{messages:["{\\"text\\":\\"BRANCH LINE\\"}","{\\"text\\":\\"down to the\\"}","{\\"text\\":\\"cavern floor\\"}","{\\"text\\":\\"button: go\\"}"]}}')
-build10.append('setblock -95 -7 -47 minecraft:oak_sign[rotation=4]{front_text:{messages:["{\\"text\\":\\"BRANCH LINE\\"}","{\\"text\\":\\"up to Site 6\\"}","{\\"text\\":\\"\\"}","{\\"text\\":\\"button: go\\"}"]}}')
+build10.append('setblock -99 27 -87 minecraft:oak_sign[rotation=0]{front_text:{messages:["BRANCH LINE","down to the","cavern floor","button: go"]}}')
+build10.append('setblock -95 -7 -47 minecraft:oak_sign[rotation=4]{front_text:{messages:["BRANCH LINE","up to Site 6","","button: go"]}}')
 (FN/"build10.mcfunction").write_text("\n".join(build10) + "\n")
 print(f"build10: {len(build10)} commands")
 

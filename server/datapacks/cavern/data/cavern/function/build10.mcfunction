@@ -163,5 +163,5 @@ setblock -101 26 -86 minecraft:cobbled_deepslate
 setblock -101 27 -86 minecraft:rail
 setblock -100 27 -86 minecraft:powered_rail
 setblock -100 27 -85 minecraft:stone_button[face=floor]
-setblock -99 27 -87 minecraft:oak_sign[rotation=0]{front_text:{messages:["{\"text\":\"BRANCH LINE\"}","{\"text\":\"down to the\"}","{\"text\":\"cavern floor\"}","{\"text\":\"button: go\"}"]}}
-setblock -95 -7 -47 minecraft:oak_sign[rotation=4]{front_text:{messages:["{\"text\":\"BRANCH LINE\"}","{\"text\":\"up to Site 6\"}","{\"text\":\"\"}","{\"text\":\"button: go\"}"]}}
+setblock -99 27 -87 minecraft:oak_sign[rotation=0]{front_text:{messages:["BRANCH LINE","down to the","cavern floor","button: go"]}}
+setblock -95 -7 -47 minecraft:oak_sign[rotation=4]{front_text:{messages:["BRANCH LINE","up to Site 6","","button: go"]}}

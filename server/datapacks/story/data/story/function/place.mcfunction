@@ -34,14 +34,14 @@ setblock -89 65 148 minecraft:red_bed[part=foot,facing=south]
 setblock -89 65 152 minecraft:furnace[facing=west]
 setblock -89 65 153 minecraft:barrel
 setblock -91 68 150 minecraft:lantern[hanging=true]
-setblock -92 65 149 minecraft:lectern[has_book=true,facing=east]{Book:{id:"minecraft:written_book",count:1,components:{"minecraft:written_book_content":{title:"For Alex",author:"Adrian Vale",pages:['{"text":"[Archived message. Adrian Vale, to his son Alex.]\\n\\nEleven years I measured. Eleven years the record disagreed. I never had the nerve for the last step.\\n\\nYou might.\\n\\nThe shelf keeps my real work. The lever keeps the shelf."}']}}},Page:0}
+setblock -92 65 149 minecraft:lectern[has_book=true,facing=east]{Book:{id:"minecraft:written_book",count:1,components:{"minecraft:written_book_content":{title:"For Alex",author:"Adrian Vale",pages:["[Archived message. Adrian Vale, to his son Alex.]\n\nEleven years I measured. Eleven years the record disagreed. I never had the nerve for the last step.\n\nYou might.\n\nThe shelf keeps my real work. The lever keeps the shelf."]}}},Page:0}
 # the shelf wall with the hidden iron door
 fill -93 65 147 -93 68 153 minecraft:bookshelf
 setblock -93 65 150 minecraft:iron_door[half=lower,facing=east]
 setblock -93 66 150 minecraft:iron_door[half=upper,facing=east]
 setblock -92 67 150 minecraft:lever[face=wall,facing=east]
 # the workshop wing, behind the shelf -- B1llbot's room
-setblock -103 65 147 minecraft:chest[facing=south]{Items:[{Slot:4,id:"minecraft:echo_shard",count:8,components:{"minecraft:custom_name":'{"text":"The Chip","color":"aqua","italic":false}'}}]}
+setblock -103 65 147 minecraft:chest[facing=south]{Items:[{Slot:4,id:"minecraft:echo_shard",count:8,components:{"minecraft:custom_name":{text:"The Chip",color:"aqua",italic:0b}}}]}
 setblock -103 65 149 minecraft:crafting_table
 setblock -103 65 151 minecraft:smithing_table
 setblock -103 65 153 minecraft:grindstone[face=floor]
@@ -66,8 +66,8 @@ setblock -95 -31 -75 minecraft:lever[face=floor]
 setblock -93 -31 -75 minecraft:lever[face=floor]
 setblock -95 -32 -76 minecraft:weathered_copper
 setblock -93 -32 -76 minecraft:weathered_copper
-setblock -95 -31 -76 minecraft:oak_sign[rotation=0]{front_text:{messages:['{"text":"VERIFY"}','{"text":"publish signed"}','{"text":"evidence"}','{"text":""}']}}
-setblock -93 -31 -76 minecraft:oak_sign[rotation=0]{front_text:{messages:['{"text":"MAP ESCAPE"}','{"text":"a quiet route"}','{"text":"out, alone"}','{"text":""}']}}
+setblock -95 -31 -76 minecraft:oak_sign[rotation=0]{front_text:{messages:["VERIFY","publish signed","evidence",""]}}
+setblock -93 -31 -76 minecraft:oak_sign[rotation=0]{front_text:{messages:["MAP ESCAPE","a quiet route","out, alone",""]}}
 
 # --- Site 6 marker in the mine room ------------------------------------
-setblock -101 28 -92 minecraft:oak_sign[rotation=8]{front_text:{messages:['{"text":"SITE 6","color":"dark_red"}','{"text":"old works"}','{"text":"authorized"}','{"text":"personnel only"}']}}
+setblock -101 28 -92 minecraft:oak_sign[rotation=8]{front_text:{messages:[{text:"SITE 6",color:"dark_red"},"old works","authorized","personnel only"]}}

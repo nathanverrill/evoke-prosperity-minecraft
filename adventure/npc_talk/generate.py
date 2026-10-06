@@ -34,7 +34,7 @@ BUTTONS = {
 }
 
 def tellraw(name, text):
-    label = name.capitalize() if name != "billbot" else "B1llbot"
+    label = name.capitalize() if name != "billbot" else "Bi11bot"
     payload = json.dumps(["", {"text": f"{label}: ", "color": "gold", "bold": True},
                           {"text": text, "color": "white"}])
     return f"tellraw @s {payload}"
@@ -49,8 +49,8 @@ for name in BUTTONS:
 load.append("schedule function npc_talk:tick 2t replace")
 
 for name, (x, y, z, state) in BUTTONS.items():
-    tick.append(f"execute if block {x} {y} {z} #minecraft:buttons[powered=true] positioned {x} {y} {z} as @p[distance=..5,tag=!pr_{name}] run function npc_talk:say/{name}")
-    tick.append(f"execute if block {x} {y} {z} #minecraft:buttons[powered=true] positioned {x} {y} {z} run tag @p[distance=..5] add pr_{name}")
+    tick.append(f"execute if block {x} {y} {z} #minecraft:buttons[powered=true] positioned {x} {y} {z} as @p[distance=..8,tag=!pr_{name}] run function npc_talk:say/{name}")
+    tick.append(f"execute if block {x} {y} {z} #minecraft:buttons[powered=true] positioned {x} {y} {z} run tag @p[distance=..8] add pr_{name}")
     tick.append(f"execute unless block {x} {y} {z} #minecraft:buttons[powered=true] run tag @a remove pr_{name}")
 tick.append("schedule function npc_talk:tick 2t replace")
 
@@ -61,7 +61,29 @@ for name, (x, y, z, state) in BUTTONS.items():
     place.append(f"setblock {x} {y} {z} minecraft:{state}")
 for name, sx, sz in (("chuzz", -34, 182), ("ethan", -31, 182), ("fredster", -27, 183)):
     label = name.capitalize()
-    place.append(f'setblock {sx} 65 {sz} minecraft:oak_wall_sign[facing=south]{{front_text:{{messages:["{{\\"text\\":\\"\\"}}","{{\\"text\\":\\"{label}\\"}}","{{\\"text\\":\\"press to talk\\"}}","{{\\"text\\":\\"\\"}}"]}}}}')
+    place.append(f'setblock {sx} 65 {sz} minecraft:oak_wall_sign[facing=south]{{front_text:{{messages:["","{label}","press to talk",""]}}}}')
+
+# Market traders: a body behind each pen button, trades from lines.json.
+# NoAI keeps the profession without a workstation; maxUses is effectively
+# unlimited because NoAI villagers never restock, and one player must not
+# be able to empty a trade for everyone after them.
+TRADERS = {   # name: (x, y, z, profession)  -- behind the counter, facing the shopper
+  "chuzz":    (-33.5, 65, 180.5, "toolsmith"),
+  "ethan":    (-30.5, 65, 180.5, "farmer"),
+  "fredster": (-24.5, 65, 182.5, "mason"),
+}
+place.append("kill @e[type=minecraft:villager,tag=keel_pen_ethan]")
+for name, (tx, ty, tz, prof) in TRADERS.items():
+    offers = ",".join(
+        f'{{buy:{{id:"minecraft:{b}",count:{bn}}},sell:{{id:"minecraft:{s}",count:{sn}}},'
+        f'maxUses:999999,rewardExp:0b,xp:0,priceMultiplier:0f}}'
+        for b, bn, s, sn in LINES[name]["trades"])
+    place.append(f"kill @e[type=minecraft:villager,tag=npc_body_{name}]")
+    place.append(f'summon minecraft:villager {tx} {ty} {tz} {{Tags:["npc_body_{name}"],'
+                 f'CustomName:"{name.capitalize()}",CustomNameVisible:1b,NoAI:1b,Invulnerable:1b,'
+                 f'PersistenceRequired:1b,Silent:1b,Rotation:[0f,0f],Xp:1,'
+                 f'VillagerData:{{profession:"minecraft:{prof}",level:5,type:"minecraft:plains"}},'
+                 f'Offers:{{Recipes:[{offers}]}}}}')
 
 for name, (x, y, z, state) in BUTTONS.items():
     d = LINES[name]

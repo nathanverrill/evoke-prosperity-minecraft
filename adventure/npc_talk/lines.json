@@ -47,6 +47,32 @@
       "Looking for Alex? Try the house past the cutting -- the sandstone one. Door's usually open. Shelves usually aren't.",
       "If it looks valuable, someone from Oasis probably owns it.",
       "Salvaged tools, fair prices. Fair-ish."
+    ],
+    "trades": [
+      [
+        "emerald",
+        2,
+        "iron_pickaxe",
+        1
+      ],
+      [
+        "emerald",
+        1,
+        "iron_shovel",
+        1
+      ],
+      [
+        "emerald",
+        1,
+        "iron_axe",
+        1
+      ],
+      [
+        "emerald",
+        1,
+        "shears",
+        1
+      ]
     ]
   },
   "ethan": {
@@ -56,6 +82,38 @@
       "Credits don't go far down here. Everything costs more than the sign says.",
       "Heading into the mines? Take food. And bring a friend.",
       "Soup of the day is whatever was soup yesterday."
+    ],
+    "trades": [
+      [
+        "emerald",
+        1,
+        "bread",
+        8
+      ],
+      [
+        "emerald",
+        1,
+        "baked_potato",
+        6
+      ],
+      [
+        "emerald",
+        1,
+        "cookie",
+        12
+      ],
+      [
+        "emerald",
+        1,
+        "torch",
+        16
+      ],
+      [
+        "emerald",
+        1,
+        "bucket",
+        1
+      ]
     ]
   },
   "fredster": {
@@ -65,6 +123,38 @@
       "They sealed the old workings years ago. Still hear machinery down there sometimes.",
       "If anyone asks, I'm actively seeking employment. Very actively.",
       "See that city up the mountain? That's where all my money went."
+    ],
+    "trades": [
+      [
+        "coal",
+        32,
+        "emerald",
+        1
+      ],
+      [
+        "raw_iron",
+        12,
+        "emerald",
+        1
+      ],
+      [
+        "raw_gold",
+        6,
+        "emerald",
+        1
+      ],
+      [
+        "emerald",
+        1,
+        "ladder",
+        8
+      ],
+      [
+        "emerald",
+        1,
+        "lantern",
+        2
+      ]
     ]
   }
 }
