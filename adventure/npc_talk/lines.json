@@ -130,6 +130,30 @@
     ],
     "trades": [
       [
+        "oak_log",
+        16,
+        "emerald",
+        1
+      ],
+      [
+        "spruce_log",
+        16,
+        "emerald",
+        1
+      ],
+      [
+        "cobblestone",
+        32,
+        "emerald",
+        1
+      ],
+      [
+        "dirt",
+        32,
+        "emerald",
+        1
+      ],
+      [
         "coal",
         32,
         "emerald",
@@ -160,6 +184,6 @@
         2
       ]
     ],
-    "sign": "buys ore"
+    "sign": "buys logs & ore"
   }
 }
