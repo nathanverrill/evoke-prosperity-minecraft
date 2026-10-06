@@ -434,10 +434,12 @@ for z in range(159, 96, -1):
     build3.append(f"setblock -91 {ry} {z} minecraft:rail")
     if z % 8 == 3:
         build3.append(f"setblock -93 {ry+1} {z} minecraft:sea_lantern")
-# portal frame just under the street lip
+# portal: log posts floor-to-lintel, plank lintel, cobble cap above --
+# a doorway, not a floating table (learned live).
+build3.append("fill -92 60 159 -92 63 159 minecraft:dark_oak_log[axis=y]")
+build3.append("fill -90 60 159 -90 63 159 minecraft:dark_oak_log[axis=y]")
 build3.append("fill -92 64 159 -90 64 159 minecraft:dark_oak_planks")
-build3.append("setblock -92 63 159 minecraft:dark_oak_fence")
-build3.append("setblock -90 63 159 minecraft:dark_oak_fence")
+build3.append("fill -92 65 159 -90 65 159 minecraft:cobblestone replace minecraft:air")
 
 # --- flat corner piece then east dogleg along z95 ---------------------
 for z in (96, 95):

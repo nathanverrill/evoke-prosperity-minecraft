@@ -195,9 +195,10 @@ setblock -91 0 98 minecraft:rail
 fill -92 -1 97 -90 1 97 minecraft:air
 fill -92 -2 97 -90 -2 97 minecraft:cobbled_deepslate
 setblock -91 -1 97 minecraft:rail
+fill -92 60 159 -92 63 159 minecraft:dark_oak_log[axis=y]
+fill -90 60 159 -90 63 159 minecraft:dark_oak_log[axis=y]
 fill -92 64 159 -90 64 159 minecraft:dark_oak_planks
-setblock -92 63 159 minecraft:dark_oak_fence
-setblock -90 63 159 minecraft:dark_oak_fence
+fill -92 65 159 -90 65 159 minecraft:cobblestone replace minecraft:air
 fill -92 -1 96 -90 1 96 minecraft:air
 fill -92 -2 96 -90 -2 96 minecraft:cobbled_deepslate
 fill -92 -1 95 -90 1 95 minecraft:air
