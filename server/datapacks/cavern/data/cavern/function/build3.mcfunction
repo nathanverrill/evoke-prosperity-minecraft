@@ -1,213 +1,254 @@
-fill -82 64 155 -80 66 155 minecraft:air
-fill -82 63 155 -80 63 155 minecraft:cobbled_deepslate
-setblock -81 64 155 minecraft:rail
-setblock -83 65 155 minecraft:sea_lantern
-fill -82 63 154 -80 65 154 minecraft:air
-fill -82 62 154 -80 62 154 minecraft:cobbled_deepslate
-setblock -81 63 154 minecraft:rail
-fill -82 62 153 -80 64 153 minecraft:air
-fill -82 61 153 -80 61 153 minecraft:cobbled_deepslate
-setblock -81 62 153 minecraft:rail
-fill -82 61 152 -80 63 152 minecraft:air
-fill -82 60 152 -80 60 152 minecraft:cobbled_deepslate
-setblock -81 61 152 minecraft:rail
-fill -82 60 151 -80 62 151 minecraft:air
-fill -82 59 151 -80 59 151 minecraft:cobbled_deepslate
-setblock -81 60 151 minecraft:rail
-fill -82 59 150 -80 61 150 minecraft:air
-fill -82 58 150 -80 58 150 minecraft:cobbled_deepslate
-setblock -81 59 150 minecraft:rail
-fill -82 58 149 -80 60 149 minecraft:air
-fill -82 57 149 -80 57 149 minecraft:cobbled_deepslate
-setblock -81 58 149 minecraft:rail
-fill -82 57 148 -80 59 148 minecraft:air
-fill -82 56 148 -80 56 148 minecraft:cobbled_deepslate
-setblock -81 57 148 minecraft:rail
-fill -82 56 147 -80 58 147 minecraft:air
-fill -82 55 147 -80 55 147 minecraft:cobbled_deepslate
-setblock -81 56 147 minecraft:rail
-setblock -83 57 147 minecraft:sea_lantern
-fill -82 55 146 -80 57 146 minecraft:air
-fill -82 54 146 -80 54 146 minecraft:cobbled_deepslate
-setblock -81 55 146 minecraft:rail
-fill -82 54 145 -80 56 145 minecraft:air
-fill -82 53 145 -80 53 145 minecraft:cobbled_deepslate
-setblock -81 54 145 minecraft:rail
-fill -82 53 144 -80 55 144 minecraft:air
-fill -82 52 144 -80 52 144 minecraft:cobbled_deepslate
-setblock -81 53 144 minecraft:rail
-fill -82 52 143 -80 54 143 minecraft:air
-fill -82 51 143 -80 51 143 minecraft:cobbled_deepslate
-setblock -81 52 143 minecraft:rail
-fill -82 51 142 -80 53 142 minecraft:air
-fill -82 50 142 -80 50 142 minecraft:cobbled_deepslate
-setblock -81 51 142 minecraft:rail
-fill -82 50 141 -80 52 141 minecraft:air
-fill -82 49 141 -80 49 141 minecraft:cobbled_deepslate
-setblock -81 50 141 minecraft:rail
-fill -82 49 140 -80 51 140 minecraft:air
-fill -82 48 140 -80 48 140 minecraft:cobbled_deepslate
-setblock -81 49 140 minecraft:rail
-fill -82 48 139 -80 50 139 minecraft:air
-fill -82 47 139 -80 47 139 minecraft:cobbled_deepslate
-setblock -81 48 139 minecraft:rail
-setblock -83 49 139 minecraft:sea_lantern
-fill -82 47 138 -80 49 138 minecraft:air
-fill -82 46 138 -80 46 138 minecraft:cobbled_deepslate
-setblock -81 47 138 minecraft:rail
-fill -82 46 137 -80 48 137 minecraft:air
-fill -82 45 137 -80 45 137 minecraft:cobbled_deepslate
-setblock -81 46 137 minecraft:rail
-fill -82 45 136 -80 47 136 minecraft:air
-fill -82 44 136 -80 44 136 minecraft:cobbled_deepslate
-setblock -81 45 136 minecraft:rail
-fill -82 44 135 -80 46 135 minecraft:air
-fill -82 43 135 -80 43 135 minecraft:cobbled_deepslate
-setblock -81 44 135 minecraft:rail
-fill -82 43 134 -80 45 134 minecraft:air
-fill -82 42 134 -80 42 134 minecraft:cobbled_deepslate
-setblock -81 43 134 minecraft:rail
-fill -82 42 133 -80 44 133 minecraft:air
-fill -82 41 133 -80 41 133 minecraft:cobbled_deepslate
-setblock -81 42 133 minecraft:rail
-fill -82 41 132 -80 43 132 minecraft:air
-fill -82 40 132 -80 40 132 minecraft:cobbled_deepslate
-setblock -81 41 132 minecraft:rail
-fill -82 40 131 -80 42 131 minecraft:air
-fill -82 39 131 -80 39 131 minecraft:cobbled_deepslate
-setblock -81 40 131 minecraft:rail
-setblock -83 41 131 minecraft:sea_lantern
-fill -82 39 130 -80 41 130 minecraft:air
-fill -82 38 130 -80 38 130 minecraft:cobbled_deepslate
-setblock -81 39 130 minecraft:rail
-fill -82 38 129 -80 40 129 minecraft:air
-fill -82 37 129 -80 37 129 minecraft:cobbled_deepslate
-setblock -81 38 129 minecraft:rail
-fill -82 37 128 -80 39 128 minecraft:air
-fill -82 36 128 -80 36 128 minecraft:cobbled_deepslate
-setblock -81 37 128 minecraft:rail
-fill -82 36 127 -80 38 127 minecraft:air
-fill -82 35 127 -80 35 127 minecraft:cobbled_deepslate
-setblock -81 36 127 minecraft:rail
-fill -82 35 126 -80 37 126 minecraft:air
-fill -82 34 126 -80 34 126 minecraft:cobbled_deepslate
-setblock -81 35 126 minecraft:rail
-fill -82 34 125 -80 36 125 minecraft:air
-fill -82 33 125 -80 33 125 minecraft:cobbled_deepslate
-setblock -81 34 125 minecraft:rail
-fill -82 33 124 -80 35 124 minecraft:air
-fill -82 32 124 -80 32 124 minecraft:cobbled_deepslate
-setblock -81 33 124 minecraft:rail
-fill -82 32 123 -80 34 123 minecraft:air
-fill -82 31 123 -80 31 123 minecraft:cobbled_deepslate
-setblock -81 32 123 minecraft:rail
-setblock -83 33 123 minecraft:sea_lantern
-fill -82 31 122 -80 33 122 minecraft:air
-fill -82 30 122 -80 30 122 minecraft:cobbled_deepslate
-setblock -81 31 122 minecraft:rail
-fill -82 30 121 -80 32 121 minecraft:air
-fill -82 29 121 -80 29 121 minecraft:cobbled_deepslate
-setblock -81 30 121 minecraft:rail
-fill -82 29 120 -80 31 120 minecraft:air
-fill -82 28 120 -80 28 120 minecraft:cobbled_deepslate
-setblock -81 29 120 minecraft:rail
-fill -82 28 119 -80 30 119 minecraft:air
-fill -82 27 119 -80 27 119 minecraft:cobbled_deepslate
-setblock -81 28 119 minecraft:rail
-fill -82 27 118 -80 29 118 minecraft:air
-fill -82 26 118 -80 26 118 minecraft:cobbled_deepslate
-setblock -81 27 118 minecraft:rail
-fill -82 26 117 -80 28 117 minecraft:air
-fill -82 25 117 -80 25 117 minecraft:cobbled_deepslate
-setblock -81 26 117 minecraft:rail
-fill -82 25 116 -80 27 116 minecraft:air
-fill -82 24 116 -80 24 116 minecraft:cobbled_deepslate
-setblock -81 25 116 minecraft:rail
-fill -82 24 115 -80 26 115 minecraft:air
-fill -82 23 115 -80 23 115 minecraft:cobbled_deepslate
-setblock -81 24 115 minecraft:rail
-setblock -83 25 115 minecraft:sea_lantern
-fill -82 23 114 -80 25 114 minecraft:air
-fill -82 22 114 -80 22 114 minecraft:cobbled_deepslate
-setblock -81 23 114 minecraft:rail
-fill -82 22 113 -80 24 113 minecraft:air
-fill -82 21 113 -80 21 113 minecraft:cobbled_deepslate
-setblock -81 22 113 minecraft:rail
-fill -82 21 112 -80 23 112 minecraft:air
-fill -82 20 112 -80 20 112 minecraft:cobbled_deepslate
-setblock -81 21 112 minecraft:rail
-fill -82 20 111 -80 22 111 minecraft:air
-fill -82 19 111 -80 19 111 minecraft:cobbled_deepslate
-setblock -81 20 111 minecraft:rail
-fill -82 19 110 -80 21 110 minecraft:air
-fill -82 18 110 -80 18 110 minecraft:cobbled_deepslate
-setblock -81 19 110 minecraft:rail
-fill -82 18 109 -80 20 109 minecraft:air
-fill -82 17 109 -80 17 109 minecraft:cobbled_deepslate
-setblock -81 18 109 minecraft:rail
-fill -82 17 108 -80 19 108 minecraft:air
-fill -82 16 108 -80 16 108 minecraft:cobbled_deepslate
-setblock -81 17 108 minecraft:rail
-fill -82 16 107 -80 18 107 minecraft:air
-fill -82 15 107 -80 15 107 minecraft:cobbled_deepslate
-setblock -81 16 107 minecraft:rail
-setblock -83 17 107 minecraft:sea_lantern
-fill -82 15 106 -80 17 106 minecraft:air
-fill -82 14 106 -80 14 106 minecraft:cobbled_deepslate
-setblock -81 15 106 minecraft:rail
-fill -82 14 105 -80 16 105 minecraft:air
-fill -82 13 105 -80 13 105 minecraft:cobbled_deepslate
-setblock -81 14 105 minecraft:rail
-fill -82 13 104 -80 15 104 minecraft:air
-fill -82 12 104 -80 12 104 minecraft:cobbled_deepslate
-setblock -81 13 104 minecraft:rail
-fill -82 12 103 -80 14 103 minecraft:air
-fill -82 11 103 -80 11 103 minecraft:cobbled_deepslate
-setblock -81 12 103 minecraft:rail
-fill -82 11 102 -80 13 102 minecraft:air
-fill -82 10 102 -80 10 102 minecraft:cobbled_deepslate
-setblock -81 11 102 minecraft:rail
-fill -82 10 101 -80 12 101 minecraft:air
-fill -82 9 101 -80 9 101 minecraft:cobbled_deepslate
-setblock -81 10 101 minecraft:rail
-fill -82 9 100 -80 11 100 minecraft:air
-fill -82 8 100 -80 8 100 minecraft:cobbled_deepslate
-setblock -81 9 100 minecraft:rail
-fill -82 8 99 -80 10 99 minecraft:air
-fill -82 7 99 -80 7 99 minecraft:cobbled_deepslate
-setblock -81 8 99 minecraft:rail
-setblock -83 9 99 minecraft:sea_lantern
-fill -82 7 98 -80 9 98 minecraft:air
-fill -82 6 98 -80 6 98 minecraft:cobbled_deepslate
-setblock -81 7 98 minecraft:rail
-fill -82 6 97 -80 8 97 minecraft:air
-fill -82 5 97 -80 5 97 minecraft:cobbled_deepslate
-setblock -81 6 97 minecraft:rail
-fill -82 5 96 -80 7 96 minecraft:air
-fill -82 4 96 -80 4 96 minecraft:cobbled_deepslate
-setblock -81 5 96 minecraft:rail
-fill -82 4 95 -80 6 95 minecraft:air
-fill -82 3 95 -80 3 95 minecraft:cobbled_deepslate
-setblock -81 4 95 minecraft:rail
-fill -82 3 94 -80 5 94 minecraft:air
-fill -82 2 94 -80 2 94 minecraft:cobbled_deepslate
-setblock -81 3 94 minecraft:rail
-fill -82 2 93 -80 4 93 minecraft:air
-fill -82 1 93 -80 1 93 minecraft:cobbled_deepslate
-setblock -81 2 93 minecraft:rail
-fill -82 1 92 -80 3 92 minecraft:air
-fill -82 0 92 -80 0 92 minecraft:cobbled_deepslate
-setblock -81 1 92 minecraft:rail
-fill -82 0 91 -80 2 91 minecraft:air
-fill -82 -1 91 -80 -1 91 minecraft:cobbled_deepslate
-setblock -81 0 91 minecraft:rail
-setblock -83 1 91 minecraft:sea_lantern
+fill -92 61 159 -90 63 159 minecraft:air
+fill -92 60 159 -90 60 159 minecraft:cobbled_deepslate
+setblock -91 61 159 minecraft:rail
+fill -92 60 158 -90 62 158 minecraft:air
+fill -92 59 158 -90 59 158 minecraft:cobbled_deepslate
+setblock -91 60 158 minecraft:rail
+fill -92 59 157 -90 61 157 minecraft:air
+fill -92 58 157 -90 58 157 minecraft:cobbled_deepslate
+setblock -91 59 157 minecraft:rail
+fill -92 58 156 -90 60 156 minecraft:air
+fill -92 57 156 -90 57 156 minecraft:cobbled_deepslate
+setblock -91 58 156 minecraft:rail
+fill -92 57 155 -90 59 155 minecraft:air
+fill -92 56 155 -90 56 155 minecraft:cobbled_deepslate
+setblock -91 57 155 minecraft:rail
+setblock -93 58 155 minecraft:sea_lantern
+fill -92 56 154 -90 58 154 minecraft:air
+fill -92 55 154 -90 55 154 minecraft:cobbled_deepslate
+setblock -91 56 154 minecraft:rail
+fill -92 55 153 -90 57 153 minecraft:air
+fill -92 54 153 -90 54 153 minecraft:cobbled_deepslate
+setblock -91 55 153 minecraft:rail
+fill -92 54 152 -90 56 152 minecraft:air
+fill -92 53 152 -90 53 152 minecraft:cobbled_deepslate
+setblock -91 54 152 minecraft:rail
+fill -92 53 151 -90 55 151 minecraft:air
+fill -92 52 151 -90 52 151 minecraft:cobbled_deepslate
+setblock -91 53 151 minecraft:rail
+fill -92 52 150 -90 54 150 minecraft:air
+fill -92 51 150 -90 51 150 minecraft:cobbled_deepslate
+setblock -91 52 150 minecraft:rail
+fill -92 51 149 -90 53 149 minecraft:air
+fill -92 50 149 -90 50 149 minecraft:cobbled_deepslate
+setblock -91 51 149 minecraft:rail
+fill -92 50 148 -90 52 148 minecraft:air
+fill -92 49 148 -90 49 148 minecraft:cobbled_deepslate
+setblock -91 50 148 minecraft:rail
+fill -92 49 147 -90 51 147 minecraft:air
+fill -92 48 147 -90 48 147 minecraft:cobbled_deepslate
+setblock -91 49 147 minecraft:rail
+setblock -93 50 147 minecraft:sea_lantern
+fill -92 48 146 -90 50 146 minecraft:air
+fill -92 47 146 -90 47 146 minecraft:cobbled_deepslate
+setblock -91 48 146 minecraft:rail
+fill -92 47 145 -90 49 145 minecraft:air
+fill -92 46 145 -90 46 145 minecraft:cobbled_deepslate
+setblock -91 47 145 minecraft:rail
+fill -92 46 144 -90 48 144 minecraft:air
+fill -92 45 144 -90 45 144 minecraft:cobbled_deepslate
+setblock -91 46 144 minecraft:rail
+fill -92 45 143 -90 47 143 minecraft:air
+fill -92 44 143 -90 44 143 minecraft:cobbled_deepslate
+setblock -91 45 143 minecraft:rail
+fill -92 44 142 -90 46 142 minecraft:air
+fill -92 43 142 -90 43 142 minecraft:cobbled_deepslate
+setblock -91 44 142 minecraft:rail
+fill -92 43 141 -90 45 141 minecraft:air
+fill -92 42 141 -90 42 141 minecraft:cobbled_deepslate
+setblock -91 43 141 minecraft:rail
+fill -92 42 140 -90 44 140 minecraft:air
+fill -92 41 140 -90 41 140 minecraft:cobbled_deepslate
+setblock -91 42 140 minecraft:rail
+fill -92 41 139 -90 43 139 minecraft:air
+fill -92 40 139 -90 40 139 minecraft:cobbled_deepslate
+setblock -91 41 139 minecraft:rail
+setblock -93 42 139 minecraft:sea_lantern
+fill -92 40 138 -90 42 138 minecraft:air
+fill -92 39 138 -90 39 138 minecraft:cobbled_deepslate
+setblock -91 40 138 minecraft:rail
+fill -92 39 137 -90 41 137 minecraft:air
+fill -92 38 137 -90 38 137 minecraft:cobbled_deepslate
+setblock -91 39 137 minecraft:rail
+fill -92 38 136 -90 40 136 minecraft:air
+fill -92 37 136 -90 37 136 minecraft:cobbled_deepslate
+setblock -91 38 136 minecraft:rail
+fill -92 37 135 -90 39 135 minecraft:air
+fill -92 36 135 -90 36 135 minecraft:cobbled_deepslate
+setblock -91 37 135 minecraft:rail
+fill -92 36 134 -90 38 134 minecraft:air
+fill -92 35 134 -90 35 134 minecraft:cobbled_deepslate
+setblock -91 36 134 minecraft:rail
+fill -92 35 133 -90 37 133 minecraft:air
+fill -92 34 133 -90 34 133 minecraft:cobbled_deepslate
+setblock -91 35 133 minecraft:rail
+fill -92 34 132 -90 36 132 minecraft:air
+fill -92 33 132 -90 33 132 minecraft:cobbled_deepslate
+setblock -91 34 132 minecraft:rail
+fill -92 33 131 -90 35 131 minecraft:air
+fill -92 32 131 -90 32 131 minecraft:cobbled_deepslate
+setblock -91 33 131 minecraft:rail
+setblock -93 34 131 minecraft:sea_lantern
+fill -92 32 130 -90 34 130 minecraft:air
+fill -92 31 130 -90 31 130 minecraft:cobbled_deepslate
+setblock -91 32 130 minecraft:rail
+fill -92 31 129 -90 33 129 minecraft:air
+fill -92 30 129 -90 30 129 minecraft:cobbled_deepslate
+setblock -91 31 129 minecraft:rail
+fill -92 30 128 -90 32 128 minecraft:air
+fill -92 29 128 -90 29 128 minecraft:cobbled_deepslate
+setblock -91 30 128 minecraft:rail
+fill -92 29 127 -90 31 127 minecraft:air
+fill -92 28 127 -90 28 127 minecraft:cobbled_deepslate
+setblock -91 29 127 minecraft:rail
+fill -92 28 126 -90 30 126 minecraft:air
+fill -92 27 126 -90 27 126 minecraft:cobbled_deepslate
+setblock -91 28 126 minecraft:rail
+fill -92 27 125 -90 29 125 minecraft:air
+fill -92 26 125 -90 26 125 minecraft:cobbled_deepslate
+setblock -91 27 125 minecraft:rail
+fill -92 26 124 -90 28 124 minecraft:air
+fill -92 25 124 -90 25 124 minecraft:cobbled_deepslate
+setblock -91 26 124 minecraft:rail
+fill -92 25 123 -90 27 123 minecraft:air
+fill -92 24 123 -90 24 123 minecraft:cobbled_deepslate
+setblock -91 25 123 minecraft:rail
+setblock -93 26 123 minecraft:sea_lantern
+fill -92 24 122 -90 26 122 minecraft:air
+fill -92 23 122 -90 23 122 minecraft:cobbled_deepslate
+setblock -91 24 122 minecraft:rail
+fill -92 23 121 -90 25 121 minecraft:air
+fill -92 22 121 -90 22 121 minecraft:cobbled_deepslate
+setblock -91 23 121 minecraft:rail
+fill -92 22 120 -90 24 120 minecraft:air
+fill -92 21 120 -90 21 120 minecraft:cobbled_deepslate
+setblock -91 22 120 minecraft:rail
+fill -92 21 119 -90 23 119 minecraft:air
+fill -92 20 119 -90 20 119 minecraft:cobbled_deepslate
+setblock -91 21 119 minecraft:rail
+fill -92 20 118 -90 22 118 minecraft:air
+fill -92 19 118 -90 19 118 minecraft:cobbled_deepslate
+setblock -91 20 118 minecraft:rail
+fill -92 19 117 -90 21 117 minecraft:air
+fill -92 18 117 -90 18 117 minecraft:cobbled_deepslate
+setblock -91 19 117 minecraft:rail
+fill -92 18 116 -90 20 116 minecraft:air
+fill -92 17 116 -90 17 116 minecraft:cobbled_deepslate
+setblock -91 18 116 minecraft:rail
+fill -92 17 115 -90 19 115 minecraft:air
+fill -92 16 115 -90 16 115 minecraft:cobbled_deepslate
+setblock -91 17 115 minecraft:rail
+setblock -93 18 115 minecraft:sea_lantern
+fill -92 16 114 -90 18 114 minecraft:air
+fill -92 15 114 -90 15 114 minecraft:cobbled_deepslate
+setblock -91 16 114 minecraft:rail
+fill -92 15 113 -90 17 113 minecraft:air
+fill -92 14 113 -90 14 113 minecraft:cobbled_deepslate
+setblock -91 15 113 minecraft:rail
+fill -92 14 112 -90 16 112 minecraft:air
+fill -92 13 112 -90 13 112 minecraft:cobbled_deepslate
+setblock -91 14 112 minecraft:rail
+fill -92 13 111 -90 15 111 minecraft:air
+fill -92 12 111 -90 12 111 minecraft:cobbled_deepslate
+setblock -91 13 111 minecraft:rail
+fill -92 12 110 -90 14 110 minecraft:air
+fill -92 11 110 -90 11 110 minecraft:cobbled_deepslate
+setblock -91 12 110 minecraft:rail
+fill -92 11 109 -90 13 109 minecraft:air
+fill -92 10 109 -90 10 109 minecraft:cobbled_deepslate
+setblock -91 11 109 minecraft:rail
+fill -92 10 108 -90 12 108 minecraft:air
+fill -92 9 108 -90 9 108 minecraft:cobbled_deepslate
+setblock -91 10 108 minecraft:rail
+fill -92 9 107 -90 11 107 minecraft:air
+fill -92 8 107 -90 8 107 minecraft:cobbled_deepslate
+setblock -91 9 107 minecraft:rail
+setblock -93 10 107 minecraft:sea_lantern
+fill -92 8 106 -90 10 106 minecraft:air
+fill -92 7 106 -90 7 106 minecraft:cobbled_deepslate
+setblock -91 8 106 minecraft:rail
+fill -92 7 105 -90 9 105 minecraft:air
+fill -92 6 105 -90 6 105 minecraft:cobbled_deepslate
+setblock -91 7 105 minecraft:rail
+fill -92 6 104 -90 8 104 minecraft:air
+fill -92 5 104 -90 5 104 minecraft:cobbled_deepslate
+setblock -91 6 104 minecraft:rail
+fill -92 5 103 -90 7 103 minecraft:air
+fill -92 4 103 -90 4 103 minecraft:cobbled_deepslate
+setblock -91 5 103 minecraft:rail
+fill -92 4 102 -90 6 102 minecraft:air
+fill -92 3 102 -90 3 102 minecraft:cobbled_deepslate
+setblock -91 4 102 minecraft:rail
+fill -92 3 101 -90 5 101 minecraft:air
+fill -92 2 101 -90 2 101 minecraft:cobbled_deepslate
+setblock -91 3 101 minecraft:rail
+fill -92 2 100 -90 4 100 minecraft:air
+fill -92 1 100 -90 1 100 minecraft:cobbled_deepslate
+setblock -91 2 100 minecraft:rail
+fill -92 1 99 -90 3 99 minecraft:air
+fill -92 0 99 -90 0 99 minecraft:cobbled_deepslate
+setblock -91 1 99 minecraft:rail
+setblock -93 2 99 minecraft:sea_lantern
+fill -92 0 98 -90 2 98 minecraft:air
+fill -92 -1 98 -90 -1 98 minecraft:cobbled_deepslate
+setblock -91 0 98 minecraft:rail
+fill -92 -1 97 -90 1 97 minecraft:air
+fill -92 -2 97 -90 -2 97 minecraft:cobbled_deepslate
+setblock -91 -1 97 minecraft:rail
+fill -92 64 159 -90 64 159 minecraft:dark_oak_planks
+setblock -92 63 159 minecraft:dark_oak_fence
+setblock -90 63 159 minecraft:dark_oak_fence
+fill -92 -1 96 -90 1 96 minecraft:air
+fill -92 -2 96 -90 -2 96 minecraft:cobbled_deepslate
+fill -92 -1 95 -90 1 95 minecraft:air
+fill -92 -2 95 -90 -2 95 minecraft:cobbled_deepslate
+setblock -91 -1 96 minecraft:rail
+setblock -91 -1 95 minecraft:rail
+fill -90 -1 94 -90 1 96 minecraft:air
+fill -90 -2 94 -90 -2 96 minecraft:cobbled_deepslate
+setblock -90 -1 95 minecraft:rail
+fill -89 -1 94 -89 1 96 minecraft:air
+fill -89 -2 94 -89 -2 96 minecraft:cobbled_deepslate
+setblock -89 -1 95 minecraft:rail
+fill -88 -1 94 -88 1 96 minecraft:air
+fill -88 -2 94 -88 -2 96 minecraft:cobbled_deepslate
+setblock -88 -1 95 minecraft:rail
+fill -87 -1 94 -87 1 96 minecraft:air
+fill -87 -2 94 -87 -2 96 minecraft:cobbled_deepslate
+setblock -87 -1 95 minecraft:rail
+fill -86 -1 94 -86 1 96 minecraft:air
+fill -86 -2 94 -86 -2 96 minecraft:cobbled_deepslate
+setblock -86 -1 95 minecraft:rail
+fill -85 -1 94 -85 1 96 minecraft:air
+fill -85 -2 94 -85 -2 96 minecraft:cobbled_deepslate
+setblock -85 -1 95 minecraft:rail
+fill -84 -1 94 -84 1 96 minecraft:air
+fill -84 -2 94 -84 -2 96 minecraft:cobbled_deepslate
+setblock -84 -1 95 minecraft:rail
+fill -83 -1 94 -83 1 96 minecraft:air
+fill -83 -2 94 -83 -2 96 minecraft:cobbled_deepslate
+setblock -83 -1 95 minecraft:rail
+fill -82 -1 94 -82 1 96 minecraft:air
+fill -82 -2 94 -82 -2 96 minecraft:cobbled_deepslate
+setblock -82 -1 95 minecraft:rail
+fill -81 -1 94 -81 1 96 minecraft:air
+fill -81 -2 94 -81 -2 96 minecraft:cobbled_deepslate
+setblock -81 -1 95 minecraft:rail
+fill -82 -1 94 -80 1 94 minecraft:air
+fill -82 -2 94 -80 -2 94 minecraft:cobbled_deepslate
+setblock -81 -1 94 minecraft:rail
+fill -82 -1 93 -80 1 93 minecraft:air
+fill -82 -2 93 -80 -2 93 minecraft:cobbled_deepslate
+setblock -81 -1 93 minecraft:rail
+fill -82 -1 92 -80 1 92 minecraft:air
+fill -82 -2 92 -80 -2 92 minecraft:cobbled_deepslate
+setblock -81 -1 92 minecraft:rail
+fill -82 -1 91 -80 1 91 minecraft:air
+fill -82 -2 91 -80 -2 91 minecraft:cobbled_deepslate
+setblock -81 -1 91 minecraft:rail
 fill -82 -1 90 -80 1 90 minecraft:air
 fill -82 -2 90 -80 -2 90 minecraft:cobbled_deepslate
 setblock -81 -1 90 minecraft:rail
-fill -82 66 151 -80 66 151 minecraft:dark_oak_planks
-setblock -82 65 151 minecraft:dark_oak_fence
-setblock -80 65 151 minecraft:dark_oak_fence
 fill -82 -1 89 -80 1 89 minecraft:air
 fill -82 -2 89 -80 -2 89 minecraft:cobbled_deepslate
 setblock -81 -1 89 minecraft:rail
@@ -869,6 +910,6 @@ setblock -77 -1 -96 minecraft:rail
 setblock -76 -1 -96 minecraft:rail
 setblock -75 -1 -96 minecraft:rail
 setblock -76 0 -95 minecraft:lantern[hanging=false] keep
-setblock -82 65 158 minecraft:lantern[hanging=false] keep
-summon minecraft:minecart -81.5 66 157.5
-summon minecraft:minecart -81.5 66 159.5
+setblock -88 64 160 minecraft:lantern[hanging=false] keep
+summon minecraft:minecart -85.5 65 161.5
+summon minecraft:minecart -83.5 65 161.5
