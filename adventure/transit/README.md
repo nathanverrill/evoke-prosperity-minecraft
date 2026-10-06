@@ -1,4 +1,4 @@
-# transit (datapack — NOT WRITTEN YET)
+# transit (datapack — SHIPPED 2026-10-05, server/datapacks/transit)
 
 Free, stateless pressure-plate teleports replacing the command-block
 ticketed ones, so the world stays connected when command blocks are off.
@@ -20,5 +20,8 @@ Design constraints:
 - No tickets, no cost, no scoreboard state — a plate you stand on.
 - Self-scheduling tick pattern (`schedule ... 2t replace` armed by
   `#minecraft:load`) so it survives `/reload` like the other packs.
-- When done: move/copy the pack into `server/datapacks/transit/` so the
-  entrypoint's set mechanism can pick it up.
+- Shipped as position-box triggers on the EXISTING structures (train
+  slot, lift shaft, mines lift) — the world is the signage, no blocks
+  placed. Destinations offset 3+ blocks from reverse triggers so pads
+  can't ping-pong. All six hops verified live with a player on the
+  26.2 test server. The mines arrival lands beside the cavern stair.

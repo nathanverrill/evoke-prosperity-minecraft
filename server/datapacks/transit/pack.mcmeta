@@ -1,0 +1,6 @@
+{
+  "pack": {
+    "pack_format": 48,
+    "description": "Free, stateless transit pads replacing the ticketed command-block teleports -- keeps the world connected when command blocks are off"
+  }
+}
