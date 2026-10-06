@@ -29,21 +29,23 @@ tag @a[x=0,y=90,z=90,dx=12,dy=6,dz=12,tag=!halyard_spawned] add halyard_spawned
 # @s 100` at 97,133,1030), so the datapack versions would consume a second
 # Name Tag and pay a second stipend.
 
-# --- The build system: Halyard is protected, everything else is free ---
-# The delivered yawp rule protected one cuboid, (-214,0,27)->(32,255,306),
-# which is Keel and Halyard together. Sandbox mode (2026-09-10) narrows
-# that to Halyard alone so Keel can be mined, built on and rebuilt: the
-# box below is x -45..45, z 60..129, full height. Keel's bowl begins at
-# z=130 (keelExplored, further down), and every Halyard piece -- plaza
-# (5,93,96), day-job floor (0..35, 69..101), mob arena (-30..-24, 90..102),
-# parkour shaft (-16..2, 93..121) -- sits inside. yawp has no build for
-# this Minecraft version, so the rule is gamemode: adventure inside the
-# box, survival outside. Only survival<->adventure are touched -- admins
-# in creative/spectator are never flipped. Server default gamemode is
-# survival (server.properties); this is the exception zone. Vanilla
-# adventure mode still allows opening chests.
-execute as @a[x=-45,y=0,z=60,dx=90,dy=255,dz=69,gamemode=survival] run gamemode adventure @s
-execute as @a[gamemode=adventure] unless entity @s[x=-45,y=0,z=60,dx=90,dy=255,dz=69] run gamemode survival @s
+# --- The build system: three protected town shells, free everywhere else
+# Exploration-sandbox design (2026-10-05): every town is protected ABOVE
+# a raised box floor, so the ground beneath each town stays ordinary
+# survival mining, and a tunnel climbing toward a town stalls at the box
+# floor well short of the streets. Floors: Keel y48 (streets ~65),
+# Halyard y75 (plaza ~93), Oasis y130 (summit ~135-149). The ghost town
+# at +648x is deliberately unprotected -- it is the salvage yard.
+# yawp has no build for this Minecraft version, so the rule is gamemode:
+# adventure inside a box, survival outside all of them. Only
+# survival<->adventure are touched -- admins in creative/spectator are
+# never flipped. The revert must be ONE combined rule: per-box reverts
+# fight the other boxes and flicker players between gamemodes.
+# Vanilla adventure mode still allows opening chests and crafting tables.
+execute as @a[x=-45,y=75,z=60,dx=90,dy=245,dz=69,gamemode=survival] run gamemode adventure @s
+execute as @a[x=-160,y=48,z=130,dx=190,dy=272,dz=110,gamemode=survival] run gamemode adventure @s
+execute as @a[x=30,y=130,z=980,dx=100,dy=190,dz=130,gamemode=survival] run gamemode adventure @s
+execute as @a[gamemode=adventure] unless entity @s[x=-45,y=75,z=60,dx=90,dy=245,dz=69] unless entity @s[x=-160,y=48,z=130,dx=190,dy=272,dz=110] unless entity @s[x=30,y=130,z=980,dx=100,dy=190,dz=130] run gamemode survival @s
 
 # --- Keel Act quest detection (2026-07-24) ---
 # Position-box mailboxes for "Get a Pickaxe"/"Find the Mine"/"Explore
