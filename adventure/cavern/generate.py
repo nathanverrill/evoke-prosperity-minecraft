@@ -429,7 +429,8 @@ def rail_y2(z):          # descent along x -91: y61 at z159, 1 per block
 # --- descent, z159 down to z97 (y -1) ---------------------------------
 for z in range(159, 96, -1):
     ry = max(rail_y2(z), -1)
-    build3.append(f"fill -92 {ry} {z} -90 {ry+2} {z} minecraft:air")
+    top = min(ry + (4 if z <= 157 else 2), 63)   # tall bore, ducked at the lip
+    build3.append(f"fill -92 {ry} {z} -90 {top} {z} minecraft:air")
     build3.append(f"fill -92 {ry-1} {z} -90 {ry-1} {z} minecraft:cobbled_deepslate")
     build3.append(f"setblock -91 {ry} {z} minecraft:rail")
     if z % 8 == 3:
@@ -464,7 +465,9 @@ for z in range(94, 89, -1):
 
 # --- the long flat run under the mines, z89 to z-95 at x -81 ----------
 for z in range(89, -96, -1):
-    build3.append(f"fill -82 -1 {z} -80 1 {z} minecraft:air")
+    # 5-high bore, except ducking under the grand stair and the old bore
+    top = 1 if (-92 <= z <= -89 or 90 <= z <= 94) else 3
+    build3.append(f"fill -82 -1 {z} -80 {top} {z} minecraft:air")
     build3.append(f"fill -82 -2 {z} -80 -2 {z} minecraft:cobbled_deepslate")
     if z % 8 == 3:
         build3.append(f"setblock -81 -2 {z} minecraft:redstone_block")
