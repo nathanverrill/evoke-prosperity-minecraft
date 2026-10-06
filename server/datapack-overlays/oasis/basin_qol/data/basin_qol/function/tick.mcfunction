@@ -42,10 +42,14 @@ tag @a[x=0,y=90,z=90,dx=12,dy=6,dz=12,tag=!halyard_spawned] add halyard_spawned
 # never flipped. The revert must be ONE combined rule: per-box reverts
 # fight the other boxes and flicker players between gamemodes.
 # Vanilla adventure mode still allows opening chests and crafting tables.
-execute as @a[x=-45,y=75,z=60,dx=90,dy=245,dz=69,gamemode=survival] run gamemode adventure @s
-execute as @a[x=-160,y=48,z=130,dx=190,dy=272,dz=110,gamemode=survival] run gamemode adventure @s
-execute as @a[x=30,y=130,z=980,dx=100,dy=190,dz=130,gamemode=survival] run gamemode adventure @s
-execute as @a[gamemode=adventure] unless entity @s[x=-45,y=75,z=60,dx=90,dy=245,dz=69] unless entity @s[x=-160,y=48,z=130,dx=190,dy=272,dz=110] unless entity @s[x=30,y=130,z=980,dx=100,dy=190,dz=130] run gamemode survival @s
+# FALLBACK ONLY (2026-10-05): primary protection is now the yawp mod
+# (same boxes, event-driven, plus explosion denial -- regions defined per
+# world, see builds/sandbox/NOTES.md). Uncomment these four lines only if
+# yawp has no build for the target Minecraft version.
+#execute as @a[x=-45,y=75,z=60,dx=90,dy=245,dz=69,gamemode=survival] run gamemode adventure @s
+#execute as @a[x=-160,y=48,z=130,dx=190,dy=272,dz=110,gamemode=survival] run gamemode adventure @s
+#execute as @a[x=30,y=130,z=980,dx=100,dy=190,dz=130,gamemode=survival] run gamemode adventure @s
+#execute as @a[gamemode=adventure] unless entity @s[x=-45,y=75,z=60,dx=90,dy=245,dz=69] unless entity @s[x=-160,y=48,z=130,dx=190,dy=272,dz=110] unless entity @s[x=30,y=130,z=980,dx=100,dy=190,dz=130] run gamemode survival @s
 
 # --- Keel Act quest detection (2026-07-24) ---
 # Position-box mailboxes for "Get a Pickaxe"/"Find the Mine"/"Explore

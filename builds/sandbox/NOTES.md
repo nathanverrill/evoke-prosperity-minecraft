@@ -34,3 +34,23 @@ from the Friends tab — consoles have no add-server UI.
   tab → Join game. Whitelist still gates entry by their own gamertag.
 - Alternative for one-off tests without the account: BedrockConnect
   DNS on the console.
+
+## Region protection (yawp — primary since 2026-10-05)
+
+The yawp mod (plus Forge Config API Port) replaces the basin_qol
+gamemode loop, which stays in the overlay commented out as the fallback
+for versions yawp doesn't support yet. One-time setup per world, over
+RCON or in-game as an op:
+
+    /yawp global track minecraft:overworld
+    /yawp dim minecraft:overworld create local keel    Cuboid -160 48 130  30 320 240
+    /yawp dim minecraft:overworld create local halyard Cuboid -45  75 60   45 320 129
+    /yawp dim minecraft:overworld create local oasis   Cuboid 30  130 980 130 320 1110
+    # per region: break-blocks, place-blocks, ignite-explosives, explosions-blocks
+    /yawp local minecraft:overworld <region> add flag <flag>
+
+Gotchas found live: the dimension must be `global track`ed before any
+region command works; region names reject underscores; the explosion
+flag is `explosions-blocks`. Container/crafting access stays open on
+purpose — just never add those flags. Players keep survival mode
+everywhere now; denial shows as a flag alert instead of a gamemode flip.

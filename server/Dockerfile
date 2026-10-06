@@ -49,6 +49,13 @@ ARG SAVS_ECONOMY_URL=https://cdn.modrinth.com/data/NFdebgJ8/versions/VK2nMsOt/sa
 # the server log; the token then persists in the volume under
 # config/Geyser-Fabric/extensions/MCXboxBroadcast/.
 ARG MCXBOX_BROADCAST_URL=https://github.com/MCXboxBroadcast/Broadcaster/releases/download/159/MCXboxBroadcastExtension.jar
+# Region protection: yawp -- the mod the original true_oasis build used.
+# It sat out the whole 1.21.11 era (which is why basin_qol carries a
+# gamemode-flip fallback, now commented out there); 26.x builds exist
+# again. Regions are defined per world by command, one time -- see
+# builds/sandbox/NOTES.md. Requires Forge Config API Port on Fabric.
+ARG YAWP_URL=https://cdn.modrinth.com/data/py6EMmAJ/versions/TYzWu4vF/yawp-26.2-fabric-0.6.3-beta4.jar
+ARG FORGE_CONFIG_PORT_URL=https://cdn.modrinth.com/data/ohNO6lps/versions/rSd3GiG8/ForgeConfigAPIPort-v26.2.1-mc26.2.x-Fabric.jar
 
 WORKDIR /downloads
 RUN apt-get update && apt-get install -y --no-install-recommends curl ca-certificates \
@@ -61,12 +68,16 @@ RUN curl -fsSL -o fabric-server-launch.jar \
     && curl -fsSL -o mods/floodgate-fabric.jar "${FLOODGATE_FABRIC_URL}" \
     && curl -fsSL -o mods/savs-common-economy.jar "${SAVS_ECONOMY_URL}" \
     && curl -fsSL -o geyser-extensions/MCXboxBroadcastExtension.jar --create-dirs "${MCXBOX_BROADCAST_URL}" \
+    && curl -fsSL -o mods/yawp.jar "${YAWP_URL}" \
+    && curl -fsSL -o mods/forge-config-api-port.jar "${FORGE_CONFIG_PORT_URL}" \
     && test -s fabric-server-launch.jar \
     && test -s mods/fabric-api.jar \
     && test -s mods/geyser-fabric.jar \
     && test -s mods/floodgate-fabric.jar \
     && test -s mods/savs-common-economy.jar \
-    && test -s geyser-extensions/MCXboxBroadcastExtension.jar
+    && test -s geyser-extensions/MCXboxBroadcastExtension.jar \
+    && test -s mods/yawp.jar \
+    && test -s mods/forge-config-api-port.jar
 
 FROM eclipse-temurin:25-jre
 
