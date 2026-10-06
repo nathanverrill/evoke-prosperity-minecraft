@@ -28,9 +28,9 @@ BUTTONS = {
   "beth":     ( -46, 70, 159, "stone_button[face=floor]"),
   "benjamin": ( -61, 66, 204, "stone_button[face=floor]"),
   "craig":    ( -66, 66, 217, "stone_button[face=floor]"),
-  "chuzz":    ( -34, 66, 181, "stone_button[face=floor]"),
-  "ethan":    ( -31, 66, 181, "stone_button[face=floor]"),
-  "fredster": ( -27, 66, 182, "stone_button[face=floor]"),
+  "chuzz":    ( -32, 65, 185, "stone_button[face=wall,facing=south]"),   # stall fronts, street side
+  "ethan":    ( -26, 65, 185, "stone_button[face=wall,facing=south]"),
+  "fredster": ( -23, 65, 197, "stone_button[face=wall,facing=north]"),
 }
 
 def tellraw(name, text):
@@ -59,21 +59,27 @@ for name, (x, y, z, state) in BUTTONS.items():
     if "face=floor" in state:
         place.append(f"setblock {x} {y-1} {z} minecraft:polished_deepslate")
     place.append(f"setblock {x} {y} {z} minecraft:{state}")
-for name, sx, sz in (("chuzz", -34, 182), ("ethan", -31, 182), ("fredster", -27, 183)):
+# retire the first pen layout: buttons and signs inside the stalls
+for x, y, z in ((-34, 66, 181), (-31, 66, 181), (-27, 66, 182), (-34, 65, 182), (-31, 65, 182), (-27, 65, 183)):
+    place.append(f"setblock {x} {y} {z} minecraft:air")
+# name signs above each serving window, facing the street
+for name, sx, sy, sz, facing, trade in (("chuzz", -32, 67, 185, "south", "salvaged tools"),
+                                        ("ethan", -26, 67, 185, "south", "food & supplies"),
+                                        ("fredster", -23, 67, 197, "north", "buys ore")):
     label = name.capitalize()
-    place.append(f'setblock {sx} 65 {sz} minecraft:oak_wall_sign[facing=south]{{front_text:{{messages:["","{label}","press to talk",""]}}}}')
+    place.append(f'setblock {sx} {sy} {sz} minecraft:oak_wall_sign[facing={facing}]{{front_text:{{messages:["{label}","{trade}","button: talk","click: trade"]}}}}')
 
 # Market traders: a body behind each pen button, trades from lines.json.
 # NoAI keeps the profession without a workstation; maxUses is effectively
 # unlimited because NoAI villagers never restock, and one player must not
 # be able to empty a trade for everyone after them.
-TRADERS = {   # name: (x, y, z, profession)  -- behind the counter, facing the shopper
-  "chuzz":    (-33.5, 65, 180.5, "toolsmith"),
-  "ethan":    (-30.5, 65, 180.5, "farmer"),
-  "fredster": (-24.5, 65, 182.5, "mason"),
+TRADERS = {   # name: (x, y, z, yaw, profession)  -- behind each serving window
+  "chuzz":    (-31.5, 65, 183.5,   0, "toolsmith"),
+  "ethan":    (-25.5, 65, 183.5,   0, "farmer"),
+  "fredster": (-22.5, 65, 199.5, 180, "mason"),
 }
 place.append("kill @e[type=minecraft:villager,tag=keel_pen_ethan]")
-for name, (tx, ty, tz, prof) in TRADERS.items():
+for name, (tx, ty, tz, yaw, prof) in TRADERS.items():
     offers = ",".join(
         f'{{buy:{{id:"minecraft:{b}",count:{bn}}},sell:{{id:"minecraft:{s}",count:{sn}}},'
         f'maxUses:999999,rewardExp:0b,xp:0,priceMultiplier:0f}}'
@@ -81,7 +87,7 @@ for name, (tx, ty, tz, prof) in TRADERS.items():
     place.append(f"kill @e[type=minecraft:villager,tag=npc_body_{name}]")
     place.append(f'summon minecraft:villager {tx} {ty} {tz} {{Tags:["npc_body_{name}"],'
                  f'CustomName:"{name.capitalize()}",CustomNameVisible:1b,NoAI:1b,Invulnerable:1b,'
-                 f'PersistenceRequired:1b,Silent:1b,Rotation:[0f,0f],Xp:1,'
+                 f'PersistenceRequired:1b,Silent:1b,Rotation:[{yaw}f,0f],Xp:1,'
                  f'VillagerData:{{profession:"minecraft:{prof}",level:5,type:"minecraft:plains"}},'
                  f'Offers:{{Recipes:[{offers}]}}}}')
 
