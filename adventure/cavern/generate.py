@@ -546,3 +546,93 @@ for x in range(-72,-67):
 build5.append('setblock -70 -12 -70 minecraft:vault{config:{key_item:{id:"minecraft:emerald",count:1},loot_table:"cavern:heart_reward"}}')
 (FN/"build5.mcfunction").write_text("\n".join(build5) + "\n")
 print(f"build5: {len(build5)} commands")
+
+# ======================================================================
+# v6 — the long conduit (2026-10-05): a secret water main from under
+# the Oasis reservoir to the ghost town, ~900 blocks at y25. THIS is
+# why the eastern town is green. Emitted as segments (pipe_seg0..N)
+# so world-prep can forceload a stretch at a time. Ends: a sealed
+# riser under the Oasis (grate at y127, just below the protection
+# floor) and a pump room + well house on the ghost town square.
+# ======================================================================
+S = (84, 1008)    # under the Oasis edge
+E = (542, 292)    # under the ghost town
+Y = 25            # corridor rail level
+steps = []
+dz = E[1] - S[1]; dx = E[0] - S[0]
+n = abs(dz)
+for i in range(n + 1):
+    t = i / n
+    steps.append((round(S[0] + dx*t), round(S[1] + dz*t)))
+
+SEG = 150
+seg_cmds = []
+for si in range(0, len(steps), SEG):
+    cmds = []
+    for j, (x, z) in enumerate(steps[si:si+SEG]):
+        i = si + j
+        cmds.append(f"fill {x-1} {Y-1} {z} {x+1} {Y+3} {z} minecraft:air")
+        cmds.append(f"fill {x-1} {Y-2} {z} {x+1} {Y-2} {z} minecraft:polished_deepslate")
+        cmds.append(f"fill {x-1} {Y} {z} {x} {Y+1} {z} minecraft:copper_block")
+        if i % 12 == 5:
+            cmds.append(f"setblock {x+1} {Y+2} {z} minecraft:ochre_froglight")
+        if i % 16 == 9:
+            cmds.append(f"setblock {x} {Y+2} {z} minecraft:lightning_rod")
+        if i % 48 == 24:   # sight-glass: water visible inside the main
+            cmds.append(f"setblock {x} {Y} {z} minecraft:water")
+            cmds.append(f"setblock {x+1} {Y} {z} minecraft:glass")
+    seg_cmds.append(cmds)
+# valve rooms at the third points
+for frac in (0.33, 0.66):
+    i = int(n * frac)
+    x, z = steps[i]
+    seg_cmds[-1] += [
+      f"fill {x-3} {Y-1} {z-3} {x+3} {Y+3} {z+3} minecraft:air",
+      f"fill {x-3} {Y-2} {z-3} {x+3} {Y-2} {z+3} minecraft:polished_deepslate",
+      f"setblock {x+2} {Y-1} {z+2} minecraft:lever[face=floor]",
+      f"setblock {x-2} {Y} {z-2} minecraft:redstone_lamp",
+      f"setblock {x-2} {Y-1} {z-2} minecraft:redstone_block",
+      f"setblock {x} {Y+3} {z} minecraft:light[level=10]",
+    ]
+ends = []
+# Oasis riser: pipe climbs from the corridor to a grate at y127 --
+# sealed just below the protection floor; find it by mining.
+ox, oz = S
+ends.append(f"fill {ox-2} {Y} {oz-2} {ox+1} 126 {oz+1} minecraft:air")
+for y in range(Y, 127):
+    ends.append(f"fill {ox-1} {y} {oz-1} {ox} {y} {oz} minecraft:copper_block")
+ends.append(f"fill {ox-2} 127 {oz-2} {ox+1} 127 {oz+1} minecraft:iron_bars")
+ends.append(f"setblock {ox+1} 60 {oz+1} minecraft:light[level=8]")
+ends.append(f"setblock {ox+1} 100 {oz+1} minecraft:light[level=8]")
+# Ghost town end: pump room, ladder shaft, well house on the square
+gx, gz = E
+ends += [
+  f"fill {gx-3} {Y-1} {gz-4} {gx+3} {Y+3} {gz+2} minecraft:air",
+  f"fill {gx-3} {Y-2} {gz-4} {gx+3} {Y-2} {gz+2} minecraft:polished_deepslate",
+  f"setblock {gx-2} {Y-1} {gz-3} minecraft:piston[facing=up]",
+  f"setblock {gx-2} {Y} {gz-3} minecraft:observer[facing=up]",
+  f"setblock {gx+2} {Y-1} {gz+1} minecraft:grindstone[face=floor]",
+  f"setblock {gx} {Y+3} {gz-1} minecraft:light[level=10]",
+]
+WELL = (545, 285)
+ends.append(f"fill {WELL[0]} {Y-1} {WELL[1]} {WELL[0]+1} 64 {WELL[1]+1} minecraft:air")
+for y in range(Y-1, 65):
+    ends.append(f"setblock {WELL[0]} {y} {WELL[1]} minecraft:ladder[facing=west] keep")
+# connect pump room to shaft bottom
+ends.append(f"fill {gx} {Y} {gz} {WELL[0]} {Y+2} {WELL[1]} minecraft:air")
+# the well house
+ends += [
+  f"fill {WELL[0]-1} 64 {WELL[1]-1} {WELL[0]+2} 64 {WELL[1]+2} minecraft:cobblestone",
+  f"fill {WELL[0]} 64 {WELL[1]} {WELL[0]+1} 64 {WELL[1]+1} minecraft:air",
+  f"fill {WELL[0]-1} 65 {WELL[1]-1} {WELL[0]+2} 67 {WELL[1]-1} minecraft:cobblestone",
+  f"fill {WELL[0]-1} 65 {WELL[1]+2} {WELL[0]+2} 67 {WELL[1]+2} minecraft:cobblestone",
+  f"fill {WELL[0]-1} 65 {WELL[1]} {WELL[0]-1} 67 {WELL[1]+1} minecraft:cobblestone",
+  f"fill {WELL[0]+2} 65 {WELL[1]} {WELL[0]+2} 67 {WELL[1]+1} minecraft:air",
+  f"fill {WELL[0]-1} 68 {WELL[1]-1} {WELL[0]+2} 68 {WELL[1]+2} minecraft:cut_copper",
+  f"setblock {WELL[0]} 64 {WELL[1]} minecraft:oak_trapdoor[half=top,facing=east]",
+  f"setblock {WELL[0]} 66 {WELL[1]+1} minecraft:lantern[hanging=false] keep",
+]
+seg_cmds.append(ends)
+for i, cmds in enumerate(seg_cmds):
+    (FN/f"pipe_seg{i}.mcfunction").write_text("\n".join(cmds) + "\n")
+print(f"pipe segments: {len(seg_cmds)}, total {sum(len(c) for c in seg_cmds)} commands")
