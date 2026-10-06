@@ -29,6 +29,11 @@ Two rules that have bitten before:
   blanket handler added elsewhere pre-empts dialog's and silences every
   NPC.
 
+**Standalone builds (2026-10-05):** both mods in this repo make ZERO
+network calls and need zero configuration. The platform-connected
+variants (API-refreshed NPC lines, scoreboard reporting, `/evoke
+link`) live only in the `evoke-prosperity` repo's copies.
+
 ## evoke-dialog — chat becomes the NPC channel
 
 Chat text is not thrown away: `@name ...` addresses a named NPC, any
@@ -37,36 +42,25 @@ NPC nearby gets an in-narrative refusal. NPCs answer with **staged
 lines** — pre-written text, rotated per player, with a one-time greeting.
 There is no AI and no free text generation in the mod.
 
-Where NPCs and lines come from:
+Where NPCs and lines come from — two JSON files on the server, read
+once at startup, nothing fetched from anywhere:
 
-- **Roster** (who exists, where they stand, their trigger range): the
-  bundled `dialog/npcs.json` is the offline fallback, loaded first so
-  the world always has NPCs.
-- **Lines** (what they say): fetched over HTTP from
-  `$EVOKE_API_URL/api/npc-lines`, refreshed every ~5 minutes. With no
-  reachable URL, NPCs exist but stay silent — chat remains blocked
-  either way (the deny does not depend on the fetch).
-
-**Known gap for standalone use:** the committed jar's `EVOKE_API_URL`
-default points at the old hosted platform, so an instance with no env
-vars will poll a remote URL for lines. The planned fix is an offline
-mode (config-file switch, lines servable from the bundled file) — see
-the repo README's work items.
+- **Roster**: `config/billbot/npcs.json` — who exists, where they
+  stand, trigger range.
+- **Lines**: `config/billbot/npc_lines.json` — one-time greeting plus
+  a rotation per NPC (no back-to-back repeats). Absent file = silent
+  NPCs; chat stays blocked either way (the deny does not depend on
+  any of this). Edit the files, restart (or on Apex, re-upload +
+  restart) to change what anyone says.
 
 The mod also increments a `talked_<name>` scoreboard when an NPC speaks.
 Harmless on its own.
 
-## evoke-monitor — whisper-kill plus dormant extras
+## evoke-monitor — the whisper-kill, and only that
 
-The command-message deny registers **first and unconditionally** — it is
-a safety control and nothing can switch it off.
-
-Everything else in the mod activates only when `EVOKE_MONITOR_KEY` is
-set, and stays completely dormant otherwise (one log line, then
-nothing): scoreboard/position observation reporting over HTTP, and an
-`/evoke link` player command. **For a standalone server, leave the key
-unset** — you get the whisper-kill and nothing else; the command does
-not even get registered.
+In this repo the mod is ~40 lines: the unconditional command-message
+deny and its log line. No HTTP, no env vars, no `/evoke link`, nothing
+to configure. (The platform repo's copy carries the reporting half.)
 
 ## NPC entities themselves
 
