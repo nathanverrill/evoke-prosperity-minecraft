@@ -59,10 +59,10 @@ Denial messages are customizable per flag:
 
     /yawp flag local minecraft:overworld <region> <flag> msg set "<text>"
 
-Current texts (set 2026-10-05): Keel "Keel is preserved as the miners
-left it. The ground beneath is yours." / Halyard "Halyard's district
-stands as built. Dig below the foundations instead." / Oasis "The
-summit is a monument now. Everything under it is open to you."
+Current texts (shortened 2026-10-05 -- long ones spam the screen on
+every click): Keel "Keel is preserved. Dig via the mines." / Halyard
+"Halyard is preserved. Dig beneath it." / Oasis "The summit is
+preserved. Build below."
 
 World-prep one-off: the street above the mines exit lobby is capped
 with invisible barrier blocks (original build) — looks like walking on
