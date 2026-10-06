@@ -1,9 +1,9 @@
-# Datapacks synced into the `oasis` world (the true_oasis May-4 build) at boot.
-# Anything not listed stays out. The omitted packs -- coinflip, minecart_ride,
-# mines_room_randomizer, mob_gauntlet, crafting_factory, basin_secrets,
-# restored_shops, hidden_parkour -- rebuild mechanics this world already has
-# as command blocks (verified block-by-block 2026-09-08, docs/GAPS.md world-swap
-# row); loading both makes them fire twice.
+# Datapacks synced into the `oasis` world at boot. THIS REPO'S COPY is
+# the standalone-sandbox dev set -- it diverged from the platform repo's
+# oasis.txt (which serves the live quest deployment) on 2026-10-05.
+# Build profiles (builds/*/datapack-set.txt) define the per-tier lists;
+# this is the superset the test server boots with. billbot_hints stays
+# out: sandbox_hints replaces it and the two must never load together.
 custom_drops
 halyard_rent_functions
 inventory_save
@@ -12,4 +12,7 @@ keel_npcs
 keel_villager_pen
 halyard_mob_arena
 basin_qol
-billbot_hints
+transit
+cavern
+sandbox_hints
+story

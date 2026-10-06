@@ -85,3 +85,32 @@ earlier salvage-yard framing): yawp regions `keelghost` (484 48 232 ->
 flags and raised floors. The two mirrors are the restoration promise,
 not a quarry. Note their offsets differ: ghost Keel is roughly
 (+644, +102) from Keel, ghost Halyard (+648, +0) from Halyard.
+
+## Story — Phase 1 vertical slice (datapack `story`, 2026-10-06)
+
+Spawn -> workshop -> chip -> Billbot -> Site 6 -> SENSE/COMPARE/TRACE
+-> VERIFY -> visible Keel response. Pure vanilla datapack; per-player
+progress is tags, world state is one scoreboard (`#world story_state`).
+
+World prep, once per world (forceload the two areas first):
+
+    /forceload add -105 -95 -80 -50
+    /forceload add -102 150 -80 185
+    /function story:place
+    (remove the forceloads after)
+
+The beats: journal + ledger message on first join; hatch in the street
+at (-86 64 158) down to Adrian's workshop (lectern message, chip
+chest); carry the chip to the kiosk to wake Billbot; stations S1 on
+the water main (-91 -27 -85), S2 at the record board (-97 -31 -71),
+S3 on the riser grate (-90 -7 -54), strictly in order; the two levers
+in the pump room make the choice -- VERIFY darkens the lying lamp
+board, posts the signed reading, and raises a beacon over the Keel
+station street. `/function story:reset` returns everything for the
+next group.
+
+NOT yet playtested with a real client (needs a join: the book give,
+button presses and lever choice are player-triggered). The test
+server's oasis.txt is now this repo's dev superset -- runtime-copied
+packs do NOT survive a container restart; anything permanent belongs
+in the set file.
