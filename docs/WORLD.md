@@ -165,8 +165,9 @@ tube and Oasis lift. A walking check from spawn (with sprint-jumps) finds
 no way over and every place in town still reachable.
 
 **Mine text** (v36) — Bi11bot sends players into the old mines for
-Adrian's Measure, then to Halyard. The pump lever reads OPEN KEEL WATER
-("Water is flowing again." while it runs); the service-lift booth in the
+Adrian's Measure, then to Halyard. The pump lever reads OPEN KEEL WATER while it
+lasts ("Water is flowing. Get what you can." while it runs; "Shut off
+again. They never let it run for long." when it stops); the service-lift booth in the
 pump room reads HALYARD ↑. The Measure is the lake vault's spyglass,
 renamed THE MEASURE — A. PHANTUM: a discovery, never a requirement.
 
