@@ -29,7 +29,8 @@
       "Looking for Alex's place? Past the old cart cutting. Sandstone house, gold light on the roof. Can't miss it. Well, you probably can.",
       "Alex Phantum? Clever kid. Fixed a pump with junk I wouldn't sell.",
       "If it looks valuable, someone from Oasis probably owns it.",
-      "Salvaged tools, fair prices. Fair-ish."
+      "Salvaged tools, fair prices. Fair-ish.",
+      "See the gold lights at the edge of town? The Last Chance. Closed for years. The bouncer still shows up for work."
     ],
     "trades": [
       [
@@ -168,5 +169,211 @@
       ]
     ],
     "sign": "buys logs & ore"
+  },
+  "bouncer": {
+    "display": "Vinnie",
+    "sign": "the bouncer",
+    "greeting": "The Last Chance. Best casino in Keel. Only casino in Keel, actually. We're closed.",
+    "lines": [
+      "Adrian Phantum? Oh, I remember him. Kept coming back, convinced the next hand would change everything. Guess it did.",
+      "I asked his kid, Alex, if luck runs in the family. Kid said he got the debt instead.",
+      "People came in with credits and left with regrets. Now I sell what they forgot to take home.",
+      "Sorry, no entry. Management's orders. Management disappeared years ago, but nobody's canceled the orders.",
+      "The house always wins. Except this one, apparently."
+    ],
+    "trades": [
+      {
+        "buy": [
+          "emerald_block",
+          64
+        ],
+        "sell": [
+          "diamond",
+          1
+        ],
+        "buyB": [
+          "emerald_block",
+          64
+        ],
+        "name": "The Lucky Diamond",
+        "lore": "Lucky for somebody."
+      },
+      {
+        "buy": [
+          "emerald_block",
+          64
+        ],
+        "sell": [
+          "emerald_block",
+          1
+        ],
+        "buyB": [
+          "emerald_block",
+          64
+        ],
+        "name": "The House's Cut",
+        "lore": "Worth every emerald. Every single one."
+      },
+      {
+        "buy": [
+          "emerald_block",
+          48
+        ],
+        "sell": [
+          "gold_block",
+          1
+        ],
+        "name": "Priceless Casino Souvenir",
+        "lore": "Genuine. Probably."
+      },
+      {
+        "buy": [
+          "emerald_block",
+          64
+        ],
+        "sell": [
+          "dirt",
+          1
+        ],
+        "name": "Floor Sample",
+        "lore": "From the VIP lounge."
+      },
+      {
+        "buy": [
+          "emerald",
+          1
+        ],
+        "sell": [
+          "stick",
+          1
+        ],
+        "name": "Walking Stick",
+        "lore": "Someone left without it."
+      },
+      {
+        "buy": [
+          "emerald",
+          1
+        ],
+        "sell": [
+          "bowl",
+          1
+        ],
+        "name": "Last Meal",
+        "lore": "Licked clean."
+      },
+      {
+        "buy": [
+          "emerald",
+          1
+        ],
+        "sell": [
+          "stone_button",
+          1
+        ],
+        "name": "Lucky Button",
+        "lore": "Pressed it every hand. Never helped."
+      },
+      {
+        "buy": [
+          "emerald",
+          1
+        ],
+        "sell": [
+          "string",
+          1
+        ],
+        "name": "Family Heirloom",
+        "lore": "Bet it all. This came back."
+      },
+      {
+        "buy": [
+          "emerald",
+          1
+        ],
+        "sell": [
+          "paper",
+          1
+        ],
+        "name": "Sure Thing",
+        "lore": "It was not."
+      },
+      {
+        "buy": [
+          "emerald",
+          1
+        ],
+        "sell": [
+          "firework_rocket",
+          3
+        ],
+        "components": {
+          "minecraft:fireworks": "{flight_duration:1,explosions:[{shape:\"large_ball\",colors:[I;16766720,16711935],has_twinkle:true}]}"
+        }
+      },
+      {
+        "buy": [
+          "emerald",
+          1
+        ],
+        "sell": [
+          "cookie",
+          6
+        ]
+      },
+      {
+        "buy": [
+          "emerald",
+          2
+        ],
+        "sell": [
+          "cake",
+          1
+        ]
+      },
+      {
+        "buy": [
+          "emerald",
+          1
+        ],
+        "sell": [
+          "ochre_froglight",
+          4
+        ],
+        "name": "Marquee Light"
+      },
+      {
+        "buy": [
+          "emerald",
+          1
+        ],
+        "sell": [
+          "pearlescent_froglight",
+          4
+        ],
+        "name": "Marquee Light"
+      },
+      {
+        "buy": [
+          "emerald",
+          3
+        ],
+        "sell": [
+          "jukebox",
+          1
+        ]
+      },
+      {
+        "buy": [
+          "emerald",
+          3
+        ],
+        "sell": [
+          "music_disc_cat",
+          1
+        ],
+        "name": "Lounge Music"
+      }
+    ]
   }
 }

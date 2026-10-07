@@ -7,3 +7,4 @@ execute if score @s rot_chuzz matches 0 run tellraw @s ["", {"text": "Mateo Reed
 execute if score @s rot_chuzz matches 1 run tellraw @s ["", {"text": "Mateo Reed: ", "color": "gold", "bold": true}, {"text": "Alex Phantum? Clever kid. Fixed a pump with junk I wouldn't sell.", "color": "white"}]
 execute if score @s rot_chuzz matches 2 run tellraw @s ["", {"text": "Mateo Reed: ", "color": "gold", "bold": true}, {"text": "If it looks valuable, someone from Oasis probably owns it.", "color": "white"}]
 execute if score @s rot_chuzz matches 3 run tellraw @s ["", {"text": "Mateo Reed: ", "color": "gold", "bold": true}, {"text": "Salvaged tools, fair prices. Fair-ish.", "color": "white"}]
+execute if score @s rot_chuzz matches 4 run tellraw @s ["", {"text": "Mateo Reed: ", "color": "gold", "bold": true}, {"text": "See the gold lights at the edge of town? The Last Chance. Closed for years. The bouncer still shows up for work.", "color": "white"}]

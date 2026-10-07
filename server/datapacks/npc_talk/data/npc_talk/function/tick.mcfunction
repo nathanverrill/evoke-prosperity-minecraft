@@ -17,4 +17,7 @@ execute unless block -26 65 185 #minecraft:buttons[powered=true] run tag @a remo
 execute if block -23 65 197 #minecraft:buttons[powered=true] positioned -23 65 197 as @p[distance=..8,tag=!pr_fredster] run function npc_talk:say/fredster
 execute if block -23 65 197 #minecraft:buttons[powered=true] positioned -23 65 197 run tag @p[distance=..8] add pr_fredster
 execute unless block -23 65 197 #minecraft:buttons[powered=true] run tag @a remove pr_fredster
+execute if block -75 65 238 #minecraft:buttons[powered=true] positioned -75 65 238 as @p[distance=..8,tag=!pr_bouncer] run function npc_talk:say/bouncer
+execute if block -75 65 238 #minecraft:buttons[powered=true] positioned -75 65 238 run tag @p[distance=..8] add pr_bouncer
+execute unless block -75 65 238 #minecraft:buttons[powered=true] run tag @a remove pr_bouncer
 schedule function npc_talk:tick 2t replace

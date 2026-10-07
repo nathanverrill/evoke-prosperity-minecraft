@@ -185,6 +185,10 @@ is built where the water goes:
     /yawp dim minecraft:overworld create local ftbooth Cuboid 61 -46 50 66 -41 55
     /yawp dim minecraft:overworld create local ftlamp1 Cuboid 65 -46 43 66 -43 44
     /yawp dim minecraft:overworld create local ftlamp2 Cuboid 66 -47 90 67 -44 91
+    /yawp dim minecraft:overworld create local casino Cuboid -84 -64 227 -52 320 257
+      (flags break-blocks, place-blocks, explosions-blocks; msg "The Last Chance is closed.")
+    The Last Chance: run cavern:build24 first, then npc_talk:place (the build clears
+    the forecourt, which holds the bouncer's button and sign).
 
 Freetown is dark on purpose; the sandbox runs on peaceful. On any other
 difficulty it would fill with mobs.

@@ -30,6 +30,7 @@ BUTTONS = {
   "chuzz":    ( -32, 65, 185, "stone_button[face=wall,facing=south]"),   # stall fronts, street side
   "ethan":    ( -26, 65, 185, "stone_button[face=wall,facing=south]"),
   "fredster": ( -23, 65, 197, "stone_button[face=wall,facing=north]"),
+  "bouncer":  ( -75, 65, 238, "stone_button[face=floor]"),              # The Last Chance
 }
 
 def tellraw(name, text):
@@ -61,12 +62,13 @@ for name, (x, y, z, state) in BUTTONS.items():
 # retire the first pen layout: buttons and signs inside the stalls
 for x, y, z in ((-34, 66, 181), (-31, 66, 181), (-27, 66, 182), (-34, 65, 182), (-31, 65, 182), (-27, 65, 183)):
     place.append(f"setblock {x} {y} {z} minecraft:air")
-# name signs above each serving window, facing the street
-for name, sx, sy, sz, facing in (("chuzz", -32, 67, 185, "south"),
-                                 ("ethan", -26, 67, 185, "south"),
-                                 ("fredster", -23, 67, 197, "north")):
+# name signs above each serving window, facing the street; the bouncer's stands beside his button
+for name, sx, sy, sz, sign in (("chuzz", -32, 67, 185, "oak_wall_sign[facing=south]"),
+                               ("ethan", -26, 67, 185, "oak_wall_sign[facing=south]"),
+                               ("fredster", -23, 67, 197, "oak_wall_sign[facing=north]"),
+                               ("bouncer", -76, 65, 238, "oak_sign[rotation=8]")):
     label = LINES[name].get("display", name.capitalize())
-    place.append(f'setblock {sx} {sy} {sz} minecraft:oak_wall_sign[facing={facing}]{{front_text:{{messages:["{label}","{LINES[name]['sign']}","button: talk","click: trade"]}}}}')
+    place.append(f'setblock {sx} {sy} {sz} minecraft:{sign}{{front_text:{{messages:["{label}","{LINES[name]['sign']}","button: talk","click: trade"]}}}}')
 
 # Market traders: a body behind each pen button, trades from lines.json.
 # NoAI keeps the profession without a workstation; maxUses is effectively
@@ -76,13 +78,27 @@ TRADERS = {   # name: (x, y, z, yaw, profession)  -- behind each serving window
   "chuzz":    (-31.5, 65, 183.5,   0, "toolsmith"),
   "ethan":    (-25.5, 65, 183.5,   0, "farmer"),
   "fredster": (-22.5, 65, 199.5, 180, "mason"),
+  "bouncer":  (-72.5, 65, 238.5, 180, "weaponsmith"),   # The Last Chance's door
 }
+def offer(t):
+    """[buy, n, sell, n], or a dict for named items, a second price slot or item components."""
+    if isinstance(t, list):
+        t = {"buy": t[:2], "sell": t[2:]}
+    comp = dict(t.get("components", {}))
+    if "name" in t:
+        comp["minecraft:custom_name"] = f'{{text:"{t["name"]}",italic:false}}'
+    if "lore" in t:
+        comp["minecraft:lore"] = f'[{{text:"{t["lore"]}",color:"gray"}}]'
+    sell = f'id:"minecraft:{t["sell"][0]}",count:{t["sell"][1]}'
+    if comp:
+        sell += ",components:{" + ",".join(f'"{k}":{v}' for k, v in comp.items()) + "}"
+    buyb = f',buyB:{{id:"minecraft:{t["buyB"][0]}",count:{t["buyB"][1]}}}' if "buyB" in t else ""
+    return (f'{{buy:{{id:"minecraft:{t["buy"][0]}",count:{t["buy"][1]}}}{buyb},sell:{{{sell}}},'
+            f'maxUses:999999,rewardExp:0b,xp:0,priceMultiplier:0f}}')
+
 place.append("kill @e[type=minecraft:villager,tag=keel_pen_ethan]")
 for name, (tx, ty, tz, yaw, prof) in TRADERS.items():
-    offers = ",".join(
-        f'{{buy:{{id:"minecraft:{b}",count:{bn}}},sell:{{id:"minecraft:{s}",count:{sn}}},'
-        f'maxUses:999999,rewardExp:0b,xp:0,priceMultiplier:0f}}'
-        for b, bn, s, sn in LINES[name]["trades"])
+    offers = ",".join(offer(t) for t in LINES[name]["trades"])
     place.append(f"kill @e[type=minecraft:villager,tag=npc_body_{name}]")
     place.append(f'summon minecraft:villager {tx} {ty} {tz} {{Tags:["npc_body_{name}"],'
                  f'CustomName:"{LINES[name].get('display', name.capitalize())}",CustomNameVisible:1b,NoAI:1b,Invulnerable:1b,'

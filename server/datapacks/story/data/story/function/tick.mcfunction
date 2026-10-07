@@ -42,6 +42,9 @@ execute if block 549 66 285 #minecraft:buttons[powered=true] if score #final sto
 execute if score #final story_state matches 1.. run function story:final_run
 execute if score #final story_state matches 0 if score #dry story_state matches 99 run function story:final_end
 
+# --- The Last Chance: a few marquee bulbs blink while someone is near ---
+execute if entity @a[x=-68,y=80,z=248,distance=..96] run function story:casino/flicker
+
 # --- a lantern in hand lights the way: night vision while it is held ---
 # (12 s, refreshed every run, so the effect never reaches its flicker; cleared
 # the moment the lantern is put away, and only for players this gave it to)
