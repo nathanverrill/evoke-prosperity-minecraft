@@ -23,6 +23,11 @@ execute unless block -90 -7 -54 #minecraft:buttons[powered=true] run tag @a remo
 # --- START MAIN PUMP: the lever starts the show if it is resting ---
 execute if block -95 -31 -75 minecraft:lever[powered=true] if score #pump story_state matches 0 run function story:pump_start
 execute if score #pump story_state matches 1.. run function story:pump_run
+# Freetown canals stay dry while the pump rests: water left in chunks that
+# unloaded mid-flood is cleared within 10 s of them loading again
+execute if score #pump story_state matches 0 run scoreboard players add #dry story_state 1
+execute if score #dry story_state matches 100.. run function story:flood/drain
+execute if score #dry story_state matches 100.. run scoreboard players set #dry story_state 0
 
 # --- START ASSEMBLY LINE: the Halyard plant lever ---
 execute if block 54 96 92 minecraft:lever[powered=true] if score #plant story_state matches 0 run function story:plant_start

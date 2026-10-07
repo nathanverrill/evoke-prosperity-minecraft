@@ -1,5 +1,8 @@
 # one show step (every 2 ticks while #pump > 0)
 scoreboard players remove #pump story_state 1
+scoreboard players set #flood story_state 600
+scoreboard players operation #flood story_state -= #pump story_state
+function story:flood/step
 execute store result score #pump_beat story_state run scoreboard players get #pump story_state
 scoreboard players operation #pump_beat story_state %= #ten story_state
 execute if score #pump_beat story_state matches 0 run function story:pump_flash

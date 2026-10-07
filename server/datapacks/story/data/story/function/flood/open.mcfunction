@@ -1,0 +1,16 @@
+setblock 68 -6 110 minecraft:water
+setblock 102 9 110 minecraft:water
+setblock 136 13 110 minecraft:water
+setblock 170 13 110 minecraft:water
+setblock 204 13 110 minecraft:water
+setblock 238 4 110 minecraft:water
+setblock 272 -22 110 minecraft:water
+setblock 110 -19 36 minecraft:water
+setblock 110 3 70 minecraft:water
+setblock 110 13 104 minecraft:water
+setblock 110 4 138 minecraft:water
+setblock 110 -11 172 minecraft:water
+setblock 225 -9 48 minecraft:water
+setblock 225 3 82 minecraft:water
+setblock 225 8 116 minecraft:water
+setblock 225 1 150 minecraft:water
