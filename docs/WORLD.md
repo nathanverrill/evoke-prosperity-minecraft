@@ -143,6 +143,12 @@ fenced yard, a walled courtyard, a trench, small pits). Coordinates
 live in `adventure/keel_loot/generate.py`; the survey scripts beside it
 re-check after any terrain change.
 
+**Keel's protection** covers the whole town (2026-10-07): the original
+`keel` box plus `keelnorth` (train station), `keelwest` and `keelsw`
+(west houses), `keelsouth` and `keelse`; boxes in
+builds/sandbox/NOTES.md. The fenced quarry west of town (x -193..-158,
+z 208..224) is left unprotected on purpose: it is the dig pit.
+
 ## Traversal (sandbox)
 
 The original CB teleports are replaced by free `transit` pads: Keel

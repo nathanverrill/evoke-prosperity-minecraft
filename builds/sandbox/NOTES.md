@@ -186,6 +186,15 @@ is built where the water goes:
     /yawp dim minecraft:overworld create local ftlamp1 Cuboid 65 -46 43 66 -43 44
     /yawp dim minecraft:overworld create local ftlamp2 Cuboid 66 -47 90 67 -44 91
     /yawp dim minecraft:overworld create local casino Cuboid -84 -64 227 -52 320 257
+    Keel's town spills past the keel box; these cover the rest (2026-10-07),
+    same flags and message as keel. The fenced quarry west of town
+    (x -193..-158, z 208..224) is left out on purpose: it is the dig pit.
+    /yawp dim minecraft:overworld create local keelnorth Cuboid -186 48 84 -125 320 129
+    /yawp dim minecraft:overworld create local keelwest  Cuboid -226 48 134 -161 320 207
+    /yawp dim minecraft:overworld create local keelsw    Cuboid -226 48 225 -161 320 260
+    /yawp dim minecraft:overworld create local keelsouth Cuboid -175 48 241 -140 320 262
+    /yawp dim minecraft:overworld create local keelse    Cuboid -53 48 241 -43 320 252
+    Run cavern:build27 with them (pit fills, see adventure/keel_loot/).
       (flags break-blocks, place-blocks, explosions-blocks; msg "The Last Chance is closed.")
     The Last Chance: run cavern:build24 first, then npc_talk:place (the build clears
     the forecourt, which holds the bouncer's button and sign).

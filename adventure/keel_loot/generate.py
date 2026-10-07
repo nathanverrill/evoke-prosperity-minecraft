@@ -30,4 +30,14 @@ for (x, y, z), face in CHESTS:
     F.append(f'execute if block {x} {y} {z} minecraft:chest unless data block {x} {y} {z} Items[0] '
              f'unless entity @a[x={x},y={y},z={z},distance=..12] run data merge block {x} {y} {z} {{LootTable:"story:keel_cache"}}')
 (ROOT / "server/datapacks/story/data/story/function/cache/refill.mcfunction").write_text("\n".join(F) + "\n")
+# v27: Keel's protection widened to the whole town (keelwide.py); these
+# fills close the pits that would otherwise trap players inside the new
+# boxes and inside Halyard. The fenced quarry west of town (z 208..224)
+# stays unprotected on purpose: it is the dig pit, and digging gets you out.
+FILLS27 = [(1, 91, 97, 'stone_bricks'), (2, 91, 97, 'stone_bricks'), (3, 91, 97, 'stone_bricks'), (3, 91, 96, 'stone_bricks'), (4, 91, 95, 'stone_bricks'), (5, 91, 95, 'stone_bricks'), (5, 90, 96, 'terracotta'), (6, 91, 97, 'stone_bricks'), (7, 91, 98, 'stone_bricks'), (7, 90, 97, 'terracotta'), (7, 90, 96, 'terracotta'), (5, 91, 98, 'stone_bricks'), (5, 91, 99, 'stone_bricks'), (5, 91, 97, 'stone_bricks'), (3, 91, 95, 'stone_bricks'), (-179, 61, 184, 'soul_soil'), (-179, 62, 183, 'dirt'), (-179, 62, 182, 'dirt'), (-179, 61, 185, 'soul_soil'), (-179, 61, 186, 'soul_soil'), (-174, 62, 181, 'soul_soil'), (-175, 62, 181, 'soul_soil'), (-176, 62, 181, 'soul_soil'), (-177, 62, 181, 'soul_soil'), (34, 100, 111, 'pale_oak_leaves[persistent=true]'), (34, 101, 112, 'pale_oak_leaves[persistent=true]'), (38, 97, 107, 'pale_oak_leaves[persistent=true]'), (39, 97, 108, 'pale_oak_leaves[persistent=true]'), (35, 98, 108, 'pale_oak_leaves[persistent=true]'), (-179, 62, 186, 'soul_soil'), (-179, 62, 185, 'soul_soil')]
+B = ["# v27: pit fills for Keel's widened protection (adventure/keel_loot/generate.py)"]
+for x, y, z, b in FILLS27:
+    B.append(f"fill {x} {y} {z} {x} {y} {z} minecraft:{b} replace #minecraft:replaceable")
+(ROOT / "server/datapacks/cavern/data/cavern/function/build27.mcfunction").write_text("\n".join(B) + "\n")
+print("build27:", len(FILLS27), "fills")
 print("build25:", len(C) - 1, "commands;", len(CHESTS), "chests,", len(VAULTS), "vaults,", len(FILLS), "fills")
