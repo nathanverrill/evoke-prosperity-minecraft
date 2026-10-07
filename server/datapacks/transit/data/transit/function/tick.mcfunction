@@ -28,6 +28,13 @@ tp @a[x=-101,y=-32,z=-78,dx=1,dy=1,dz=1] 54.5 93 96.5 180 0
 execute as @a[x=60,y=93,z=95,dx=1,dy=1,dz=1] at @s run playsound minecraft:block.piston.contract master @s ~ ~ ~ 1 0.5
 tp @a[x=60,y=93,z=95,dx=1,dy=1,dz=1] -97.5 -32 -76.5 -90 0
 
+# Freetown <-> Oasis lift: the booth by the Freetown ruin, the booth by the
+# Oasis tower; each arrival lands clear of the other pad.
+execute as @a[x=63,y=-45,z=52,dx=1,dy=1,dz=1] at @s run playsound minecraft:block.piston.extend master @s ~ ~ ~ 1 0.5
+tp @a[x=63,y=-45,z=52,dx=1,dy=1,dz=1] 81.5 136 1013.5 -90 0
+execute as @a[x=78,y=136,z=1018,dx=1,dy=1,dz=1] at @s run playsound minecraft:block.piston.contract master @s ~ ~ ~ 1 0.5
+tp @a[x=78,y=136,z=1018,dx=1,dy=1,dz=1] 64.5 -45 48.5 -90 0
+
 # Cart stations: each line runs ONE tagged cart. A button is read on its
 # press only (latch score), so holding or re-powering never repeats it.
 execute if block -98 27 -87 #minecraft:buttons[powered=true] unless score #branch_top transit_btn matches 1 positioned -98 27 -87 run function transit:station/branch_top

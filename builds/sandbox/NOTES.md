@@ -180,6 +180,9 @@ is built where the water goes:
     /yawp dim minecraft:overworld create local ftnorth Cuboid 107 -55 27 113 -49 193
     /yawp dim minecraft:overworld create local fteast  Cuboid 222 -55 39 228 -49 181
     # each: add flag place-blocks, break-blocks, explosions-blocks
+    # the Halyard shaft, pool and tube, and the Freetown lift booth:
+    /yawp dim minecraft:overworld create local ftlift  Cuboid 68 -53 91 80 28 100
+    /yawp dim minecraft:overworld create local ftbooth Cuboid 61 -46 50 66 -41 55
 
 Freetown is dark on purpose; the sandbox runs on peaceful. On any other
 difficulty it would fill with mobs.

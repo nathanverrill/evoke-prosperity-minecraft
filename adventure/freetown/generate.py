@@ -188,6 +188,18 @@ for axis, c0, a0, a1 in CANALS:
             for w in (-1, 0, 1):
                 bx, bz = (x + w, z) if axis == "x" else (x, z + w)
                 decor.append(f"setblock {bx} {BASE-1} {bz} minecraft:polished_deepslate_slab[type=top]")
+# ladders out of the canals: every 10 blocks, alternating sides, on the
+# inner face of the wall (water never touches a ladder that is not air)
+for axis, c0, a0, a1 in CANALS:
+    for k, a in enumerate(range(a0 + 4, a1 - 2, 10)):
+        side = 1 if k % 2 == 0 else -1
+        if axis == "x":
+            x, z = a, c0 + side * HALF
+            facing = "north" if side == 1 else "south"
+        else:
+            x, z = c0 + side * HALF, a
+            facing = "west" if side == 1 else "east"
+        decor.append(f"fill {x} {BASE-3} {z} {x} {BASE-1} {z} minecraft:ladder[facing={facing}]")
 # copper pipes from the ceiling down over the canals; outlets recorded
 outlets = []
 for axis, c0, a0, a1 in CANALS:

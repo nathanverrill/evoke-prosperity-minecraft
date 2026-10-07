@@ -90,6 +90,20 @@ for name, (tx, ty, tz, yaw, prof) in TRADERS.items():
                  f'VillagerData:{{profession:"minecraft:{prof}",level:5,type:"minecraft:plains"}},'
                  f'Offers:{{Recipes:[{offers}]}}}}')
 
+# Shops: traders without dialogue (shops.json), same rules as the market
+# traders: no AI, unlimited uses, re-summoned idempotently by place.
+SHOPS = json.loads((pathlib.Path(__file__).parent / "shops.json").read_text())
+for sid, s in SHOPS.items():
+    offers = ",".join(
+        f'{{buy:{{id:"minecraft:{b}",count:{bn}}},sell:{{id:"minecraft:{i}",count:{n}}},'
+        f'maxUses:999999,rewardExp:0b,xp:0,priceMultiplier:0f}}' for b, bn, i, n in s["trades"])
+    x, y, z = s["pos"]
+    place.append(f"kill @e[type=minecraft:villager,tag=npc_shop_{sid}]")
+    place.append(f'summon minecraft:villager {x} {y} {z} {{Tags:["npc_shop_{sid}"],CustomName:"{s['name']}",'
+                 f'CustomNameVisible:1b,NoAI:1b,Invulnerable:1b,PersistenceRequired:1b,Silent:1b,Rotation:[{s['yaw']}f,0f],Xp:1,'
+                 f'VillagerData:{{profession:"minecraft:{s['profession']}",level:5,type:"minecraft:plains"}},'
+                 f'Offers:{{Recipes:[{offers}]}}}}')
+
 for name, (x, y, z, state) in BUTTONS.items():
     d = LINES[name]
     say = []
