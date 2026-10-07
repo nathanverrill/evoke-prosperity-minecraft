@@ -2901,7 +2901,6 @@ setblock -135 70 118 minecraft:tripwire_hook[facing=north]
 fill -143 64 119 -129 64 119 minecraft:smooth_stone
 fill -143 65 119 -129 65 119 minecraft:rail[shape=east_west]
 fill -143 71 111 -128 71 113 minecraft:spruce_slab[type=top]
-fill -143 72 114 -128 72 114 minecraft:iron_bars
 fill -128 65 114 -128 71 114 minecraft:air
 fill -128 65 115 -128 72 115 minecraft:bricks
 fill -128 65 114 -128 72 114 minecraft:ladder[facing=north]

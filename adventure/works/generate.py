@@ -140,7 +140,6 @@ fill(-143, 64, 119, -129, 64, 119, "smooth_stone")        # conveyor
 fill(-143, 65, 119, -129, 65, 119, "rail[shape=east_west]")
 # catwalk along the north wall, ladder up at the east end; a vault behind barrels at the west end
 fill(-143, 71, 111, -128, 71, 113, "spruce_slab[type=top]")
-fill(-143, 72, 114, -128, 72, 114, "iron_bars")
 fill(-128, 65, 114, -128, 71, 114, "air")
 fill(-128, 65, 115, -128, 72, 115, "bricks")
 fill(-128, 65, 114, -128, 72, 114, "ladder[facing=north]")
@@ -309,6 +308,11 @@ s29(TX + 2, 108, TZ + 2, "bell[attachment=floor,facing=east]")
 f29(TX - 1, 108, TZ + 4, TX + 1, 108, TZ + 4, "spruce_stairs[facing=north]")
 s29(TX - 2, 108, TZ - 2, "lightning_rod"); s29(TX - 2, 109, TZ - 2, "lightning_rod")
 C29.append("kill @e[type=minecraft:item,x=-210,y=40,z=20,dx=100,dy=90,dz=120]")
+(ROOT / "server/datapacks/cavern/data/cavern/function/build31.mcfunction").write_text(
+    "# v31: the South Hall catwalk without its railing (adventure/works/generate.py)\n"
+    "fill -143 72 114 -129 72 114 minecraft:air replace minecraft:iron_bars\n"
+    "# a pocket between the tank wall and the tunnel, under the balcony: filled to the tunnel roof\n"
+    "fill -147 65 111 -147 68 112 minecraft:deepslate_tiles replace minecraft:air\n")
 (ROOT / "server/datapacks/cavern/data/cavern/function/build29.mcfunction").write_text("\n".join(C29) + "\n")
 print("build29:", len(C29), "commands; stair cells", len(band), "rail", len(rail), "dome path", list(zip(path, w)))
 
