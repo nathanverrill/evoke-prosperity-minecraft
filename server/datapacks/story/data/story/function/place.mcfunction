@@ -21,6 +21,10 @@ fill -88 65 146 -88 68 146 minecraft:cut_sandstone
 fill -104 65 154 -104 68 154 minecraft:cut_sandstone
 fill -88 65 154 -88 68 154 minecraft:cut_sandstone
 fill -104 69 146 -88 69 154 minecraft:cut_sandstone
+# a gold beam over the roof: the house is findable from anywhere in Keel
+fill -97 70 149 -95 70 151 minecraft:iron_block
+setblock -96 71 150 minecraft:beacon
+setblock -96 72 150 minecraft:yellow_stained_glass
 fill -103 65 147 -89 68 153 minecraft:air
 # door + windows (east room only; the workshop shows no windows)
 setblock -91 65 154 minecraft:spruce_door[half=lower,facing=north]

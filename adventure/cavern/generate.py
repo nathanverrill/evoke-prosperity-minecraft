@@ -932,3 +932,20 @@ build12.append("fill -137 36 -88 -106 36 -84 minecraft:polished_deepslate replac
 (FN/"build12.mcfunction").write_text("\n".join(build12) + "\n")
 print(f"build12: {len(build12)} commands")
 
+# ======================================================================
+# v13 — wayfinding into the mines (2026-10-06). The line's top station
+# sits inside the old lift house, whose only opening was a one-block
+# gap in the front fence: players climbed the wall and landed beside the
+# track. The gap becomes a doorway, a sign hangs outside, and the walk
+# from the door to the cart is cleared.
+# ======================================================================
+build13 = [
+  "setblock -142 66 172 minecraft:air",                       # door, under the old lintel
+  'setblock -143 66 173 minecraft:oak_wall_sign[facing=south]{front_text:{messages:["MINE CARTS","to Site 6","",""]}}',
+  "fill -142 65 170 -142 66 170 minecraft:air",               # hanging chain ends in the walk
+  "setblock -142 65 167 minecraft:air",                       # lantern off the floor...
+  "setblock -141 66 167 minecraft:lantern[hanging=false]",    # ...onto the buffer post
+]
+(FN/"build13.mcfunction").write_text("\n".join(build13) + "\n")
+print(f"build13: {len(build13)} commands")
+
