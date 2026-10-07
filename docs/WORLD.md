@@ -195,7 +195,10 @@ over the Hall. It is one ride: a cart sent from the lift house hands its
 rider to the branch cart at Site 6 and on down the chute
 (transit:through_down), and a cart sent up from the Hall hands its
 rider to the mines cart home (transit:through_up); a cart boarded at
-Site 6 itself behaves as before. At the Hall's arrival two signs point
+Site 6 itself behaves as before. The shaft and the long tunnel are
+ride-only: anyone in them on foot is sent back to the lift house
+platform with "Too far to walk. Ride the cart." (transit:ride_only), so
+walking down the tracks can't strand a player in the tunnel. At the Hall's arrival two signs point
 to the Salt Works and Freetown. The Salt Works line shared its shaft and is closed: bars
 at the platform, a wall between the tracks, and glass where they part
 (z 129..132) that a curious rider can break. The old ore line is retired
