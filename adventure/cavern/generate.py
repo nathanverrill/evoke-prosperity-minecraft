@@ -1048,3 +1048,28 @@ for x, y, z in ((-90, -31, -75), (-90, -30, -70), (-88, -32, -73), (-86, -33, -7
     build17.append(f"setblock {x} {y} {z} minecraft:lantern[hanging=false] keep")
 (FN/"build17.mcfunction").write_text("\n".join(build17) + "\n")
 
+# v18 — the service lift (2026-10-06): pump room <-> Halyard. Nothing in
+# the caverns lies under Halyard, so this is a lift in name and feel: a
+# copper booth at each end, the pads themselves in the transit pack. Up
+# from the pump room's back corner, arriving facing the Assembly Plant's
+# copper doors; down from a booth beside the plant, arriving facing the
+# START MAIN PUMP lever.
+build18 = [
+  # pump room booth, back corner
+  "fill -101 -33 -78 -100 -33 -77 minecraft:waxed_copper_grate",
+  "fill -102 -31 -78 -102 -30 -78 minecraft:waxed_copper_bulb[lit=true]",
+  "fill -102 -31 -76 -102 -30 -76 minecraft:waxed_copper_bulb[lit=true]",
+  'setblock -101 -30 -77 minecraft:oak_wall_sign[facing=east]{front_text:{messages:["SERVICE LIFT","up to","Halyard",""]}}',
+  # Halyard booth beside the Assembly Plant
+  "fill 60 92 95 61 92 96 minecraft:waxed_copper_grate",
+  "fill 59 93 94 59 95 94 minecraft:iron_bars",
+  "fill 62 93 94 62 95 94 minecraft:iron_bars",
+  "fill 59 93 97 59 95 97 minecraft:iron_bars",
+  "fill 62 93 97 62 95 97 minecraft:iron_bars",
+  "fill 59 96 94 62 96 97 minecraft:waxed_cut_copper_slab",
+  "setblock 60 95 95 minecraft:lantern[hanging=true]",
+  "setblock 61 95 96 minecraft:lantern[hanging=true]",
+  'setblock 62 93 95 minecraft:oak_sign[rotation=4]{front_text:{messages:["SERVICE LIFT","down to","the pumps",""]}}',
+]
+(FN/"build18.mcfunction").write_text("\n".join(build18) + "\n")
+

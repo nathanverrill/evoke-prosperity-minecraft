@@ -21,6 +21,13 @@ tp @a[x=53,y=148,z=1093,dx=1,dy=2,dz=2] 5 93 96 0 0
 # two-way cart line to the Site 6 station (cavern:build7).
 
 
+# Service lift: pump room <-> Halyard, beside the Assembly Plant. Each
+# arrival lands outside the other end's pad, so riders never ping-pong.
+execute as @a[x=-101,y=-32,z=-78,dx=1,dy=1,dz=1] at @s run playsound minecraft:block.piston.extend master @s ~ ~ ~ 1 0.5
+tp @a[x=-101,y=-32,z=-78,dx=1,dy=1,dz=1] 54.5 93 96.5 180 0
+execute as @a[x=60,y=93,z=95,dx=1,dy=1,dz=1] at @s run playsound minecraft:block.piston.contract master @s ~ ~ ~ 1 0.5
+tp @a[x=60,y=93,z=95,dx=1,dy=1,dz=1] -97.5 -32 -76.5 -90 0
+
 # Cart stations: each line runs ONE tagged cart. A button is read on its
 # press only (latch score), so holding or re-powering never repeats it.
 execute if block -98 27 -87 #minecraft:buttons[powered=true] unless score #branch_top transit_btn matches 1 positioned -98 27 -87 run function transit:station/branch_top
