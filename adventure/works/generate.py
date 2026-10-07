@@ -55,15 +55,18 @@ for k in range(12):                                     # ribs
 for _ in range(26):                                      # rust streaks
     x, z = random.choice(shell); y = random.randint(68, 96)
     fill(x, y - random.randint(2, 7), z, x, y, z, random.choice(("waxed_weathered_copper", "waxed_oxidized_copper", "waxed_exposed_copper")), "replace minecraft:light_gray_concrete")
-# dome: shallow, 7 layers; interior air two blocks in from each layer's edge
-for i in range(7):
-    y = 101 + i
-    ro = R * math.sqrt(max(0.0, 1 - ((i + 1) / 7.5) ** 2))
-    for z in range(TZ - R, TZ + R + 1):
-        xs = [x for x in range(TX - R, TX + R + 1) if d(x, z) < ro + 0.5]
-        if xs: fill(min(xs), y, z, max(xs), y, z, "light_gray_concrete" if i % 3 else "smooth_stone")
-        xa = [x for x in range(TX - R, TX + R + 1) if d(x, z) < ro - 1.5]
-        if xa and i < 6: fill(min(xa), y, z, max(xa), y, z, "air")
+# dome: shallow, 7 layers; each layer is hollow only under the next one's
+# ring, so the roof has no gaps between rings for anyone walking on it
+RO = [R * math.sqrt(max(0.0, 1 - ((i + 1) / 7.5) ** 2)) for i in range(7)]
+def dome(C_):
+    for i in range(7):
+        y = 101 + i
+        for z in range(TZ - R, TZ + R + 1):
+            xs = [x for x in range(TX - R, TX + R + 1) if d(x, z) < RO[i] + 0.5]
+            if xs: C_.append(f"fill {min(xs)} {y} {z} {max(xs)} {y} {z} minecraft:{'light_gray_concrete' if i % 3 else 'smooth_stone'}")
+            xa = [x for x in range(TX - R, TX + R + 1) if i < 6 and d(x, z) < RO[i + 1] - 1.5]
+            if xa: C_.append(f"fill {min(xa)} {y} {z} {max(xa)} {y} {z} minecraft:air")
+dome(C)
 # interior: dry floor, rings, a drain at the centre
 for z in range(TZ - R, TZ + R + 1):
     xs = [x for x, zz in inner if zz == z]
@@ -139,11 +142,12 @@ fill(-143, 65, 119, -129, 65, 119, "rail[shape=east_west]")
 fill(-143, 71, 111, -128, 71, 113, "spruce_slab[type=top]")
 fill(-143, 72, 114, -128, 72, 114, "iron_bars")
 fill(-128, 65, 114, -128, 71, 114, "air")
+fill(-128, 65, 115, -128, 72, 115, "bricks")
 fill(-128, 65, 114, -128, 72, 114, "ladder[facing=north]")
 fill(-128, 64, 115, -128, 64, 115, "polished_andesite")
-fill(-142, 72, 112, -142, 73, 113, "barrel[facing=up]")
+fill(-142, 72, 113, -142, 73, 113, "barrel[facing=up]")
 fill(-141, 72, 113, -141, 72, 113, "barrel[facing=up]")
-setb(-143, 72, 111, VAULT.format(f="east")); vaults.append(((-143, 72, 111), "catwalk, behind the barrels"))
+setb(-143, 72, 113, VAULT.format(f="north")); vaults.append(((-143, 72, 113), "catwalk, behind the barrels"))
 # pump cellar: stairs down at the east end, vault at the far west end
 fill(-142, 57, 112, -129, 61, 126, "stone")
 fill(-141, 58, 113, -130, 60, 125, "air")
@@ -174,7 +178,7 @@ for bx in (-140, -135, -130):
 fill(-141, 65, 95, -139, 72, 97, "air")                    # boiler -140 hollow
 fill(-140, 65, 93, -140, 66, 94, "air")                    # the gap, at its back (north)
 setb(-140, 65, 97, VAULT.format(f="north")); vaults.append(((-140, 65, 97), "inside the west boiler, through the gap at its back"))
-setb(-140, 67, 96, "lantern[hanging=true]")
+fill(-140, 68, 96, -140, 72, 96, "iron_chain"); setb(-140, 67, 96, "lantern[hanging=true]")
 # pipes from the halls to the tank, over the tunnel
 for z in (92, 100, 116):
     fill(-147, 78, z, -145, 78, z, "waxed_weathered_copper")
@@ -195,6 +199,9 @@ fill(-149, 64, 113, -146, 67, 117, "deepslate_tiles", "replace minecraft:air")
 fill(-149, 64, 113, -146, 67, 117, "deepslate_tiles", "replace minecraft:coarse_dirt")
 fill(-147, 65, 115, -146, 66, 115, "air")
 setb(-148, 65, 115, VAULT.format(f="east")); vaults.append(((-148, 65, 115), "dead-end spur off the tank tunnel"))
+
+# --- tidy: anything the clearing knocked loose drops as items; remove them
+C.append("kill @e[type=minecraft:item,x=-210,y=40,z=20,dx=100,dy=90,dz=120]")
 
 # --- chimneys ------------------------------------------------------------------------
 for cx in (-141, -131):
@@ -222,6 +229,88 @@ fill(-160, 64, 52, -146, 64, 84, "coarse_dirt")
 for _ in range(40):
     x, z = random.randint(-160, -146), random.randint(52, 84)
     setb(x, 64, z, random.choice(("gravel", "dead_bush", "coarse_dirt")) if False else random.choice(("gravel", "packed_mud", "coarse_dirt")))
+
+# === v29: the climb. Catwalk door -> balcony -> jump -> stair around the tank -> dome -> top ===
+C29 = ["# v29: Keel Fuel Works climb, dome fix, strays (adventure/works/generate.py)"]
+def s29(x, y, z, b): C29.append(f"setblock {x} {y} {z} minecraft:{b}")
+def f29(x0, y0, z0, x1, y1, z1, b, mode=""): C29.append(f"fill {x0} {y0} {z0} {x1} {y1} {z1} minecraft:{b}{(' ' + mode) if mode else ''}")
+# strays found by the sweep
+for x, y, z in ((-194, 83, 140), (-191, 83, 140), (-114, 69, 40)): s29(x, y, z, "air")
+f29(-128, 65, 115, -128, 72, 115, "bricks")
+f29(-140, 68, 96, -140, 72, 96, "iron_chain")
+# the catwalk vault moves one block to free the way to the door; still behind barrels
+s29(-143, 72, 111, "air"); f29(-142, 72, 112, -142, 73, 112, "air")
+f29(-142, 72, 113, -142, 73, 113, "barrel[facing=up]"); s29(-141, 72, 113, "barrel[facing=up]")
+C29.append(f"setblock -143 72 113 minecraft:{VAULT.format(f='north')}")
+# dome rebuilt without ring gaps; the hanging chains put back
+dome(C29)
+for k in range(8):
+    a = k * math.pi / 4
+    x, z = round(TX + 9 * math.cos(a)), round(TZ + 9 * math.sin(a))
+    f29(x, 93, z, x, 104, z, "iron_chain", "replace minecraft:air")
+f29(TX, 85, TZ, TX, 106, TZ, "iron_chain", "replace minecraft:air")
+# door from the catwalk's west end, a balcony outside it
+f29(-144, 72, 111, -144, 73, 111, "air")
+f29(-145, 71, 111, -145, 71, 112, "spruce_slab[type=top]")
+f29(-146, 72, 111, -146, 73, 112, "iron_bars"); f29(-145, 72, 113, -145, 73, 113, "iron_bars")
+# the stair: one turn, 2 wide against the tank wall, rising y 72 -> 102 in half steps
+TH0, WIN = 0.16, 0.30                      # start angle (just north of the balcony), the gap's width
+PMAX = 2 * math.pi - WIN
+def prog(x, z):
+    th = math.atan2(z - TZ, x - TX)
+    return (TH0 - th) % (2 * math.pi)
+def S(p): return 144 + int(p / PMAX * 60)  # surface height in half blocks
+band = [(x, z) for x in range(TX - 22, TX + 23) for z in range(TZ - 22, TZ + 23) if 18.5 <= d(x, z) < 20.5 and prog(x, z) <= PMAX]
+rail = [(x, z) for x in range(TX - 22, TX + 23) for z in range(TZ - 22, TZ + 23) if 20.5 <= d(x, z) < 21.5 and prog(x, z) <= PMAX]
+for x, z in band:
+    s = S(prog(x, z))
+    if s % 2 == 0: s29(x, s // 2 - 1, z, "smooth_stone")
+    else: s29(x, (s - 1) // 2, z, "smooth_stone_slab[type=bottom]")
+    f29(x, (s + 1) // 2, z, x, (s + 1) // 2 + 2, z, "air")
+for x, z in rail:
+    s = S(prog(x, z)); fy = s // 2
+    f29(x, fy, z, x, fy + 1, z, "iron_bars", "keep")
+for k in range(0, 360, 20):               # brackets under the outer edge
+    a = TH0 - math.radians(k)
+    x, z = round(TX + 20 * math.cos(a)), round(TZ + 20 * math.sin(a))
+    if prog(x, z) <= PMAX:
+        s = S(prog(x, z)); top = (s // 2 - 2) if s % 2 == 0 else ((s - 1) // 2 - 1)
+        f29(x, top - 1, z, x, top, z, "iron_chain", "keep")
+# up the dome: a stepped walkway from the stair's top inward to the summit
+def top_at(dd):
+    h = 101 if dd < 18.5 else 0
+    for i in range(7):
+        if dd < RO[i] + 0.5: h = 102 + i
+    return h
+TH1 = TH0 + WIN + 0.02
+path = []
+for k in range(0, 40):
+    dd = 19.5 - k * 0.5
+    if dd < 4: break
+    c = (round(TX + dd * math.cos(TH1)), round(TZ + dd * math.sin(TH1)))
+    if path and abs(c[0] - path[-1][0]) + abs(c[1] - path[-1][1]) == 2: path.append((c[0], path[-1][1]))
+    if not path or c != path[-1]: path.append(c)
+need = [max(top_at(d(x, z)), 102) for x, z in path]
+w = need[:]
+for k in range(len(w) - 2, -1, -1): w[k] = max(w[k], w[k + 1] - 1)
+for k in range(1, len(w)): w[k] = max(w[k], w[k - 1])
+for k, (x, z) in enumerate(path):
+    base = top_at(d(x, z))
+    if w[k] - 1 > base - 1 or base == 0:
+        f29(x, max(base, 101), z, x, w[k] - 1, z, "polished_andesite")
+    if k and w[k] > w[k - 1]:
+        dx, dz = x - path[k - 1][0], z - path[k - 1][1]
+        face = {(1, 0): "east", (-1, 0): "west", (0, 1): "south", (0, -1): "north"}[(dx, dz)]
+        s29(x, w[k] - 1, z, f"polished_andesite_stairs[facing={face}]")
+    f29(x, w[k], z, x, w[k] + 2, z, "air")
+# the summit: a vault of its own, a bell, a bench facing Keel, a weathervane
+s29(TX, 108, TZ, 'vault[facing=east]{config:{key_item:{id:"minecraft:emerald",count:1},loot_table:"story:tank_top"}}')
+s29(TX + 2, 108, TZ + 2, "bell[attachment=floor,facing=east]")
+f29(TX - 1, 108, TZ + 4, TX + 1, 108, TZ + 4, "spruce_stairs[facing=north]")
+s29(TX - 2, 108, TZ - 2, "lightning_rod"); s29(TX - 2, 109, TZ - 2, "lightning_rod")
+C29.append("kill @e[type=minecraft:item,x=-210,y=40,z=20,dx=100,dy=90,dz=120]")
+(ROOT / "server/datapacks/cavern/data/cavern/function/build29.mcfunction").write_text("\n".join(C29) + "\n")
+print("build29:", len(C29), "commands; stair cells", len(band), "rail", len(rail), "dome path", list(zip(path, w)))
 
 OUT.write_text("# v28: KEEL FUEL WORKS (adventure/works/generate.py)\n" + "\n".join(C) + "\n")
 print("build28:", len(C), "commands; vaults:", vaults)

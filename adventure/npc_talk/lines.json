@@ -24,13 +24,11 @@
     ]
   },
   "chuzz": {
-    "greeting": "Pickaxes, torches, scrap. Nothing pretty, but it works. My cousin Tomas works down in the mines. Knows every tunnel worth knowing.",
+    "greeting": "Tools, torches, scrap. If you're looking for the Phantum place, head west toward the old cutting. Sandstone house.",
     "lines": [
-      "Looking for Alex's place? Past the old cart cutting. Sandstone house, gold light on the roof. Can't miss it. Well, you probably can.",
       "Alex Phantum? Clever kid. Fixed a pump with junk I wouldn't sell.",
       "If it looks valuable, someone from Oasis probably owns it.",
-      "Salvaged tools, fair prices. Fair-ish.",
-      "See the gold lights at the edge of town? The Last Chance. Closed for years. The bouncer still shows up for work."
+      "Salvaged tools, fair prices. Fair-ish."
     ],
     "trades": [
       [
@@ -62,7 +60,7 @@
     "sign": "salvage & tools"
   },
   "ethan": {
-    "greeting": "Bread, potatoes, whatever came in this morning. Fresh costs extra. My cousin Mara says I should charge more. She doesn't have to look my customers in the eye.",
+    "greeting": "Food, lanterns, whatever made it down the mountain this week. If you're wandering, there's an old casino south of here. Can't go inside anymore, but Vinnie still sells whatever people left behind.",
     "lines": [
       "There's plenty of water up in Oasis, apparently. Funny how little of it makes it down here.",
       "Credits don't go far down here. Everything costs more than the sign says.",
@@ -99,14 +97,21 @@
         1,
         "bucket",
         1
+      ],
+      [
+        "emerald",
+        1,
+        "lantern",
+        2
       ]
     ],
     "display": "Lucia Doss",
     "sign": "food & water"
   },
   "fredster": {
-    "greeting": "Nobody owns the deep caves. There's a town down there with no rent and no Alpha. Just bring a light.",
+    "greeting": "Used to work the mines. Lift house is west if you're feeling brave. I'd take food.",
     "lines": [
+      "Nobody owns the deep caves. There's a town down there with no rent and no Alpha. Just bring a light.",
       "Apparently I'm still responsible for my debts, though.",
       "They sealed the old workings years ago. Still hear machinery down there sometimes.",
       "If anyone asks, I'm actively seeking employment. Very actively.",
@@ -173,9 +178,11 @@
   "bouncer": {
     "display": "Vinnie",
     "sign": "the bouncer",
-    "greeting": "The Last Chance. Best casino in Keel. Only casino in Keel, actually. We're closed.",
+    "greeting": "Doors are shut. Shop's still open. People left some very strange things behind.",
     "lines": [
-      "Adrian Phantum? Oh, I remember him. Kept coming back, convinced the next hand would change everything. Guess it did.",
+      "Adrian Phantum? Sure I knew him. Sat at those tables like the next hand was going to change his life.",
+      "Didn't work out too well for the casino either.",
+      "The Last Chance. Best casino in Keel. Only casino in Keel, actually. We're closed.",
       "I asked his kid, Alex, if luck runs in the family. Kid said he got the debt instead.",
       "People came in with credits and left with regrets. Now I sell what they forgot to take home.",
       "Sorry, no entry. Management's orders. Management disappeared years ago, but nobody's canceled the orders.",

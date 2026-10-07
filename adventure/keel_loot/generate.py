@@ -41,3 +41,10 @@ for x, y, z, b in FILLS27:
 (ROOT / "server/datapacks/cavern/data/cavern/function/build27.mcfunction").write_text("\n".join(B) + "\n")
 print("build27:", len(FILLS27), "fills")
 print("build25:", len(C) - 1, "commands;", len(CHESTS), "chests,", len(VAULTS), "vaults,", len(FILLS), "fills")
+
+# v30: a plain name sign at the quarry's east mouth, facing town.
+Q = ["# v30: the quarry's sign (adventure/keel_loot/generate.py)",
+     'fill -155 65 212 -155 65 212 minecraft:oak_sign[rotation=12]{front_text:{messages:["","QUARRY","",""]}} replace #minecraft:replaceable']
+(ROOT / "server/datapacks/cavern/data/cavern/function/build30.mcfunction").write_text("\n".join(Q) + "\n")
+print("build30: quarry sign")
+
