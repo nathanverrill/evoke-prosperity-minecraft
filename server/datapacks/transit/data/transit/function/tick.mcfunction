@@ -35,6 +35,13 @@ tp @a[x=63,y=-45,z=52,dx=1,dy=1,dz=1] 81.5 136 1013.5 -90 0
 execute as @a[x=78,y=136,z=1018,dx=1,dy=1,dz=1] at @s run playsound minecraft:block.piston.contract master @s ~ ~ ~ 1 0.5
 tp @a[x=78,y=136,z=1018,dx=1,dy=1,dz=1] 64.5 -45 48.5 -90 0
 
+# CONDUIT LIFT: Oasis, beside the riser <-> the start of the water main.
+tp @a[x=88,y=136,z=1012,dx=1,dy=1,dz=1] 85.5 24 1008.5 180 0
+tp @a[x=82,y=25,z=1006,dx=0,dy=1,dz=0] 90.5 136 1015.5 90 0
+
+# KEEL LIFT: Ghost Keel, by the well house -> back to Keel's spawn.
+tp @a[x=539,y=65,z=283,dx=1,dy=1,dz=1] -8.5 71 185.5 0 0
+
 # Cart stations: each line runs ONE tagged cart. A button is read on its
 # press only (latch score), so holding or re-powering never repeats it.
 execute if block -98 27 -87 #minecraft:buttons[powered=true] unless score #branch_top transit_btn matches 1 positioned -98 27 -87 run function transit:station/branch_top

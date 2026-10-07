@@ -37,6 +37,11 @@ execute if score #plant story_state matches 1.. run function story:plant_run
 execute if block 79 137 1010 minecraft:lever[powered=true] if score #valve story_state matches 0 run function story:valve_start
 execute if score #valve story_state matches 1.. run function story:valve_run
 
+# --- the bell at Ghost Keel: the grand finale ---
+execute if block 549 66 285 #minecraft:buttons[powered=true] if score #final story_state matches 0 run function story:final_start
+execute if score #final story_state matches 1.. run function story:final_run
+execute if score #final story_state matches 0 if score #dry story_state matches 99 run function story:final_end
+
 # --- a lantern in hand lights the way: night vision while it is held ---
 # (12 s, refreshed every run, so the effect never reaches its flicker; cleared
 # the moment the lantern is put away, and only for players this gave it to)
