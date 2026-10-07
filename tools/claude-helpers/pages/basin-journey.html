@@ -1,0 +1,74 @@
+<title>Basin Player Journey</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600&family=IBM+Plex+Mono:wght@400&display=swap">
+<style>
+:root{--bg:#faf8f4;--fg:#26231f;--muted:#6e675c;--line:#e2ddd2;--accent:#1e7d4a;--new:#a05a14;
+  --mono:'IBM Plex Mono',ui-monospace,Menlo,monospace;--body:'IBM Plex Sans',system-ui,sans-serif}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#17191d;--fg:#dcd8d0;--muted:#8e897e;--line:#2c2f35;--accent:#45b67b;--new:#d6a35c;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#17191d;--fg:#dcd8d0;--muted:#8e897e;--line:#2c2f35;--accent:#45b67b;--new:#d6a35c;color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--body);line-height:1.45;margin:0}
+.wrap{max-width:820px;margin:0 auto;padding-block:28px 48px;padding-inline:16px}
+h1{font-size:22px;margin:0 0 4px}
+.sub{color:var(--muted);font-size:13px;margin:0 0 18px}
+h2{font-size:13px;font-weight:600;text-transform:uppercase;letter-spacing:.06em;color:var(--accent);margin:24px 0 6px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th{text-align:left;font-size:12px;color:var(--muted);font-weight:600;padding:0 10px 4px 0;border-bottom:1px solid var(--line)}
+td{border-bottom:1px solid var(--line);padding:6px 10px 6px 0;vertical-align:top}
+td:first-child{font-weight:600;white-space:nowrap}
+.new{color:var(--new)}
+.m{font-family:var(--mono);font-size:12px;color:var(--muted)}
+ul{margin:4px 0 0;padding-left:18px;font-size:14px}
+li{margin:2px 0}
+</style>
+<div class="wrap">
+<h1>Basin Player Journey</h1>
+<p class="sub">Four stops, one interaction and one escalating show each. Ordinary exploration always open. <span class="new">Orange = to build.</span></p>
+
+<h2>The journey (approved; locations chosen from a walk-through)</h2>
+<div class="scroll"><table>
+<tr><th>Stop</th><th>Where</th><th>One interaction</th><th>Show (timed, self-resetting)</th></tr>
+<tr><td>1. Keel</td><td>Site 6 pump room <span class="m">(-95, -31, -75)</span>; reached by the mines cart line</td>
+<td>Built: lever <b>OPEN KEEL WATER</b></td>
+<td>Built: lamp board flashes, pump sounds, spray and bubbles; beacon over Keel; 60 s</td></tr>
+<tr><td>2. Halyard</td><td>Copper-bulb hall, the city's Assembly Plant <span class="m">(54, 95, 90)</span>; signposted at the Halyard arrival</td>
+<td>Built: lever START ASSEMBLY LINE at the copper doors</td>
+<td>Built: 90 copper bulbs in climbing waves, sparks and smoke; no loot, no carts; 60 s</td></tr>
+<tr><td>3. Oasis</td><td>The reservoir and tower above the conduit riser <span class="m">(84, 135, 1008)</span></td>
+<td>Built: lever OPEN THE GREAT VALVE by the Freetown lift</td>
+<td>Built: an aqueduct from the tower pours onto the riser, which opens under a grate and plunges 100 blocks; Freetown's pipes pour and its canals flood; 60 s</td></tr>
+<tr><td>4. Ghost Keel</td><td>Well house at the conduit's end <span class="m">(545, 65, 285)</span></td>
+<td>Built: button rings the bell at the well house</td>
+<td>Built: four coloured beacons around the square, fireworks, a spray geyser from the well; 90 s</td></tr>
+</table></div>
+
+<h2>Paths (physical, safe, signed)</h2>
+<ul>
+<li>Keel → the Hall: a walk. Stairs down the lift-house shaft, a long ramp, out over the Hall, stairs down the old trestle. No carts.</li>
+<li>Keel is a closed basin: the only ways up are underground. Pump room → service lift to Halyard, or the Hall → Freetown → bubble tube or Oasis lift. Halyard → Oasis: the lift pad.</li>
+<li>Built: Oasis → conduit: CONDUIT LIFT beside the riser, return pad at the bottom.</li>
+<li>Conduit → Ghost Keel: 900-block walk (exists); ladder up the well (exists).</li>
+<li>Built: Ghost Keel → home: KEEL LIFT by the well house.</li>
+</ul>
+
+<h2>Rules</h2>
+<ul>
+<li>Each show: one timer, a cooldown, then it restores itself.</li>
+<li>Every show's cleanup also runs at server start, so a crash mid-show heals on reboot.</li>
+<li>Water is temporary and boxed in; it drains when its source is removed.</li>
+<li>No loot or items from any show; fireworks and particles only.</li>
+<li>No quest flags. Chip, pickaxe and Bi11bot stay personal.</li>
+</ul>
+
+<h2>Keel changes</h2>
+<ul>
+<li>SENSE, COMPARE, TRACE: optional buttons, any order.</li>
+<li>MAP ESCAPE lever and permanent VERIFY sign and beacon: removed.</li>
+</ul>
+
+<h2>Found on the walk</h2>
+<ul>
+<li>Halyard protection stops at x 45; the Assembly Plant and station (x 45–70) are unprotected. Widen it.</li>
+<li>Stale signs still visible: [Admin Shop] prices, "Pay misc. fees", "Debt Relief", "Ring for billbot", Oasis "Hidden admin control room", badges, "Change nothing / everything". Clear them.</li>
+<li>"Distant beacons" at Keel or the Oasis can't be seen from Ghost Keel (600+ blocks, past render distance), so the finale lights its own town instead.</li>
+</ul>
+</div>

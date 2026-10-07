@@ -1,0 +1,104 @@
+<title>Basin Script</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Mono:wght@400;600&display=swap">
+<style>
+:root{
+  --bg:#faf8f4; --fg:#26231f; --muted:#6e675c; --line:#e2ddd2;
+  --accent:#1e7d4a;
+  --mono:'IBM Plex Mono',ui-monospace,Menlo,monospace;
+  --body:'IBM Plex Sans',system-ui,sans-serif;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#17191d; --fg:#dcd8d0; --muted:#8e897e; --line:#2c2f35;
+    --accent:#45b67b; color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#17191d; --fg:#dcd8d0; --muted:#8e897e; --line:#2c2f35;
+  --accent:#45b67b; color-scheme:dark;
+}
+body{background:var(--bg);color:var(--fg);font-family:var(--body);
+  line-height:1.45;margin:0;}
+.wrap{max-width:880px;margin:0 auto;padding:28px 20px 56px;}
+h1{font-size:22px;margin:0 0 4px;}
+.sub{color:var(--muted);font-size:13px;margin:0 0 20px;}
+h2{font-size:13px;font-weight:600;text-transform:uppercase;
+  letter-spacing:.06em;color:var(--accent);margin:24px 0 6px;}
+table{border-collapse:collapse;width:100%;font-size:13.5px;}
+td{border-bottom:1px solid var(--line);padding:4px 10px 4px 0;vertical-align:top;}
+td:first-child{font-weight:600;white-space:nowrap;width:110px;}
+.g{font-style:italic;}
+.sep{color:var(--muted);}
+.note{color:var(--muted);font-size:12.5px;margin:4px 0 0;}
+</style>
+
+<div class="wrap">
+<h1>Basin Script</h1>
+<p class="sub">All player-visible text, verbatim. Greetings in italics play
+once; other NPC lines rotate per press. Edit sources:
+<span style="font-family:var(--mono)">adventure/npc_talk/lines.json</span>
+(banter), <span style="font-family:var(--mono)">story</span> /
+<span style="font-family:var(--mono)">cavern</span> packs (rest).</p>
+
+<h2>First join</h2>
+<table>
+<tr><td>Opener</td><td>THE BASIN SIMULATION — Year 2043. Three cities. One mountain. Unequal futures. <span class="sep">·</span> Explore the world Alex Phantum inherited. Discover its secrets, investigate its systems, and build what could have been. Begin in Keel. Find Alex's home. <span class="sep">· An Explorer's Guide, a water canister, a water ration and one emerald have been added to your inventory.</span></td></tr>
+<tr><td>Starter items</td><td>Water Canister (empty) — Keel household issue. Never refilled. <span class="sep">·</span> Keel Water Ration — Allotment: 0.0 L. Supply pending. <span class="sep">·</span> 1 emerald</td></tr>
+<tr><td>Guide p1</td><td>THE BASIN SIMULATION. Three cities share one mountain. Keel mines and repairs. Halyard invents and manufactures. Oasis controls much of the infrastructure above. Prosperity is not distributed equally. Explore. Investigate. Build. See what you discover.</td></tr>
+<tr><td>Guide p2</td><td>You are in Keel. Alex Phantum lived in a sandstone apartment near the old cart cutting. His father left something unusual behind. The mines lead deep beneath the town. The mountain leads toward Halyard and Oasis. You do not have to follow a story. The world is yours to explore.</td></tr>
+<tr><td>Guide p3</td><td>A question: Follow the water. Where does it come from? Where does it go? Who decides? Some things are not what they seem.</td></tr>
+<tr><td>Spawn signs</td><td>Keel Market <span class="sep">·</span> THE BASIN SIMULATION — Explore Prosperity. <span class="sep">·</span> Find Alex's home. Or make your own way.</td></tr>
+</table>
+
+<h2>NPC banter (button per character; Mateo, Lucia and Fredster also trade)</h2>
+<table>
+<tr><td>Mateo Reed</td><td><span class="g">Pickaxes, torches, scrap. Nothing pretty, but it works. My cousin Tomas works down in the mines. Knows every tunnel worth knowing.</span> <span class="sep">·</span> Looking for Alex&#x27;s place? Past the old cart cutting. Sandstone house, gold light on the roof. Can&#x27;t miss it. Well, you probably can. <span class="sep">·</span> Alex Phantum? Clever kid. Fixed a pump with junk I wouldn&#x27;t sell. <span class="sep">·</span> If it looks valuable, someone from Oasis probably owns it. <span class="sep">·</span> Salvaged tools, fair prices. Fair-ish. <span class="sep">·</span> See the gold lights at the edge of town? The Last Chance. Closed for years. The bouncer still shows up for work.</td></tr>
+<tr><td>Lucia Doss</td><td><span class="g">Bread, potatoes, whatever came in this morning. Fresh costs extra. My cousin Mara says I should charge more. She doesn&#x27;t have to look my customers in the eye.</span> <span class="sep">·</span> There&#x27;s plenty of water up in Oasis, apparently. Funny how little of it makes it down here. <span class="sep">·</span> Credits don&#x27;t go far down here. Everything costs more than the sign says. <span class="sep">·</span> Heading into the mines? Take food. And bring a friend. <span class="sep">·</span> Soup of the day is whatever was soup yesterday.</td></tr>
+<tr><td>Fredster</td><td><span class="g">Used to work the old mines. Now I sell whatever I can salvage. Alpha calls it reassignment. I call it unemployment.</span> <span class="sep">·</span> Apparently I&#x27;m still responsible for my debts, though. <span class="sep">·</span> They sealed the old workings years ago. Still hear machinery down there sometimes. <span class="sep">·</span> If anyone asks, I&#x27;m actively seeking employment. Very actively. <span class="sep">·</span> See that city up the mountain? That&#x27;s where all my money went.</td></tr>
+<tr><td>Vinnie (bouncer)</td><td><span class="g">The Last Chance. Best casino in Keel. Only casino in Keel, actually. We&#x27;re closed.</span> <span class="sep">·</span> Adrian Phantum? Oh, I remember him. Kept coming back, convinced the next hand would change everything. Guess it did. <span class="sep">·</span> I asked his kid, Alex, if luck runs in the family. Kid said he got the debt instead. <span class="sep">·</span> People came in with credits and left with regrets. Now I sell what they forgot to take home. <span class="sep">·</span> Sorry, no entry. Management&#x27;s orders. Management disappeared years ago, but nobody&#x27;s canceled the orders. <span class="sep">·</span> The house always wins. Except this one, apparently.</td></tr>
+<tr><td>Jim</td><td><span class="g">Back from the deep works. Tired. The coal's down there if you want it -- mind, Alpha charges you to sell it back.</span> <span class="sep">·</span> The lift still runs. More than I can say for half this town. <span class="sep">·</span> Watch the drops in the old rooms. The floors were never honest. <span class="sep">·</span> Found a cavern under the mines once. Lights I couldn't explain. Never told the foreman.</td></tr>
+<tr><td>Beth</td><td><span class="g">Mind the walls -- half this town is older than it looks.</span> <span class="sep">·</span> They say there&#x27;s a town out past the mountain with water in the streets. Imagine that. <span class="sep">·</span> If you build, build outside the old blocks. Keel stays as it was. <span class="sep">·</span> Kids dig all day out past the walls. Better than the shifts, if you ask me.</td></tr>
+<tr><td>Bi11bot's sign</td><td>Bi11bot — Adrian's helper — button: talk</td></tr>
+<tr><td>Bi11bot (asleep)</td><td>*bleep-bloop* Core not found. I need Adrian's chip to wake. <span class="sep">(the chip waits in the workshop chest)</span></td></tr>
+<tr><td>Bi11bot (wakes)</td><td>Core recognized. Adrian's chip. <span class="sep">·</span> Wait. You're not Alex Phantum. <span class="sep">·</span> Interesting. You've found his workshop anyway. <span class="sep">·</span> I'm Bi11bot. Adrian left behind a great many questions. Some of them are still unanswered. <span class="sep">·</span> Adrian hid something in the old mines. The Measure. <span class="sep">·</span> Find it. See what Keel's water system is hiding. <span class="sep">·</span> The way down starts at the lift house, west of here past the houses. <span class="sep">·</span> Then head for Halyard.</td></tr>
+<tr><td>Bi11bot (lines)</td><td>The way down starts at the lift house, west of here past the houses. A long ramp goes all the way to the Hall. <span class="sep">·</span> Follow the water. The pump room at Site 6 shows you where it goes. <span class="sep">·</span> The Measure is still down there. Adrian kept it near the water.</td></tr>
+</table>
+
+<h2>Adrian's house &amp; Site 6</h2>
+<table>
+<tr><td>Lectern book</td><td>[Archived message. Adrian Phantum, to his son Alex.] Eleven years I measured. Eleven years the record disagreed. I never had the nerve for the last step. You might. The shelf keeps my real work. The lever keeps the shelf.</td></tr>
+<tr><td>Workshop</td><td>On Adrian\'s bench: his old pickaxe. <span class="sep">(each player\'s own, on first entry: The Chip + Adrian\'s Pickaxe)</span></td></tr>
+<tr><td>Site 6 sign</td><td>SITE 6 — old works — authorized personnel only</td></tr>
+<tr><td>Pipe</td><td>[PIPE] Flow 2.1%. The sediment line says this main once ran full.</td></tr>
+<tr><td>Record board</td><td>[RECORD BOARD] Official reading: FLOW 100%. ALL SYSTEMS FINE.</td></tr>
+<tr><td>Riser</td><td>[RISER] The water climbs away from Keel, up the mountain.</td></tr>
+<tr><td>Lever sign</td><td>OPEN — KEEL WATER — while it — lasts</td></tr>
+<tr><td>Pump show</td><td>action bar: Water is flowing. Get what you can. <span class="sep">·</span> at the end: Shut off again. They never let it run for long. <span class="sep">(60 s of flashing lamps, pump sounds, spray; a beacon over Keel; then it resets)</span></td></tr>
+</table>
+
+<h2>World signs</h2>
+<table>
+<tr><td>Keel trailhead</td><td>KEEL — preserved town — dig below it — build beyond it</td></tr>
+<tr><td>Lift house</td><td>THE MINES — the way down — is inside</td></tr>
+
+
+<tr><td>Salt Works</td><td>THE SALT WORKS — still steaming after all these years. don't drink</td></tr>
+<tr><td>Shrine</td><td>the old shrine — miners left offerings here once</td></tr>
+<tr><td>Ghost town</td><td>THE KEEL THAT COULD BE — another future. — what changed?</td></tr>
+<tr><td>Summit</td><td>THE SUMMIT — a monument now — the view is yours — build below</td></tr>
+<tr><td>The Last Chance</td><td>CLOSED — by order of — management <span class="sep">·</span> poster (faded): TONIGHT ONLY — DOUBLE — OR NOTHING <span class="sep">·</span> Vinnie — the bouncer — button: talk — click: trade</td></tr>
+<tr><td>Vinnie's goods</td><td>The Lucky Diamond (Lucky for somebody.) <span class="sep">·</span> The House's Cut (Worth every emerald. Every single one.) <span class="sep">·</span> Priceless Casino Souvenir (Genuine. Probably.) <span class="sep">·</span> Floor Sample (From the VIP lounge.) <span class="sep">·</span> Walking Stick (Someone left without it.) <span class="sep">·</span> Last Meal (Licked clean.) <span class="sep">·</span> Lucky Button (Pressed it every hand. Never helped.) <span class="sep">·</span> Family Heirloom (Bet it all. This came back.) <span class="sep">·</span> Sure Thing (It was not.) <span class="sep">·</span> Marquee Light <span class="sep">·</span> Lounge Music</td></tr>
+<tr><td>Service lift (pump room)</td><td>HALYARD ↑</td></tr>
+<tr><td>The Measure</td><td>THE MEASURE — A. PHANTUM (lake vault spyglass) — Eleven years of readings. The record disagreed.</td></tr>
+<tr><td>Junctions</td><td>&lt;-- CAVERN STAIR / CARTS HOME --&gt; / rooms: ahead <span class="sep">·</span> &lt;-- LAKE, HEART / GARDEN --&gt; / SALT WORKS --&gt; / FREETOWN --&gt;</td></tr>
+<tr><td>Ramp &amp; Hall</td><td>Site 6: DOWN TO THE HALL <span class="sep">·</span> ramp top: UP TO KEEL — the long ramp <span class="sep">·</span> Hall floor: THE WAY UP — to Keel: — the stairs — above <span class="sep">·</span> SALT WORKS LINE — closed</td></tr>
+<tr><td>Market signs</td><td>Mateo Reed — salvage &amp; tools <span class="sep">·</span> Lucia Doss — food &amp; water <span class="sep">·</span> Fredster — buys logs &amp; ore <span class="sep">(each: button: talk / click: trade)</span></td></tr>
+</table>
+
+<h2>System messages</h2>
+<table>
+<tr><td>Guard</td><td>Chat is turned off in the Basin. <span class="sep">·</span> Writing is turned off in the Basin. <span class="sep">(public chat is simply silent)</span></td></tr>
+<tr><td>Regions</td><td>Can't do that here. Try the mines. <span class="sep">·</span> The Last Chance is closed. <span class="sep">·</span> Halyard is preserved. Dig beneath it. <span class="sep">·</span> The summit is preserved. Build below. <span class="sep">·</span> The green town is preserved. Dig beneath it. <span class="sep">·</span> The twin city is preserved. Dig beneath it.</td></tr>
+<tr><td>Misc</td><td>Item: "The Chip" <span class="sep">·</span> MOTD: EVOKE Prosperity - Basin Simulation</td></tr>
+</table>
+</div>

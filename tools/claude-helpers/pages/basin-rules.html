@@ -1,0 +1,207 @@
+<title>Basin Design Rules</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&family=IBM+Plex+Sans:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Mono:wght@400;600&display=swap">
+<style>
+/* Layout: the doctrine first (numbered rules, each with its why), then
+   the world inventory as grouped tables with a function runbook. */
+:root{
+  --bg:#efe7d4; --panel:#f7f1e2; --fg:#2b2620; --muted:#6f6454;
+  --line:#d8cdb4; --emerald:#1e7d4a; --gold:#a06d14; --water:#2a6d9e;
+  --mono:'IBM Plex Mono',ui-monospace,Menlo,monospace;
+  --disp:'Silkscreen','IBM Plex Mono',monospace;
+  --body:'IBM Plex Sans',system-ui,sans-serif;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#15181d; --panel:#1c2026; --fg:#dcd6c8; --muted:#8d8878;
+    --line:#2d333c; --emerald:#43b878; --gold:#d6a33c; --water:#5aa7d6;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#15181d; --panel:#1c2026; --fg:#dcd6c8; --muted:#8d8878;
+  --line:#2d333c; --emerald:#43b878; --gold:#d6a33c; --water:#5aa7d6;
+  color-scheme:dark;
+}
+body{background:var(--bg);color:var(--fg);font-family:var(--body);
+  line-height:1.55;margin:0;}
+.wrap{max-width:860px;margin:0 auto;padding:36px 20px 64px;}
+header{border-bottom:3px solid var(--fg);padding-bottom:16px;margin-bottom:26px;}
+.eyebrow{font-family:var(--disp);font-size:11px;letter-spacing:.12em;
+  text-transform:uppercase;color:var(--emerald);margin:0 0 8px;}
+h1{font-family:var(--disp);font-size:clamp(24px,5vw,36px);margin:0 0 10px;}
+.lede{max-width:64ch;margin:0;}
+h2{font-family:var(--disp);font-size:14px;letter-spacing:.06em;
+  text-transform:uppercase;margin:38px 0 14px;
+  border-bottom:1px solid var(--line);padding-bottom:6px;}
+p{max-width:68ch;}
+code{font-family:var(--mono);font-size:.88em;background:var(--panel);
+  border:1px solid var(--line);border-radius:3px;padding:1px 5px;}
+/* rules */
+.rule{display:grid;grid-template-columns:44px 1fr;gap:14px;
+  padding:13px 0;border-bottom:1px solid var(--line);}
+.rule:last-of-type{border-bottom:none;}
+.rule .n{font-family:var(--disp);font-size:20px;color:var(--emerald);
+  text-align:right;}
+.rule h3{font-size:15px;font-weight:600;margin:0 0 3px;}
+.rule p{font-size:14px;margin:0;color:var(--fg);}
+.rule .why{color:var(--muted);font-size:13px;margin-top:3px;}
+/* tables */
+table{border-collapse:collapse;width:100%;font-size:14px;margin:0 0 6px;}
+th{font-family:var(--mono);font-size:11px;letter-spacing:.08em;
+  text-transform:uppercase;text-align:left;color:var(--muted);
+  border-bottom:2px solid var(--fg);padding:5px 14px 5px 0;}
+td{border-bottom:1px solid var(--line);padding:6px 14px 6px 0;vertical-align:top;}
+td:first-child{font-family:var(--mono);font-size:13px;white-space:nowrap;}
+.tablewrap{overflow-x:auto;margin:0 0 8px;}
+.note{color:var(--muted);font-size:13px;}
+footer{margin-top:40px;border-top:3px solid var(--fg);padding-top:12px;
+  font-size:13px;color:var(--muted);}
+footer a{color:var(--emerald);}
+</style>
+
+<div class="wrap">
+<header>
+  <p class="eyebrow">EVOKE Prosperity &middot; Minecraft</p>
+  <h1>Basin Design Rules</h1>
+  <p class="lede">Ten rules for building in this world so it runs with
+  little to no tech support — distilled from actually building it — and
+  the inventory of everything in the world so far, with how each piece
+  works.</p>
+</header>
+
+<h2>The rules</h2>
+
+<div class="rule"><div class="n">1</div><div>
+  <h3>The world is the product</h3>
+  <p>Content lives in the world save: blocks, protection regions, NPC
+  dialogue (<code>&lt;world&gt;/npc/</code>). A world snapshot IS the game.</p>
+  <p class="why">Why: it travels in one file, survives restarts, and is
+  editable on any host with no rebuild of anything.</p></div></div>
+
+<div class="rule"><div class="n">2</div><div>
+  <h3>Physical interactions only</h3>
+  <p>Buttons, levers, doors, chests, carts, villager trading UIs. Never
+  make a player type a command.</p>
+  <p class="why">Why: identical on Java, Bedrock, and a controller —
+  the entire crossplay QA problem disappears.</p></div></div>
+
+<div class="rule"><div class="n">3</div><div>
+  <h3>No runtime state you'd have to fix</h3>
+  <p>Stateless transit pads, per-player tags, one scoreboard for the
+  whole story. Nothing accumulates, so nothing corrupts.</p>
+  <p class="why">Why: a mechanic with no state generates no tickets.</p></div></div>
+
+<div class="rule"><div class="n">4</div><div>
+  <h3>Datapacks, not command blocks, not plugins</h3>
+  <p>Vanilla functions with the self-scheduling tick pattern. Command
+  blocks are off; the two tiny mods do only chat safety.</p>
+  <p class="why">Why: versionable in git, reproducible on any world,
+  and nothing third-party to lag a Minecraft release.</p></div></div>
+
+<div class="rule"><div class="n">5</div><div>
+  <h3>Generate once, reproducibly</h3>
+  <p>Every built structure comes from <code>generate.py</code> (v1–v8)
+  as one-shot functions with frozen, live-verified coordinates.</p>
+  <p class="why">Why: any fresh world copy becomes THIS world with a
+  handful of console commands.</p></div></div>
+
+<div class="rule"><div class="n">6</div><div>
+  <h3>Rewards are per-player</h3>
+  <p>Vault blocks (emerald key) give every player their own roll.
+  Plain chests only for one-time secrets.</p>
+  <p class="why">Why: first-looter-wins is the classic multiplayer
+  support ticket; vaults never need restocking.</p></div></div>
+
+<div class="rule"><div class="n">7</div><div>
+  <h3>Protect blocks, never interactions</h3>
+  <p>Regions deny break/place/explosions with raised floors; doors,
+  levers, lecterns, chests always work inside protected towns.</p>
+  <p class="why">Why: quests run inside preserved builds, griefing
+  can't touch them, and mining under everything stays legal.</p></div></div>
+
+<div class="rule"><div class="n">8</div><div>
+  <h3>Rides, not teleports</h3>
+  <p>Real minecart lines where a route matters; silent pads only where
+  a ride is impractical. Falls land in water.</p>
+  <p class="why">Why: physical systems explain themselves; magic needs
+  explaining — and explaining is support.</p></div></div>
+
+<div class="rule"><div class="n">9</div><div>
+  <h3>Fail silent, fail safe</h3>
+  <p>Chat-off is unconditional. A missing dialogue file means quiet
+  NPCs, never an error. No network calls exist to fail.</p>
+  <p class="why">Why: the failure mode of every piece is "slightly less
+  content", never "broken server".</p></div></div>
+
+<div class="rule"><div class="n">10</div><div>
+  <h3>Signs say what to investigate, never the answer</h3>
+  <p>Every mechanic self-explains in-world; every story beat has a
+  console <code>reset</code> function.</p>
+  <p class="why">Why: discovery is the game, and the next group costs
+  one command, not an evening of fixes.</p></div></div>
+
+<h2>The world so far</h2>
+
+<h2 style="font-size:12px;border:none;margin-bottom:6px">Towns &amp; protection</h2>
+<div class="tablewrap"><table>
+  <tr><th>Thing</th><th>How it works</th></tr>
+  <tr><td>5 protected towns</td><td>yawp regions with raised floors — Keel (y48+), Halyard (y75+), Oasis full summit (y130+), both ghost towns. Custom one-line denial messages; everything underneath is minable</td></tr>
+  <tr><td>ghost towns</td><td>green, watered mirrors east of the ridge — the restoration promise; a secret conduit explains why</td></tr>
+  <tr><td>world border</td><td>centered (285, 375), 1700 wide — play stays inside the built regions</td></tr>
+  <tr><td>spawn</td><td>(-9, 71, 185) by the NPC pen; set once per player by <code>story:tick</code>, immune to train rides</td></tr>
+</table></div>
+
+<h2 style="font-size:12px;border:none;margin-bottom:6px">People &amp; story (Phase 1)</h2>
+<div class="tablewrap"><table>
+  <tr><th>Thing</th><th>How it works</th></tr>
+  <tr><td>8 button NPCs</td><td>a physical button beside each character — press for a one-time greeting, then rotating lines (datapack <code>npc_talk</code>, zero typing, zero mods). The spawn pen is a little market: the salvage mechanic, the supplies seller, the laid-off miner — one of them points at Alex's house</td></tr>
+  <tr><td>Adrian's house</td><td>sandstone, street level by the cart cutting (door -91 65 154): apartment in front, full bookshelf wall, lever by the lectern opens an iron door to the hidden workshop</td></tr>
+  <tr><td>B1llbot</td><td>the copper golem stands IN the workshop; approach holding a Chip (chest of 8 beside him) and he wakes and names Site 6</td></tr>
+  <tr><td>the Measure</td><td>three stations in strict order on the real water infrastructure: SENSE (button on the main), COMPARE (the lying lamp board), TRACE (riser grate)</td></tr>
+  <tr><td>the VERIFY choice</td><td>two labeled levers in the pump room: publish signed evidence — the board goes dark, a verified reading posts, a beacon rises over Keel — or map the quiet way out (reversible)</td></tr>
+  <tr><td>journal + ledger</td><td>given on first join; <code>/function story:reset</code> returns the whole chapter</td></tr>
+</table></div>
+
+<h2 style="font-size:12px;border:none;margin-bottom:6px">Underground</h2>
+<div class="tablewrap"><table>
+  <tr><th>Thing</th><th>How it works</th></tr>
+  <tr><td>cavern complex</td><td>Great Hall (lake, island, the industrial Heart with its froglight spiral parkour and crown vault), Crystal Garden (industrial spires), Salt Works (brine terraces, steam vents), dripstone forest, ore grotto</td></tr>
+  <tr><td>industrial layer</td><td>water spine + pump station, worker niche, abandoned rail gallery, drowned maintenance level (trident + conduit-kit chest behind the iron door)</td></tr>
+  <tr><td>the secret conduit</td><td>~900 blocks from a sealed grate under the Oasis to a well house on the ghost town square — sight-glass windows show the water still flowing</td></tr>
+  <tr><td>ore veins</td><td>full vanilla suite to bedrock everywhere, plus ~100 seeded veins in chamber walls; the grotto is richest</td></tr>
+</table></div>
+
+<h2 style="font-size:12px;border:none;margin-bottom:6px">Getting around &amp; economy</h2>
+<div class="tablewrap"><table>
+  <tr><th>Thing</th><th>How it works</th></tr>
+  <tr><td>mines cart line</td><td>two-way, fully powered: west-gate lift to the Site 6 station beside the cavern stair. Ride down, ride home</td></tr>
+  <tr><td>ore line</td><td>one-way ride from the Keel street dip to the abandoned gallery deep below</td></tr>
+  <tr><td>transit pads</td><td>stateless: Keel train ↔ Halyard plaza, Halyard lift ↔ Oasis summit</td></tr>
+  <tr><td>vault economy</td><td>6 emerald-key vaults (towns, grotto, Salt Works, Heart crown) — per-player loot, mined emeralds are the currency</td></tr>
+  <tr><td>crafting</td><td>full vanilla survival everywhere outside shells; 7 crafting tables at natural stops; starter barrel in the worker niche</td></tr>
+  <tr><td>lore signs</td><td>7 signs at the sights — what to investigate, never the answer</td></tr>
+</table></div>
+
+<h2 style="font-size:12px;border:none;margin-bottom:6px">Operations</h2>
+<div class="tablewrap"><table>
+  <tr><th>Command</th><th>Does</th></tr>
+  <tr><td>function story:place</td><td>world-prep for the story chapter (idempotent)</td></tr>
+  <tr><td>function story:reset</td><td>resets the chapter for the next group</td></tr>
+  <tr><td>function cavern:carve … build8</td><td>rebuild any/all generated content on a fresh world copy (forceload first; see NOTES)</td></tr>
+  <tr><td>yawp …</td><td>region admin; regions travel inside the world save</td></tr>
+  <tr><td>world snapshots</td><td>tagged releases with sha256 in <code>evoke-minecraft-worlds</code>; dialogue and regions ride inside</td></tr>
+</table></div>
+<p class="note">Server: Minecraft 26.2 (one-way worlds), Fabric, Java 25.
+Java + Bedrock crossplay; Xbox joins via the friend-a-player broadcast.
+The only network the game layer touches is Mojang/Xbox sign-in.
+Free-text is fully disabled for players: chat, whispers, signs,
+book-and-quill, anvils (one fail-closed guard mod; ops exempt).</p>
+
+<footer>
+  Companions: <a href="https://claude.ai/artifact/52xgEjG8uQwT1GtvGGZ1E8" target="_blank" rel="noopener">The Basin Sandbox</a>
+  &middot; <a href="https://claude.ai/artifact/TCYKFGFD1JDLPzPHXS73Ur" target="_blank" rel="noopener">Basin Atlas</a>
+  &middot; <a href="https://claude.ai/artifact/MREuHbAM6EGuZkuZS3N8Fg" target="_blank" rel="noopener">Keel Quest Map</a>
+  &middot; <a href="https://claude.ai/artifact/Ya8oUE23dUVWsctTn9DWqb" target="_blank" rel="noopener">Basin Minigames</a>
+  &middot; <a href="https://github.com/nathanverrill/evoke-prosperity-minecraft" target="_blank" rel="noopener">repo</a>
+</footer>
+</div>
