@@ -33,6 +33,16 @@ execute if score #dry story_state matches 100.. run scoreboard players set #dry 
 execute if block 54 96 92 minecraft:lever[powered=true] if score #plant story_state matches 0 run function story:plant_start
 execute if score #plant story_state matches 1.. run function story:plant_run
 
+# --- a lantern in hand lights the way: night vision while it is held ---
+# (12 s, refreshed every run, so the effect never reaches its flicker; cleared
+# the moment the lantern is put away, and only for players this gave it to)
+tag @a remove lamp_now
+execute as @a if items entity @s weapon.* #story:lamps run tag @s add lamp_now
+effect clear @a[tag=lamp_lit,tag=!lamp_now] minecraft:night_vision
+tag @a[tag=!lamp_now] remove lamp_lit
+effect give @a[tag=lamp_now] minecraft:night_vision 12 0 true
+tag @a[tag=lamp_now] add lamp_lit
+
 # --- lecterns keep their books: a reader may take a copy, the next finds one ---
 execute if block -92 65 149 minecraft:lectern[has_book=false] run function story:lectern_letter
 execute if block -46 -39 -91 minecraft:lectern[has_book=false] run function cavern:build16
