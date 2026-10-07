@@ -1,0 +1,33 @@
+# yawp boxes: all of Keel's basin except the quarry pit (x -228..-201, z 226..237), y 48..320.
+yawp dim minecraft:overworld create local keelall1 Cuboid -250 48 25 15 320 225
+yawp local minecraft:overworld keelall1 add flag break-blocks
+yawp local minecraft:overworld keelall1 add flag place-blocks
+yawp local minecraft:overworld keelall1 add flag explosions-blocks
+yawp local minecraft:overworld keelall1 add flag ignite-explosives
+yawp local minecraft:overworld keelall1 add flag place-fluids
+yawp flag local minecraft:overworld keelall1 break-blocks msg set "Can't do that here. Try the mines."
+yawp flag local minecraft:overworld keelall1 place-blocks msg set "Can't do that here. Try the mines."
+yawp dim minecraft:overworld create local keelall2 Cuboid -250 48 238 15 320 275
+yawp local minecraft:overworld keelall2 add flag break-blocks
+yawp local minecraft:overworld keelall2 add flag place-blocks
+yawp local minecraft:overworld keelall2 add flag explosions-blocks
+yawp local minecraft:overworld keelall2 add flag ignite-explosives
+yawp local minecraft:overworld keelall2 add flag place-fluids
+yawp flag local minecraft:overworld keelall2 break-blocks msg set "Can't do that here. Try the mines."
+yawp flag local minecraft:overworld keelall2 place-blocks msg set "Can't do that here. Try the mines."
+yawp dim minecraft:overworld create local keelall3 Cuboid -250 48 226 -229 320 237
+yawp local minecraft:overworld keelall3 add flag break-blocks
+yawp local minecraft:overworld keelall3 add flag place-blocks
+yawp local minecraft:overworld keelall3 add flag explosions-blocks
+yawp local minecraft:overworld keelall3 add flag ignite-explosives
+yawp local minecraft:overworld keelall3 add flag place-fluids
+yawp flag local minecraft:overworld keelall3 break-blocks msg set "Can't do that here. Try the mines."
+yawp flag local minecraft:overworld keelall3 place-blocks msg set "Can't do that here. Try the mines."
+yawp dim minecraft:overworld create local keelall4 Cuboid -200 48 226 15 320 237
+yawp local minecraft:overworld keelall4 add flag break-blocks
+yawp local minecraft:overworld keelall4 add flag place-blocks
+yawp local minecraft:overworld keelall4 add flag explosions-blocks
+yawp local minecraft:overworld keelall4 add flag ignite-explosives
+yawp local minecraft:overworld keelall4 add flag place-fluids
+yawp flag local minecraft:overworld keelall4 break-blocks msg set "Can't do that here. Try the mines."
+yawp flag local minecraft:overworld keelall4 place-blocks msg set "Can't do that here. Try the mines."

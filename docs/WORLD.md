@@ -143,11 +143,11 @@ fenced yard, a walled courtyard, a trench, small pits). Coordinates
 live in `adventure/keel_loot/generate.py`; the survey scripts beside it
 re-check after any terrain change.
 
-**Keel's protection** covers the whole town (2026-10-07): the original
-`keel` box plus `keelnorth` (train station), `keelwest` and `keelsw`
-(west houses), `keelsouth` and `keelse`; boxes in
-builds/sandbox/NOTES.md. The fenced quarry west of town (x -193..-158,
-z 208..224) is left unprotected on purpose: it is the dig pit.
+**Keel's protection** covers the whole basin except the quarry: the
+`keelall1..4` boxes (adventure/quarry/keel_regions.txt) on top of the
+town boxes. The quarry is a stepped pit in the far south-west corner
+(x -228..-201, z 226..237), walkable in and out, the one place in Keel
+to dig.
 
 **Keel Fuel Works** (v28, `adventure/works/`) — the old factory on the
 retired train-station lot north of town (gate `(-135,65,127)`): two

@@ -200,6 +200,9 @@ is built where the water goes:
     load x -280..-121 and -120..50, z 10..305 separately), then every line of
     adventure/basin/rim_regions.txt (66 boxes rim01..rim66: break, place,
     explosions, ignite, place-fluids). yawp names cannot contain underscores.
+    All of Keel is protected except the quarry (2026-10-07): run cavern:build33
+    (moves the quarry to the south-west corner, x -228..-201, z 226..237, and
+    fills the old one), then adventure/quarry/keel_regions.txt (keelall1..4).
       (flags break-blocks, place-blocks, explosions-blocks; msg "The Last Chance is closed.")
     The Last Chance: run cavern:build24 first, then npc_talk:place (the build clears
     the forecourt, which holds the bouncer's button and sign).
