@@ -134,6 +134,15 @@ post; holding a lantern gives night vision.
 the bouncer: button talks, click trades (absurd luxuries, named junk,
 fireworks and treats; buys nothing).
 
+**Keel loot** (v25, `adventure/keel_loot/`) — 12 chests that refill
+every 5 minutes when empty and nobody is within 12 blocks, and 5
+emerald-key vaults (once per player), all in dead-end nooks reachable
+on foot. The same survey filled every pit inside Keel's protected area
+that a player could drop into and not climb out of (a cave under a
+fenced yard, a walled courtyard, a trench, small pits). Coordinates
+live in `adventure/keel_loot/generate.py`; the survey scripts beside it
+re-check after any terrain change.
+
 ## Traversal (sandbox)
 
 The original CB teleports are replaced by free `transit` pads: Keel

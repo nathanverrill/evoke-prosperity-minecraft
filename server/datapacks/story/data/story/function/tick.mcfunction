@@ -43,6 +43,11 @@ execute if block 549 66 285 #minecraft:buttons[powered=true] if score #final sto
 execute if score #final story_state matches 1.. run function story:final_run
 execute if score #final story_state matches 0 if score #dry story_state matches 99 run function story:final_end
 
+# --- Keel cache chests refill every 5 minutes (empty, nobody near) ---
+scoreboard players add #cache story_state 1
+execute if score #cache story_state matches 3000.. run function story:cache/refill
+execute if score #cache story_state matches 3000.. run scoreboard players set #cache story_state 0
+
 # --- The Last Chance: a few marquee bulbs blink while someone is near ---
 execute if entity @a[x=-68,y=80,z=248,distance=..96] run function story:casino/flicker
 
