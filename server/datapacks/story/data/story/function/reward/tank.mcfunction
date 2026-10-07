@@ -1,0 +1,8 @@
+# the top of the Fuel Works tank: once per player
+execute if entity @s[tag=reward_tank] run return run title @s actionbar {text:"You already have the Works kit.",color:"gray"}
+tag @s add reward_tank
+give @s minecraft:written_book[minecraft:written_book_content={title:"The Way Up",author:"a Keel miner",pages:["THE WAY UP\n\nKeel's walls are too steep to climb. Nobody walks out of the basin.\n\nBut the old works run under everything.","THE MINE CARTS\n\nFrom the lift house, ride the cart down to Site 6 and the Hall below.\n\nLook for the pump room's glowing door.","THE SERVICE LIFT\n\nIn the pump room, step into the copper booth. It rises all the way to Halyard's Assembly Plant.","THE LONG WAY\n\nFrom the Hall, follow the tunnel east to Freetown. A bubble column rises from its pool to Halyard."]}]
+give @s minecraft:leather_helmet[minecraft:custom_name={text:"Foreman's Hard Hat",italic:false,color:"gold"},minecraft:lore=[{text:"Keel Fuel Works. Top of the tank.",color:"gray",italic:false}],minecraft:dyed_color=15252785,minecraft:trim={pattern:"minecraft:bolt",material:"minecraft:copper"},minecraft:enchantments={"minecraft:unbreaking":3}]
+give @s minecraft:leather_chestplate[minecraft:custom_name={text:"Works Jacket",italic:false,color:"gold"},minecraft:lore=[{text:"Keel Fuel Works. Top of the tank.",color:"gray",italic:false}],minecraft:dyed_color=11883051,minecraft:trim={pattern:"minecraft:rib",material:"minecraft:copper"},minecraft:enchantments={"minecraft:unbreaking":3}]
+playsound minecraft:ui.toast.challenge_complete master @s ~ ~ ~ 1 1
+title @s actionbar {text:"The Works kit is yours.",color:"gold"}

@@ -61,6 +61,14 @@ tag @a[tag=!lamp_now] remove lamp_lit
 effect give @a[tag=lamp_now] minecraft:night_vision 12 0 true
 tag @a[tag=lamp_now] add lamp_lit
 
+# --- parkour finishes: the Works kit (tank top), the Summit Runner set (Halyard tower) ---
+execute if block -167 109 108 #minecraft:buttons[powered=true] positioned -167 109 108 as @p[distance=..5,tag=!pr_rw_tank] run function story:reward/tank
+execute if block -167 109 108 #minecraft:buttons[powered=true] positioned -167 109 108 run tag @p[distance=..5] add pr_rw_tank
+execute unless block -167 109 108 #minecraft:buttons[powered=true] run tag @a remove pr_rw_tank
+execute if block -7 120 125 #minecraft:buttons[powered=true] positioned -7 120 125 as @p[distance=..5,tag=!pr_rw_halyard] run function story:reward/halyard
+execute if block -7 120 125 #minecraft:buttons[powered=true] positioned -7 120 125 run tag @p[distance=..5] add pr_rw_halyard
+execute unless block -7 120 125 #minecraft:buttons[powered=true] run tag @a remove pr_rw_halyard
+
 # --- Freetown lantern posts: one lantern per player per post ---
 execute if block 65 -44 43 #minecraft:buttons[powered=true] positioned 65 -44 43 as @p[distance=..5,tag=!pr_lamp_ruin] run function story:lamp_ruin
 execute if block 65 -44 43 #minecraft:buttons[powered=true] positioned 65 -44 43 run tag @p[distance=..5] add pr_lamp_ruin

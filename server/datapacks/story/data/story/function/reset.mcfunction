@@ -4,6 +4,8 @@ tag @a remove story_bb
 tag @a remove story_kit
 tag @a remove lamp_ruin
 tag @a remove lamp_pool
+tag @a remove reward_tank
+tag @a remove reward_halyard
 clear @a minecraft:echo_shard
 clear @a minecraft:written_book
 function story:pump_end
