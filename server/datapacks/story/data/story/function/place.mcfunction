@@ -38,7 +38,7 @@ setblock -89 65 148 minecraft:red_bed[part=foot,facing=south]
 setblock -89 65 152 minecraft:furnace[facing=west]
 setblock -89 65 153 minecraft:barrel
 setblock -91 68 150 minecraft:lantern[hanging=true]
-setblock -92 65 149 minecraft:lectern[has_book=true,facing=east]{Book:{id:"minecraft:written_book",count:1,components:{"minecraft:written_book_content":{title:"For Alex",author:"Adrian Vale",pages:["[Archived message. Adrian Vale, to his son Alex.]\n\nEleven years I measured. Eleven years the record disagreed. I never had the nerve for the last step.\n\nYou might.\n\nThe shelf keeps my real work. The lever keeps the shelf."]}}},Page:0}
+function story:lectern_letter
 # the shelf wall with the hidden iron door
 fill -93 65 147 -93 68 153 minecraft:bookshelf
 setblock -93 65 150 minecraft:iron_door[half=lower,facing=east]

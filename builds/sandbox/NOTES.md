@@ -60,6 +60,10 @@ RCON or in-game as an op:
     #  larger than the first guess -- x -180..210, not 30..130. Resize an
     #  existing region with: /yawp local <dim> <name> area set Cuboid ...)
     # per region: break-blocks, place-blocks, ignite-explosives, explosions-blocks
+    # the cavern guide lectern (one block; its book refills from the story tick):
+    /yawp dim minecraft:overworld create local hallguide Cuboid -46 -39 -91 -46 -39 -91
+    /yawp local minecraft:overworld hallguide add flag break-blocks
+    /yawp local minecraft:overworld hallguide add flag explosions-blocks
     /yawp local minecraft:overworld <region> add flag <flag>
 
 Gotchas found live: the dimension must be `global track`ed before any

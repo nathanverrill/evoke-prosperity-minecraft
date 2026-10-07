@@ -18,4 +18,8 @@ execute if block -90 -7 -54 #minecraft:buttons[powered=true] positioned -90 -7 -
 execute if block -95 -31 -75 minecraft:lever[powered=true] if score #world story_state matches 0 positioned -95 -31 -75 as @p[distance=..6,tag=m_trace] run function story:verify
 execute if block -93 -31 -75 minecraft:lever[powered=true] positioned -93 -31 -75 as @p[distance=..6,tag=m_trace,tag=!story_whatif] run function story:whatif
 
+# --- lecterns keep their books: a reader may take a copy, the next finds one ---
+execute if block -92 65 149 minecraft:lectern[has_book=false] run function story:lectern_letter
+execute if block -46 -39 -91 minecraft:lectern[has_book=false] run function cavern:build16
+
 schedule function story:tick 2t replace

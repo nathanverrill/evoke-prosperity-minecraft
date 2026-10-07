@@ -1021,12 +1021,13 @@ print(f"build14: {len(build14)} commands, {len(track)} rails")
 build15 = ['setblock -75 -44 -70 minecraft:vault[facing=east]{config:{key_item:{id:"minecraft:emerald",count:1},loot_table:"cavern:lake_reward"}}']
 (FN/"build15.mcfunction").write_text("\n".join(build15) + "\n")
 
-# v16 — a guide chest at the foot of the cavern stair (2026-10-06): six
-# copies of "Down Here", what to do now that you're in the caverns.
-GUIDE_BOOK = 'minecraft:written_book[minecraft:written_book_content={title:"Down Here",author:"Keel miners",pages:["YOU MADE IT DOWN.\\n\\nThis is the Hall. Everything down here is yours to explore, mine and build in.\\n\\nNothing has to come first. Pick anything.","THINGS TO FIND\\n\\n- The Heart: climb the glowing steps up the crystal pillar. A vault waits on top.\\n- The lake: dive in. A vault sits on the bottom.\\n- The Crystal Garden: south, through the arch.","MORE\\n\\n- The Salt Works: past the Garden. Steam and brine.\\n- The old gallery: up the wooden stair on the north side.\\n- Ore in the walls: coal, iron, gold, emerald.","VAULTS\\n\\nA vault opens with an emerald. Mine emerald ore, or trade at the Keel Market.\\n\\nEvery vault gives each player their own reward.","GETTING HOME\\n\\n- Salt Works cart: straight up to Keel.\\n- Branch cart, east of the lake: up to Site 6, then the long cart line.\\n\\nPress the button by a cart to call it or to go."]}] 6'
+# v16 — a guide lectern at the foot of the cavern stair (2026-10-06):
+# "Down Here", what to do now that you're in the caverns. The story
+# pack's tick puts the book back if a reader takes it.
+GUIDE_CONTENT = '{title:"Down Here",author:"Keel miners",pages:["YOU MADE IT DOWN.\\n\\nThis is the Hall. Everything down here is yours to explore, mine and build in.\\n\\nNothing has to come first. Pick anything.","THINGS TO FIND\\n\\n- The Heart: climb the glowing steps up the crystal pillar. A vault waits on top.\\n- The lake: dive in. A vault sits on the bottom.\\n- The Crystal Garden: south, through the arch.","MORE\\n\\n- The Salt Works: past the Garden. Steam and brine.\\n- The old gallery: up the wooden stair on the north side.\\n- Ore in the walls: coal, iron, gold, emerald.","VAULTS\\n\\nA vault opens with an emerald. Mine emerald ore, or trade at the Keel Market.\\n\\nEvery vault gives each player their own reward.","GETTING HOME\\n\\n- Salt Works cart: straight up to Keel.\\n- Branch cart, east of the lake: up to Site 6, then the long cart line.\\n\\nPress the button by a cart to call it or to go."]}'
 build16 = [
-  "setblock -46 -39 -91 minecraft:chest[facing=west]",
-  "item replace block -46 -39 -91 container.13 with " + GUIDE_BOOK,
+  'setblock -46 -39 -91 minecraft:lectern[facing=west,has_book=true]{Book:{id:"minecraft:written_book",count:1,'
+  'components:{"minecraft:written_book_content":' + GUIDE_CONTENT + '}},Page:0}',
 ]
 (FN/"build16.mcfunction").write_text("\n".join(build16) + "\n")
 
