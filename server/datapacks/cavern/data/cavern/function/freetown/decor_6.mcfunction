@@ -5655,8 +5655,8 @@ setblock 67 -44 49 minecraft:cracked_stone_bricks
 setblock 77 -44 49 minecraft:mossy_cobblestone
 fill 75 -44 43 76 -38 44 minecraft:bricks
 setblock 75 -37 43 minecraft:campfire[lit=false]
-setblock 69 -42 42 minecraft:spruce_log[axis=x]
-setblock 70 -43 45 minecraft:spruce_log[axis=x]
+setblock 69 -44 43 minecraft:spruce_log[axis=x]
+setblock 70 -44 45 minecraft:spruce_log[axis=x]
 setblock 72 -44 46 minecraft:spruce_log[axis=z]
 setblock 71 -44 47 minecraft:spruce_stairs[facing=east,half=bottom]
 setblock 74 -44 48 minecraft:cobweb

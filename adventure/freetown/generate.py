@@ -243,8 +243,8 @@ for z in range(az - 3, az + 4):
 decor += [
   f"fill {ax+3} {ay+1} {az-3} {ax+4} {ay+7} {az-2} minecraft:bricks",           # chimney, still standing
   f"setblock {ax+3} {ay+8} {az-3} minecraft:campfire[lit=false]",
-  f"setblock {ax-3} {ay+3} {az-4} minecraft:spruce_log[axis=x]",                 # fallen roof beams
-  f"setblock {ax-2} {ay+2} {az-1} minecraft:spruce_log[axis=x]",
+  f"setblock {ax-3} {ay+1} {az-3} minecraft:spruce_log[axis=x]",                 # fallen roof beams, on the floor
+  f"setblock {ax-2} {ay+1} {az-1} minecraft:spruce_log[axis=x]",
   f"setblock {ax} {ay+1} {az} minecraft:spruce_log[axis=z]",
   f"setblock {ax-1} {ay+1} {az+1} minecraft:spruce_stairs[facing=east,half=bottom]",
   f"setblock {ax+2} {ay+1} {az+2} minecraft:cobweb",
