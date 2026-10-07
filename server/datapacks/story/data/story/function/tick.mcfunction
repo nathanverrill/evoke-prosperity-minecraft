@@ -9,14 +9,20 @@ execute as @a[tag=!story_journal] run function story:give_journal
 # (Bi11bot wakes from his button, npc_talk, when the presser carries a chip)
 execute as @a[tag=!story_kit,x=-103,y=64,z=147,dx=9,dy=4,dz=6] run function story:workshop_kit
 
-# --- Measure stations, strictly in order: SENSE -> COMPARE -> TRACE ---
-execute if block -91 -27 -85 #minecraft:buttons[powered=true] positioned -91 -27 -85 as @p[distance=..5,tag=story_bb,tag=!m_sense] run function story:sense
-execute if block -97 -31 -71 #minecraft:buttons[powered=true] positioned -97 -31 -71 as @p[distance=..5,tag=m_sense,tag=!m_compare] run function story:compare
-execute if block -90 -7 -54 #minecraft:buttons[powered=true] positioned -90 -7 -54 as @p[distance=..5,tag=m_compare,tag=!m_trace] run function story:trace
+# --- Site 6: three optional readouts, any order; one line per press ---
+execute if block -91 -27 -85 #minecraft:buttons[powered=true] positioned -91 -27 -85 as @p[distance=..5,tag=!pr_sense] run function story:sense
+execute if block -91 -27 -85 #minecraft:buttons[powered=true] positioned -91 -27 -85 run tag @p[distance=..5] add pr_sense
+execute unless block -91 -27 -85 #minecraft:buttons[powered=true] run tag @a remove pr_sense
+execute if block -97 -31 -71 #minecraft:buttons[powered=true] positioned -97 -31 -71 as @p[distance=..5,tag=!pr_compare] run function story:compare
+execute if block -97 -31 -71 #minecraft:buttons[powered=true] positioned -97 -31 -71 run tag @p[distance=..5] add pr_compare
+execute unless block -97 -31 -71 #minecraft:buttons[powered=true] run tag @a remove pr_compare
+execute if block -90 -7 -54 #minecraft:buttons[powered=true] positioned -90 -7 -54 as @p[distance=..5,tag=!pr_trace] run function story:trace
+execute if block -90 -7 -54 #minecraft:buttons[powered=true] positioned -90 -7 -54 run tag @p[distance=..5] add pr_trace
+execute unless block -90 -7 -54 #minecraft:buttons[powered=true] run tag @a remove pr_trace
 
-# --- the choice: two levers in the pump room, armed by m_trace ---
-execute if block -95 -31 -75 minecraft:lever[powered=true] if score #world story_state matches 0 positioned -95 -31 -75 as @p[distance=..6,tag=m_trace] run function story:verify
-execute if block -93 -31 -75 minecraft:lever[powered=true] positioned -93 -31 -75 as @p[distance=..6,tag=m_trace,tag=!story_whatif] run function story:whatif
+# --- START MAIN PUMP: the lever starts the show if it is resting ---
+execute if block -95 -31 -75 minecraft:lever[powered=true] if score #pump story_state matches 0 run function story:pump_start
+execute if score #pump story_state matches 1.. run function story:pump_run
 
 # --- lecterns keep their books: a reader may take a copy, the next finds one ---
 execute if block -92 65 149 minecraft:lectern[has_book=false] run function story:lectern_letter

@@ -516,10 +516,9 @@ for (x,y,z) in [(-34,-37,-88),(-68,-39,-72),(25,-41,2),(-98,-32,-74),
     build4.append(f"setblock {x} {y} {z} minecraft:crafting_table")
 for (x,y,z) in [(-67,-39,-68),(30,-40,-5),(-82,-38,35),(558,65,280)]:
     build4.append(f"setblock {x} {y} {z} {VAULT}")
-build4.append('setblock -74 1 -127 minecraft:chest{LootTable:"minecraft:chests/abandoned_mineshaft"}')
-build4.append('setblock 37 147 503 minecraft:chest{Items:[{Slot:0,id:"minecraft:diamond",count:1},{Slot:1,id:"minecraft:bone_block",count:1},{Slot:4,id:"minecraft:book",count:1}]}')
-build4.append('setblock -58 -50 -103 minecraft:chest[waterlogged=true]{LootTable:"cavern:drowned_reward"}')
-build4.append('data merge block -80 8 -100 {Items:[{Slot:0,id:"minecraft:bread",count:12},{Slot:1,id:"minecraft:torch",count:32},{Slot:2,id:"minecraft:oak_boat",count:1},{Slot:3,id:"minecraft:iron_pickaxe",count:1}]}')
+build4.append('setblock -74 1 -127 minecraft:vault{config:{key_item:{id:"minecraft:emerald",count:1},loot_table:"minecraft:chests/abandoned_mineshaft"}}')
+build4.append('setblock 37 147 503 minecraft:vault{config:{key_item:{id:"minecraft:emerald",count:1},loot_table:"cavern:vault_reward"}}')
+build4.append('setblock -58 -50 -103 minecraft:vault{config:{key_item:{id:"minecraft:emerald",count:1},loot_table:"cavern:drowned_reward"}}')
 (FN/"build4.mcfunction").write_text("\n".join(build4) + "\n")
 print(f"build4: {len(build4)} commands")
 
@@ -724,8 +723,7 @@ build8.append("setblock 60 149 1092 minecraft:oak_sign[rotation=0]{front_text:{m
 build8.append("setblock -70 -38 30 minecraft:oak_sign[rotation=0]{front_text:{messages:[\"THE SALT WORKS\",\"still steaming\",\"after all these\",\"years. don't drink\"]}}")   # salt works
 build8.append("setblock 45 147 501 minecraft:oak_sign[rotation=8]{front_text:{messages:[\"the old shrine\",\"miners left\",\"offerings here\",\"once\"]}}")   # shrine
 # directional arrow signs at choice points (2026-10-06)
-build8.append('setblock -95 -31 -76 minecraft:oak_sign[rotation=0]{front_text:{messages:["<-- VERIFY","publish signed","evidence","for all of Keel"]}}')
-build8.append('setblock -93 -31 -76 minecraft:oak_sign[rotation=0]{front_text:{messages:["MAP ESCAPE -->","a quiet route","out,","alone"]}}')
+build8.append('setblock -95 -31 -76 minecraft:oak_sign[rotation=0]{front_text:{messages:["START","MAIN PUMP","",""]}}')
 build8.append('setblock -99 28 -88 minecraft:oak_sign[rotation=12]{front_text:{messages:["<-- CAVERN STAIR","glowing corners","CARTS HOME -->","rooms: ahead"]}}')
 build8.append('setblock -36 -37 -87 minecraft:oak_sign[rotation=4]{front_text:{messages:["<-- LAKE &","    HEART","GARDEN & -->","SALT WORKS"]}}')
 # the spawn signpost (simulation framing)
@@ -836,7 +834,8 @@ build11.append("fill -76 -1 -94 -74 -1 -94 minecraft:dark_oak_fence replace mine
 build11.append("fill -78 -2 -101 -78 -2 -100 minecraft:dark_oak_planks")
 for i, x in enumerate(range(-79, -84, -1)):
     build11.append(f"fill {x} {-3-i} -101 {x} {-3-i} -100 minecraft:dark_oak_stairs[facing=east]")
-build11.append('summon minecraft:chest_minecart -74.5 -1.0 -112.5 {LootTable:"minecraft:chests/abandoned_mineshaft"}')
+build11.append('summon minecraft:chest_minecart -74.5 -1.0 -112.5')
+build11.append('setblock -74 -1 -116 minecraft:vault[facing=west]{config:{key_item:{id:"minecraft:emerald",count:1},loot_table:"minecraft:chests/abandoned_mineshaft"}}')
 (FN/"build11.mcfunction").write_text("\n".join(build11) + "\n")
 print(f"build11: {len(build11)} commands")
 
@@ -1024,7 +1023,7 @@ build15 = ['setblock -75 -44 -70 minecraft:vault[facing=east]{config:{key_item:{
 # v16 — a guide lectern at the foot of the cavern stair (2026-10-06):
 # "Down Here", what to do now that you're in the caverns. The story
 # pack's tick puts the book back if a reader takes it.
-GUIDE_CONTENT = '{title:"Down Here",author:"Keel miners",pages:["YOU MADE IT DOWN.\\n\\nThis is the Hall. Everything down here is yours to explore, mine and build in.\\n\\nNothing has to come first. Pick anything.","THINGS TO FIND\\n\\n- The Heart: climb the glowing steps up the crystal pillar. A vault waits on top.\\n- The lake: dive in. A vault sits on the bottom.\\n- The Crystal Garden: south, through the arch.","MORE\\n\\n- The Salt Works: past the Garden. Steam and brine.\\n- The old gallery: up the wooden stair on the north side.\\n- Ore in the walls: coal, iron, gold, emerald.","VAULTS\\n\\nA vault opens with an emerald. Mine emerald ore, or trade at the Keel Market.\\n\\nEvery vault gives each player their own reward.","GETTING HOME\\n\\n- Salt Works cart: straight up to Keel.\\n- Branch cart, east of the lake: up to Site 6, then the long cart line.\\n\\nPress the button by a cart to call it or to go."]}'
+GUIDE_CONTENT = '{title:"Down Here",author:"Keel miners",pages:["YOU MADE IT DOWN.\\n\\nThis is the Hall. Everything down here is yours to explore, mine and build in.","THE MAIN PUMP\\n\\nSite 6 is the old pump room in the west wall of the Hall.\\n\\nFind the lever marked START MAIN PUMP. Pull it.","GETTING HOME\\n\\n- Salt Works cart: straight up to Keel.\\n- Branch cart, east of the lake: up to the Site 6 station, then the long cart line.\\n\\nPress the button by a cart to call it or to go."]}'
 build16 = [
   'setblock -46 -39 -91 minecraft:lectern[facing=west,has_book=true]{Book:{id:"minecraft:written_book",count:1,'
   'components:{"minecraft:written_book_content":' + GUIDE_CONTENT + '}},Page:0}',

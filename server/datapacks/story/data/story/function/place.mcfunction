@@ -67,11 +67,11 @@ setblock -90 -7 -54 minecraft:stone_button[face=floor]
 setblock -95 -32 -75 minecraft:copper_block
 setblock -93 -32 -75 minecraft:copper_block
 setblock -95 -31 -75 minecraft:lever[face=floor]
-setblock -93 -31 -75 minecraft:lever[face=floor]
+setblock -93 -31 -75 minecraft:air
 setblock -95 -32 -76 minecraft:weathered_copper
 setblock -93 -32 -76 minecraft:weathered_copper
-setblock -95 -31 -76 minecraft:oak_sign[rotation=0]{front_text:{messages:["VERIFY","publish signed","evidence",""]}}
-setblock -93 -31 -76 minecraft:oak_sign[rotation=0]{front_text:{messages:["MAP ESCAPE","a quiet route","out, alone",""]}}
+setblock -95 -31 -76 minecraft:oak_sign[rotation=0]{front_text:{messages:["START","MAIN PUMP","",""]}}
+setblock -93 -31 -76 minecraft:air
 
 # --- Site 6 marker in the mine room ------------------------------------
 setblock -101 28 -92 minecraft:oak_sign[rotation=8]{front_text:{messages:[{text:"SITE 6",color:"dark_red"},"old works","authorized","personnel only"]}}

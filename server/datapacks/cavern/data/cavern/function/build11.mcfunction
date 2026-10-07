@@ -27,4 +27,5 @@ fill -80 -4 -101 -80 -4 -100 minecraft:dark_oak_stairs[facing=east]
 fill -81 -5 -101 -81 -5 -100 minecraft:dark_oak_stairs[facing=east]
 fill -82 -6 -101 -82 -6 -100 minecraft:dark_oak_stairs[facing=east]
 fill -83 -7 -101 -83 -7 -100 minecraft:dark_oak_stairs[facing=east]
-summon minecraft:chest_minecart -74.5 -1.0 -112.5 {LootTable:"minecraft:chests/abandoned_mineshaft"}
+summon minecraft:chest_minecart -74.5 -1.0 -112.5
+setblock -74 -1 -116 minecraft:vault[facing=west]{config:{key_item:{id:"minecraft:emerald",count:1},loot_table:"minecraft:chests/abandoned_mineshaft"}}
