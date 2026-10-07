@@ -6,14 +6,11 @@ REGIONS = [  # (name, x0, z0, x1, z1): protected boxes, y 48..320
   ("keelnorth", -186, 84, -125, 129), ("keelwest", -226, 134, -161, 207), ("keelsw", -226, 225, -161, 260),
   ("keelsouth", -175, 241, -140, 262), ("keelse", -53, 241, -43, 252)]
 def protected(x, z): return any(x0 <= x <= x1 and z0 <= z <= z1 for _, x0, z0, x1, z1 in REGIONS)
-X0, X1, Z0, Z1, Y0, Y1 = -240, 45, 70, 275, 40, 125
+X0, X1, Z0, Z1, Y0, Y1 = -240, 45, 30, 275, 40, 125
 if sys.argv[1:] == ["read"]:
     G = {(x, z): [block(x, y, z)[0] for y in range(Y0, Y1 + 1)] for x in range(X0, X1 + 1) for z in range(Z0, Z1 + 1)}
-    old = pickle.load(open("keelgrid_fixed.pkl", "rb"))[6]           # carry the v25 fills
-    fills, _ = pickle.load(open("keelplan.pkl", "rb"))
-    for x, y, z, b in fills: G[(x, z)][y - Y0] = b
-    pickle.dump(G, open("keelgrid_wide.pkl", "wb")); print("read", len(G)); sys.exit()
-G = pickle.load(open("keelgrid_wide.pkl", "rb"))
+    pickle.dump(G, open("keelgrid_wide2.pkl", "wb")); print("read", len(G)); sys.exit()
+G = pickle.load(open("keelgrid_wide2.pkl", "rb"))
 import os
 if os.path.exists("keelwide_fills.pkl"):
     for x, y, z, b in pickle.load(open("keelwide_fills.pkl", "rb")): G[(x, z)][y - Y0] = b
@@ -66,4 +63,4 @@ for c in sorted(real, key=len, reverse=True):
     xs = [a[0] for a in c]; ys = [a[1] for a in c]; zs = [a[2] for a in c]
     print(f"  {len(c):4d} cells x{min(xs)}..{max(xs)} y{min(ys)}..{max(ys)} z{min(zs)}..{max(zs)}  entries {len(ent)}  floor {sorted({G[(a[0],a[2])][a[1]-1-Y0] for a in c})[:3]}")
     out.append((c, ent))
-pickle.dump((out, fwd, back), open("keelwide_traps.pkl", "wb"))
+pickle.dump((out, fwd, back), open("keelwide2_traps.pkl", "wb"))

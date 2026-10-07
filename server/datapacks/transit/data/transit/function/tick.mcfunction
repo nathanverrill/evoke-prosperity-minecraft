@@ -4,12 +4,10 @@
 # destination is offset 3+ blocks from any reverse trigger, or the pads
 # would ping-pong players between them.
 
-# Keel train platform -> Halyard plaza (the old $100 paper ticket ride)
-tp @a[x=-137,y=64,z=108,dx=1,dy=2,dz=2] 5 93 96 0 0
+# The Keel train pads are RETIRED (2026-10-07): the station lot is the
+# Keel Fuel Works (cavern:build28). Halyard is reached on foot or by the
+# service lift from the pump room.
 
-# Halyard plaza, trackside -> back to Keel station (booth side -- the
-# boarding slot's own columns are open machinery roof, learned the hard way)
-tp @a[x=9,y=93,z=95,dx=1,dy=2,dz=2] -136 65 118 180 0
 
 # Halyard lift -> the Oasis summit (the old Name Tag lift)
 tp @a[x=35,y=88,z=57,dx=3,dy=3,dz=3] 57 149 1095 0 0

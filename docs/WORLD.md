@@ -149,10 +149,18 @@ re-check after any terrain change.
 builds/sandbox/NOTES.md. The fenced quarry west of town (x -193..-158,
 z 208..224) is left unprotected on purpose: it is the dig pit.
 
+**Keel Fuel Works** (v28, `adventure/works/`) — the old factory on the
+retired train-station lot north of town (gate `(-135,65,127)`): two
+brick halls, boilers, chimneys, a pump cellar, and the tank, 37 across
+and 36 high, reached only by a 1-wide tunnel that turns into it. Four
+vaults hidden inside. The train is retired: its pads are gone and the
+fake black-lined tunnel portal north of the lot is filled back into the
+hill.
+
 ## Traversal (sandbox)
 
-The original CB teleports are replaced by free `transit` pads: Keel
-train <-> Halyard plaza, Halyard lift <-> Oasis summit, the service
+The original CB teleports are replaced by free `transit` pads: Halyard
+lift <-> Oasis summit, the service
 lift (pump room <-> Halyard plant), Freetown <-> Oasis lift, the
 CONDUIT LIFT (summit <-> water main) and the KEEL LIFT (Ghost Keel ->
 Keel spawn). Two cart lines run from the Keel lift house, one cart per

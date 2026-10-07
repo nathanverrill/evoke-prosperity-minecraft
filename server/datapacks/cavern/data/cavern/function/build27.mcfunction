@@ -1,4 +1,13 @@
 # v27: pit fills for Keel's widened protection (adventure/keel_loot/generate.py)
+fill 16 95 71 16 95 71 minecraft:waxed_copper_block replace #minecraft:replaceable
+fill 16 96 71 16 96 71 minecraft:terracotta replace #minecraft:replaceable
+fill 16 97 71 16 97 71 minecraft:terracotta replace #minecraft:replaceable
+fill 16 98 71 16 98 71 minecraft:terracotta replace #minecraft:replaceable
+fill 16 99 71 16 99 71 minecraft:terracotta replace #minecraft:replaceable
+fill 16 100 71 16 100 71 minecraft:terracotta replace #minecraft:replaceable
+fill 16 101 71 16 101 71 minecraft:terracotta replace #minecraft:replaceable
+fill 16 95 72 16 95 72 minecraft:waxed_copper_block replace #minecraft:replaceable
+fill 18 98 72 18 98 72 minecraft:terracotta replace #minecraft:replaceable
 fill 1 91 97 1 91 97 minecraft:stone_bricks replace #minecraft:replaceable
 fill 2 91 97 2 91 97 minecraft:stone_bricks replace #minecraft:replaceable
 fill 3 91 97 3 91 97 minecraft:stone_bricks replace #minecraft:replaceable
