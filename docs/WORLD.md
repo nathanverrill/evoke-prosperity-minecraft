@@ -180,7 +180,8 @@ chest by the bench, which always puts another one back, so nobody takes
 the last. On entering the workshop players get only Adrian's pickaxe. The chip
 counts in the main inventory or the off-hand. Adrian's front door
 (-91,65,154) has PHANTUM over it; the "Mines" signs that stood by the
-house are gone (the one further west, toward the lift house, stays).
+house are gone (the one further west, toward the lift house, stays),
+and the holes beside it (the old ramp's pit) are filled (cavern:build41).
 
 ## Traversal (sandbox)
 
@@ -189,8 +190,13 @@ lift <-> Oasis summit, the service
 lift (pump room <-> Halyard plant), Freetown <-> Oasis lift, the
 CONDUIT LIFT (summit <-> water main) and the KEEL LIFT (Ghost Keel ->
 Keel spawn). One cart line runs from the Keel lift house, the only way
-down from Keel: the mines line to Site 6 (with the branch that bursts out
-over the Hall). The Salt Works line shared its shaft and is closed: bars
+down from Keel: the mines line to Site 6, then the branch that bursts out
+over the Hall. It is one ride: a cart sent from the lift house hands its
+rider to the branch cart at Site 6 and on down the chute
+(transit:through_down), and a cart sent up from the Hall hands its
+rider to the mines cart home (transit:through_up); a cart boarded at
+Site 6 itself behaves as before. At the Hall's arrival two signs point
+to the Salt Works and Freetown. The Salt Works line shared its shaft and is closed: bars
 at the platform, a wall between the tracks, and glass where they part
 (z 129..132) that a curious rider can break. The old ore line is retired
 and its ramp by Adrian's house sealed. From Site 6 and the Hall the

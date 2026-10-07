@@ -42,6 +42,9 @@ tp @a[x=539,y=65,z=283,dx=1,dy=1,dz=1] -8.5 71 185.5 0 0
 
 # Cart stations: each line runs ONE tagged cart. A button is read on its
 # press only (latch score), so holding or re-powering never repeats it.
+# Through ride at Site 6: Keel <-> the Hall in one go (through_down / through_up)
+execute if entity @e[type=minecraft:minecart,tag=line_mines,tag=transit_down,x=-99.5,y=27.1,z=-85.5,distance=..1] run function transit:through_down
+execute if entity @e[type=minecraft:minecart,tag=line_branch,tag=transit_up,x=-97.5,y=27.1,z=-85.5,distance=..1] run function transit:through_up
 execute if block -98 27 -87 #minecraft:buttons[powered=true] unless score #branch_top transit_btn matches 1 positioned -98 27 -87 run function transit:station/branch_top
 execute store result score #branch_top transit_btn if block -98 27 -87 #minecraft:buttons[powered=true]
 execute if block -61 -37 -63 #minecraft:buttons[powered=true] unless score #branch_bottom transit_btn matches 1 positioned -61 -37 -63 run function transit:station/branch_bottom

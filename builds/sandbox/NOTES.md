@@ -21,7 +21,8 @@ Build-specific points:
   once on a new world. The ride from Keel stays enclosed to Site 6; the
   branch dives through a dark chute and bursts out over the Hall.
   The Salt Works line beside it is closed (cavern:build38): the mines
-  line is the only way down from Keel.
+  line is the only way down from Keel, and at Site 6 it hands riders
+  straight on to the branch cart (transit:through_down / through_up).
 - `PAUSE_WHEN_EMPTY_SECONDS` (default 60, vanilla) stops ticking when no
   one is online. Scripted RCON tests need it at 0: carts and mobs freeze
   otherwise.
