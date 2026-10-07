@@ -27,8 +27,6 @@ BUTTONS = {
   "billbot":  (-102, 66, 150, "stone_button[face=wall,facing=east]"),
   "jim":      (-139, 66, 169, "stone_button[face=floor]"),
   "beth":     ( -46, 70, 159, "stone_button[face=floor]"),
-  "benjamin": ( -61, 66, 204, "stone_button[face=floor]"),
-  "craig":    ( -66, 66, 217, "stone_button[face=floor]"),
   "chuzz":    ( -32, 65, 185, "stone_button[face=wall,facing=south]"),   # stall fronts, street side
   "ethan":    ( -26, 65, 185, "stone_button[face=wall,facing=south]"),
   "fredster": ( -23, 65, 197, "stone_button[face=wall,facing=north]"),

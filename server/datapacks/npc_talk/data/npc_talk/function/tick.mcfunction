@@ -8,12 +8,6 @@ execute unless block -139 66 169 #minecraft:buttons[powered=true] run tag @a rem
 execute if block -46 70 159 #minecraft:buttons[powered=true] positioned -46 70 159 as @p[distance=..8,tag=!pr_beth] run function npc_talk:say/beth
 execute if block -46 70 159 #minecraft:buttons[powered=true] positioned -46 70 159 run tag @p[distance=..8] add pr_beth
 execute unless block -46 70 159 #minecraft:buttons[powered=true] run tag @a remove pr_beth
-execute if block -61 66 204 #minecraft:buttons[powered=true] positioned -61 66 204 as @p[distance=..8,tag=!pr_benjamin] run function npc_talk:say/benjamin
-execute if block -61 66 204 #minecraft:buttons[powered=true] positioned -61 66 204 run tag @p[distance=..8] add pr_benjamin
-execute unless block -61 66 204 #minecraft:buttons[powered=true] run tag @a remove pr_benjamin
-execute if block -66 66 217 #minecraft:buttons[powered=true] positioned -66 66 217 as @p[distance=..8,tag=!pr_craig] run function npc_talk:say/craig
-execute if block -66 66 217 #minecraft:buttons[powered=true] positioned -66 66 217 run tag @p[distance=..8] add pr_craig
-execute unless block -66 66 217 #minecraft:buttons[powered=true] run tag @a remove pr_craig
 execute if block -32 65 185 #minecraft:buttons[powered=true] positioned -32 65 185 as @p[distance=..8,tag=!pr_chuzz] run function npc_talk:say/chuzz
 execute if block -32 65 185 #minecraft:buttons[powered=true] positioned -32 65 185 run tag @p[distance=..8] add pr_chuzz
 execute unless block -32 65 185 #minecraft:buttons[powered=true] run tag @a remove pr_chuzz

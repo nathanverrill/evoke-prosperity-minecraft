@@ -4,10 +4,6 @@ setblock -139 65 169 minecraft:polished_deepslate
 setblock -139 66 169 minecraft:stone_button[face=floor]
 setblock -46 69 159 minecraft:polished_deepslate
 setblock -46 70 159 minecraft:stone_button[face=floor]
-setblock -61 65 204 minecraft:polished_deepslate
-setblock -61 66 204 minecraft:stone_button[face=floor]
-setblock -66 65 217 minecraft:polished_deepslate
-setblock -66 66 217 minecraft:stone_button[face=floor]
 setblock -32 65 185 minecraft:stone_button[face=wall,facing=south]
 setblock -26 65 185 minecraft:stone_button[face=wall,facing=south]
 setblock -23 65 197 minecraft:stone_button[face=wall,facing=north]

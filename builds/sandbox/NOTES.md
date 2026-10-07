@@ -71,7 +71,7 @@ Denial messages are customizable per flag:
     /yawp flag local minecraft:overworld <region> <flag> msg set "<text>"
 
 Current texts (shortened 2026-10-05 -- long ones spam the screen on
-every click): Keel "Keel is preserved. Dig via the mines." / Halyard
+every click; Keel's changed 2026-10-06): Keel "Can't do that here. Try the mines." / Halyard
 "Halyard is preserved. Dig beneath it." / Oasis "The summit is
 preserved. Build below."
 

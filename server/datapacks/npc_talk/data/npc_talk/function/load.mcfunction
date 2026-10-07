@@ -8,12 +8,6 @@ scoreboard players set #n rot_jim 3
 scoreboard objectives add rot_beth dummy
 scoreboard objectives add talked_beth dummy
 scoreboard players set #n rot_beth 3
-scoreboard objectives add rot_benjamin dummy
-scoreboard objectives add talked_benjamin dummy
-scoreboard players set #n rot_benjamin 3
-scoreboard objectives add rot_craig dummy
-scoreboard objectives add talked_craig dummy
-scoreboard players set #n rot_craig 3
 scoreboard objectives add rot_chuzz dummy
 scoreboard objectives add talked_chuzz dummy
 scoreboard players set #n rot_chuzz 4
