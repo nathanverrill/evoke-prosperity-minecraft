@@ -27,5 +27,6 @@ execute if score #pump story_state matches 1.. run function story:pump_run
 # --- lecterns keep their books: a reader may take a copy, the next finds one ---
 execute if block -92 65 149 minecraft:lectern[has_book=false] run function story:lectern_letter
 execute if block -46 -39 -91 minecraft:lectern[has_book=false] run function cavern:build16
+execute if block 52 93 96 minecraft:lectern[has_book=false] run function cavern:build19
 
 schedule function story:tick 2t replace

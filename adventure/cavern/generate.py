@@ -1073,3 +1073,17 @@ build18 = [
 ]
 (FN/"build18.mcfunction").write_text("\n".join(build18) + "\n")
 
+# v19 — arriving in Halyard (2026-10-06): a HALYARD sign in front of the
+# lift's landing and a lectern with one page of lore that nudges toward
+# the Assembly Plant without spelling it out. The story tick refills the
+# book; a one-block yawp region keeps the lectern itself.
+HALYARD_CONTENT = ('{title:"Halyard",author:"posted notice",pages:["HALYARD\\n\\nThe city that builds.\\n\\n'
+                   'The Assembly Plant has stood silent since the water stopped coming. Its copper lights went dark with it.\\n\\n'
+                   'Someone could wake it."]}')
+build19 = [
+  'setblock 54 93 94 minecraft:oak_sign[rotation=0]{front_text:{messages:["","HALYARD","",""]}}',
+  'setblock 52 93 96 minecraft:lectern[facing=east,has_book=true]{Book:{id:"minecraft:written_book",count:1,'
+  'components:{"minecraft:written_book_content":' + HALYARD_CONTENT + '}},Page:0}',
+]
+(FN/"build19.mcfunction").write_text("\n".join(build19) + "\n")
+

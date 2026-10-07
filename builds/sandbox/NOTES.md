@@ -64,6 +64,10 @@ RCON or in-game as an op:
     /yawp dim minecraft:overworld create local hallguide Cuboid -46 -39 -91 -46 -39 -91
     /yawp local minecraft:overworld hallguide add flag break-blocks
     /yawp local minecraft:overworld hallguide add flag explosions-blocks
+    # the Halyard arrival lectern
+    /yawp dim minecraft:overworld create local halyardguide Cuboid 52 93 96 52 93 96
+    /yawp local minecraft:overworld halyardguide add flag break-blocks
+    /yawp local minecraft:overworld halyardguide add flag explosions-blocks
     /yawp local minecraft:overworld <region> add flag <flag>
 
 Gotchas found live: the dimension must be `global track`ed before any

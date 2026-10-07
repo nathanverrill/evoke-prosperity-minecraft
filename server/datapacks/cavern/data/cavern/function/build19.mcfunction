@@ -1,0 +1,2 @@
+setblock 54 93 94 minecraft:oak_sign[rotation=0]{front_text:{messages:["","HALYARD","",""]}}
+setblock 52 93 96 minecraft:lectern[facing=east,has_book=true]{Book:{id:"minecraft:written_book",count:1,components:{"minecraft:written_book_content":{title:"Halyard",author:"posted notice",pages:["HALYARD\n\nThe city that builds.\n\nThe Assembly Plant has stood silent since the water stopped coming. Its copper lights went dark with it.\n\nSomeone could wake it."]}}},Page:0}
