@@ -24,6 +24,10 @@ execute unless block -90 -7 -54 #minecraft:buttons[powered=true] run tag @a remo
 execute if block -95 -31 -75 minecraft:lever[powered=true] if score #pump story_state matches 0 run function story:pump_start
 execute if score #pump story_state matches 1.. run function story:pump_run
 
+# --- START ASSEMBLY LINE: the Halyard plant lever ---
+execute if block 54 96 92 minecraft:lever[powered=true] if score #plant story_state matches 0 run function story:plant_start
+execute if score #plant story_state matches 1.. run function story:plant_run
+
 # --- lecterns keep their books: a reader may take a copy, the next finds one ---
 execute if block -92 65 149 minecraft:lectern[has_book=false] run function story:lectern_letter
 execute if block -46 -39 -91 minecraft:lectern[has_book=false] run function cavern:build16

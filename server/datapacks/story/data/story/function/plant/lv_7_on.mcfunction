@@ -1,0 +1,8 @@
+setblock 62 104 79 minecraft:waxed_exposed_copper_bulb[lit=true,powered=false]
+setblock 62 104 87 minecraft:waxed_exposed_copper_bulb[lit=true,powered=false]
+setblock 63 104 79 minecraft:waxed_exposed_copper_bulb[lit=true,powered=false]
+setblock 63 104 87 minecraft:waxed_exposed_copper_bulb[lit=true,powered=false]
+setblock 64 104 79 minecraft:waxed_exposed_copper_bulb[lit=true,powered=false]
+setblock 64 104 87 minecraft:waxed_exposed_copper_bulb[lit=true,powered=false]
+setblock 65 104 79 minecraft:waxed_exposed_copper_bulb[lit=true,powered=false]
+setblock 65 104 87 minecraft:waxed_exposed_copper_bulb[lit=true,powered=false]

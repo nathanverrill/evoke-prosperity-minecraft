@@ -54,7 +54,8 @@ RCON or in-game as an op:
 
     /yawp global track minecraft:overworld
     /yawp dim minecraft:overworld create local keel    Cuboid -160 48 130  30 320 240
-    /yawp dim minecraft:overworld create local halyard Cuboid -45  75 60   45 320 129
+    /yawp dim minecraft:overworld create local halyard Cuboid -45  75 50  115 320 195
+    # (widened 2026-10-06 to the whole city: the Assembly Plant and the station sit at x 45-70)
     /yawp dim minecraft:overworld create local oasis   Cuboid -200 130 940 220 320 1200
     # (widened 2026-10-05: the pixel map showed the summit complex is far
     #  larger than the first guess -- x -180..210, not 30..130. Resize an

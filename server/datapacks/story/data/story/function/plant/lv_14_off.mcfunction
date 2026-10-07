@@ -1,0 +1,6 @@
+setblock 51 113 82 minecraft:oxidized_copper_bulb[lit=false,powered=false]
+setblock 51 113 84 minecraft:oxidized_copper_bulb[lit=false,powered=false]
+setblock 52 113 82 minecraft:oxidized_copper_bulb[lit=false,powered=false]
+setblock 52 113 84 minecraft:oxidized_copper_bulb[lit=false,powered=false]
+setblock 53 113 82 minecraft:oxidized_copper_bulb[lit=false,powered=false]
+setblock 53 113 84 minecraft:oxidized_copper_bulb[lit=false,powered=false]
