@@ -2,6 +2,8 @@
 tag @a remove story_journal
 tag @a remove story_bb
 tag @a remove story_kit
+tag @a remove lamp_ruin
+tag @a remove lamp_pool
 clear @a minecraft:echo_shard
 clear @a minecraft:written_book
 function story:pump_end

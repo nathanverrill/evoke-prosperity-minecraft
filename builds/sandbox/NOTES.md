@@ -183,6 +183,8 @@ is built where the water goes:
     # the Halyard shaft, pool and tube, and the Freetown lift booth:
     /yawp dim minecraft:overworld create local ftlift  Cuboid 68 -53 91 80 28 100
     /yawp dim minecraft:overworld create local ftbooth Cuboid 61 -46 50 66 -41 55
+    /yawp dim minecraft:overworld create local ftlamp1 Cuboid 65 -46 43 66 -43 44
+    /yawp dim minecraft:overworld create local ftlamp2 Cuboid 66 -47 90 67 -44 91
 
 Freetown is dark on purpose; the sandbox runs on peaceful. On any other
 difficulty it would fill with mobs.

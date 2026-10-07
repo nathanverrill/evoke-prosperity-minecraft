@@ -25,13 +25,17 @@ execute if block -95 -31 -75 minecraft:lever[powered=true] if score #pump story_
 execute if score #pump story_state matches 1.. run function story:pump_run
 # Freetown canals stay dry while the pump rests: water left in chunks that
 # unloaded mid-flood is cleared within 10 s of them loading again
-execute if score #pump story_state matches 0 run scoreboard players add #dry story_state 1
+execute if score #pump story_state matches 0 if score #valve story_state matches 0 run scoreboard players add #dry story_state 1
 execute if score #dry story_state matches 100.. run function story:flood/drain
 execute if score #dry story_state matches 100.. run scoreboard players set #dry story_state 0
 
 # --- START ASSEMBLY LINE: the Halyard plant lever ---
 execute if block 54 96 92 minecraft:lever[powered=true] if score #plant story_state matches 0 run function story:plant_start
 execute if score #plant story_state matches 1.. run function story:plant_run
+
+# --- OPEN THE GREAT VALVE: the Oasis lever ---
+execute if block 79 137 1010 minecraft:lever[powered=true] if score #valve story_state matches 0 run function story:valve_start
+execute if score #valve story_state matches 1.. run function story:valve_run
 
 # --- a lantern in hand lights the way: night vision while it is held ---
 # (12 s, refreshed every run, so the effect never reaches its flicker; cleared
@@ -42,6 +46,15 @@ effect clear @a[tag=lamp_lit,tag=!lamp_now] minecraft:night_vision
 tag @a[tag=!lamp_now] remove lamp_lit
 effect give @a[tag=lamp_now] minecraft:night_vision 12 0 true
 tag @a[tag=lamp_now] add lamp_lit
+
+# --- Freetown lantern posts: one lantern per player per post ---
+execute if block 65 -44 43 #minecraft:buttons[powered=true] positioned 65 -44 43 as @p[distance=..5,tag=!pr_lamp_ruin] run function story:lamp_ruin
+execute if block 65 -44 43 #minecraft:buttons[powered=true] positioned 65 -44 43 run tag @p[distance=..5] add pr_lamp_ruin
+execute unless block 65 -44 43 #minecraft:buttons[powered=true] run tag @a remove pr_lamp_ruin
+
+execute if block 66 -45 90 #minecraft:buttons[powered=true] positioned 66 -45 90 as @p[distance=..5,tag=!pr_lamp_pool] run function story:lamp_pool
+execute if block 66 -45 90 #minecraft:buttons[powered=true] positioned 66 -45 90 run tag @p[distance=..5] add pr_lamp_pool
+execute unless block 66 -45 90 #minecraft:buttons[powered=true] run tag @a remove pr_lamp_pool
 
 # --- lecterns keep their books: a reader may take a copy, the next finds one ---
 execute if block -92 65 149 minecraft:lectern[has_book=false] run function story:lectern_letter
