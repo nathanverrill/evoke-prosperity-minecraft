@@ -24,7 +24,7 @@ LINES = json.loads(SRC.read_text())
 
 # (name, button x y z, button blockstate)  -- live ground-checked
 BUTTONS = {
-  "billbot":  (-102, 66, 150, "stone_button[face=wall,facing=east]"),
+  "billbot":  (-100, 66, 149, "stone_button[face=wall,facing=east]"),   # on his booth, beside the window
   "jim":      (-139, 66, 169, "stone_button[face=floor]"),
   "beth":     ( -46, 70, 159, "stone_button[face=floor]"),
   "chuzz":    ( -32, 65, 185, "stone_button[face=wall,facing=south]"),   # stall fronts, street side
@@ -66,9 +66,11 @@ for x, y, z in ((-34, 66, 181), (-31, 66, 181), (-27, 66, 182), (-34, 65, 182), 
 for name, sx, sy, sz, sign in (("chuzz", -32, 67, 185, "oak_wall_sign[facing=south]"),
                                ("ethan", -26, 67, 185, "oak_wall_sign[facing=south]"),
                                ("fredster", -23, 67, 197, "oak_wall_sign[facing=north]"),
-                               ("bouncer", -76, 65, 238, "oak_sign[rotation=8]")):
+                               ("bouncer", -76, 65, 238, "oak_sign[rotation=8]"),
+                               ("billbot", -100, 67, 150, "oak_wall_sign[facing=east]")):
     label = LINES[name].get("display", name.capitalize())
-    place.append(f'setblock {sx} {sy} {sz} minecraft:{sign}{{front_text:{{messages:["{label}","{LINES[name]['sign']}","button: talk","click: trade"]}}}}')
+    last = "" if name == "billbot" else "click: trade"
+    place.append(f'setblock {sx} {sy} {sz} minecraft:{sign}{{front_text:{{messages:["{label}","{LINES[name]['sign']}","button: talk","{last}"]}}}}')
 
 # Market traders: a body behind each pen button, trades from lines.json.
 # NoAI keeps the profession without a workstation; maxUses is effectively

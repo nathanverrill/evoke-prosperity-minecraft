@@ -1,11 +1,11 @@
 {
   "billbot": {
     "lines": [
-      "The official maps are wonderfully precise. Accuracy is another matter.",
-      "Your predecessors built quite an extraordinary system. They also made some extraordinary mistakes.",
-      "There's another Keel out past the mountain. Same people, very different possibilities.",
-      "Don't just study what people built. Ask why they built it."
-    ]
+      "The mine carts leave from the lift house, west of here past the houses. They go down to Site 6.",
+      "Follow the water. The pump room at Site 6 shows you where it goes.",
+      "The Measure is still down there. Adrian kept it near the water."
+    ],
+    "sign": "Adrian's helper"
   },
   "jim": {
     "greeting": "Back from the deep works. Tired. The coal's down there if you want it -- mind, Alpha charges you to sell it back.",

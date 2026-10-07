@@ -171,15 +171,23 @@ again. They never let it run for long." when it stops); the service-lift booth i
 pump room reads HALYARD ↑. The Measure is the lake vault's spyglass,
 renamed THE MEASURE — A. PHANTUM: a discovery, never a requirement.
 
+**Bi11bot** stands in a copper booth in Adrian's workshop: iron-bar
+window, his button and name sign beside it (like the market stalls). He
+talks only about the way down: the lift house west of the workshop, the
+water, the Measure.
+
 ## Traversal (sandbox)
 
 The original CB teleports are replaced by free `transit` pads: Halyard
 lift <-> Oasis summit, the service
 lift (pump room <-> Halyard plant), Freetown <-> Oasis lift, the
 CONDUIT LIFT (summit <-> water main) and the KEEL LIFT (Ghost Keel ->
-Keel spawn). Two cart lines run from the Keel lift house, one cart per
-line: the mines line to Site 6 (with the branch that bursts out over
-the Hall) and the Salt Works line. The old ore line is retired.
+Keel spawn). One cart line runs from the Keel lift house, the only way
+down from Keel: the mines line to Site 6 (with the branch that bursts out
+over the Hall). The Salt Works line shared its shaft and is closed: bars
+at the platform, a wall between the tracks, and glass where they part
+(z 129..132) that a curious rider can break. The old ore line is retired
+and its ramp by Adrian's house sealed.
 
 ## Investigating a world save
 

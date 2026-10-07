@@ -54,7 +54,7 @@ fill -103 65 150 -103 67 150 minecraft:exposed_copper
 setblock -99 68 150 minecraft:lantern[hanging=true]
 setblock -95 68 150 minecraft:lantern[hanging=true]
 # B1llbot himself moves in (from wherever keel_npcs stood him)
-execute positioned -49 65 208 run tp @e[type=minecraft:copper_golem,sort=nearest,limit=1,distance=..300] -101.5 65.0 150.5
+execute positioned -49 65 208 run tp @e[type=minecraft:copper_golem,sort=nearest,limit=1,distance=..300] -102.5 65.0 150.5
 
 # --- Measure stations --------------------------------------------------
 setblock -91 -27 -85 minecraft:oak_button[face=wall,facing=east]

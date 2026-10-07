@@ -1,5 +1,5 @@
 # One-shot: the buttons (and pen name signs) beside each NPC.
-setblock -102 66 150 minecraft:stone_button[face=wall,facing=east]
+setblock -100 66 149 minecraft:stone_button[face=wall,facing=east]
 setblock -139 65 169 minecraft:polished_deepslate
 setblock -139 66 169 minecraft:stone_button[face=floor]
 setblock -46 69 159 minecraft:polished_deepslate
@@ -19,6 +19,7 @@ setblock -32 67 185 minecraft:oak_wall_sign[facing=south]{front_text:{messages:[
 setblock -26 67 185 minecraft:oak_wall_sign[facing=south]{front_text:{messages:["Lucia Doss","food & water","button: talk","click: trade"]}}
 setblock -23 67 197 minecraft:oak_wall_sign[facing=north]{front_text:{messages:["Fredster","buys logs & ore","button: talk","click: trade"]}}
 setblock -76 65 238 minecraft:oak_sign[rotation=8]{front_text:{messages:["Vinnie","the bouncer","button: talk","click: trade"]}}
+setblock -100 67 150 minecraft:oak_wall_sign[facing=east]{front_text:{messages:["Billbot","Adrian's helper","button: talk",""]}}
 kill @e[type=minecraft:villager,tag=keel_pen_ethan]
 kill @e[type=minecraft:villager,tag=npc_body_chuzz]
 summon minecraft:villager -31.5 65 183.5 {Tags:["npc_body_chuzz"],CustomName:"Mateo Reed",CustomNameVisible:1b,NoAI:1b,Invulnerable:1b,PersistenceRequired:1b,Silent:1b,Rotation:[0f,0f],Xp:1,VillagerData:{profession:"minecraft:toolsmith",level:5,type:"minecraft:plains"},Offers:{Recipes:[{buy:{id:"minecraft:emerald",count:2},sell:{id:"minecraft:iron_pickaxe",count:1},maxUses:999999,rewardExp:0b,xp:0,priceMultiplier:0f},{buy:{id:"minecraft:emerald",count:1},sell:{id:"minecraft:iron_shovel",count:1},maxUses:999999,rewardExp:0b,xp:0,priceMultiplier:0f},{buy:{id:"minecraft:emerald",count:1},sell:{id:"minecraft:iron_axe",count:1},maxUses:999999,rewardExp:0b,xp:0,priceMultiplier:0f},{buy:{id:"minecraft:emerald",count:1},sell:{id:"minecraft:shears",count:1},maxUses:999999,rewardExp:0b,xp:0,priceMultiplier:0f}]}}
