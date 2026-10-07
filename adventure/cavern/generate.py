@@ -1023,7 +1023,7 @@ build15 = ['setblock -75 -44 -70 minecraft:vault[facing=east]{config:{key_item:{
 # v16 — a guide lectern at the foot of the cavern stair (2026-10-06):
 # "Down Here", what to do now that you're in the caverns. The story
 # pack's tick puts the book back if a reader takes it.
-GUIDE_CONTENT = '{title:"Down Here",author:"Keel miners",pages:["YOU MADE IT DOWN.\\n\\nThis is the Hall. Everything down here is yours to explore, mine and build in.","THE MAIN PUMP\\n\\nSomewhere in the Hall, the old pump room still glows.\\n\\nFind the lever marked OPEN KEEL WATER. Pull it.","GETTING HOME\\n\\nThe cart by the lake goes all the way home to Keel. Climb in and press the button.\\n\\nPress the button by a cart to call it or to go."]}'
+GUIDE_CONTENT = '{title:"Down Here",author:"Keel miners",pages:["YOU MADE IT DOWN.\\n\\nThis is the Hall. Everything down here is yours to explore, mine and build in.","THE MAIN PUMP\\n\\nSomewhere in the Hall, the old pump room still glows.\\n\\nFind the lever marked OPEN KEEL WATER. Pull it.","GETTING HOME\\n\\nClimb the stairs above the lake, through the tunnel and up the long ramp. It ends at Keel\'s lift house. "]}'
 build16 = [
   'setblock -46 -39 -91 minecraft:lectern[facing=west,has_book=true]{Book:{id:"minecraft:written_book",count:1,'
   'components:{"minecraft:written_book_content":' + GUIDE_CONTENT + '}},Page:0}',

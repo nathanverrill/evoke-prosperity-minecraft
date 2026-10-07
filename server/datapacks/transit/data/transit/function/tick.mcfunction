@@ -8,16 +8,14 @@
 # Keel Fuel Works (cavern:build28). Halyard is reached on foot or by the
 # service lift from the pump room.
 
-
 # Halyard lift -> the Oasis summit (the old Name Tag lift)
 tp @a[x=35,y=88,z=57,dx=3,dy=3,dz=3] 57 149 1095 0 0
 
 # Oasis, beside the arrival point -> back to Halyard plaza
 tp @a[x=53,y=148,z=1093,dx=1,dy=2,dz=2] 5 93 96 0 0
 
-# The mines lift pads are RETIRED (2026-10-06): the lift is now a real
-# two-way cart line to the Site 6 station (cavern:build7).
-
+# The mines lift pads and the cart lines are RETIRED (2026-10-08): the way
+# down from the lift house is a walk, the ramp to the Hall (cavern:build42).
 
 # Service lift: pump room <-> Halyard, beside the Assembly Plant. Each
 # arrival lands outside the other end's pad, so riders never ping-pong.
@@ -39,23 +37,5 @@ tp @a[x=82,y=25,z=1006,dx=0,dy=1,dz=0] 90.5 136 1015.5 90 0
 
 # KEEL LIFT: Ghost Keel, by the well house -> back to Keel's spawn.
 tp @a[x=539,y=65,z=283,dx=1,dy=1,dz=1] -8.5 71 185.5 0 0
-
-# Cart stations: each line runs ONE tagged cart. A button is read on its
-# press only (latch score), so holding or re-powering never repeats it.
-# The shaft and long tunnel are ride-only (transit:ride_only)
-function transit:ride_only
-
-# Through ride at Site 6: Keel <-> the Hall in one go (through_down / through_up)
-execute if entity @e[type=minecraft:minecart,tag=line_mines,tag=transit_down,x=-99.5,y=27.1,z=-85.5,distance=..1] run function transit:through_down
-execute if entity @e[type=minecraft:minecart,tag=line_branch,tag=transit_up,x=-97.5,y=27.1,z=-85.5,distance=..1] run function transit:through_up
-execute if block -98 27 -87 #minecraft:buttons[powered=true] unless score #branch_top transit_btn matches 1 positioned -98 27 -87 run function transit:station/branch_top
-execute store result score #branch_top transit_btn if block -98 27 -87 #minecraft:buttons[powered=true]
-execute if block -61 -37 -63 #minecraft:buttons[powered=true] unless score #branch_bottom transit_btn matches 1 positioned -61 -37 -63 run function transit:station/branch_bottom
-execute store result score #branch_bottom transit_btn if block -61 -37 -63 #minecraft:buttons[powered=true]
-execute if block -142 65 166 #minecraft:buttons[powered=true] unless score #mines_top transit_btn matches 1 positioned -142 65 166 run function transit:station/mines_top
-execute store result score #mines_top transit_btn if block -142 65 166 #minecraft:buttons[powered=true]
-execute if block -100 27 -85 #minecraft:buttons[powered=true] unless score #mines_site6 transit_btn matches 1 positioned -100 27 -85 run function transit:station/mines_site6
-execute store result score #mines_site6 transit_btn if block -100 27 -85 #minecraft:buttons[powered=true]
-
 
 schedule function transit:tick 2t replace

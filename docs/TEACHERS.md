@@ -39,8 +39,8 @@ scoreboard state, admin intervention, new mods, worksheets-in-Minecraft.
 ## What the world gives you
 
 Protected story cities (interactions work, blocks don't break), free
-survival building everywhere else and under everything, two cart lines
-and transit pads, the Site 6 investigation (reset with
+survival building everywhere else and under everything, a walking ramp
+down to the caverns and transit pads, the Site 6 investigation (reset with
 `/function story:reset`), button NPCs, emerald-key reward vaults, and a
 world border. A four-stop water journey (Keel pump, Halyard plant,
 Oasis valve, Ghost Keel bell; see [WORLD.md](WORLD.md)) shows where the

@@ -15,16 +15,11 @@ Build-specific points:
 - The Nether is closed by the world's gamerule
   `allow_entering_nether_using_portals=false`, stored in the save; 26.2
   ignores `allow-nether`. The End portal is left open on purpose.
-- Cart lines: one cart per line, run by the transit pack. The button
-  beside each end sends the cart if someone is in it, calls it if it is
-  empty elsewhere, or makes one. Run `/function transit:carts_setup`
-  once on a new world. The ride from Keel stays enclosed to Site 6; the
-  branch dives through a dark chute and bursts out over the Hall.
-  The Salt Works line beside it is closed (cavern:build38): the mines
-  line is the only way down from Keel, and at Site 6 it hands riders
-  straight on to the branch cart (transit:through_down / through_up).
+- No carts (2026-10-08, cavern:build42): the way down from the lift house
+  is a walk, stairs and a ramp to the Hall. The rails, carts, buttons and
+  cart stations are gone; nothing needs setting up on a new world.
 - `PAUSE_WHEN_EMPTY_SECONDS` (default 60, vanilla) stops ticking when no
-  one is online. Scripted RCON tests need it at 0: carts and mobs freeze
+  one is online. Scripted RCON tests need it at 0: mobs and timers freeze
   otherwise.
 - Walkthrough checklist before opening to players: chat blocked,
   whispers blocked, building works in Keel and not in Halyard,
@@ -139,7 +134,7 @@ server's oasis.txt is now this repo's dev superset -- runtime-copied
 packs do NOT survive a container restart; anything permanent belongs
 in the set file.
 
-## The mines cart line (cavern:build7, 2026-10-06)
+## The mines cart line (cavern:build7, 2026-10-06; retired 2026-10-08 for the ramp, build42)
 
 The lift teleport pads are retired: the west-gate lift is now a real
 TWO-WAY minecart line -- fully powered slope from (-141 65 166) down

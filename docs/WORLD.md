@@ -118,7 +118,7 @@ Nothing is first-come; nothing gates anything else.
 | 3. Oasis valve | summit beside the riser `(79,137,1010)` | lever OPEN THE GREAT VALVE | aqueduct waterfall into the riser, 100-block plunge; Freetown floods; 60 s |
 | 4. Ghost Keel | bell post at the well house `(549,66,285)` | button RING THE BELL | four beacons, fireworks, spray; 90 s |
 
-The loop: Keel → mines cart line → the Hall → pump room → service lift
+The loop: Keel → the lift house ramp → the Hall → pump room → service lift
 to Halyard → Halyard lift to the summit → valve → CONDUIT LIFT down →
 the 900-block water main → climb the well → bell → KEEL LIFT home.
 
@@ -189,19 +189,17 @@ The original CB teleports are replaced by free `transit` pads: Halyard
 lift <-> Oasis summit, the service
 lift (pump room <-> Halyard plant), Freetown <-> Oasis lift, the
 CONDUIT LIFT (summit <-> water main) and the KEEL LIFT (Ghost Keel ->
-Keel spawn). One cart line runs from the Keel lift house, the only way
-down from Keel: the mines line to Site 6, then the branch that bursts out
-over the Hall. It is one ride: a cart sent from the lift house hands its
-rider to the branch cart at Site 6 and on down the chute
-(transit:through_down), and a cart sent up from the Hall hands its
-rider to the mines cart home (transit:through_up); a cart boarded at
-Site 6 itself behaves as before. The shaft and the long tunnel are
-ride-only: anyone in them on foot is sent back to the lift house
-platform with "Too far to walk. Ride the cart." (transit:ride_only), so
-walking down the tracks can't strand a player in the tunnel. At the Hall's arrival two signs point
-to the Salt Works and Freetown. The Salt Works line shared its shaft and is closed: bars
-at the platform, a wall between the tracks, and glass where they part
-(z 129..132) that a curious rider can break. The old ore line is retired
+Keel spawn). There are no carts. The way down from Keel is a walk, the
+only one: from the lift house, stairs down the old shaft, then a ramp
+(3 wide, half-block steps, lanterns, 184 blocks) to the top of the old
+branch tunnel, which bursts out of the wall high over the Hall; stairs
+with railings run down the old trestle to the floor (cavern:build42). The
+same way leads home. The old long flat tunnel to Site 6 is sealed where
+the ramp leaves it; Site 6 is reached from the Hall by the old chute
+(stairs now) or the cavern stair. At the Hall's floor two signs point
+to the Salt Works and Freetown. The Salt Works line shared the shaft and
+is closed: bars at the top, a wall between the old tracks, glass where
+they part (z 129..132), beside the ramp's start, that can be broken. The old ore line is retired
 and its ramp by Adrian's house sealed. From Site 6 and the Hall the
 Salt Works and Freetown are on foot: the Hall's junction sign points to
 both, and the Freetown tunnel (which gravel had closed) is reopened and

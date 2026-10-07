@@ -43,7 +43,7 @@ World saves are deliberately **not** in this repo (700MB+); see
   a Geyser build).
 - ~~dialog offline~~ superseded: the mods are fully network-free, and
   NPC dialogue now lives IN the world save (`<world>/npc/`).
-- ~~transit datapack~~ DONE; the mines legs later became a real
-  two-way cart line.
+- ~~transit datapack~~ DONE; the mines legs became a cart line, then a
+  walking ramp to the Hall.
 - Remaining: world border, full Bedrock playtest of the story chain,
   the Apex rehearsal, the sign pass.
