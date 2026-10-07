@@ -723,7 +723,7 @@ build8.append("setblock 60 149 1092 minecraft:oak_sign[rotation=0]{front_text:{m
 build8.append("setblock -70 -38 30 minecraft:oak_sign[rotation=0]{front_text:{messages:[\"THE SALT WORKS\",\"still steaming\",\"after all these\",\"years. don't drink\"]}}")   # salt works
 build8.append("setblock 45 147 501 minecraft:oak_sign[rotation=8]{front_text:{messages:[\"the old shrine\",\"miners left\",\"offerings here\",\"once\"]}}")   # shrine
 # directional arrow signs at choice points (2026-10-06)
-build8.append('setblock -95 -31 -76 minecraft:oak_sign[rotation=0]{front_text:{messages:["OPEN","KEEL WATER","",""]}}')
+build8.append('setblock -95 -31 -76 minecraft:oak_sign[rotation=0]{front_text:{messages:["OPEN","KEEL WATER","while it","lasts"]}}')
 build8.append('setblock -99 28 -88 minecraft:oak_sign[rotation=12]{front_text:{messages:["<-- CAVERN STAIR","glowing corners","CARTS HOME -->","rooms: ahead"]}}')
 build8.append('setblock -36 -37 -87 minecraft:oak_sign[rotation=4]{front_text:{messages:["<-- LAKE &","    HEART","GARDEN & -->","SALT WORKS"]}}')
 # the spawn signpost (simulation framing)
