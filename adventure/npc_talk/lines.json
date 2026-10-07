@@ -3,7 +3,7 @@
     "lines": [
       "The official maps are wonderfully precise. Accuracy is another matter.",
       "Your predecessors built quite an extraordinary system. They also made some extraordinary mistakes.",
-      "There's another Keel to the east. Same mountain. Very different possibilities.",
+      "There's another Keel out past the mountain. Same people, very different possibilities.",
       "Don't just study what people built. Ask why they built it."
     ]
   },
@@ -18,7 +18,7 @@
   "beth": {
     "greeting": "Mind the walls -- half this town is older than it looks.",
     "lines": [
-      "They say the east town has water in the streets. Imagine that.",
+      "They say there's a town out past the mountain with water in the streets. Imagine that.",
       "If you build, build outside the old blocks. Keel stays as it was.",
       "Kids dig all day out past the walls. Better than the shifts, if you ask me."
     ]
@@ -26,7 +26,7 @@
   "chuzz": {
     "greeting": "Pickaxes, torches, scrap. Nothing pretty, but it works. My cousin Tomas works down in the mines. Knows every tunnel worth knowing.",
     "lines": [
-      "Looking for Alex's place? West toward the old cart cutting. Sandstone house. Can't miss it. Well, you probably can.",
+      "Looking for Alex's place? Past the old cart cutting. Sandstone house, gold light on the roof. Can't miss it. Well, you probably can.",
       "Alex Phantum? Clever kid. Fixed a pump with junk I wouldn't sell.",
       "If it looks valuable, someone from Oasis probably owns it.",
       "Salvaged tools, fair prices. Fair-ish."

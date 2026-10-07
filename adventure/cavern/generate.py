@@ -1023,10 +1023,27 @@ build15 = ['setblock -75 -44 -70 minecraft:vault[facing=east]{config:{key_item:{
 # v16 — a guide lectern at the foot of the cavern stair (2026-10-06):
 # "Down Here", what to do now that you're in the caverns. The story
 # pack's tick puts the book back if a reader takes it.
-GUIDE_CONTENT = '{title:"Down Here",author:"Keel miners",pages:["YOU MADE IT DOWN.\\n\\nThis is the Hall. Everything down here is yours to explore, mine and build in.","THE MAIN PUMP\\n\\nSite 6 is the old pump room in the west wall of the Hall.\\n\\nFind the lever marked START MAIN PUMP. Pull it.","GETTING HOME\\n\\n- Salt Works cart: straight up to Keel.\\n- Branch cart, east of the lake: up to the Site 6 station, then the long cart line.\\n\\nPress the button by a cart to call it or to go."]}'
+GUIDE_CONTENT = '{title:"Down Here",author:"Keel miners",pages:["YOU MADE IT DOWN.\\n\\nThis is the Hall. Everything down here is yours to explore, mine and build in.","THE MAIN PUMP\\n\\nSomewhere in the Hall, the old pump room still glows.\\n\\nFind the lever marked START MAIN PUMP. Pull it.","GETTING HOME\\n\\n- Salt Works cart: straight up to Keel.\\n- Branch cart, by the lake: up to the Site 6 station, then the long cart line.\\n\\nPress the button by a cart to call it or to go."]}'
 build16 = [
   'setblock -46 -39 -91 minecraft:lectern[facing=west,has_book=true]{Book:{id:"minecraft:written_book",count:1,'
   'components:{"minecraft:written_book_content":' + GUIDE_CONTENT + '}},Page:0}',
 ]
 (FN/"build16.mcfunction").write_text("\n".join(build16) + "\n")
+
+# v17 — the pump room glows (2026-10-06). The Hall floor rises right up
+# to the pump room's wall, which had only a one-block slot. Two blocks
+# come out to make a doorway, and a bright froglight frame, a band above
+# it and lanterns down the slope make it something you notice from the
+# lake rather than something you are told about.
+build17 = [
+  "fill -92 -30 -73 -92 -30 -72 minecraft:air",
+  "fill -92 -30 -74 -92 -28 -74 minecraft:pearlescent_froglight",
+  "fill -92 -30 -71 -92 -28 -71 minecraft:pearlescent_froglight",
+  "fill -92 -28 -73 -92 -28 -72 minecraft:pearlescent_froglight",
+  "fill -92 -27 -75 -92 -27 -70 minecraft:pearlescent_froglight",
+  'setblock -91 -28 -73 minecraft:oak_wall_sign[facing=east]{front_text:{messages:["","SITE 6","",""]}}',
+]
+for x, y, z in ((-90, -31, -75), (-90, -30, -70), (-88, -32, -73), (-86, -33, -76), (-85, -34, -70), (-83, -35, -74)):
+    build17.append(f"setblock {x} {y} {z} minecraft:lantern[hanging=false] keep")
+(FN/"build17.mcfunction").write_text("\n".join(build17) + "\n")
 
