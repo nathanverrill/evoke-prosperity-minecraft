@@ -1,6 +1,7 @@
-fill -92 -30 -73 -92 -30 -72 minecraft:air
-fill -92 -30 -74 -92 -28 -74 minecraft:pearlescent_froglight
-fill -92 -30 -71 -92 -28 -71 minecraft:pearlescent_froglight
+fill -92 -31 -73 -91 -30 -72 minecraft:air
+fill -93 -32 -73 -93 -32 -72 minecraft:polished_deepslate_stairs[facing=east]
+fill -92 -31 -74 -92 -28 -74 minecraft:pearlescent_froglight
+fill -92 -31 -71 -92 -28 -71 minecraft:pearlescent_froglight
 fill -92 -28 -73 -92 -28 -72 minecraft:pearlescent_froglight
 fill -92 -27 -75 -92 -27 -70 minecraft:pearlescent_froglight
 setblock -91 -28 -73 minecraft:oak_wall_sign[facing=east]{front_text:{messages:["","SITE 6","",""]}}
