@@ -1,0 +1,566 @@
+{
+ "note": "Signs from the original world removed 2026-10-06: they referenced the retired economy, badges, debt relief, rent, tickets, the mob arena and admin rooms. Text per side, as found.",
+ "signs": [
+  {
+   "pos": [
+    -130,
+    36,
+    -107
+   ],
+   "text": [
+    "\u00a71mr2wei / Coal / Buying: $0.5 / Space: 1728"
+   ]
+  },
+  {
+   "pos": [
+    -130,
+    36,
+    -76
+   ],
+   "text": [
+    "\u00a74[Admin Shop] / Coal / Buying: $1.0 / Stock: \u221e"
+   ]
+  },
+  {
+   "pos": [
+    -103,
+    36,
+    -106
+   ],
+   "text": [
+    "\u00a71mr2wei / Coal / Buying: $0.5 / Space: 1728"
+   ]
+  },
+  {
+   "pos": [
+    -103,
+    36,
+    -75
+   ],
+   "text": [
+    "\u00a74[Admin Shop] / Coal / Buying: $1.0 / Stock: \u221e"
+   ]
+  },
+  {
+   "pos": [
+    -91,
+    65,
+    133
+   ],
+   "text": [
+    "\u00a74[Admin Shop] / Apple / Buying: $3.0 / Stock: \u221e"
+   ]
+  },
+  {
+   "pos": [
+    -91,
+    65,
+    135
+   ],
+   "text": [
+    "\u00a74[Admin Shop] / Golden Carrot / Buying: $10.0 / Stock: \u221e"
+   ]
+  },
+  {
+   "pos": [
+    -90,
+    65,
+    132
+   ],
+   "text": [
+    "\u00a74[Admin Shop] / Steak / Buying: $8.0 / Stock: \u221e"
+   ]
+  },
+  {
+   "pos": [
+    -90,
+    65,
+    136
+   ],
+   "text": [
+    "\u00a74[Admin Shop] / Cooked Rabbit / Buying: $5.0 / Stock: \u221e"
+   ]
+  },
+  {
+   "pos": [
+    -63,
+    66,
+    201
+   ],
+   "text": [
+    "\u00a74[Admin Shop] / Wooden Pickaxe / Selling: $5.0 / Stock: \u221e"
+   ]
+  },
+  {
+   "pos": [
+    -62,
+    66,
+    201
+   ],
+   "text": [
+    "\u00a74[Admin Shop] / Stone Pickaxe / Selling: $10.0 / Stock: \u221e"
+   ]
+  },
+  {
+   "pos": [
+    -61,
+    66,
+    201
+   ],
+   "text": [
+    "\u00a74[Admin Shop] / Iron Pickaxe / Selling: $15.0 / Stock: \u221e"
+   ]
+  },
+  {
+   "pos": [
+    -60,
+    66,
+    201
+   ],
+   "text": [
+    "\u00a74[Admin Shop] / Iron Helmet / Selling: $2.0 / Stock: \u221e"
+   ]
+  },
+  {
+   "pos": [
+    -39,
+    181,
+    -35
+   ],
+   "text": [
+    "control room"
+   ]
+  },
+  {
+   "pos": [
+    -39,
+    181,
+    -34
+   ],
+   "text": [
+    "Hidden admin"
+   ]
+  },
+  {
+   "pos": [
+    -38,
+    180,
+    -37
+   ],
+   "text": [
+    "Budgeteer / Badge"
+   ]
+  },
+  {
+   "pos": [
+    -37,
+    180,
+    -37
+   ],
+   "text": [
+    "Saver / Badge"
+   ]
+  },
+  {
+   "pos": [
+    -36,
+    180,
+    -37
+   ],
+   "text": [
+    "Foresight / Badge"
+   ]
+  },
+  {
+   "pos": [
+    -35,
+    180,
+    -37
+   ],
+   "text": [
+    "Critical Thinker / Badge"
+   ]
+  },
+  {
+   "pos": [
+    -9,
+    60,
+    193
+   ],
+   "text": [
+    "emergency / debt relief / switch / AUTHORIZED ONLY"
+   ]
+  },
+  {
+   "pos": [
+    28,
+    96,
+    104
+   ],
+   "text": [
+    "^ / Mob Farm / Factory",
+    "^ / Service / Tunnels / (defunct)"
+   ]
+  },
+  {
+   "pos": [
+    34,
+    94,
+    75
+   ],
+   "text": [
+    "Pay misc. fees / Press button"
+   ]
+  },
+  {
+   "pos": [
+    34,
+    94,
+    89
+   ],
+   "text": [
+    "Debt Relief"
+   ]
+  },
+  {
+   "pos": [
+    37,
+    97,
+    119
+   ],
+   "text": [
+    "Ring for billbot"
+   ]
+  },
+  {
+   "pos": [
+    74,
+    96,
+    130
+   ],
+   "text": [
+    "Mob Arena"
+   ]
+  },
+  {
+   "pos": [
+    86,
+    94,
+    91
+   ],
+   "text": [
+    "donation!"
+   ]
+  },
+  {
+   "pos": [
+    87,
+    94,
+    91
+   ],
+   "text": [
+    "bin!"
+   ]
+  },
+  {
+   "pos": [
+    96,
+    177,
+    999
+   ],
+   "text": [
+    "Hidden admin"
+   ]
+  },
+  {
+   "pos": [
+    97,
+    177,
+    999
+   ],
+   "text": [
+    "control room"
+   ]
+  },
+  {
+   "pos": [
+    98,
+    93,
+    128
+   ],
+   "text": [
+    "\u00a74[Admin Shop] / Magma Cream / Buying: $10.0 / Stock: \u221e"
+   ]
+  },
+  {
+   "pos": [
+    98,
+    93,
+    130
+   ],
+   "text": [
+    "\u00a74[Admin Shop] / Spider Eye / Buying: $4.0 / Stock: \u221e"
+   ]
+  },
+  {
+   "pos": [
+    98,
+    93,
+    132
+   ],
+   "text": [
+    "\u00a74[Admin Shop] / Slimeball / Buying: $20.0 / Stock: \u221e"
+   ]
+  },
+  {
+   "pos": [
+    99,
+    176,
+    1000
+   ],
+   "text": [
+    "Budgeteer / Badge"
+   ]
+  },
+  {
+   "pos": [
+    99,
+    176,
+    1001
+   ],
+   "text": [
+    "Saver / Badge"
+   ]
+  },
+  {
+   "pos": [
+    99,
+    176,
+    1002
+   ],
+   "text": [
+    "Foresight / Badge"
+   ]
+  },
+  {
+   "pos": [
+    99,
+    176,
+    1003
+   ],
+   "text": [
+    "Critical Thinker / Badge"
+   ]
+  },
+  {
+   "pos": [
+    105,
+    139,
+    1035
+   ],
+   "text": [
+    "Change / nothing"
+   ]
+  },
+  {
+   "pos": [
+    105,
+    139,
+    1037
+   ],
+   "text": [
+    "Change / everything"
+   ]
+  },
+  {
+   "pos": [
+    321,
+    123,
+    -120
+   ],
+   "text": [
+    "\u00a74[Admin Shop] / Cake / Buying: $20.0 / Stock: \u221e"
+   ]
+  },
+  {
+   "pos": [
+    321,
+    123,
+    -116
+   ],
+   "text": [
+    "\u00a74[Admin Shop] / Sticky Piston / Buying: $8.0 / Stock: \u221e"
+   ]
+  },
+  {
+   "pos": [
+    323,
+    123,
+    -115
+   ],
+   "text": [
+    "\u00a74[Admin Shop] / End Rod / Buying: $14.0 / Stock: \u221e"
+   ]
+  },
+  {
+   "pos": [
+    327,
+    123,
+    -115
+   ],
+   "text": [
+    "\u00a74[Admin Shop] / Activator Rail / Buying: $2.0 / Stock: \u221e"
+   ]
+  },
+  {
+   "pos": [
+    328,
+    123,
+    -121
+   ],
+   "text": [
+    "\u00a74[Admin Shop] / Beacon / Buying: $200.0 / Stock: \u221e"
+   ]
+  },
+  {
+   "pos": [
+    328,
+    123,
+    -117
+   ],
+   "text": [
+    "\u00a74[Admin Shop] / Bookshelf / Buying: $5.0 / Stock: \u221e"
+   ]
+  },
+  {
+   "pos": [
+    526,
+    66,
+    270
+   ],
+   "text": [
+    "Budgeteer Badge / Task: / Create a budget"
+   ]
+  },
+  {
+   "pos": [
+    526,
+    66,
+    271
+   ],
+   "text": [
+    "Saver Badge / Task: / Save $100 irl"
+   ]
+  },
+  {
+   "pos": [
+    605,
+    181,
+    67
+   ],
+   "text": [
+    "control room"
+   ]
+  },
+  {
+   "pos": [
+    605,
+    181,
+    68
+   ],
+   "text": [
+    "Hidden admin"
+   ]
+  },
+  {
+   "pos": [
+    606,
+    180,
+    65
+   ],
+   "text": [
+    "Budgeteer / Badge"
+   ]
+  },
+  {
+   "pos": [
+    607,
+    180,
+    65
+   ],
+   "text": [
+    "Saver / Badge"
+   ]
+  },
+  {
+   "pos": [
+    608,
+    180,
+    65
+   ],
+   "text": [
+    "Foresight / Badge"
+   ]
+  },
+  {
+   "pos": [
+    609,
+    180,
+    65
+   ],
+   "text": [
+    "Critical Thinker / Badge"
+   ]
+  },
+  {
+   "pos": [
+    644,
+    94,
+    187
+   ],
+   "text": [
+    "Clock out"
+   ]
+  },
+  {
+   "pos": [
+    644,
+    94,
+    190
+   ],
+   "text": [
+    "Clock in / (wait 10 seconds)"
+   ]
+  },
+  {
+   "pos": [
+    677,
+    94,
+    158
+   ],
+   "text": [
+    "Purchase ticket / Cost: 500"
+   ]
+  },
+  {
+   "pos": [
+    678,
+    94,
+    177
+   ],
+   "text": [
+    "Pay misc. fees / Press button"
+   ]
+  },
+  {
+   "pos": [
+    678,
+    94,
+    191
+   ],
+   "text": [
+    "Debt Relief"
+   ]
+  }
+ ]
+}

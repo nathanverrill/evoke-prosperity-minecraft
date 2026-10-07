@@ -15,9 +15,11 @@ Build-specific points:
 - The Nether is closed by the world's gamerule
   `allow_entering_nether_using_portals=false`, stored in the save; 26.2
   ignores `allow-nether`. The End portal is left open on purpose.
-- Cart lines: every terminus is a launch station (button beside the end
-  rail). The Site 6 branch runs from the deck beside the Site 6 buffer
-  down to the cavern floor; riders change carts there.
+- Cart lines: one cart per line, run by the transit pack. The button
+  beside each end sends the cart if someone is in it, calls it if it is
+  empty elsewhere, or makes one. Run `/function transit:carts_setup`
+  once on a new world. The ride from Keel stays enclosed to Site 6; the
+  branch dives through a dark chute and bursts out over the Hall.
 - `PAUSE_WHEN_EMPTY_SECONDS` (default 60, vanilla) stops ticking when no
   one is online. Scripted RCON tests need it at 0: carts and mobs freeze
   otherwise.

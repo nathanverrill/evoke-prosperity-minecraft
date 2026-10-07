@@ -1,5 +1,5 @@
 fill -100 26 -88 -96 26 -85 minecraft:polished_deepslate
-setblock -98 27 -86 minecraft:powered_rail
+setblock -98 27 -86 minecraft:rail
 setblock -97 27 -86 minecraft:rail
 setblock -97 27 -85 minecraft:rail
 setblock -98 27 -87 minecraft:stone_button[face=floor]
@@ -149,19 +149,18 @@ setblock -96 -7 -51 minecraft:dark_oak_fence
 setblock -97 -7 -50 minecraft:rail
 setblock -97 -7 -49 minecraft:rail
 setblock -97 -7 -48 minecraft:rail
-setblock -97 -7 -47 minecraft:powered_rail
+setblock -97 -7 -47 minecraft:rail
 setblock -97 -7 -46 minecraft:polished_deepslate
 setblock -96 -7 -47 minecraft:stone_button[face=floor]
 setblock -97 -6 -46 minecraft:lantern[hanging=false]
-summon minecraft:minecart -97.5 27.1 -85.5
 setblock -141 63 165 minecraft:cobbled_deepslate
 setblock -141 64 165 minecraft:rail
-setblock -141 65 166 minecraft:powered_rail
+setblock -141 65 166 minecraft:rail
 setblock -141 65 167 minecraft:dark_oak_log
 setblock -142 65 166 minecraft:stone_button[face=floor]
 setblock -101 26 -86 minecraft:cobbled_deepslate
 setblock -101 27 -86 minecraft:rail
-setblock -100 27 -86 minecraft:powered_rail
+setblock -100 27 -86 minecraft:rail
 setblock -100 27 -85 minecraft:stone_button[face=floor]
 setblock -99 27 -87 minecraft:oak_sign[rotation=0]{front_text:{messages:["BRANCH LINE","down to the","cavern floor","button: go"]}}
 setblock -95 -7 -47 minecraft:oak_sign[rotation=4]{front_text:{messages:["BRANCH LINE","up to Site 6","","button: go"]}}

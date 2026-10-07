@@ -1037,5 +1037,3 @@ setblock -142 65 167 minecraft:lantern[hanging=false] keep
 setblock -141 64 166 minecraft:cobbled_deepslate
 setblock -141 65 166 minecraft:rail
 setblock -141 65 167 minecraft:dark_oak_fence
-summon minecraft:minecart -140.5 65.1 166.5
-summon minecraft:minecart -99.5 27.1 -85.5

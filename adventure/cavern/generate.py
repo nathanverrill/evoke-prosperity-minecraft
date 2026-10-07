@@ -706,8 +706,6 @@ build7.append("setblock -142 65 167 minecraft:lantern[hanging=false] keep")
 build7.append("setblock -141 64 166 minecraft:cobbled_deepslate")
 build7.append("setblock -141 65 166 minecraft:rail")
 build7.append("setblock -141 65 167 minecraft:dark_oak_fence")
-build7.append("summon minecraft:minecart -140.5 65.1 166.5")
-build7.append("summon minecraft:minecart -99.5 27.1 -85.5")
 (FN/"build7.mcfunction").write_text("\n".join(build7) + "\n")
 print(f"build7: {len(build7)} commands")
 
@@ -765,17 +763,15 @@ print(f"build9: {len(build9)} commands")
 # powered trestle down x -97 to the cavern floor at z -47. No switch:
 # riders step from the mines-line cart to the branch cart.
 #
-# Every terminus is a launch station: an unpowered powered rail (a brake
-# for arriving carts) against a conductor block, with a floor button
-# beside it. Pressing it pushes the cart away from the block, so nobody
-# has to push a cart from inside (Bedrock riders cannot). The rail next
-# to each launch rail must be a plain rail, or power spreading along the
-# powered line keeps the launch rail live and parked carts leave alone.
+# Every terminus is a plain end rail against a buffer block, with a
+# button beside it. The transit pack reads the buttons and runs ONE
+# cart per line (transit:station/*): a parked cart at each end would
+# throw every arriving rider back up the line.
 # ======================================================================
 build10 = []
 # --- deck beside the station, and the branch top -----------------------
 build10.append("fill -100 26 -88 -96 26 -85 minecraft:polished_deepslate")
-build10.append("setblock -98 27 -86 minecraft:powered_rail")            # launch
+build10.append("setblock -98 27 -86 minecraft:rail")                    # station
 build10.append("setblock -97 27 -86 minecraft:rail")                    # curve south
 build10.append("setblock -97 27 -85 minecraft:rail")
 build10.append("setblock -98 27 -87 minecraft:stone_button[face=floor]")
@@ -794,22 +790,21 @@ for i, z in enumerate(range(-84, -50)):
 # --- floor terminus: plain run, launch rail, buffer, button -------------
 for z in (-50, -49, -48):
     build10.append(f"setblock -97 -7 {z} minecraft:rail")
-build10.append("setblock -97 -7 -47 minecraft:powered_rail")             # launch
+build10.append("setblock -97 -7 -47 minecraft:rail")                     # station
 build10.append("setblock -97 -7 -46 minecraft:polished_deepslate")       # buffer
 build10.append("setblock -96 -7 -47 minecraft:stone_button[face=floor]")
 build10.append("setblock -97 -6 -46 minecraft:lantern[hanging=false]")
-build10.append("summon minecraft:minecart -97.5 27.1 -85.5")
 # --- launch stations on the mines line ----------------------------------
 # top: the slope's last rail goes plain, the end rail becomes the launch
 build10.append("setblock -141 63 165 minecraft:cobbled_deepslate")
 build10.append("setblock -141 64 165 minecraft:rail")
-build10.append("setblock -141 65 166 minecraft:powered_rail")
+build10.append("setblock -141 65 166 minecraft:rail")
 build10.append("setblock -141 65 167 minecraft:dark_oak_log")            # buffer
 build10.append("setblock -142 65 166 minecraft:stone_button[face=floor]")
 # Site 6: the dip's last rail goes plain, the station rail is the launch
 build10.append("setblock -101 26 -86 minecraft:cobbled_deepslate")
 build10.append("setblock -101 27 -86 minecraft:rail")
-build10.append("setblock -100 27 -86 minecraft:powered_rail")
+build10.append("setblock -100 27 -86 minecraft:rail")
 build10.append("setblock -100 27 -85 minecraft:stone_button[face=floor]")
 # --- signs --------------------------------------------------------------
 build10.append('setblock -99 27 -87 minecraft:oak_sign[rotation=0]{front_text:{messages:["BRANCH LINE","down to the","cavern floor","button: go"]}}')
@@ -844,4 +839,96 @@ for i, x in enumerate(range(-79, -84, -1)):
 build11.append('summon minecraft:chest_minecart -74.5 -1.0 -112.5 {LootTable:"minecraft:chests/abandoned_mineshaft"}')
 (FN/"build11.mcfunction").write_text("\n".join(build11) + "\n")
 print(f"build11: {len(build11)} commands")
+
+# ======================================================================
+# v12 — the reveal (2026-10-06). The ride stays narrow and dark from Keel
+# to the Hall, then bursts out high on the Hall's west wall over the lake
+# and the Heart. The mines line's open bridge across the old void is
+# walled and roofed; the branch chute down x -97 is enclosed, U-turns on
+# the void floor, drops through rock along x -95, runs a short tunnel
+# east, and breaks out at (-86, -18, -62) onto an open trestle that
+# descends over the lake to a deck on the Hall floor. Ground heights for
+# the trestle posts are the live-measured ones, frozen here.
+# ======================================================================
+build12 = []
+WALL, ROOF = "minecraft:polished_deepslate", "minecraft:polished_deepslate"
+# --- retire the first branch terminus on the void floor -----------------
+for p in ((-97,-7,-50),(-97,-7,-49),(-97,-7,-48),(-97,-7,-47),(-97,-7,-46),
+          (-96,-7,-47),(-97,-6,-46),(-95,-7,-47)):
+    build12.append(f"setblock {p[0]} {p[1]} {p[2]} minecraft:air")
+# --- the enclosed run: chute (exists), U-turn, north leg, tunnel --------
+chute = [(-97, 26 - i, z) for i, z in enumerate(range(-84, -50))]
+uturn = [(-97, -7, -50), (-96, -7, -50), (-95, -7, -50)]
+north = [(-95, -8 - i, z) for i, z in enumerate(range(-51, -62, -1))]
+corner = [(-95, -18, -62)]
+tunnel = [(x, -18, -62) for x in range(-94, -86)]
+enclosed = chute + uturn + north + corner + tunnel
+path_xz = {(x, z) for x, y, z in enclosed}
+# never wall in the deck at Site 6 or the burst opening into the Hall
+keep_open = path_xz | {(-86, -62)} | {(x, z) for x in range(-100, -95) for z in range(-88, -84)}
+for x, y, z in chute:                      # old railing and lamps go
+    build12.append(f"setblock -98 {y} {z} minecraft:air")
+    build12.append(f"setblock -96 {y} {z} minecraft:air")
+    build12.append(f"setblock -96 {y+1} {z} minecraft:air")
+for x, y, z in enclosed:                   # loose fill above a tunnel falls onto rails
+    build12.append(f"fill {x-1} {y-1} {z-1} {x+1} {y+5} {z+1} minecraft:cobbled_deepslate replace minecraft:gravel")
+    build12.append(f"fill {x-1} {y-1} {z-1} {x+1} {y+5} {z+1} minecraft:cobbled_deepslate replace minecraft:sand")
+for x, y, z in uturn + north + corner + tunnel:
+    build12.append(f"fill {x} {y} {z} {x} {y+2} {z} minecraft:air")
+    build12.append(f"setblock {x} {y-1} {z} {WALL} replace")
+for i, (x, y, z) in enumerate(enclosed):
+    for dx in (-1, 0, 1):
+        for dz in (-1, 0, 1):
+            if (x+dx, z+dz) in keep_open: continue
+            build12.append(f"fill {x+dx} {y-1} {z+dz} {x+dx} {y+3} {z+dz} {WALL} replace minecraft:air")
+    build12.append(f"setblock {x} {y+3} {z} {ROOF} keep")
+    if i % 8 == 4:                          # a few warm glows in the dark
+        side = (x+1, z) if (x+1, z) not in path_xz else (x, z+1)
+        build12.append(f"setblock {side[0]} {y+1} {side[1]} minecraft:ochre_froglight")
+# rails: U-turn plain (curves), north leg and tunnel powered
+for x, y, z in uturn + corner:
+    build12.append(f"setblock {x} {y} {z} minecraft:rail")
+for i, (x, y, z) in enumerate(north):
+    if i % 8 == 0: build12.append(f"setblock {x} {y-1} {z} minecraft:redstone_block")
+    build12.append(f"setblock {x} {y} {z} minecraft:powered_rail")
+for i, (x, y, z) in enumerate(tunnel):
+    if i % 4 == 2:
+        build12.append(f"setblock {x} {y-1} {z} minecraft:redstone_block")
+        build12.append(f"setblock {x} {y} {z} minecraft:powered_rail")
+    else:
+        build12.append(f"setblock {x} {y} {z} minecraft:rail")
+# --- the burst: open trestle over the lake --------------------------------
+GROUND = {-85:-32,-84:-32,-83:-33,-82:-33,-81:-34,-80:-34,-79:-35,-78:-35,-77:-36,
+          -76:-36,-75:-36,-74:-41,-73:-41,-72:-41,-71:-41,-70:-41,-69:-38,-68:-38,-67:-39}
+build12.append("fill -86 -17 -62 -86 -15 -62 minecraft:air")
+build12.append("setblock -86 -19 -62 minecraft:polished_deepslate")
+build12.append("setblock -86 -18 -62 minecraft:rail")
+for i, x in enumerate(range(-85, -66)):
+    y = -19 - i
+    build12.append(f"fill {x} {y+1} -62 {x} {y+3} -62 minecraft:air")
+    build12.append(f"setblock {x} {y-1} -62 minecraft:{'redstone_block' if i % 8 == 0 else 'polished_deepslate'}")
+    build12.append(f"setblock {x} {y} -62 minecraft:powered_rail")
+    build12.append(f"setblock {x} {y} -63 minecraft:dark_oak_fence keep")
+    build12.append(f"setblock {x} {y} -61 minecraft:dark_oak_fence keep")
+    if i % 4 == 1 and GROUND[x] < y - 2:
+        build12.append(f"fill {x} {GROUND[x]+1} -62 {x} {y-2} -62 minecraft:dark_oak_log replace minecraft:air")
+    if i % 6 == 3:
+        build12.append(f"setblock {x} {y+1} -61 minecraft:lantern[hanging=false] keep")
+# --- terminus deck on the Hall floor --------------------------------------
+build12.append("fill -66 -38 -63 -58 -38 -61 minecraft:polished_deepslate replace minecraft:air")
+for x in range(-66, -61):
+    build12.append(f"setblock {x} -37 -62 minecraft:rail")
+build12.append("setblock -61 -37 -62 minecraft:rail")                         # station
+build12.append("setblock -60 -37 -62 minecraft:polished_deepslate")           # buffer
+build12.append("setblock -61 -37 -63 minecraft:stone_button[face=floor]")
+build12.append("setblock -60 -36 -62 minecraft:lantern[hanging=false]")
+build12.append('setblock -59 -37 -63 minecraft:oak_sign[rotation=4]{front_text:{messages:["BRANCH LINE","up to Site 6","","button: go"]}}')
+build12.append('setblock -59 -37 -61 minecraft:oak_sign[rotation=4]{front_text:{messages:["","BUILD HERE","a better Keel",""]}}')
+build12.append('setblock -99 27 -87 minecraft:oak_sign[rotation=0]{front_text:{messages:["BRANCH LINE","down to the","great Hall","button: go"]}}')
+# --- the mines line's bridge across the void, walled and roofed -----------
+build12.append("fill -137 31 -88 -106 35 -88 minecraft:polished_deepslate replace minecraft:air")
+build12.append("fill -137 31 -84 -106 35 -84 minecraft:polished_deepslate replace minecraft:air")
+build12.append("fill -137 36 -88 -106 36 -84 minecraft:polished_deepslate replace minecraft:air")
+(FN/"build12.mcfunction").write_text("\n".join(build12) + "\n")
+print(f"build12: {len(build12)} commands")
 

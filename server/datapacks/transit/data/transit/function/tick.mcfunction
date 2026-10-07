@@ -20,4 +20,16 @@ tp @a[x=53,y=148,z=1093,dx=1,dy=2,dz=2] 5 93 96 0 0
 # The mines lift pads are RETIRED (2026-10-06): the lift is now a real
 # two-way cart line to the Site 6 station (cavern:build7).
 
+
+# Cart stations: each line runs ONE tagged cart. A button is read on its
+# press only (latch score), so holding or re-powering never repeats it.
+execute if block -98 27 -87 #minecraft:buttons[powered=true] unless score #branch_top transit_btn matches 1 positioned -98 27 -87 run function transit:station/branch_top
+execute store result score #branch_top transit_btn if block -98 27 -87 #minecraft:buttons[powered=true]
+execute if block -61 -37 -63 #minecraft:buttons[powered=true] unless score #branch_bottom transit_btn matches 1 positioned -61 -37 -63 run function transit:station/branch_bottom
+execute store result score #branch_bottom transit_btn if block -61 -37 -63 #minecraft:buttons[powered=true]
+execute if block -142 65 166 #minecraft:buttons[powered=true] unless score #mines_top transit_btn matches 1 positioned -142 65 166 run function transit:station/mines_top
+execute store result score #mines_top transit_btn if block -142 65 166 #minecraft:buttons[powered=true]
+execute if block -100 27 -85 #minecraft:buttons[powered=true] unless score #mines_site6 transit_btn matches 1 positioned -100 27 -85 run function transit:station/mines_site6
+execute store result score #mines_site6 transit_btn if block -100 27 -85 #minecraft:buttons[powered=true]
+
 schedule function transit:tick 2t replace
