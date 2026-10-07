@@ -26,6 +26,9 @@ def fill(a, b, block, mode=""):
     C.append(f"fill {a[0]} {a[1]} {a[2]} {b[0]} {b[1]} {b[2]} minecraft:{block}{(' ' + mode) if mode else ''}")
 def setb(x, y, z, block):
     C.append(f"setblock {x} {y} {z} minecraft:{block}")
+def mx(x):
+    """Front faces north: a viewer in town has east on their left, so text runs from +x to -x."""
+    return -136 - x
 
 BULB_ON, BULB_OFF = "waxed_copper_bulb[lit=true]", "waxed_copper_bulb[lit=false]"
 marquee = []      # every marquee bulb, so the flicker can pick from them
@@ -80,7 +83,7 @@ for k, x0 in enumerate((-73, -69, -65)):
     for r, row in enumerate(SEVEN):
         for c, ch in enumerate(row):
             if ch == "#":
-                setb(x0 + c, 76 - r, ZF - 1, "gold_block" if (k, r) != (2, 0) else "yellow_terracotta")
+                setb(mx(x0 + c), 76 - r, ZF - 1, "gold_block" if (k, r) != (2, 0) else "yellow_terracotta")
 for x in range(-73, -62, 2):
     setb(x, 77, ZF - 1, BULB_ON); marquee.append((x, 77, ZF - 1))
 
@@ -148,7 +151,7 @@ def word(text, y_top, lit, dim):
             for c, cell in enumerate(row):
                 if cell == "#":
                     b = dim if (text, i, r) in dead else lit
-                    setb(x0 + i * 4 + c, y_top - r, BZ - 1, b)
+                    setb(mx(x0 + i * 4 + c), y_top - r, BZ - 1, b)
 word("THE", 101, "ochre_froglight", "yellow_terracotta")
 word("LAST", 94, "ochre_froglight", "yellow_terracotta")
 word("CHANCE", 87, "pearlescent_froglight", "pink_terracotta")
@@ -170,6 +173,12 @@ flick = marquee[:8]
 for x, y, z in flick:
     setb(x, y, z, BULB_ON)
 
+GLYPHS = [c for c in C if c.startswith("setblock") and int(c.split()[3]) in (ZF - 1, BZ - 1)
+          and any(m in c for m in ("froglight", "terracotta", "gold_block")) and (" 245 " in c and 82 <= int(c.split()[2]) <= 103 or " 240 " in c and 72 <= int(c.split()[2]) <= 76 and -73 <= int(c.split()[1]) <= -63)]
+FIX = ["# v26: The Last Chance lettering mirrored to read from town (adventure/casino/generate.py)",
+       f"fill -80 82 {BZ - 1} -56 103 {BZ - 1} minecraft:air",
+       "fill -73 72 240 -63 76 240 minecraft:air"] + GLYPHS
+(ROOT / "server/datapacks/cavern/data/cavern/function/build26.mcfunction").write_text("\n".join(FIX) + "\n")
 BUILD.write_text("# v24: THE LAST CHANCE, Keel's closed casino (adventure/casino/generate.py)\n" + "\n".join(C) + "\n")
 F = ["# a few marquee bulbs blink while someone is near the casino (called from story:tick)",
      "execute store result score #cas story_state run random value 1..48"]
