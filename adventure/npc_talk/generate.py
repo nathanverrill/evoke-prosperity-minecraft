@@ -127,7 +127,7 @@ for name, (x, y, z, state) in BUTTONS.items():
     say = []
     say.append(f"scoreboard players add @s talked_{name} 1")
     if name == "billbot":
-        say.append("execute if entity @s[tag=!story_bb] unless items entity @s container.* minecraft:echo_shard run return run function story:bb_locked")
+        say.append("execute if entity @s[tag=!story_bb] unless items entity @s container.* minecraft:echo_shard unless items entity @s weapon.offhand minecraft:echo_shard run return run function story:bb_locked")
         say.append("execute if entity @s[tag=!story_bb] run return run function story:activate")
     else:
         g = tellraw(name, d["greeting"]).replace("tellraw @s ", "")

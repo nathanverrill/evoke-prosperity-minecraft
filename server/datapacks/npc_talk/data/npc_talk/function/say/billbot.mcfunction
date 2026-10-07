@@ -1,5 +1,5 @@
 scoreboard players add @s talked_billbot 1
-execute if entity @s[tag=!story_bb] unless items entity @s container.* minecraft:echo_shard run return run function story:bb_locked
+execute if entity @s[tag=!story_bb] unless items entity @s container.* minecraft:echo_shard unless items entity @s weapon.offhand minecraft:echo_shard run return run function story:bb_locked
 execute if entity @s[tag=!story_bb] run return run function story:activate
 scoreboard players add @s rot_billbot 1
 scoreboard players operation @s rot_billbot %= #n rot_billbot

@@ -42,7 +42,7 @@ C += ["# no more Salt Works rides: the bottom button and the cart",
       "fill -101 65 149 -101 68 151 minecraft:waxed_cut_copper",
       "fill -101 65 150 -101 66 150 minecraft:iron_bars",
       "setblock -102 68 150 minecraft:waxed_cut_copper",
-      "tp @e[type=minecraft:copper_golem,sort=nearest,limit=1,x=-101.5,y=65,z=150.5,distance=..30] -102.5 65 150.5 90 0"]
+      "tp @e[type=minecraft:copper_golem,sort=nearest,limit=1,x=-101.5,y=65,z=150.5,distance=..30] -101.5 65 150.5 -90 0"]
 C.append("# pits that became traps once all of Keel was protected (basin_trap_check.py, filled until it found none)")
 C += [l for l in (pathlib.Path(__file__).parent / "basin_trap_fills.txt").read_text().split("\n") if l.startswith("fill")]
 (ROOT / "server/datapacks/cavern/data/cavern/function/build38.mcfunction").write_text("\n".join(C) + "\n")
@@ -67,4 +67,15 @@ D += ['setblock -36 -37 -87 minecraft:oak_sign[rotation=4]{front_text:{messages:
       "kill @e[type=minecraft:item,x=-50,y=-50,z=38,dx=115,dy=30,dz=15]"]
 (ROOT / "server/datapacks/cavern/data/cavern/function/build39.mcfunction").write_text("\n".join(D) + "\n")
 print("build39:", len(D), "commands")
+
+# v40: Bi11bot back in his booth (v38 put him at x -102.5, inside the copper
+# column, not in the booth's space at x -101.5); the two "Mines" signs by
+# Adrian's house go (they pulled players past Bi11bot; the one further west,
+# on the way to the lift house, stays); PHANTUM over the front door.
+E = ["# v40: Bi11bot in his booth; the house's mine signs gone; PHANTUM over the door (adventure/mines_way/generate.py)",
+     "tp @e[type=minecraft:copper_golem,sort=nearest,limit=1,x=-102,y=65,z=150,distance=..30] -101.5 65 150.5 -90 0",
+     "setblock -94 65 173 minecraft:air", "setblock -73 65 157 minecraft:air",
+     'setblock -91 67 155 minecraft:oak_wall_sign[facing=south]{front_text:{messages:["","PHANTUM","",""]}}']
+(ROOT / "server/datapacks/cavern/data/cavern/function/build40.mcfunction").write_text("\n".join(E) + "\n")
+print("build40:", len(E), "commands")
 

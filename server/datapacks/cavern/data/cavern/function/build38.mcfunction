@@ -317,7 +317,7 @@ fill -102 65 151 -102 68 151 minecraft:waxed_cut_copper
 fill -101 65 149 -101 68 151 minecraft:waxed_cut_copper
 fill -101 65 150 -101 66 150 minecraft:iron_bars
 setblock -102 68 150 minecraft:waxed_cut_copper
-tp @e[type=minecraft:copper_golem,sort=nearest,limit=1,x=-101.5,y=65,z=150.5,distance=..30] -102.5 65 150.5 90 0
+tp @e[type=minecraft:copper_golem,sort=nearest,limit=1,x=-101.5,y=65,z=150.5,distance=..30] -101.5 65 150.5 -90 0
 # pits that became traps once all of Keel was protected (basin_trap_check.py, filled until it found none)
 fill -139 62 249 -139 62 249 minecraft:terracotta replace #minecraft:replaceable
 fill -134 58 241 -134 58 241 minecraft:white_terracotta replace #minecraft:replaceable
