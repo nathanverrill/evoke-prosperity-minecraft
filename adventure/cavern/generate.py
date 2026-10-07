@@ -1016,3 +1016,8 @@ build14.append('setblock -69 -37 61 minecraft:oak_sign[rotation=0]{front_text:{m
 (FN/"build14.mcfunction").write_text("\n".join(build14) + "\n")
 print(f"build14: {len(build14)} commands, {len(track)} rails")
 
+# v15 — the lake vault (2026-10-06): on the Hall lake bed beside the
+# Heart island; emerald key, a full diving kit for each player once.
+build15 = ['setblock -75 -44 -70 minecraft:vault[facing=east]{config:{key_item:{id:"minecraft:emerald",count:1},loot_table:"cavern:lake_reward"}}']
+(FN/"build15.mcfunction").write_text("\n".join(build15) + "\n")
+
