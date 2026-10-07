@@ -137,28 +137,34 @@
         1
       ],
       [
-        "dirt",
-        32,
+        "coal",
+        16,
         "emerald",
         1
       ],
       [
-        "coal",
-        32,
+        "raw_copper",
+        16,
         "emerald",
         1
       ],
       [
         "raw_iron",
-        12,
+        8,
         "emerald",
         1
       ],
       [
         "raw_gold",
-        6,
+        4,
         "emerald",
         1
+      ],
+      [
+        "diamond",
+        1,
+        "emerald",
+        4
       ],
       [
         "emerald",
