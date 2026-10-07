@@ -47,3 +47,24 @@ C.append("# pits that became traps once all of Keel was protected (basin_trap_ch
 C += [l for l in (pathlib.Path(__file__).parent / "basin_trap_fills.txt").read_text().split("\n") if l.startswith("fill")]
 (ROOT / "server/datapacks/cavern/data/cavern/function/build38.mcfunction").write_text("\n".join(C) + "\n")
 print("build38:", len(C), "commands")
+
+# v39: the Freetown tunnel and the signs on the way down. The tunnel from the
+# Salt Works (freetown/generate.py: z 44..47, standing y -34 at x -44 down to
+# y -45 at x 59) had no roof of its own, and gravel above it slumped in and
+# closed it near x -14..-3. Gravel and sand around and over it become tuff,
+# the tunnel is opened again and its floor made solid.
+D = ["# v39: the Freetown tunnel reopened and roofed; signs for the way down (adventure/mines_way/generate.py)"]
+T0, T1, S0, S1 = -44, 59, -34, -45
+for x in range(T0, T1 + 1):
+    s = round(S0 + (S1 - S0) * (x - T0) / (T1 - T0))
+    for loose in ("gravel", "sand", "red_sand", "suspicious_gravel", "suspicious_sand"):
+        D.append(f"fill {x} {s - 1} 43 {x} {s + 9} 48 minecraft:tuff replace minecraft:{loose}")
+    D.append(f"fill {x} {s} 44 {x} {s + 3} 47 minecraft:air")
+    D.append(f"fill {x} {s - 1} 44 {x} {s - 1} 47 minecraft:cobbled_deepslate replace minecraft:air")
+D += ['setblock -36 -37 -87 minecraft:oak_sign[rotation=4]{front_text:{messages:["<-- LAKE, HEART","GARDEN -->","SALT WORKS -->","FREETOWN -->"]}}',
+      'setblock -144 66 171 minecraft:oak_wall_sign[facing=east]{front_text:{messages:["SALT WORKS","LINE","closed",""]}}',
+      'setblock -69 -37 61 minecraft:oak_sign[rotation=0]{front_text:{messages:["SALT WORKS LINE","closed","",""]}}',
+      "kill @e[type=minecraft:item,x=-50,y=-50,z=38,dx=115,dy=30,dz=15]"]
+(ROOT / "server/datapacks/cavern/data/cavern/function/build39.mcfunction").write_text("\n".join(D) + "\n")
+print("build39:", len(D), "commands")
+

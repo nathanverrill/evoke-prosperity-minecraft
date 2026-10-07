@@ -174,7 +174,10 @@ renamed THE MEASURE — A. PHANTUM: a discovery, never a requirement.
 **Bi11bot** stands in a copper booth in Adrian's workshop: iron-bar
 window, his button and name sign beside it (like the market stalls). He
 talks only about the way down: the lift house west of the workshop, the
-water, the Measure.
+water, the Measure. Pressed without Adrian's chip he bleeps and says
+he needs it; the chip (The Chip, an echo shard) waits in the workshop
+chest by the bench, which always puts another one back, so nobody takes
+the last. On entering the workshop players get only Adrian's pickaxe.
 
 ## Traversal (sandbox)
 
@@ -187,7 +190,10 @@ down from Keel: the mines line to Site 6 (with the branch that bursts out
 over the Hall). The Salt Works line shared its shaft and is closed: bars
 at the platform, a wall between the tracks, and glass where they part
 (z 129..132) that a curious rider can break. The old ore line is retired
-and its ramp by Adrian's house sealed.
+and its ramp by Adrian's house sealed. From Site 6 and the Hall the
+Salt Works and Freetown are on foot: the Hall's junction sign points to
+both, and the Freetown tunnel (which gravel had closed) is reopened and
+roofed in tuff (cavern:build39).
 
 ## Investigating a world save
 

@@ -6,7 +6,11 @@ tag @a[tag=!spawnset] add spawnset
 # --- first join: welcome, guide, starter kit ---
 execute as @a[tag=!story_journal] run function story:give_journal
 
-# --- the workshop: each player's own chip and pickaxe, on first entry ---
+# --- Adrian's chip: always one in the workshop chest, so nobody takes the last ---
+execute if block -103 65 147 minecraft:chest unless items block -103 65 147 container.* minecraft:echo_shard unless items block -103 65 147 container.13 * run item replace block -103 65 147 container.13 with minecraft:echo_shard[minecraft:custom_name={text:"The Chip",color:"aqua",italic:false}]
+execute if block -103 65 147 minecraft:chest unless items block -103 65 147 container.* minecraft:echo_shard if items block -103 65 147 container.13 * unless items block -103 65 147 container.14 * run item replace block -103 65 147 container.14 with minecraft:echo_shard[minecraft:custom_name={text:"The Chip",color:"aqua",italic:false}]
+
+# --- the workshop: each player's own pickaxe, on first entry ---
 # (Bi11bot wakes from his button, npc_talk, when the presser carries a chip)
 execute as @a[tag=!story_kit,x=-103,y=64,z=147,dx=9,dy=4,dz=6] run function story:workshop_kit
 
