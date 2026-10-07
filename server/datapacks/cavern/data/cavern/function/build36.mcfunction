@@ -1,0 +1,4 @@
+# v36: mine text pass (OPEN KEEL WATER, HALYARD sign, guide book); the sources are builds 8, 16, 18
+setblock -95 -31 -76 minecraft:oak_sign[rotation=0]{front_text:{messages:["OPEN","KEEL WATER","",""]}}
+setblock -101 -30 -77 minecraft:oak_wall_sign[facing=east]{front_text:{messages:["","HALYARD ↑","",""]}}
+setblock -46 -39 -91 minecraft:lectern[facing=west,has_book=true]{Book:{id:"minecraft:written_book",count:1,components:{"minecraft:written_book_content":{title:"Down Here",author:"Keel miners",pages:["YOU MADE IT DOWN.\n\nThis is the Hall. Everything down here is yours to explore, mine and build in.","THE MAIN PUMP\n\nSomewhere in the Hall, the old pump room still glows.\n\nFind the lever marked OPEN KEEL WATER. Pull it.","GETTING HOME\n\n- Salt Works cart: straight up to Keel.\n- Branch cart, by the lake: up to the Site 6 station, then the long cart line.\n\nPress the button by a cart to call it or to go."]}}},Page:0}

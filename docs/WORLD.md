@@ -113,7 +113,7 @@ Nothing is first-come; nothing gates anything else.
 
 | Stop | Where | Interaction | Show |
 |---|---|---|---|
-| 1. Keel pump | Site 6 pump room `(-95,-31,-75)`, glowing door off the Hall | lever START MAIN PUMP | lamps, pump sounds, beacon over Keel; Freetown floods; 60 s |
+| 1. Keel pump | Site 6 pump room `(-95,-31,-75)`, glowing door off the Hall | lever OPEN KEEL WATER | lamps, pump sounds, beacon over Keel; Freetown floods; 60 s |
 | 2. Halyard plant | Assembly Plant `(54,96,92)`, signposted at the service-lift arrival | lever START ASSEMBLY LINE | 90 copper bulbs in climbing waves; 60 s |
 | 3. Oasis valve | summit beside the riser `(79,137,1010)` | lever OPEN THE GREAT VALVE | aqueduct waterfall into the riser, 100-block plunge; Freetown floods; 60 s |
 | 4. Ghost Keel | bell post at the well house `(549,66,285)` | button RING THE BELL | four beacons, fireworks, spray; 90 s |
@@ -163,6 +163,12 @@ out; the stream from Halyard is dammed at the rim. The ways out are
 underground: the Hall's service lift to Halyard, or Freetown's bubble
 tube and Oasis lift. A walking check from spawn (with sprint-jumps) finds
 no way over and every place in town still reachable.
+
+**Mine text** (v36) — Bi11bot sends players into the old mines for
+Adrian's Measure, then to Halyard. The pump lever reads OPEN KEEL WATER
+("Water is flowing again." while it runs); the service-lift booth in the
+pump room reads HALYARD ↑. The Measure is the lake vault's spyglass,
+renamed THE MEASURE — A. PHANTUM: a discovery, never a requirement.
 
 ## Traversal (sandbox)
 

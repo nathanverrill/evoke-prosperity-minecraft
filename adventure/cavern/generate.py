@@ -723,7 +723,7 @@ build8.append("setblock 60 149 1092 minecraft:oak_sign[rotation=0]{front_text:{m
 build8.append("setblock -70 -38 30 minecraft:oak_sign[rotation=0]{front_text:{messages:[\"THE SALT WORKS\",\"still steaming\",\"after all these\",\"years. don't drink\"]}}")   # salt works
 build8.append("setblock 45 147 501 minecraft:oak_sign[rotation=8]{front_text:{messages:[\"the old shrine\",\"miners left\",\"offerings here\",\"once\"]}}")   # shrine
 # directional arrow signs at choice points (2026-10-06)
-build8.append('setblock -95 -31 -76 minecraft:oak_sign[rotation=0]{front_text:{messages:["START","MAIN PUMP","",""]}}')
+build8.append('setblock -95 -31 -76 minecraft:oak_sign[rotation=0]{front_text:{messages:["OPEN","KEEL WATER","",""]}}')
 build8.append('setblock -99 28 -88 minecraft:oak_sign[rotation=12]{front_text:{messages:["<-- CAVERN STAIR","glowing corners","CARTS HOME -->","rooms: ahead"]}}')
 build8.append('setblock -36 -37 -87 minecraft:oak_sign[rotation=4]{front_text:{messages:["<-- LAKE &","    HEART","GARDEN & -->","SALT WORKS"]}}')
 # the spawn signpost (simulation framing)
@@ -1023,7 +1023,7 @@ build15 = ['setblock -75 -44 -70 minecraft:vault[facing=east]{config:{key_item:{
 # v16 — a guide lectern at the foot of the cavern stair (2026-10-06):
 # "Down Here", what to do now that you're in the caverns. The story
 # pack's tick puts the book back if a reader takes it.
-GUIDE_CONTENT = '{title:"Down Here",author:"Keel miners",pages:["YOU MADE IT DOWN.\\n\\nThis is the Hall. Everything down here is yours to explore, mine and build in.","THE MAIN PUMP\\n\\nSomewhere in the Hall, the old pump room still glows.\\n\\nFind the lever marked START MAIN PUMP. Pull it.","GETTING HOME\\n\\n- Salt Works cart: straight up to Keel.\\n- Branch cart, by the lake: up to the Site 6 station, then the long cart line.\\n\\nPress the button by a cart to call it or to go."]}'
+GUIDE_CONTENT = '{title:"Down Here",author:"Keel miners",pages:["YOU MADE IT DOWN.\\n\\nThis is the Hall. Everything down here is yours to explore, mine and build in.","THE MAIN PUMP\\n\\nSomewhere in the Hall, the old pump room still glows.\\n\\nFind the lever marked OPEN KEEL WATER. Pull it.","GETTING HOME\\n\\n- Salt Works cart: straight up to Keel.\\n- Branch cart, by the lake: up to the Site 6 station, then the long cart line.\\n\\nPress the button by a cart to call it or to go."]}'
 build16 = [
   'setblock -46 -39 -91 minecraft:lectern[facing=west,has_book=true]{Book:{id:"minecraft:written_book",count:1,'
   'components:{"minecraft:written_book_content":' + GUIDE_CONTENT + '}},Page:0}',
@@ -1059,7 +1059,7 @@ build18 = [
   "fill -101 -33 -78 -100 -33 -77 minecraft:waxed_copper_grate",
   "fill -102 -31 -78 -102 -30 -78 minecraft:waxed_copper_bulb[lit=true]",
   "fill -102 -31 -76 -102 -30 -76 minecraft:waxed_copper_bulb[lit=true]",
-  'setblock -101 -30 -77 minecraft:oak_wall_sign[facing=east]{front_text:{messages:["SERVICE LIFT","up to","Halyard",""]}}',
+  'setblock -101 -30 -77 minecraft:oak_wall_sign[facing=east]{front_text:{messages:["","HALYARD \u2191","",""]}}',
   # Halyard booth beside the Assembly Plant
   "fill 60 92 95 61 92 96 minecraft:waxed_copper_grate",
   "fill 59 93 94 59 95 94 minecraft:iron_bars",

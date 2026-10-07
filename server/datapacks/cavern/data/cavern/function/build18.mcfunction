@@ -1,7 +1,7 @@
 fill -101 -33 -78 -100 -33 -77 minecraft:waxed_copper_grate
 fill -102 -31 -78 -102 -30 -78 minecraft:waxed_copper_bulb[lit=true]
 fill -102 -31 -76 -102 -30 -76 minecraft:waxed_copper_bulb[lit=true]
-setblock -101 -30 -77 minecraft:oak_wall_sign[facing=east]{front_text:{messages:["SERVICE LIFT","up to","Halyard",""]}}
+setblock -101 -30 -77 minecraft:oak_wall_sign[facing=east]{front_text:{messages:["","HALYARD ↑","",""]}}
 fill 60 92 95 61 92 96 minecraft:waxed_copper_grate
 fill 59 93 94 59 95 94 minecraft:iron_bars
 fill 62 93 94 62 95 94 minecraft:iron_bars

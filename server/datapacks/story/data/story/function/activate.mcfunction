@@ -5,5 +5,6 @@ tellraw @s ["",{"text":"Bi11bot: ","color":"gold","bold":true},{"text":"Core rec
 tellraw @s ["",{"text":"Bi11bot: ","color":"gold","bold":true},{"text":"Wait. You're not Alex Phantum.","color":"white"}]
 tellraw @s ["",{"text":"Bi11bot: ","color":"gold","bold":true},{"text":"Interesting. You've found his workshop anyway.","color":"white"}]
 tellraw @s ["",{"text":"Bi11bot: ","color":"gold","bold":true},{"text":"I'm Bi11bot. Adrian left behind a great many questions. Some of them are still unanswered.","color":"white"}]
-tellraw @s ["",{"text":"Bi11bot: ","color":"gold","bold":true},{"text":"If you're curious, start beneath Keel. Site 6. The water records are particularly interesting.","color":"white"}]
-tellraw @s ["",{"text":"Bi11bot: ","color":"gold","bold":true},{"text":"The cart line in the old lift house runs down to it. The main pump is still there. Start it.","color":"white"}]
+tellraw @s ["",{"text":"Bi11bot: ","color":"gold","bold":true},{"text":"Adrian hid something in the old mines. The Measure.","color":"white"}]
+tellraw @s ["",{"text":"Bi11bot: ","color":"gold","bold":true},{"text":"Find it. See what Keel's water system is hiding.","color":"white"}]
+tellraw @s ["",{"text":"Bi11bot: ","color":"gold","bold":true},{"text":"Then head for Halyard.","color":"white"}]
