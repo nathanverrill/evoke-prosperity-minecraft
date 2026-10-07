@@ -105,14 +105,44 @@ only Halyard and leaves Keel free to build.
 | Admin teleport hub | `(575-576,74,113-121)` | `tag=admin` + `/trigger tphub` |
 | Mirror town (east) | Keel duplicated at ~+648x | |
 
+## The sandbox journey (2026-10-06)
+
+Four optional stops, each one interaction and one timed show that
+restores itself (story pack; every show's cleanup also runs at load).
+Nothing is first-come; nothing gates anything else.
+
+| Stop | Where | Interaction | Show |
+|---|---|---|---|
+| 1. Keel pump | Site 6 pump room `(-95,-31,-75)`, glowing door off the Hall | lever START MAIN PUMP | lamps, pump sounds, beacon over Keel; Freetown floods; 60 s |
+| 2. Halyard plant | Assembly Plant `(54,96,92)`, signposted at the service-lift arrival | lever START ASSEMBLY LINE | 90 copper bulbs in climbing waves; 60 s |
+| 3. Oasis valve | summit beside the riser `(79,137,1010)` | lever OPEN THE GREAT VALVE | aqueduct waterfall into the riser, 100-block plunge; Freetown floods; 60 s |
+| 4. Ghost Keel | bell post at the well house `(549,66,285)` | button RING THE BELL | four beacons, fireworks, spray; 90 s |
+
+The loop: Keel → mines cart line → the Hall → pump room → service lift
+to Halyard → Halyard lift to the summit → valve → CONDUIT LIFT down →
+the 900-block water main → climb the well → bell → KEEL LIFT home.
+
+**Freetown** — a huge cave town under Halyard, centre `(165,-50,110)`:
+canals that flood with stops 1 and 3, platforms, pipes, a ruin at the
+arrival. Reached by the tunnel from the Hall, the drop hole in Halyard
+`(74,92,95)` into a pool (bubble tube back up), or the Oasis lift.
+Lantern posts at the ruin and the pool give each player one lantern per
+post; holding a lantern gives night vision.
+
+**The Last Chance** — Keel's closed casino at the south-west edge
+`(-68,65,241)`. Exterior only (solid, protected bedrock to sky). Vinnie
+the bouncer: button talks, click trades (absurd luxuries, named junk,
+fireworks and treats; buys nothing).
+
 ## Traversal (sandbox)
 
-The original CB teleports are replaced: the `transit` pack provides
-free pads (Keel train <-> Halyard plaza, Halyard lift <-> Oasis
-summit), and two REAL minecart lines serve the underground — the ore
-line from the Keel street dip to the abandoned gallery, and the
-two-way mines line from the west gate to the Site 6 station beside
-the cavern stair. Both lines are fully powered where they climb.
+The original CB teleports are replaced by free `transit` pads: Keel
+train <-> Halyard plaza, Halyard lift <-> Oasis summit, the service
+lift (pump room <-> Halyard plant), Freetown <-> Oasis lift, the
+CONDUIT LIFT (summit <-> water main) and the KEEL LIFT (Ghost Keel ->
+Keel spawn). Two cart lines run from the Keel lift house, one cart per
+line: the mines line to Site 6 (with the branch that bursts out over
+the Hall) and the Salt Works line. The old ore line is retired.
 
 ## Investigating a world save
 

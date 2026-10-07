@@ -41,6 +41,10 @@ scoreboard state, admin intervention, new mods, worksheets-in-Minecraft.
 Protected story cities (interactions work, blocks don't break), free
 survival building everywhere else and under everything, two cart lines
 and transit pads, the Site 6 investigation (reset with
-`/function story:reset`), button NPCs, the conduit, emerald-key reward
-vaults, and a world border. Chat and all free-text entry are disabled;
+`/function story:reset`), button NPCs, emerald-key reward vaults, and a
+world border. A four-stop water journey (Keel pump, Halyard plant,
+Oasis valve, Ghost Keel bell; see [WORLD.md](WORLD.md)) shows where the
+water goes, each stop a lever and a show that resets itself. Freetown,
+the flooded cave town under Halyard, is open ground for building. The
+Last Chance, Keel's closed casino, is a landmark only: no gambling. Chat and all free-text entry are disabled;
 players communicate by building. Reset between groups is one command.
