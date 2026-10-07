@@ -32,4 +32,9 @@ execute store result score #mines_top transit_btn if block -142 65 166 #minecraf
 execute if block -100 27 -85 #minecraft:buttons[powered=true] unless score #mines_site6 transit_btn matches 1 positioned -100 27 -85 run function transit:station/mines_site6
 execute store result score #mines_site6 transit_btn if block -100 27 -85 #minecraft:buttons[powered=true]
 
+execute if block -143 65 170 #minecraft:buttons[powered=true] unless score #salt_top transit_btn matches 1 positioned -143 65 170 run function transit:station/salt_top
+execute store result score #salt_top transit_btn if block -143 65 170 #minecraft:buttons[powered=true]
+execute if block -71 -37 61 #minecraft:buttons[powered=true] unless score #salt_bottom transit_btn matches 1 positioned -71 -37 61 run function transit:station/salt_bottom
+execute store result score #salt_bottom transit_btn if block -71 -37 61 #minecraft:buttons[powered=true]
+
 schedule function transit:tick 2t replace

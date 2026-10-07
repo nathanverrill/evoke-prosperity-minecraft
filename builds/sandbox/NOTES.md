@@ -20,6 +20,8 @@ Build-specific points:
   empty elsewhere, or makes one. Run `/function transit:carts_setup`
   once on a new world. The ride from Keel stays enclosed to Site 6; the
   branch dives through a dark chute and bursts out over the Hall.
+  The Salt Works line, from the same lift house, is the short way in:
+  about 20 seconds to the brine terraces.
 - `PAUSE_WHEN_EMPTY_SECONDS` (default 60, vanilla) stops ticking when no
   one is online. Scripted RCON tests need it at 0: carts and mobs freeze
   otherwise.

@@ -28,8 +28,8 @@ check what a world actually contains before adding a pack to its set.
 
 | Pack | What it does |
 |---|---|
-| `transit` | free stateless teleport pads: Keel train <-> Halyard, Halyard lift <-> Oasis summit; and the cart stations: one tagged cart per line (mines line, Site 6 branch), and the button beside each end sends it with a rider, calls it when empty, or makes one if none exists. `transit:carts_setup` once per world |
-| `cavern` | one-shot world generation, run per world (see `adventure/cavern/generate.py`): the cavern complex (v1), industrial layer + Salt Works (v2), the ore-line cart ride (v3, retired by v9 and no longer emitted), loot + emerald vaults (v4), the Heart spiral (v5), the Oasis-to-ghost-town conduit (v6), the two-way mines cart line (v7), the sign pass + world border (v8), the ore-line retirement (v9), the Site 6 branch + stations (v10), the rebuilt gallery (v11), the reveal: enclosed run and burst into the Hall (v12) |
+| `transit` | free stateless teleport pads: Keel train <-> Halyard, Halyard lift <-> Oasis summit; and the cart stations: one tagged cart per line (mines line, Site 6 branch, Salt Works line), and the button beside each end sends it with a rider, calls it when empty, or makes one if none exists. `transit:carts_setup` once per world |
+| `cavern` | one-shot world generation, run per world (see `adventure/cavern/generate.py`): the cavern complex (v1), industrial layer + Salt Works (v2), the ore-line cart ride (v3, retired by v9 and no longer emitted), loot + emerald vaults (v4), the Heart spiral (v5), the Oasis-to-ghost-town conduit (v6), the two-way mines cart line (v7), the sign pass + world border (v8), the ore-line retirement (v9), the Site 6 branch + stations (v10), the rebuilt gallery (v11), the reveal: enclosed run and burst into the Hall (v12), a real door into the lift house (v13), the Salt Works line (v14) |
 | `story` | Phase 1 vertical slice: journal, Adrian's house + hidden workshop, chip activation, the Measure stations, the VERIFY choice, spawnpoint rule. `story:place` once per world; `story:reset` between groups |
 
 Retired from the sandbox: `billbot_hints` and `sandbox_hints`

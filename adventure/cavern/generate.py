@@ -949,3 +949,70 @@ build13 = [
 (FN/"build13.mcfunction").write_text("\n".join(build13) + "\n")
 print(f"build13: {len(build13)} commands")
 
+# ======================================================================
+# v14 — the Salt Works line (2026-10-06): the short way into the caverns.
+# From the west side of the lift house it drops beside the main slope,
+# runs east under the town, and bursts out of the Salt Works' south tip
+# at (-70, -28, 72), stopping on the floor at the foot of the brine
+# terraces. One cart, run by the transit pack like the other lines.
+# The route was surveyed: natural rock except the lift house footing and
+# the dead lift redstone under it, which it cuts through.
+# ======================================================================
+build14 = []
+def bore_z(x, y, z):      # tunnel running along z
+    build14.append(f"fill {x-1} {y} {z} {x+1} {y+3} {z} minecraft:air")
+    build14.append(f"fill {x-1} {y-1} {z} {x+1} {y-1} {z} minecraft:cobbled_deepslate")
+def bore_x(x, y, z):      # tunnel running along x
+    build14.append(f"fill {x} {y} {z-1} {x} {y+3} {z+1} minecraft:air")
+    build14.append(f"fill {x} {y-1} {z-1} {x} {y-1} {z+1} minecraft:cobbled_deepslate")
+track = []               # (x, y, z, kind)  kind: plain | powered | power_here
+for z in range(170, 166, -1):
+    track.append((-144, 65, z, "plain"))                       # station + flat in the house
+build14.append("fill -144 64 170 -144 64 167 minecraft:polished_deepslate")   # the house floor is slabs; rails need a full block
+build14.append("setblock -143 64 170 minecraft:polished_deepslate")
+for i, z in enumerate(range(166, 89, -1)):
+    track.append((-144, 64 - i, z, "power_here" if i % 8 == 0 else "powered"))
+track.append((-144, -12, 89, "plain"))                         # corner east
+for i, x in enumerate(range(-143, -127)):
+    track.append((x, -13 - i, 89, "power_here" if i % 8 == 0 else "powered"))
+for x in range(-127, -70):
+    track.append((x, -28, 89, "power_here" if x % 8 == 0 else "plain"))
+track.append((-70, -28, 89, "plain"))                          # corner north
+for z in range(88, 72, -1):
+    track.append((-70, -28, z, "power_here" if z % 8 == 0 else "plain"))
+burst = (-70, -28, 72)
+track.append((-70, -28, 72, "plain"))
+for i, z in enumerate(range(71, 62, -1)):
+    track.append((-70, -29 - i, z, "power_here" if i % 8 == 0 else "powered"))
+track.append((-70, -37, 62, "plain"))
+track.append((-70, -37, 61, "plain"))                          # station on the floor
+# carve: house + slope + runs are tunnels; inside the Salt Works only headroom
+for x, y, z, k in track:
+    if z >= 72 and not (x == -144 and z >= 167):
+        (bore_x if z == 89 and x > -144 else bore_z)(x, y, z)
+    elif z < 72:
+        build14.append(f"fill {x} {y+1} {z} {x} {y+3} {z} minecraft:air")
+        build14.append(f"setblock {x} {y-1} {z} minecraft:polished_deepslate keep")
+for i, (x, y, z, k) in enumerate(track):
+    if k == "power_here":
+        build14.append(f"setblock {x} {y-1} {z} minecraft:redstone_block")
+    build14.append(f"setblock {x} {y} {z} minecraft:{'rail' if k == 'plain' else 'powered_rail'}")
+    if i % 12 == 6 and z > 72 and not (x == -144 and z >= 160):
+        side = f"{x+2} {y+1} {z}" if z != 89 or x == -144 else f"{x} {y+1} {z+2}"
+        build14.append(f"setblock {side} minecraft:ochre_froglight")
+# trestle posts under the Salt Works descent
+for x, y, z, k in track:
+    if z < 72 and z % 3 == 0:
+        build14.append(f"fill {x} {y-2} {z} {x} -40 {z} minecraft:dark_oak_log replace minecraft:air")
+# ends: buffers, buttons, signs
+build14.append("setblock -144 65 171 minecraft:polished_deepslate")
+build14.append("setblock -143 65 170 minecraft:stone_button[face=floor]")
+build14.append('setblock -144 66 171 minecraft:oak_wall_sign[facing=east]{front_text:{messages:["SALT WORKS","short ride to","the caverns","button: go"]}}')
+build14.append('setblock -143 65 169 minecraft:oak_sign[rotation=0]{front_text:{messages:["SITE 6 LINE","long ride to","the great Hall","button: go"]}}')
+build14.append("setblock -70 -37 60 minecraft:polished_deepslate keep")
+build14.append("setblock -71 -38 61 minecraft:polished_deepslate keep")
+build14.append("setblock -71 -37 61 minecraft:stone_button[face=floor]")
+build14.append('setblock -69 -37 61 minecraft:oak_sign[rotation=0]{front_text:{messages:["SALT WORKS LINE","up to Keel","","button: go"]}}')
+(FN/"build14.mcfunction").write_text("\n".join(build14) + "\n")
+print(f"build14: {len(build14)} commands, {len(track)} rails")
+
