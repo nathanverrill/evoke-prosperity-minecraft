@@ -148,6 +148,7 @@ sed \
 #
 # Templated only if missing, so Geyser's own runtime edits survive a restart.
 mkdir -p config/Geyser-Fabric
+[ "${ONLINE_MODE:-false}" = "true" ] && GEYSER_AUTH_DEFAULT=floodgate || GEYSER_AUTH_DEFAULT=offline
 if [ ! -f config/Geyser-Fabric/config.yml ]; then
   cat > config/Geyser-Fabric/config.yml <<EOF
 bedrock:
@@ -157,7 +158,7 @@ bedrock:
 remote:
   address: 127.0.0.1
   port: 25565
-  auth-type: ${GEYSER_AUTH_TYPE:-offline}
+  auth-type: ${GEYSER_AUTH_TYPE:-$GEYSER_AUTH_DEFAULT}
   use-proxy-protocol: false
 floodgate-key-file: key.pem
 EOF
