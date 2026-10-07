@@ -1,0 +1,529 @@
+# yawp boxes for Keel's basin rim (cliff + 8-block buffer inside), y 58..320. Run each line from the console or RCON.
+yawp dim minecraft:overworld create local rim01 Cuboid -246 58 133 -241 320 143
+yawp local minecraft:overworld rim01 add flag break-blocks
+yawp local minecraft:overworld rim01 add flag place-blocks
+yawp local minecraft:overworld rim01 add flag explosions-blocks
+yawp local minecraft:overworld rim01 add flag ignite-explosives
+yawp local minecraft:overworld rim01 add flag place-fluids
+yawp flag local minecraft:overworld rim01 break-blocks msg set "Can't do that here. Try the mines."
+yawp flag local minecraft:overworld rim01 place-blocks msg set "Can't do that here. Try the mines."
+yawp dim minecraft:overworld create local rim02 Cuboid -248 58 144 -241 320 167
+yawp local minecraft:overworld rim02 add flag break-blocks
+yawp local minecraft:overworld rim02 add flag place-blocks
+yawp local minecraft:overworld rim02 add flag explosions-blocks
+yawp local minecraft:overworld rim02 add flag ignite-explosives
+yawp local minecraft:overworld rim02 add flag place-fluids
+yawp flag local minecraft:overworld rim02 break-blocks msg set "Can't do that here. Try the mines."
+yawp flag local minecraft:overworld rim02 place-blocks msg set "Can't do that here. Try the mines."
+yawp dim minecraft:overworld create local rim03 Cuboid -247 58 168 -241 320 191
+yawp local minecraft:overworld rim03 add flag break-blocks
+yawp local minecraft:overworld rim03 add flag place-blocks
+yawp local minecraft:overworld rim03 add flag explosions-blocks
+yawp local minecraft:overworld rim03 add flag ignite-explosives
+yawp local minecraft:overworld rim03 add flag place-fluids
+yawp flag local minecraft:overworld rim03 break-blocks msg set "Can't do that here. Try the mines."
+yawp flag local minecraft:overworld rim03 place-blocks msg set "Can't do that here. Try the mines."
+yawp dim minecraft:overworld create local rim04 Cuboid -246 58 192 -241 320 215
+yawp local minecraft:overworld rim04 add flag break-blocks
+yawp local minecraft:overworld rim04 add flag place-blocks
+yawp local minecraft:overworld rim04 add flag explosions-blocks
+yawp local minecraft:overworld rim04 add flag ignite-explosives
+yawp local minecraft:overworld rim04 add flag place-fluids
+yawp flag local minecraft:overworld rim04 break-blocks msg set "Can't do that here. Try the mines."
+yawp flag local minecraft:overworld rim04 place-blocks msg set "Can't do that here. Try the mines."
+yawp dim minecraft:overworld create local rim05 Cuboid -247 58 216 -241 320 239
+yawp local minecraft:overworld rim05 add flag break-blocks
+yawp local minecraft:overworld rim05 add flag place-blocks
+yawp local minecraft:overworld rim05 add flag explosions-blocks
+yawp local minecraft:overworld rim05 add flag ignite-explosives
+yawp local minecraft:overworld rim05 add flag place-fluids
+yawp flag local minecraft:overworld rim05 break-blocks msg set "Can't do that here. Try the mines."
+yawp flag local minecraft:overworld rim05 place-blocks msg set "Can't do that here. Try the mines."
+yawp dim minecraft:overworld create local rim06 Cuboid -247 58 240 -241 320 261
+yawp local minecraft:overworld rim06 add flag break-blocks
+yawp local minecraft:overworld rim06 add flag place-blocks
+yawp local minecraft:overworld rim06 add flag explosions-blocks
+yawp local minecraft:overworld rim06 add flag ignite-explosives
+yawp local minecraft:overworld rim06 add flag place-fluids
+yawp flag local minecraft:overworld rim06 break-blocks msg set "Can't do that here. Try the mines."
+yawp flag local minecraft:overworld rim06 place-blocks msg set "Can't do that here. Try the mines."
+yawp dim minecraft:overworld create local rim07 Cuboid -221 58 109 -217 320 119
+yawp local minecraft:overworld rim07 add flag break-blocks
+yawp local minecraft:overworld rim07 add flag place-blocks
+yawp local minecraft:overworld rim07 add flag explosions-blocks
+yawp local minecraft:overworld rim07 add flag ignite-explosives
+yawp local minecraft:overworld rim07 add flag place-fluids
+yawp flag local minecraft:overworld rim07 break-blocks msg set "Can't do that here. Try the mines."
+yawp flag local minecraft:overworld rim07 place-blocks msg set "Can't do that here. Try the mines."
+yawp dim minecraft:overworld create local rim08 Cuboid -240 58 120 -217 320 143
+yawp local minecraft:overworld rim08 add flag break-blocks
+yawp local minecraft:overworld rim08 add flag place-blocks
+yawp local minecraft:overworld rim08 add flag explosions-blocks
+yawp local minecraft:overworld rim08 add flag ignite-explosives
+yawp local minecraft:overworld rim08 add flag place-fluids
+yawp flag local minecraft:overworld rim08 break-blocks msg set "Can't do that here. Try the mines."
+yawp flag local minecraft:overworld rim08 place-blocks msg set "Can't do that here. Try the mines."
+yawp dim minecraft:overworld create local rim09 Cuboid -240 58 144 -233 320 167
+yawp local minecraft:overworld rim09 add flag break-blocks
+yawp local minecraft:overworld rim09 add flag place-blocks
+yawp local minecraft:overworld rim09 add flag explosions-blocks
+yawp local minecraft:overworld rim09 add flag ignite-explosives
+yawp local minecraft:overworld rim09 add flag place-fluids
+yawp flag local minecraft:overworld rim09 break-blocks msg set "Can't do that here. Try the mines."
+yawp flag local minecraft:overworld rim09 place-blocks msg set "Can't do that here. Try the mines."
+yawp dim minecraft:overworld create local rim10 Cuboid -240 58 168 -231 320 191
+yawp local minecraft:overworld rim10 add flag break-blocks
+yawp local minecraft:overworld rim10 add flag place-blocks
+yawp local minecraft:overworld rim10 add flag explosions-blocks
+yawp local minecraft:overworld rim10 add flag ignite-explosives
+yawp local minecraft:overworld rim10 add flag place-fluids
+yawp flag local minecraft:overworld rim10 break-blocks msg set "Can't do that here. Try the mines."
+yawp flag local minecraft:overworld rim10 place-blocks msg set "Can't do that here. Try the mines."
+yawp dim minecraft:overworld create local rim11 Cuboid -240 58 192 -232 320 215
+yawp local minecraft:overworld rim11 add flag break-blocks
+yawp local minecraft:overworld rim11 add flag place-blocks
+yawp local minecraft:overworld rim11 add flag explosions-blocks
+yawp local minecraft:overworld rim11 add flag ignite-explosives
+yawp local minecraft:overworld rim11 add flag place-fluids
+yawp flag local minecraft:overworld rim11 break-blocks msg set "Can't do that here. Try the mines."
+yawp flag local minecraft:overworld rim11 place-blocks msg set "Can't do that here. Try the mines."
+yawp dim minecraft:overworld create local rim12 Cuboid -240 58 216 -231 320 239
+yawp local minecraft:overworld rim12 add flag break-blocks
+yawp local minecraft:overworld rim12 add flag place-blocks
+yawp local minecraft:overworld rim12 add flag explosions-blocks
+yawp local minecraft:overworld rim12 add flag ignite-explosives
+yawp local minecraft:overworld rim12 add flag place-fluids
+yawp flag local minecraft:overworld rim12 break-blocks msg set "Can't do that here. Try the mines."
+yawp flag local minecraft:overworld rim12 place-blocks msg set "Can't do that here. Try the mines."
+yawp dim minecraft:overworld create local rim13 Cuboid -240 58 240 -217 320 263
+yawp local minecraft:overworld rim13 add flag break-blocks
+yawp local minecraft:overworld rim13 add flag place-blocks
+yawp local minecraft:overworld rim13 add flag explosions-blocks
+yawp local minecraft:overworld rim13 add flag ignite-explosives
+yawp local minecraft:overworld rim13 add flag place-fluids
+yawp flag local minecraft:overworld rim13 break-blocks msg set "Can't do that here. Try the mines."
+yawp flag local minecraft:overworld rim13 place-blocks msg set "Can't do that here. Try the mines."
+yawp dim minecraft:overworld create local rim14 Cuboid -237 58 264 -220 320 268
+yawp local minecraft:overworld rim14 add flag break-blocks
+yawp local minecraft:overworld rim14 add flag place-blocks
+yawp local minecraft:overworld rim14 add flag explosions-blocks
+yawp local minecraft:overworld rim14 add flag ignite-explosives
+yawp local minecraft:overworld rim14 add flag place-fluids
+yawp flag local minecraft:overworld rim14 break-blocks msg set "Can't do that here. Try the mines."
+yawp flag local minecraft:overworld rim14 place-blocks msg set "Can't do that here. Try the mines."
+yawp dim minecraft:overworld create local rim15 Cuboid -193 58 69 -193 320 71
+yawp local minecraft:overworld rim15 add flag break-blocks
+yawp local minecraft:overworld rim15 add flag place-blocks
+yawp local minecraft:overworld rim15 add flag explosions-blocks
+yawp local minecraft:overworld rim15 add flag ignite-explosives
+yawp local minecraft:overworld rim15 add flag place-fluids
+yawp flag local minecraft:overworld rim15 break-blocks msg set "Can't do that here. Try the mines."
+yawp flag local minecraft:overworld rim15 place-blocks msg set "Can't do that here. Try the mines."
+yawp dim minecraft:overworld create local rim16 Cuboid -203 58 72 -193 320 95
+yawp local minecraft:overworld rim16 add flag break-blocks
+yawp local minecraft:overworld rim16 add flag place-blocks
+yawp local minecraft:overworld rim16 add flag explosions-blocks
+yawp local minecraft:overworld rim16 add flag ignite-explosives
+yawp local minecraft:overworld rim16 add flag place-fluids
+yawp flag local minecraft:overworld rim16 break-blocks msg set "Can't do that here. Try the mines."
+yawp flag local minecraft:overworld rim16 place-blocks msg set "Can't do that here. Try the mines."
+yawp dim minecraft:overworld create local rim17 Cuboid -216 58 96 -193 320 119
+yawp local minecraft:overworld rim17 add flag break-blocks
+yawp local minecraft:overworld rim17 add flag place-blocks
+yawp local minecraft:overworld rim17 add flag explosions-blocks
+yawp local minecraft:overworld rim17 add flag ignite-explosives
+yawp local minecraft:overworld rim17 add flag place-fluids
+yawp flag local minecraft:overworld rim17 break-blocks msg set "Can't do that here. Try the mines."
+yawp flag local minecraft:overworld rim17 place-blocks msg set "Can't do that here. Try the mines."
+yawp dim minecraft:overworld create local rim18 Cuboid -216 58 120 -210 320 127
+yawp local minecraft:overworld rim18 add flag break-blocks
+yawp local minecraft:overworld rim18 add flag place-blocks
+yawp local minecraft:overworld rim18 add flag explosions-blocks
+yawp local minecraft:overworld rim18 add flag ignite-explosives
+yawp local minecraft:overworld rim18 add flag place-fluids
+yawp flag local minecraft:overworld rim18 break-blocks msg set "Can't do that here. Try the mines."
+yawp flag local minecraft:overworld rim18 place-blocks msg set "Can't do that here. Try the mines."
+yawp dim minecraft:overworld create local rim19 Cuboid -216 58 253 -193 320 263
+yawp local minecraft:overworld rim19 add flag break-blocks
+yawp local minecraft:overworld rim19 add flag place-blocks
+yawp local minecraft:overworld rim19 add flag explosions-blocks
+yawp local minecraft:overworld rim19 add flag ignite-explosives
+yawp local minecraft:overworld rim19 add flag place-fluids
+yawp flag local minecraft:overworld rim19 break-blocks msg set "Can't do that here. Try the mines."
+yawp flag local minecraft:overworld rim19 place-blocks msg set "Can't do that here. Try the mines."
+yawp dim minecraft:overworld create local rim20 Cuboid -214 58 264 -193 320 273
+yawp local minecraft:overworld rim20 add flag break-blocks
+yawp local minecraft:overworld rim20 add flag place-blocks
+yawp local minecraft:overworld rim20 add flag explosions-blocks
+yawp local minecraft:overworld rim20 add flag ignite-explosives
+yawp local minecraft:overworld rim20 add flag place-fluids
+yawp flag local minecraft:overworld rim20 break-blocks msg set "Can't do that here. Try the mines."
+yawp flag local minecraft:overworld rim20 place-blocks msg set "Can't do that here. Try the mines."
+yawp dim minecraft:overworld create local rim21 Cuboid -173 58 43 -169 320 47
+yawp local minecraft:overworld rim21 add flag break-blocks
+yawp local minecraft:overworld rim21 add flag place-blocks
+yawp local minecraft:overworld rim21 add flag explosions-blocks
+yawp local minecraft:overworld rim21 add flag ignite-explosives
+yawp local minecraft:overworld rim21 add flag place-fluids
+yawp flag local minecraft:overworld rim21 break-blocks msg set "Can't do that here. Try the mines."
+yawp flag local minecraft:overworld rim21 place-blocks msg set "Can't do that here. Try the mines."
+yawp dim minecraft:overworld create local rim22 Cuboid -192 58 48 -169 320 71
+yawp local minecraft:overworld rim22 add flag break-blocks
+yawp local minecraft:overworld rim22 add flag place-blocks
+yawp local minecraft:overworld rim22 add flag explosions-blocks
+yawp local minecraft:overworld rim22 add flag ignite-explosives
+yawp local minecraft:overworld rim22 add flag place-fluids
+yawp flag local minecraft:overworld rim22 break-blocks msg set "Can't do that here. Try the mines."
+yawp flag local minecraft:overworld rim22 place-blocks msg set "Can't do that here. Try the mines."
+yawp dim minecraft:overworld create local rim23 Cuboid -192 58 72 -181 320 95
+yawp local minecraft:overworld rim23 add flag break-blocks
+yawp local minecraft:overworld rim23 add flag place-blocks
+yawp local minecraft:overworld rim23 add flag explosions-blocks
+yawp local minecraft:overworld rim23 add flag ignite-explosives
+yawp local minecraft:overworld rim23 add flag place-fluids
+yawp flag local minecraft:overworld rim23 break-blocks msg set "Can't do that here. Try the mines."
+yawp flag local minecraft:overworld rim23 place-blocks msg set "Can't do that here. Try the mines."
+yawp dim minecraft:overworld create local rim24 Cuboid -192 58 253 -169 320 263
+yawp local minecraft:overworld rim24 add flag break-blocks
+yawp local minecraft:overworld rim24 add flag place-blocks
+yawp local minecraft:overworld rim24 add flag explosions-blocks
+yawp local minecraft:overworld rim24 add flag ignite-explosives
+yawp local minecraft:overworld rim24 add flag place-fluids
+yawp flag local minecraft:overworld rim24 break-blocks msg set "Can't do that here. Try the mines."
+yawp flag local minecraft:overworld rim24 place-blocks msg set "Can't do that here. Try the mines."
+yawp dim minecraft:overworld create local rim25 Cuboid -192 58 264 -169 320 268
+yawp local minecraft:overworld rim25 add flag break-blocks
+yawp local minecraft:overworld rim25 add flag place-blocks
+yawp local minecraft:overworld rim25 add flag explosions-blocks
+yawp local minecraft:overworld rim25 add flag ignite-explosives
+yawp local minecraft:overworld rim25 add flag place-fluids
+yawp flag local minecraft:overworld rim25 break-blocks msg set "Can't do that here. Try the mines."
+yawp flag local minecraft:overworld rim25 place-blocks msg set "Can't do that here. Try the mines."
+yawp dim minecraft:overworld create local rim26 Cuboid -168 58 42 -145 320 47
+yawp local minecraft:overworld rim26 add flag break-blocks
+yawp local minecraft:overworld rim26 add flag place-blocks
+yawp local minecraft:overworld rim26 add flag explosions-blocks
+yawp local minecraft:overworld rim26 add flag ignite-explosives
+yawp local minecraft:overworld rim26 add flag place-fluids
+yawp flag local minecraft:overworld rim26 break-blocks msg set "Can't do that here. Try the mines."
+yawp flag local minecraft:overworld rim26 place-blocks msg set "Can't do that here. Try the mines."
+yawp dim minecraft:overworld create local rim27 Cuboid -168 58 48 -145 320 54
+yawp local minecraft:overworld rim27 add flag break-blocks
+yawp local minecraft:overworld rim27 add flag place-blocks
+yawp local minecraft:overworld rim27 add flag explosions-blocks
+yawp local minecraft:overworld rim27 add flag ignite-explosives
+yawp local minecraft:overworld rim27 add flag place-fluids
+yawp flag local minecraft:overworld rim27 break-blocks msg set "Can't do that here. Try the mines."
+yawp flag local minecraft:overworld rim27 place-blocks msg set "Can't do that here. Try the mines."
+yawp dim minecraft:overworld create local rim28 Cuboid -168 58 252 -145 320 263
+yawp local minecraft:overworld rim28 add flag break-blocks
+yawp local minecraft:overworld rim28 add flag place-blocks
+yawp local minecraft:overworld rim28 add flag explosions-blocks
+yawp local minecraft:overworld rim28 add flag ignite-explosives
+yawp local minecraft:overworld rim28 add flag place-fluids
+yawp flag local minecraft:overworld rim28 break-blocks msg set "Can't do that here. Try the mines."
+yawp flag local minecraft:overworld rim28 place-blocks msg set "Can't do that here. Try the mines."
+yawp dim minecraft:overworld create local rim29 Cuboid -168 58 264 -145 320 269
+yawp local minecraft:overworld rim29 add flag break-blocks
+yawp local minecraft:overworld rim29 add flag place-blocks
+yawp local minecraft:overworld rim29 add flag explosions-blocks
+yawp local minecraft:overworld rim29 add flag ignite-explosives
+yawp local minecraft:overworld rim29 add flag place-fluids
+yawp flag local minecraft:overworld rim29 break-blocks msg set "Can't do that here. Try the mines."
+yawp flag local minecraft:overworld rim29 place-blocks msg set "Can't do that here. Try the mines."
+yawp dim minecraft:overworld create local rim30 Cuboid -144 58 32 -121 320 47
+yawp local minecraft:overworld rim30 add flag break-blocks
+yawp local minecraft:overworld rim30 add flag place-blocks
+yawp local minecraft:overworld rim30 add flag explosions-blocks
+yawp local minecraft:overworld rim30 add flag ignite-explosives
+yawp local minecraft:overworld rim30 add flag place-fluids
+yawp flag local minecraft:overworld rim30 break-blocks msg set "Can't do that here. Try the mines."
+yawp flag local minecraft:overworld rim30 place-blocks msg set "Can't do that here. Try the mines."
+yawp dim minecraft:overworld create local rim31 Cuboid -144 58 48 -121 320 61
+yawp local minecraft:overworld rim31 add flag break-blocks
+yawp local minecraft:overworld rim31 add flag place-blocks
+yawp local minecraft:overworld rim31 add flag explosions-blocks
+yawp local minecraft:overworld rim31 add flag ignite-explosives
+yawp local minecraft:overworld rim31 add flag place-fluids
+yawp flag local minecraft:overworld rim31 break-blocks msg set "Can't do that here. Try the mines."
+yawp flag local minecraft:overworld rim31 place-blocks msg set "Can't do that here. Try the mines."
+yawp dim minecraft:overworld create local rim32 Cuboid -144 58 252 -121 320 263
+yawp local minecraft:overworld rim32 add flag break-blocks
+yawp local minecraft:overworld rim32 add flag place-blocks
+yawp local minecraft:overworld rim32 add flag explosions-blocks
+yawp local minecraft:overworld rim32 add flag ignite-explosives
+yawp local minecraft:overworld rim32 add flag place-fluids
+yawp flag local minecraft:overworld rim32 break-blocks msg set "Can't do that here. Try the mines."
+yawp flag local minecraft:overworld rim32 place-blocks msg set "Can't do that here. Try the mines."
+yawp dim minecraft:overworld create local rim33 Cuboid -140 58 264 -121 320 270
+yawp local minecraft:overworld rim33 add flag break-blocks
+yawp local minecraft:overworld rim33 add flag place-blocks
+yawp local minecraft:overworld rim33 add flag explosions-blocks
+yawp local minecraft:overworld rim33 add flag ignite-explosives
+yawp local minecraft:overworld rim33 add flag place-fluids
+yawp flag local minecraft:overworld rim33 break-blocks msg set "Can't do that here. Try the mines."
+yawp flag local minecraft:overworld rim33 place-blocks msg set "Can't do that here. Try the mines."
+yawp dim minecraft:overworld create local rim34 Cuboid -119 58 28 -97 320 47
+yawp local minecraft:overworld rim34 add flag break-blocks
+yawp local minecraft:overworld rim34 add flag place-blocks
+yawp local minecraft:overworld rim34 add flag explosions-blocks
+yawp local minecraft:overworld rim34 add flag ignite-explosives
+yawp local minecraft:overworld rim34 add flag place-fluids
+yawp flag local minecraft:overworld rim34 break-blocks msg set "Can't do that here. Try the mines."
+yawp flag local minecraft:overworld rim34 place-blocks msg set "Can't do that here. Try the mines."
+yawp dim minecraft:overworld create local rim35 Cuboid -120 58 48 -97 320 71
+yawp local minecraft:overworld rim35 add flag break-blocks
+yawp local minecraft:overworld rim35 add flag place-blocks
+yawp local minecraft:overworld rim35 add flag explosions-blocks
+yawp local minecraft:overworld rim35 add flag ignite-explosives
+yawp local minecraft:overworld rim35 add flag place-fluids
+yawp flag local minecraft:overworld rim35 break-blocks msg set "Can't do that here. Try the mines."
+yawp flag local minecraft:overworld rim35 place-blocks msg set "Can't do that here. Try the mines."
+yawp dim minecraft:overworld create local rim36 Cuboid -114 58 72 -97 320 88
+yawp local minecraft:overworld rim36 add flag break-blocks
+yawp local minecraft:overworld rim36 add flag place-blocks
+yawp local minecraft:overworld rim36 add flag explosions-blocks
+yawp local minecraft:overworld rim36 add flag ignite-explosives
+yawp local minecraft:overworld rim36 add flag place-fluids
+yawp flag local minecraft:overworld rim36 break-blocks msg set "Can't do that here. Try the mines."
+yawp flag local minecraft:overworld rim36 place-blocks msg set "Can't do that here. Try the mines."
+yawp dim minecraft:overworld create local rim37 Cuboid -120 58 253 -97 320 263
+yawp local minecraft:overworld rim37 add flag break-blocks
+yawp local minecraft:overworld rim37 add flag place-blocks
+yawp local minecraft:overworld rim37 add flag explosions-blocks
+yawp local minecraft:overworld rim37 add flag ignite-explosives
+yawp local minecraft:overworld rim37 add flag place-fluids
+yawp flag local minecraft:overworld rim37 break-blocks msg set "Can't do that here. Try the mines."
+yawp flag local minecraft:overworld rim37 place-blocks msg set "Can't do that here. Try the mines."
+yawp dim minecraft:overworld create local rim38 Cuboid -120 58 264 -98 320 270
+yawp local minecraft:overworld rim38 add flag break-blocks
+yawp local minecraft:overworld rim38 add flag place-blocks
+yawp local minecraft:overworld rim38 add flag explosions-blocks
+yawp local minecraft:overworld rim38 add flag ignite-explosives
+yawp local minecraft:overworld rim38 add flag place-fluids
+yawp flag local minecraft:overworld rim38 break-blocks msg set "Can't do that here. Try the mines."
+yawp flag local minecraft:overworld rim38 place-blocks msg set "Can't do that here. Try the mines."
+yawp dim minecraft:overworld create local rim39 Cuboid -96 58 35 -87 320 47
+yawp local minecraft:overworld rim39 add flag break-blocks
+yawp local minecraft:overworld rim39 add flag place-blocks
+yawp local minecraft:overworld rim39 add flag explosions-blocks
+yawp local minecraft:overworld rim39 add flag ignite-explosives
+yawp local minecraft:overworld rim39 add flag place-fluids
+yawp flag local minecraft:overworld rim39 break-blocks msg set "Can't do that here. Try the mines."
+yawp flag local minecraft:overworld rim39 place-blocks msg set "Can't do that here. Try the mines."
+yawp dim minecraft:overworld create local rim40 Cuboid -96 58 48 -73 320 71
+yawp local minecraft:overworld rim40 add flag break-blocks
+yawp local minecraft:overworld rim40 add flag place-blocks
+yawp local minecraft:overworld rim40 add flag explosions-blocks
+yawp local minecraft:overworld rim40 add flag ignite-explosives
+yawp local minecraft:overworld rim40 add flag place-fluids
+yawp flag local minecraft:overworld rim40 break-blocks msg set "Can't do that here. Try the mines."
+yawp flag local minecraft:overworld rim40 place-blocks msg set "Can't do that here. Try the mines."
+yawp dim minecraft:overworld create local rim41 Cuboid -96 58 72 -73 320 95
+yawp local minecraft:overworld rim41 add flag break-blocks
+yawp local minecraft:overworld rim41 add flag place-blocks
+yawp local minecraft:overworld rim41 add flag explosions-blocks
+yawp local minecraft:overworld rim41 add flag ignite-explosives
+yawp local minecraft:overworld rim41 add flag place-fluids
+yawp flag local minecraft:overworld rim41 break-blocks msg set "Can't do that here. Try the mines."
+yawp flag local minecraft:overworld rim41 place-blocks msg set "Can't do that here. Try the mines."
+yawp dim minecraft:overworld create local rim42 Cuboid -83 58 96 -73 320 103
+yawp local minecraft:overworld rim42 add flag break-blocks
+yawp local minecraft:overworld rim42 add flag place-blocks
+yawp local minecraft:overworld rim42 add flag explosions-blocks
+yawp local minecraft:overworld rim42 add flag ignite-explosives
+yawp local minecraft:overworld rim42 add flag place-fluids
+yawp flag local minecraft:overworld rim42 break-blocks msg set "Can't do that here. Try the mines."
+yawp flag local minecraft:overworld rim42 place-blocks msg set "Can't do that here. Try the mines."
+yawp dim minecraft:overworld create local rim43 Cuboid -96 58 253 -73 320 263
+yawp local minecraft:overworld rim43 add flag break-blocks
+yawp local minecraft:overworld rim43 add flag place-blocks
+yawp local minecraft:overworld rim43 add flag explosions-blocks
+yawp local minecraft:overworld rim43 add flag ignite-explosives
+yawp local minecraft:overworld rim43 add flag place-fluids
+yawp flag local minecraft:overworld rim43 break-blocks msg set "Can't do that here. Try the mines."
+yawp flag local minecraft:overworld rim43 place-blocks msg set "Can't do that here. Try the mines."
+yawp dim minecraft:overworld create local rim44 Cuboid -94 58 264 -81 320 268
+yawp local minecraft:overworld rim44 add flag break-blocks
+yawp local minecraft:overworld rim44 add flag place-blocks
+yawp local minecraft:overworld rim44 add flag explosions-blocks
+yawp local minecraft:overworld rim44 add flag ignite-explosives
+yawp local minecraft:overworld rim44 add flag place-fluids
+yawp flag local minecraft:overworld rim44 break-blocks msg set "Can't do that here. Try the mines."
+yawp flag local minecraft:overworld rim44 place-blocks msg set "Can't do that here. Try the mines."
+yawp dim minecraft:overworld create local rim45 Cuboid -72 58 63 -54 320 71
+yawp local minecraft:overworld rim45 add flag break-blocks
+yawp local minecraft:overworld rim45 add flag place-blocks
+yawp local minecraft:overworld rim45 add flag explosions-blocks
+yawp local minecraft:overworld rim45 add flag ignite-explosives
+yawp local minecraft:overworld rim45 add flag place-fluids
+yawp flag local minecraft:overworld rim45 break-blocks msg set "Can't do that here. Try the mines."
+yawp flag local minecraft:overworld rim45 place-blocks msg set "Can't do that here. Try the mines."
+yawp dim minecraft:overworld create local rim46 Cuboid -72 58 72 -49 320 95
+yawp local minecraft:overworld rim46 add flag break-blocks
+yawp local minecraft:overworld rim46 add flag place-blocks
+yawp local minecraft:overworld rim46 add flag explosions-blocks
+yawp local minecraft:overworld rim46 add flag ignite-explosives
+yawp local minecraft:overworld rim46 add flag place-fluids
+yawp flag local minecraft:overworld rim46 break-blocks msg set "Can't do that here. Try the mines."
+yawp flag local minecraft:overworld rim46 place-blocks msg set "Can't do that here. Try the mines."
+yawp dim minecraft:overworld create local rim47 Cuboid -72 58 96 -49 320 108
+yawp local minecraft:overworld rim47 add flag break-blocks
+yawp local minecraft:overworld rim47 add flag place-blocks
+yawp local minecraft:overworld rim47 add flag explosions-blocks
+yawp local minecraft:overworld rim47 add flag ignite-explosives
+yawp local minecraft:overworld rim47 add flag place-fluids
+yawp flag local minecraft:overworld rim47 break-blocks msg set "Can't do that here. Try the mines."
+yawp flag local minecraft:overworld rim47 place-blocks msg set "Can't do that here. Try the mines."
+yawp dim minecraft:overworld create local rim48 Cuboid -72 58 250 -49 320 263
+yawp local minecraft:overworld rim48 add flag break-blocks
+yawp local minecraft:overworld rim48 add flag place-blocks
+yawp local minecraft:overworld rim48 add flag explosions-blocks
+yawp local minecraft:overworld rim48 add flag ignite-explosives
+yawp local minecraft:overworld rim48 add flag place-fluids
+yawp flag local minecraft:overworld rim48 break-blocks msg set "Can't do that here. Try the mines."
+yawp flag local minecraft:overworld rim48 place-blocks msg set "Can't do that here. Try the mines."
+yawp dim minecraft:overworld create local rim49 Cuboid -59 58 264 -53 320 266
+yawp local minecraft:overworld rim49 add flag break-blocks
+yawp local minecraft:overworld rim49 add flag place-blocks
+yawp local minecraft:overworld rim49 add flag explosions-blocks
+yawp local minecraft:overworld rim49 add flag ignite-explosives
+yawp local minecraft:overworld rim49 add flag place-fluids
+yawp flag local minecraft:overworld rim49 break-blocks msg set "Can't do that here. Try the mines."
+yawp flag local minecraft:overworld rim49 place-blocks msg set "Can't do that here. Try the mines."
+yawp dim minecraft:overworld create local rim50 Cuboid -48 58 83 -41 320 95
+yawp local minecraft:overworld rim50 add flag break-blocks
+yawp local minecraft:overworld rim50 add flag place-blocks
+yawp local minecraft:overworld rim50 add flag explosions-blocks
+yawp local minecraft:overworld rim50 add flag ignite-explosives
+yawp local minecraft:overworld rim50 add flag place-fluids
+yawp flag local minecraft:overworld rim50 break-blocks msg set "Can't do that here. Try the mines."
+yawp flag local minecraft:overworld rim50 place-blocks msg set "Can't do that here. Try the mines."
+yawp dim minecraft:overworld create local rim51 Cuboid -48 58 96 -31 320 119
+yawp local minecraft:overworld rim51 add flag break-blocks
+yawp local minecraft:overworld rim51 add flag place-blocks
+yawp local minecraft:overworld rim51 add flag explosions-blocks
+yawp local minecraft:overworld rim51 add flag ignite-explosives
+yawp local minecraft:overworld rim51 add flag place-fluids
+yawp flag local minecraft:overworld rim51 break-blocks msg set "Can't do that here. Try the mines."
+yawp flag local minecraft:overworld rim51 place-blocks msg set "Can't do that here. Try the mines."
+yawp dim minecraft:overworld create local rim52 Cuboid -45 58 120 -29 320 143
+yawp local minecraft:overworld rim52 add flag break-blocks
+yawp local minecraft:overworld rim52 add flag place-blocks
+yawp local minecraft:overworld rim52 add flag explosions-blocks
+yawp local minecraft:overworld rim52 add flag ignite-explosives
+yawp local minecraft:overworld rim52 add flag place-fluids
+yawp flag local minecraft:overworld rim52 break-blocks msg set "Can't do that here. Try the mines."
+yawp flag local minecraft:overworld rim52 place-blocks msg set "Can't do that here. Try the mines."
+yawp dim minecraft:overworld create local rim53 Cuboid -44 58 144 -29 320 167
+yawp local minecraft:overworld rim53 add flag break-blocks
+yawp local minecraft:overworld rim53 add flag place-blocks
+yawp local minecraft:overworld rim53 add flag explosions-blocks
+yawp local minecraft:overworld rim53 add flag ignite-explosives
+yawp local minecraft:overworld rim53 add flag place-fluids
+yawp flag local minecraft:overworld rim53 break-blocks msg set "Can't do that here. Try the mines."
+yawp flag local minecraft:overworld rim53 place-blocks msg set "Can't do that here. Try the mines."
+yawp dim minecraft:overworld create local rim54 Cuboid -38 58 168 -25 320 177
+yawp local minecraft:overworld rim54 add flag break-blocks
+yawp local minecraft:overworld rim54 add flag place-blocks
+yawp local minecraft:overworld rim54 add flag explosions-blocks
+yawp local minecraft:overworld rim54 add flag ignite-explosives
+yawp local minecraft:overworld rim54 add flag place-fluids
+yawp flag local minecraft:overworld rim54 break-blocks msg set "Can't do that here. Try the mines."
+yawp flag local minecraft:overworld rim54 place-blocks msg set "Can't do that here. Try the mines."
+yawp dim minecraft:overworld create local rim55 Cuboid -48 58 250 -25 320 263
+yawp local minecraft:overworld rim55 add flag break-blocks
+yawp local minecraft:overworld rim55 add flag place-blocks
+yawp local minecraft:overworld rim55 add flag explosions-blocks
+yawp local minecraft:overworld rim55 add flag ignite-explosives
+yawp local minecraft:overworld rim55 add flag place-fluids
+yawp flag local minecraft:overworld rim55 break-blocks msg set "Can't do that here. Try the mines."
+yawp flag local minecraft:overworld rim55 place-blocks msg set "Can't do that here. Try the mines."
+yawp dim minecraft:overworld create local rim56 Cuboid -38 58 264 -25 320 264
+yawp local minecraft:overworld rim56 add flag break-blocks
+yawp local minecraft:overworld rim56 add flag place-blocks
+yawp local minecraft:overworld rim56 add flag explosions-blocks
+yawp local minecraft:overworld rim56 add flag ignite-explosives
+yawp local minecraft:overworld rim56 add flag place-fluids
+yawp flag local minecraft:overworld rim56 break-blocks msg set "Can't do that here. Try the mines."
+yawp flag local minecraft:overworld rim56 place-blocks msg set "Can't do that here. Try the mines."
+yawp dim minecraft:overworld create local rim57 Cuboid -14 58 164 -7 320 167
+yawp local minecraft:overworld rim57 add flag break-blocks
+yawp local minecraft:overworld rim57 add flag place-blocks
+yawp local minecraft:overworld rim57 add flag explosions-blocks
+yawp local minecraft:overworld rim57 add flag ignite-explosives
+yawp local minecraft:overworld rim57 add flag place-fluids
+yawp flag local minecraft:overworld rim57 break-blocks msg set "Can't do that here. Try the mines."
+yawp flag local minecraft:overworld rim57 place-blocks msg set "Can't do that here. Try the mines."
+yawp dim minecraft:overworld create local rim58 Cuboid -24 58 168 -1 320 191
+yawp local minecraft:overworld rim58 add flag break-blocks
+yawp local minecraft:overworld rim58 add flag place-blocks
+yawp local minecraft:overworld rim58 add flag explosions-blocks
+yawp local minecraft:overworld rim58 add flag ignite-explosives
+yawp local minecraft:overworld rim58 add flag place-fluids
+yawp flag local minecraft:overworld rim58 break-blocks msg set "Can't do that here. Try the mines."
+yawp flag local minecraft:overworld rim58 place-blocks msg set "Can't do that here. Try the mines."
+yawp dim minecraft:overworld create local rim59 Cuboid -1 58 192 -1 320 192
+yawp local minecraft:overworld rim59 add flag break-blocks
+yawp local minecraft:overworld rim59 add flag place-blocks
+yawp local minecraft:overworld rim59 add flag explosions-blocks
+yawp local minecraft:overworld rim59 add flag ignite-explosives
+yawp local minecraft:overworld rim59 add flag place-fluids
+yawp flag local minecraft:overworld rim59 break-blocks msg set "Can't do that here. Try the mines."
+yawp flag local minecraft:overworld rim59 place-blocks msg set "Can't do that here. Try the mines."
+yawp dim minecraft:overworld create local rim60 Cuboid -10 58 230 -1 320 239
+yawp local minecraft:overworld rim60 add flag break-blocks
+yawp local minecraft:overworld rim60 add flag place-blocks
+yawp local minecraft:overworld rim60 add flag explosions-blocks
+yawp local minecraft:overworld rim60 add flag ignite-explosives
+yawp local minecraft:overworld rim60 add flag place-fluids
+yawp flag local minecraft:overworld rim60 break-blocks msg set "Can't do that here. Try the mines."
+yawp flag local minecraft:overworld rim60 place-blocks msg set "Can't do that here. Try the mines."
+yawp dim minecraft:overworld create local rim61 Cuboid -24 58 240 -1 320 263
+yawp local minecraft:overworld rim61 add flag break-blocks
+yawp local minecraft:overworld rim61 add flag place-blocks
+yawp local minecraft:overworld rim61 add flag explosions-blocks
+yawp local minecraft:overworld rim61 add flag ignite-explosives
+yawp local minecraft:overworld rim61 add flag place-fluids
+yawp flag local minecraft:overworld rim61 break-blocks msg set "Can't do that here. Try the mines."
+yawp flag local minecraft:overworld rim61 place-blocks msg set "Can't do that here. Try the mines."
+yawp dim minecraft:overworld create local rim62 Cuboid -24 58 264 -17 320 266
+yawp local minecraft:overworld rim62 add flag break-blocks
+yawp local minecraft:overworld rim62 add flag place-blocks
+yawp local minecraft:overworld rim62 add flag explosions-blocks
+yawp local minecraft:overworld rim62 add flag ignite-explosives
+yawp local minecraft:overworld rim62 add flag place-fluids
+yawp flag local minecraft:overworld rim62 break-blocks msg set "Can't do that here. Try the mines."
+yawp flag local minecraft:overworld rim62 place-blocks msg set "Can't do that here. Try the mines."
+yawp dim minecraft:overworld create local rim63 Cuboid 0 58 177 9 320 191
+yawp local minecraft:overworld rim63 add flag break-blocks
+yawp local minecraft:overworld rim63 add flag place-blocks
+yawp local minecraft:overworld rim63 add flag explosions-blocks
+yawp local minecraft:overworld rim63 add flag ignite-explosives
+yawp local minecraft:overworld rim63 add flag place-fluids
+yawp flag local minecraft:overworld rim63 break-blocks msg set "Can't do that here. Try the mines."
+yawp flag local minecraft:overworld rim63 place-blocks msg set "Can't do that here. Try the mines."
+yawp dim minecraft:overworld create local rim64 Cuboid 0 58 192 13 320 215
+yawp local minecraft:overworld rim64 add flag break-blocks
+yawp local minecraft:overworld rim64 add flag place-blocks
+yawp local minecraft:overworld rim64 add flag explosions-blocks
+yawp local minecraft:overworld rim64 add flag ignite-explosives
+yawp local minecraft:overworld rim64 add flag place-fluids
+yawp flag local minecraft:overworld rim64 break-blocks msg set "Can't do that here. Try the mines."
+yawp flag local minecraft:overworld rim64 place-blocks msg set "Can't do that here. Try the mines."
+yawp dim minecraft:overworld create local rim65 Cuboid 0 58 216 14 320 239
+yawp local minecraft:overworld rim65 add flag break-blocks
+yawp local minecraft:overworld rim65 add flag place-blocks
+yawp local minecraft:overworld rim65 add flag explosions-blocks
+yawp local minecraft:overworld rim65 add flag ignite-explosives
+yawp local minecraft:overworld rim65 add flag place-fluids
+yawp flag local minecraft:overworld rim65 break-blocks msg set "Can't do that here. Try the mines."
+yawp flag local minecraft:overworld rim65 place-blocks msg set "Can't do that here. Try the mines."
+yawp dim minecraft:overworld create local rim66 Cuboid 0 58 240 0 320 240
+yawp local minecraft:overworld rim66 add flag break-blocks
+yawp local minecraft:overworld rim66 add flag place-blocks
+yawp local minecraft:overworld rim66 add flag explosions-blocks
+yawp local minecraft:overworld rim66 add flag ignite-explosives
+yawp local minecraft:overworld rim66 add flag place-fluids
+yawp flag local minecraft:overworld rim66 break-blocks msg set "Can't do that here. Try the mines."
+yawp flag local minecraft:overworld rim66 place-blocks msg set "Can't do that here. Try the mines."

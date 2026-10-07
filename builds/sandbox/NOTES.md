@@ -195,6 +195,11 @@ is built where the water goes:
     /yawp dim minecraft:overworld create local keelsouth Cuboid -175 48 241 -140 320 262
     /yawp dim minecraft:overworld create local keelse    Cuboid -53 48 241 -43 320 252
     Run cavern:build27 with them (pit fills, see adventure/keel_loot/).
+    Keel's basin rim (2026-10-07): run cavern:build32 (the cliff, adventure/basin/)
+    with its chunks loaded (forceload takes at most 256 chunks per command:
+    load x -280..-121 and -120..50, z 10..305 separately), then every line of
+    adventure/basin/rim_regions.txt (66 boxes rim01..rim66: break, place,
+    explosions, ignite, place-fluids). yawp names cannot contain underscores.
       (flags break-blocks, place-blocks, explosions-blocks; msg "The Last Chance is closed.")
     The Last Chance: run cavern:build24 first, then npc_talk:place (the build clears
     the forecourt, which holds the bouncer's button and sign).

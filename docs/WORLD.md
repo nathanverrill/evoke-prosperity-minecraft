@@ -157,6 +157,13 @@ vaults hidden inside. The train is retired: its pads are gone and the
 fake black-lined tunnel portal north of the lot is filled back into the
 hill.
 
+**Keel is a basin** (v32, `adventure/basin/`) — a protected sheer face
+at least 7 blocks high rings the valley floor, so no surface route leads
+out; the stream from Halyard is dammed at the rim. The ways out are
+underground: the Hall's service lift to Halyard, or Freetown's bubble
+tube and Oasis lift. A walking check from spawn (with sprint-jumps) finds
+no way over and every place in town still reachable.
+
 ## Traversal (sandbox)
 
 The original CB teleports are replaced by free `transit` pads: Halyard
