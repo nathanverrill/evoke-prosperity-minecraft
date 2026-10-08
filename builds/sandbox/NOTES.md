@@ -15,6 +15,8 @@ Build-specific points:
 - The Nether is closed by the world's gamerule
   `allow_entering_nether_using_portals=false`, stored in the save; 26.2
   ignores `allow-nether`. The End portal is left open on purpose.
+- Bi11bot's booth opened (2026-10-08, cavern:build43): the iron-bar
+  window is gone; he stands in an open alcove.
 - No carts (2026-10-08, cavern:build42): the way down from the lift house
   is a walk, stairs and a ramp to the Hall. The rails, carts, buttons and
   cart stations are gone; nothing needs setting up on a new world.

@@ -171,8 +171,11 @@ again. They never let it run for long." when it stops); the service-lift booth i
 pump room reads HALYARD ↑. The Measure is the lake vault's spyglass,
 renamed THE MEASURE — A. PHANTUM: a discovery, never a requirement.
 
-**Bi11bot** stands in a copper booth in Adrian's workshop: iron-bar
-window, his button and name sign beside it (like the market stalls). He
+**Bi11bot** stands in an open copper alcove in Adrian's workshop, in
+front of his charging column, his button and name sign beside him. (The
+alcove had an iron-bar window like the market stalls until cavern:build43;
+he trades nothing, and on him it read as a cell. He is NoAI and
+Invulnerable, so nothing holds him.) He
 talks only about the way down: the lift house west of the workshop, the
 water, the Measure. Pressed without Adrian's chip he bleeps and says
 he needs it; the chip (The Chip, an echo shard) waits in the workshop

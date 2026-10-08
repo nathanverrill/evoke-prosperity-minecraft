@@ -92,3 +92,13 @@ H = ["# v41: holes by the house filled; Hall signs to the Salt Works and Freetow
 (ROOT / "server/datapacks/cavern/data/cavern/function/build41.mcfunction").write_text("\n".join(H) + "\n")
 print("build41:", len(H), "commands")
 
+
+# v43: Bi11bot's booth opened. The iron-bar window came from the market
+# stalls, whose traders serve through one; Bi11bot trades nothing, and on
+# him the bars read as a cell. He is NoAI and Invulnerable, so nothing
+# needs to hold him: the window goes, and he stands in an open copper
+# alcove in front of his charging column.
+B = ["# v43: Bi11bot's booth opened: no bars (adventure/mines_way/generate.py)",
+     "fill -101 65 150 -101 66 150 minecraft:air replace minecraft:iron_bars"]
+(ROOT / "server/datapacks/cavern/data/cavern/function/build43.mcfunction").write_text("\n".join(B) + "\n")
+print("build43:", len(B), "commands")
