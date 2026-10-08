@@ -15,6 +15,11 @@ Build-specific points:
 - The Nether is closed by the world's gamerule
   `allow_entering_nether_using_portals=false`, stored in the save; 26.2
   ignores `allow-nether`. The End portal is left open on purpose.
+- basin_qol overlay stripped to the yawp fallback (2026-10-08): the
+  mines void-rescue teleport box, no-fall-damage box, pickaxe repair
+  station and the bridge's Keel quest scoreboards are gone. Nothing in
+  the sandbox moves, heals or flags a player except the transit pads and
+  the first-join spawn.
 - Bi11bot's booth opened (2026-10-08, cavern:build43): the iron-bar
   window is gone; he stands in an open alcove.
 - No carts (2026-10-08, cavern:build42): the way down from the lift house
