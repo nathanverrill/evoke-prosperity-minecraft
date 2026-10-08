@@ -74,6 +74,9 @@ orphans whitelist entries and playerdata — empty `whitelist.json` first
 (entries dedupe on *name*, so a stale entry silently blocks its
 replacement).
 
+The template also sets `log-ips=false`: the join log records name, UUID
+and time, never the connecting address, so no personal data is logged.
+
 ## Ports
 
 - `25565/tcp` — Java

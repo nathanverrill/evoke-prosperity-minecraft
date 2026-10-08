@@ -25,4 +25,7 @@ broadcast-rcon-to-ops=false
 white-list=__WHITE_LIST__
 enforce-whitelist=__ENFORCE_WHITELIST__
 enforce-secure-profile=__ENFORCE_SECURE_PROFILE__
+# No connecting addresses in the log: the join line then holds name, UUID and
+# time only, so the log carries no personal data (the stakeholder brief says so).
+log-ips=false
 pause-when-empty-seconds=__PAUSE_WHEN_EMPTY_SECONDS__
