@@ -47,3 +47,9 @@ World saves are deliberately **not** in this repo (700MB+); see
   walking ramp to the Hall.
 - Remaining: world border, full Bedrock playtest of the story chain,
   the Apex rehearsal, the sign pass.
+- Build moderation (noted 2026-10-08): add the Ledger mod (Fabric block
+  logging: who placed/broke what, where, when; per-player rollback), then
+  a small sidecar that groups recent placements into builds, projects each
+  to top/side silhouettes, asks a vision model whether it reads as text or
+  an obscene shape, and posts flags (gamertag, coords, thumbnail) to staff.
+  Flag only, never block; also surfaces griefing (breaking others' blocks).
