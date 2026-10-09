@@ -5,37 +5,42 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "minecraft:soul_lantern",
+          "name": "minecraft:clock",
           "functions": [
             {
               "function": "minecraft:set_name",
               "entity": "this",
               "name": {
-                "text": "Adrian's Lamp",
+                "text": "The Measure",
                 "italic": false,
-                "color": "aqua"
+                "color": "dark_aqua"
               }
             },
             {
               "function": "minecraft:set_lore",
+              "mode": "replace_all",
               "entity": "this",
               "lore": [
-                {
-                  "text": "It still burns.",
-                  "color": "gray",
-                  "italic": false
-                },
                 {
                   "text": "A. PHANTUM",
                   "color": "gray",
                   "italic": false
+                },
+                {
+                  "text": "It reads what the gauges will not.",
+                  "color": "gray",
+                  "italic": true
+                },
+                {
+                  "text": "Halyard opens for whoever carries it.",
+                  "color": "dark_aqua",
+                  "italic": false
                 }
-              ],
-              "mode": "replace_all"
+              ]
             },
             {
               "function": "minecraft:set_custom_data",
-              "tag": "{adrian_lamp:1b}"
+              "tag": "{measure:1b}"
             }
           ]
         }

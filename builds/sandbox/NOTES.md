@@ -178,9 +178,11 @@ One-time build per world, chunks loaded (each box is under 256 chunks):
     /function npc_talk:place             # the three traders and their buttons
     /forceload remove (the same four boxes)
 
-The quest vault (Adrian's Lamp) is placed by hub/build_0 at (211,-47,249)
-inside the geode; its loot table is cavern:adrian_lamp. Bi11bot gives the
-trial key at activation and completes the quest on his button.
+The quest vault (The Measure, a clock) is placed by hub/build_0 at
+(211,-47,249) inside the geode; its loot table is cavern:the_measure.
+Bi11bot gives the trial key at activation and completes the quest on his
+button. Halyard's box above y 88 turns back anyone without the Measure
+(story tick); give staff the tag: `/tag <name> add halyard_pass`.
 
 Protect the waterworks, the pipe and the rise (the halls stay diggable):
 

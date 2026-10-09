@@ -87,4 +87,6 @@ execute if block -92 65 149 minecraft:lectern[has_book=false] run function story
 execute if block -46 -39 -91 minecraft:lectern[has_book=false] run function cavern:build16
 execute if block 52 93 96 minecraft:lectern[has_book=false] run function cavern:build19
 
+# --- Halyard's gate: the city (its box above y 88) is for whoever carries the Measure; staff carry the halyard_pass tag ---
+execute as @a[x=-45,y=88,z=50,dx=160,dy=232,dz=142,tag=!halyard_pass] unless items entity @s container.* minecraft:clock[minecraft:custom_data~{measure:1b}] run function story:halyard_gate
 schedule function story:tick 2t replace

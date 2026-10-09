@@ -173,8 +173,8 @@ no way over and every place in town still reachable.
 Adrian's Measure, then to Halyard. The pump lever reads OPEN KEEL WATER while it
 lasts ("Water is flowing. Get what you can." while it runs; "Shut off
 again. They never let it run for long." when it stops); the service-lift booth in the
-pump room reads HALYARD ↑. The Measure is the lake vault's spyglass,
-renamed THE MEASURE — A. PHANTUM: a discovery, never a requirement.
+pump room reads HALYARD ↑. The Measure is the geode vault's clock (see
+the quest below): since 2026-10-08 it is the key to Halyard.
 
 **Bi11bot** stands in an open copper alcove in Adrian's workshop, in
 front of his charging column, his button and name sign beside him. (The
@@ -222,16 +222,21 @@ the big cavern; everything else hangs off it.
   Each has a mother lode, lantern posts, pools, dripstone and a loaded
   chest minecart. The gallery, the pipe and the rise are yawp-protected
   (`waterworks`, `keelpipe`, `halyardrise`); the halls are not.
-- **The quest: Adrian's Lamp** (2026-10-08). When Bi11bot wakes (the chip
-  press, story:activate) he also hands over a trial key and the quest: the
-  lamp is locked in the deepest hall off Freetown, inside the crystal. The
-  vault at the heart of the Glitter Drop's geode `(211,-47,249)` opens for
-  the key once per player (vault blocks track who has been paid) and gives
-  Adrian's Lamp, a named soul lantern (`cavern:adrian_lamp`, custom data
-  `adrian_lamp:1b`). Pressing Bi11bot's button while carrying it runs
-  story:lamp_return once: three lines, a LAMP BEARER title, a firework,
-  the `story_lamp` tag. The player keeps the lamp. `story:reset` clears
-  the tag, the keys and the lamps.
+- **The quest: The Measure** (2026-10-08). When Bi11bot wakes (the chip
+  press, story:activate) he hands over a trial key: the Measure is locked
+  inside the crystal at the bottom of the Glitter Drop. The vault at the
+  heart of the geode `(211,-47,249)` opens for the key once per player
+  (vault blocks track who has been paid) and gives The Measure: a clock,
+  the gauge, named in dark aqua with the lore "A. PHANTUM / It reads what
+  the gauges will not / Halyard opens for whoever carries it" (loot table
+  `cavern:the_measure`, custom data `measure:1b`). Pressing Bi11bot's
+  button while carrying it runs story:measure_return once: three lines, a
+  THE MEASURE title, a firework, the `story_measure` tag. **Halyard's
+  gate:** the story tick turns back any player inside Halyard's box above
+  y 88 who does not carry the Measure (story:halyard_gate: teleport to the
+  Waterworks lot, one line); staff carry the `halyard_pass` tag. The lake
+  vault's spyglass is now "Adrian's Glass". `story:reset` clears the tag,
+  the keys and the Measures.
 - **Traders** (npc_talk, wandering-trader costume, fixed, button to talk,
   click to trade): Odalys Mar on the Halyard plaza by the service lift
   (salt and stone: Freetown building materials, buys copper); Tamsin

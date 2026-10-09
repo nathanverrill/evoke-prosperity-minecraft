@@ -174,7 +174,7 @@
               "function": "minecraft:set_name",
               "target": "item_name",
               "name": {
-                "text": "THE MEASURE — A. PHANTUM"
+                "text": "Adrian's Glass"
               }
             },
             {
@@ -182,7 +182,7 @@
               "mode": "replace_all",
               "lore": [
                 {
-                  "text": "Eleven years of readings. The record disagreed.",
+                  "text": "He looked a long way.",
                   "color": "gray",
                   "italic": false
                 }

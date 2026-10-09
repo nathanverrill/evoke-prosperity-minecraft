@@ -445,9 +445,9 @@ for _ in range(14):
 for (ax, ay, az, face) in ((gx, gy-4, gz, "up"), (gx+1, gy-4, gz+1, "up"), (gx-1, gy-4, gz-1, "up"), (gx, gy+4, gz, "down"), (gx+2, gy, gz-3, "south")):
     build.append(f"setblock {ax} {ay} {az} minecraft:amethyst_cluster[facing={face}]")
 build.append(f"fill {gx-8} {gy-3} {gz} {gx-4} {gy-1} {gz} minecraft:air")   # a way in from the hall side
-# Adrian's Lamp: the quest vault at the heart of the geode, once per player, opened by the key Bi11bot gives
+# The Measure: the quest vault at the heart of the geode, once per player, opened by the key Bi11bot gives
 build.append(f"setblock {gx} {gy-4} {gz} minecraft:amethyst_block")
-build.append(f'setblock {gx} {gy-3} {gz} minecraft:vault{{config:{{key_item:{{id:"minecraft:trial_key",count:1}},loot_table:"cavern:adrian_lamp"}}}}')
+build.append(f'setblock {gx} {gy-3} {gz} minecraft:vault{{config:{{key_item:{{id:"minecraft:trial_key",count:1}},loot_table:"cavern:the_measure"}}}}')
 build.append(f"setblock {gx} {gy-2} {gz} minecraft:air")
 build.append(f"setblock {gx+1} {gy-3} {gz+1} minecraft:soul_lantern[hanging=false]")
 build.append(f"setblock {gx-1} {gy-3} {gz-1} minecraft:soul_lantern[hanging=false]")
