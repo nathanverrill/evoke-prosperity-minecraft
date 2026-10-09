@@ -51,6 +51,16 @@ World saves are deliberately **not** in this repo (700MB+); see
   signs remain.
 - ~~Freetown as the hub~~ DONE 2026-10-08: the Keel Waterworks drop, the
   Halyard swim-pipe, three mining halls, three traders (`adventure/hub/`).
+- Wellspring (noted 2026-10-09): the mirror town at +648x is renamed
+  Wellspring (was Ghost Keel) and is the end of the win path (Keel: the
+  Measure; Halyard: the Schematic; Oasis: the Conduit; Wellspring: ring the
+  bell with all three, PROSPERITY). Under Wellspring, not yet carved: a
+  cave system with the awe of the great Vietnamese caves (Son Doong, Hang
+  En): giant skylight openings with daylight pouring in, a jungle growing
+  on the cave floor under the openings, waterfalls off the rim into pools,
+  a river, cloud-high ceilings, a cave within the cave. The design brief
+  and the opening re-siting (mine entrance by the casino, the apartment
+  in the far block, the beacon) are in the Opening and Win Path doc.
 - Build moderation (noted 2026-10-08): add the Ledger mod (Fabric block
   logging: who placed/broke what, where, when; per-player rollback), then
   a small sidecar that groups recent placements into builds, projects each
