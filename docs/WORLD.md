@@ -104,6 +104,11 @@ only Halyard and leaves Keel free to build.
 | Ritual shrine | `(35-43,142-151,497-505)`; pedestal `(39,146,501)` | easter egg |
 | Admin teleport hub | `(575-576,74,113-121)` | `tag=admin` + `/trigger tphub` |
 | Mirror town (east) | Keel duplicated at ~+648x | |
+| Keel Waterworks | `(-6..6,64,208..216)`; drop `(-3..-1,211..213)`; column `(-5,212)` | the way down; the pipe mouth `(2..4,65,211)` |
+| Halyard pipe kiosk | `(-27..-21,91,111..118)`; rise `(-24,114)`; drop `(-25..-24,116..117)` | west terrace, beside the plaza path |
+| Copper Gallery | mouth `(283,-43,150)`; hall `x 302..378, z 122..178` | copper, iron, gold, redstone |
+| Deep Seam | mouth `(160,-43,7)`; hall `x 125..205, z -75..-15` | coal, iron, lapis, redstone, gold |
+| Glitter Drop | mouth `(180,-41,211)`; hall `x 149..221, z 229..281`; geode `(211,-44,249)` | diamond, emerald, lapis, amethyst |
 
 ## The sandbox journey (2026-10-06)
 
@@ -185,6 +190,41 @@ counts in the main inventory or the off-hand. Adrian's front door
 (-91,65,154) has PHANTUM over it; the "Mines" signs that stood by the
 house are gone (the one further west, toward the lift house, stays),
 and the holes beside it (the old ramp's pit) are filled (cavern:build41).
+
+## Freetown is the hub (2026-10-08, `adventure/hub/`)
+
+The way down from Keel is one drop, and the first thing underground is
+the big cavern; everything else hangs off it.
+
+- **Keel Waterworks** `(-6..6, 64, 208..216)`: a copper well house on the
+  andesite lot east of spawn. A 3x3 drop shaft (`-3..-1, 211..213`) falls
+  110 blocks into a pool; a soul-sand bubble column at `(-5, 212)` lifts
+  you back to the lot. From the pool a lit gallery runs to Freetown's
+  south-west shore, arriving at `(75, -44, 183)`.
+- **The Halyard pipe**: a glass pipe you swim, water two deep (y 63-64)
+  with air above, from the well house north under the hillside along
+  `x 2..4` to `z 113`, then west along `z 113..117` to a cistern under
+  Halyard's west terrace. A bubble column at `(-24, 114)` rises into a
+  copper kiosk on the terrace `(-27..-21, 91, 111..118)` beside the plaza
+  path; the 2x2 drop at `(-25..-24, 116..117)` falls back into the
+  cistern. Deep Breath potions (Hollis Dray, Ghost Keel) make it easy.
+- **Three mining halls** off Freetown's rim, outside every protected
+  region, each signposted at its shore mouth:
+  the Copper Gallery (east, mouth `(283,-43,150)`, hall x 302..378,
+  z 122..178, copper and iron, some gold and redstone); the Deep Seam
+  (north, mouth `(160,-43,7)`, z -75..-15, coal, iron, lapis, redstone,
+  gold); the Glitter Drop (south, mouth `(180,-41,211)`, z 229..281,
+  diamond, emerald, lapis, and an amethyst geode at `(211,-44,249)`).
+  Each has a mother lode, lantern posts, pools, dripstone and a loaded
+  chest minecart. The gallery, the pipe and the rise are yawp-protected
+  (`waterworks`, `keelpipe`, `halyardrise`); the halls are not.
+- **Traders** (npc_talk, wandering-trader costume, fixed, button to talk,
+  click to trade): Odalys Mar on the Halyard plaza by the service lift
+  (salt and stone: Freetown building materials, buys copper); Tamsin
+  Reel at the Freetown ruin (water carrier: water, light, bread, tools,
+  buys ore); Hollis Dray on the Ghost Keel square (keeps the well:
+  saplings, bone meal, moss, Deep Breath). Natural wandering traders and
+  their llamas are removed on the tick.
 
 ## Traversal (sandbox)
 

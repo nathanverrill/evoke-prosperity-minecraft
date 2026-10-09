@@ -20,4 +20,13 @@ scoreboard players set #n rot_fredster 5
 scoreboard objectives add rot_bouncer dummy
 scoreboard objectives add talked_bouncer dummy
 scoreboard players set #n rot_bouncer 7
+scoreboard objectives add rot_saltmar dummy
+scoreboard objectives add talked_saltmar dummy
+scoreboard players set #n rot_saltmar 3
+scoreboard objectives add rot_carrier dummy
+scoreboard objectives add talked_carrier dummy
+scoreboard players set #n rot_carrier 3
+scoreboard objectives add rot_wellkeep dummy
+scoreboard objectives add talked_wellkeep dummy
+scoreboard players set #n rot_wellkeep 3
 schedule function npc_talk:tick 2t replace

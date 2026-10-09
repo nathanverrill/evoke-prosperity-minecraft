@@ -1,392 +1,611 @@
 {
-  "billbot": {
-    "lines": [
-      "The way down starts at the lift house, west of here past the houses. A long ramp goes all the way to the Hall.",
-      "Follow the water. The pump room at Site 6 shows you where it goes.",
-      "The Measure is still down there. Adrian kept it near the water."
+ "billbot": {
+  "lines": [
+   "The way down starts at the lift house, west of here past the houses. A long ramp goes all the way to the Hall.",
+   "Follow the water. The pump room at Site 6 shows you where it goes.",
+   "The Measure is still down there. Adrian kept it near the water."
+  ],
+  "sign": "Adrian's helper"
+ },
+ "jim": {
+  "greeting": "Back from the deep works. Tired. The coal's down there if you want it -- mind, Alpha charges you to sell it back.",
+  "lines": [
+   "The lift still runs. More than I can say for half this town.",
+   "Watch the drops in the old rooms. The floors were never honest.",
+   "Found a cavern under the mines once. Lights I couldn't explain. Never told the foreman."
+  ]
+ },
+ "beth": {
+  "greeting": "Mind the walls -- half this town is older than it looks.",
+  "lines": [
+   "They say there's a town out past the mountain with water in the streets. Imagine that.",
+   "If you build, build outside the old blocks. Keel stays as it was.",
+   "Kids dig all day out past the walls. Better than the shifts, if you ask me."
+  ]
+ },
+ "chuzz": {
+  "greeting": "Tools, torches, scrap. If you're looking for the Phantum place, head west toward the old cutting. Sandstone house.",
+  "lines": [
+   "Alex Phantum? Clever kid. Fixed a pump with junk I wouldn't sell.",
+   "If it looks valuable, someone from Oasis probably owns it.",
+   "Salvaged tools, fair prices. Fair-ish."
+  ],
+  "trades": [
+   [
+    "emerald",
+    2,
+    "iron_pickaxe",
+    1
+   ],
+   [
+    "emerald",
+    1,
+    "iron_shovel",
+    1
+   ],
+   [
+    "emerald",
+    1,
+    "iron_axe",
+    1
+   ],
+   [
+    "emerald",
+    1,
+    "shears",
+    1
+   ]
+  ],
+  "display": "Mateo Reed",
+  "sign": "salvage & tools"
+ },
+ "ethan": {
+  "greeting": "Food, lanterns, whatever made it down the mountain this week. If you're wandering, there's an old casino south of here. Can't go inside anymore, but Vinnie still sells whatever people left behind.",
+  "lines": [
+   "There's plenty of water up in Oasis, apparently. Funny how little of it makes it down here.",
+   "Credits don't go far down here. Everything costs more than the sign says.",
+   "Heading into the mines? Take food. And bring a friend.",
+   "Soup of the day is whatever was soup yesterday."
+  ],
+  "trades": [
+   [
+    "emerald",
+    1,
+    "bread",
+    8
+   ],
+   [
+    "emerald",
+    1,
+    "baked_potato",
+    6
+   ],
+   [
+    "emerald",
+    1,
+    "cookie",
+    12
+   ],
+   [
+    "emerald",
+    1,
+    "torch",
+    16
+   ],
+   [
+    "emerald",
+    1,
+    "bucket",
+    1
+   ],
+   [
+    "emerald",
+    1,
+    "lantern",
+    2
+   ]
+  ],
+  "display": "Lucia Doss",
+  "sign": "food & water"
+ },
+ "fredster": {
+  "greeting": "Used to work the mines. Lift house is west if you're feeling brave. I'd take food.",
+  "lines": [
+   "Nobody owns the deep caves. There's a town down there with no rent and no Alpha. Just bring a light.",
+   "Apparently I'm still responsible for my debts, though.",
+   "They sealed the old workings years ago. Still hear machinery down there sometimes.",
+   "If anyone asks, I'm actively seeking employment. Very actively.",
+   "See that city up the mountain? That's where all my money went."
+  ],
+  "trades": [
+   [
+    "oak_log",
+    16,
+    "emerald",
+    1
+   ],
+   [
+    "spruce_log",
+    16,
+    "emerald",
+    1
+   ],
+   [
+    "cobblestone",
+    32,
+    "emerald",
+    1
+   ],
+   [
+    "coal",
+    16,
+    "emerald",
+    1
+   ],
+   [
+    "raw_copper",
+    16,
+    "emerald",
+    1
+   ],
+   [
+    "raw_iron",
+    8,
+    "emerald",
+    1
+   ],
+   [
+    "raw_gold",
+    4,
+    "emerald",
+    1
+   ],
+   [
+    "diamond",
+    1,
+    "emerald",
+    4
+   ],
+   [
+    "emerald",
+    1,
+    "ladder",
+    8
+   ],
+   [
+    "emerald",
+    1,
+    "lantern",
+    2
+   ]
+  ],
+  "sign": "buys logs & ore"
+ },
+ "bouncer": {
+  "display": "Vinnie",
+  "sign": "the bouncer",
+  "greeting": "Doors are shut. Shop's still open. People left some very strange things behind.",
+  "lines": [
+   "Adrian Phantum? Sure I knew him. Sat at those tables like the next hand was going to change his life.",
+   "Didn't work out too well for the casino either.",
+   "The Last Chance. Best casino in Keel. Only casino in Keel, actually. We're closed.",
+   "I asked his kid, Alex, if luck runs in the family. Kid said he got the debt instead.",
+   "People came in with credits and left with regrets. Now I sell what they forgot to take home.",
+   "Sorry, no entry. Management's orders. Management disappeared years ago, but nobody's canceled the orders.",
+   "The house always wins. Except this one, apparently."
+  ],
+  "trades": [
+   {
+    "buy": [
+     "emerald_block",
+     64
     ],
-    "sign": "Adrian's helper"
-  },
-  "jim": {
-    "greeting": "Back from the deep works. Tired. The coal's down there if you want it -- mind, Alpha charges you to sell it back.",
-    "lines": [
-      "The lift still runs. More than I can say for half this town.",
-      "Watch the drops in the old rooms. The floors were never honest.",
-      "Found a cavern under the mines once. Lights I couldn't explain. Never told the foreman."
+    "sell": [
+     "diamond",
+     1
+    ],
+    "buyB": [
+     "emerald_block",
+     64
+    ],
+    "name": "The Lucky Diamond",
+    "lore": "Lucky for somebody."
+   },
+   {
+    "buy": [
+     "emerald_block",
+     64
+    ],
+    "sell": [
+     "emerald_block",
+     1
+    ],
+    "buyB": [
+     "emerald_block",
+     64
+    ],
+    "name": "The House's Cut",
+    "lore": "Worth every emerald. Every single one."
+   },
+   {
+    "buy": [
+     "emerald_block",
+     48
+    ],
+    "sell": [
+     "gold_block",
+     1
+    ],
+    "name": "Priceless Casino Souvenir",
+    "lore": "Genuine. Probably."
+   },
+   {
+    "buy": [
+     "emerald_block",
+     64
+    ],
+    "sell": [
+     "dirt",
+     1
+    ],
+    "name": "Floor Sample",
+    "lore": "From the VIP lounge."
+   },
+   {
+    "buy": [
+     "emerald",
+     1
+    ],
+    "sell": [
+     "stick",
+     1
+    ],
+    "name": "Walking Stick",
+    "lore": "Someone left without it."
+   },
+   {
+    "buy": [
+     "emerald",
+     1
+    ],
+    "sell": [
+     "bowl",
+     1
+    ],
+    "name": "Last Meal",
+    "lore": "Licked clean."
+   },
+   {
+    "buy": [
+     "emerald",
+     1
+    ],
+    "sell": [
+     "stone_button",
+     1
+    ],
+    "name": "Lucky Button",
+    "lore": "Pressed it every hand. Never helped."
+   },
+   {
+    "buy": [
+     "emerald",
+     1
+    ],
+    "sell": [
+     "string",
+     1
+    ],
+    "name": "Family Heirloom",
+    "lore": "Bet it all. This came back."
+   },
+   {
+    "buy": [
+     "emerald",
+     1
+    ],
+    "sell": [
+     "paper",
+     1
+    ],
+    "name": "Sure Thing",
+    "lore": "It was not."
+   },
+   {
+    "buy": [
+     "emerald",
+     1
+    ],
+    "sell": [
+     "firework_rocket",
+     3
+    ],
+    "components": {
+     "minecraft:fireworks": "{flight_duration:1,explosions:[{shape:\"large_ball\",colors:[I;16766720,16711935],has_twinkle:true}]}"
+    }
+   },
+   {
+    "buy": [
+     "emerald",
+     1
+    ],
+    "sell": [
+     "cookie",
+     6
     ]
-  },
-  "beth": {
-    "greeting": "Mind the walls -- half this town is older than it looks.",
-    "lines": [
-      "They say there's a town out past the mountain with water in the streets. Imagine that.",
-      "If you build, build outside the old blocks. Keel stays as it was.",
-      "Kids dig all day out past the walls. Better than the shifts, if you ask me."
+   },
+   {
+    "buy": [
+     "emerald",
+     2
+    ],
+    "sell": [
+     "cake",
+     1
     ]
-  },
-  "chuzz": {
-    "greeting": "Tools, torches, scrap. If you're looking for the Phantum place, head west toward the old cutting. Sandstone house.",
-    "lines": [
-      "Alex Phantum? Clever kid. Fixed a pump with junk I wouldn't sell.",
-      "If it looks valuable, someone from Oasis probably owns it.",
-      "Salvaged tools, fair prices. Fair-ish."
+   },
+   {
+    "buy": [
+     "emerald",
+     1
     ],
-    "trades": [
-      [
-        "emerald",
-        2,
-        "iron_pickaxe",
-        1
-      ],
-      [
-        "emerald",
-        1,
-        "iron_shovel",
-        1
-      ],
-      [
-        "emerald",
-        1,
-        "iron_axe",
-        1
-      ],
-      [
-        "emerald",
-        1,
-        "shears",
-        1
-      ]
+    "sell": [
+     "ochre_froglight",
+     4
     ],
-    "display": "Mateo Reed",
-    "sign": "salvage & tools"
-  },
-  "ethan": {
-    "greeting": "Food, lanterns, whatever made it down the mountain this week. If you're wandering, there's an old casino south of here. Can't go inside anymore, but Vinnie still sells whatever people left behind.",
-    "lines": [
-      "There's plenty of water up in Oasis, apparently. Funny how little of it makes it down here.",
-      "Credits don't go far down here. Everything costs more than the sign says.",
-      "Heading into the mines? Take food. And bring a friend.",
-      "Soup of the day is whatever was soup yesterday."
+    "name": "Marquee Light"
+   },
+   {
+    "buy": [
+     "emerald",
+     1
     ],
-    "trades": [
-      [
-        "emerald",
-        1,
-        "bread",
-        8
-      ],
-      [
-        "emerald",
-        1,
-        "baked_potato",
-        6
-      ],
-      [
-        "emerald",
-        1,
-        "cookie",
-        12
-      ],
-      [
-        "emerald",
-        1,
-        "torch",
-        16
-      ],
-      [
-        "emerald",
-        1,
-        "bucket",
-        1
-      ],
-      [
-        "emerald",
-        1,
-        "lantern",
-        2
-      ]
+    "sell": [
+     "pearlescent_froglight",
+     4
     ],
-    "display": "Lucia Doss",
-    "sign": "food & water"
-  },
-  "fredster": {
-    "greeting": "Used to work the mines. Lift house is west if you're feeling brave. I'd take food.",
-    "lines": [
-      "Nobody owns the deep caves. There's a town down there with no rent and no Alpha. Just bring a light.",
-      "Apparently I'm still responsible for my debts, though.",
-      "They sealed the old workings years ago. Still hear machinery down there sometimes.",
-      "If anyone asks, I'm actively seeking employment. Very actively.",
-      "See that city up the mountain? That's where all my money went."
+    "name": "Marquee Light"
+   },
+   {
+    "buy": [
+     "emerald",
+     3
     ],
-    "trades": [
-      [
-        "oak_log",
-        16,
-        "emerald",
-        1
-      ],
-      [
-        "spruce_log",
-        16,
-        "emerald",
-        1
-      ],
-      [
-        "cobblestone",
-        32,
-        "emerald",
-        1
-      ],
-      [
-        "coal",
-        16,
-        "emerald",
-        1
-      ],
-      [
-        "raw_copper",
-        16,
-        "emerald",
-        1
-      ],
-      [
-        "raw_iron",
-        8,
-        "emerald",
-        1
-      ],
-      [
-        "raw_gold",
-        4,
-        "emerald",
-        1
-      ],
-      [
-        "diamond",
-        1,
-        "emerald",
-        4
-      ],
-      [
-        "emerald",
-        1,
-        "ladder",
-        8
-      ],
-      [
-        "emerald",
-        1,
-        "lantern",
-        2
-      ]
-    ],
-    "sign": "buys logs & ore"
-  },
-  "bouncer": {
-    "display": "Vinnie",
-    "sign": "the bouncer",
-    "greeting": "Doors are shut. Shop's still open. People left some very strange things behind.",
-    "lines": [
-      "Adrian Phantum? Sure I knew him. Sat at those tables like the next hand was going to change his life.",
-      "Didn't work out too well for the casino either.",
-      "The Last Chance. Best casino in Keel. Only casino in Keel, actually. We're closed.",
-      "I asked his kid, Alex, if luck runs in the family. Kid said he got the debt instead.",
-      "People came in with credits and left with regrets. Now I sell what they forgot to take home.",
-      "Sorry, no entry. Management's orders. Management disappeared years ago, but nobody's canceled the orders.",
-      "The house always wins. Except this one, apparently."
-    ],
-    "trades": [
-      {
-        "buy": [
-          "emerald_block",
-          64
-        ],
-        "sell": [
-          "diamond",
-          1
-        ],
-        "buyB": [
-          "emerald_block",
-          64
-        ],
-        "name": "The Lucky Diamond",
-        "lore": "Lucky for somebody."
-      },
-      {
-        "buy": [
-          "emerald_block",
-          64
-        ],
-        "sell": [
-          "emerald_block",
-          1
-        ],
-        "buyB": [
-          "emerald_block",
-          64
-        ],
-        "name": "The House's Cut",
-        "lore": "Worth every emerald. Every single one."
-      },
-      {
-        "buy": [
-          "emerald_block",
-          48
-        ],
-        "sell": [
-          "gold_block",
-          1
-        ],
-        "name": "Priceless Casino Souvenir",
-        "lore": "Genuine. Probably."
-      },
-      {
-        "buy": [
-          "emerald_block",
-          64
-        ],
-        "sell": [
-          "dirt",
-          1
-        ],
-        "name": "Floor Sample",
-        "lore": "From the VIP lounge."
-      },
-      {
-        "buy": [
-          "emerald",
-          1
-        ],
-        "sell": [
-          "stick",
-          1
-        ],
-        "name": "Walking Stick",
-        "lore": "Someone left without it."
-      },
-      {
-        "buy": [
-          "emerald",
-          1
-        ],
-        "sell": [
-          "bowl",
-          1
-        ],
-        "name": "Last Meal",
-        "lore": "Licked clean."
-      },
-      {
-        "buy": [
-          "emerald",
-          1
-        ],
-        "sell": [
-          "stone_button",
-          1
-        ],
-        "name": "Lucky Button",
-        "lore": "Pressed it every hand. Never helped."
-      },
-      {
-        "buy": [
-          "emerald",
-          1
-        ],
-        "sell": [
-          "string",
-          1
-        ],
-        "name": "Family Heirloom",
-        "lore": "Bet it all. This came back."
-      },
-      {
-        "buy": [
-          "emerald",
-          1
-        ],
-        "sell": [
-          "paper",
-          1
-        ],
-        "name": "Sure Thing",
-        "lore": "It was not."
-      },
-      {
-        "buy": [
-          "emerald",
-          1
-        ],
-        "sell": [
-          "firework_rocket",
-          3
-        ],
-        "components": {
-          "minecraft:fireworks": "{flight_duration:1,explosions:[{shape:\"large_ball\",colors:[I;16766720,16711935],has_twinkle:true}]}"
-        }
-      },
-      {
-        "buy": [
-          "emerald",
-          1
-        ],
-        "sell": [
-          "cookie",
-          6
-        ]
-      },
-      {
-        "buy": [
-          "emerald",
-          2
-        ],
-        "sell": [
-          "cake",
-          1
-        ]
-      },
-      {
-        "buy": [
-          "emerald",
-          1
-        ],
-        "sell": [
-          "ochre_froglight",
-          4
-        ],
-        "name": "Marquee Light"
-      },
-      {
-        "buy": [
-          "emerald",
-          1
-        ],
-        "sell": [
-          "pearlescent_froglight",
-          4
-        ],
-        "name": "Marquee Light"
-      },
-      {
-        "buy": [
-          "emerald",
-          3
-        ],
-        "sell": [
-          "jukebox",
-          1
-        ]
-      },
-      {
-        "buy": [
-          "emerald",
-          3
-        ],
-        "sell": [
-          "music_disc_cat",
-          1
-        ],
-        "name": "Lounge Music"
-      }
+    "sell": [
+     "jukebox",
+     1
     ]
-  }
+   },
+   {
+    "buy": [
+     "emerald",
+     3
+    ],
+    "sell": [
+     "music_disc_cat",
+     1
+    ],
+    "name": "Lounge Music"
+   }
+  ]
+ },
+ "saltmar": {
+  "display": "Odalys Mar",
+  "sign": "salt & stone",
+  "greeting": "Came up the pipe, did you? Everyone does now. I sell what Freetown builds with. Bring copper, I pay for copper.",
+  "lines": [
+   "The pipe runs where the old water main ran. They never filled it in. They never fill anything in.",
+   "Glass, copper, tuff. Build something down there that outlasts the company.",
+   "The canals in Freetown fill when the pumps run. Watch where you put a floor."
+  ],
+  "trades": [
+   [
+    "emerald",
+    1,
+    "glass",
+    16
+   ],
+   [
+    "emerald",
+    1,
+    "copper_block",
+    4
+   ],
+   [
+    "emerald",
+    1,
+    "tuff",
+    32
+   ],
+   [
+    "emerald",
+    1,
+    "deepslate_tiles",
+    16
+   ],
+   [
+    "emerald",
+    1,
+    "lantern",
+    2
+   ],
+   [
+    "emerald",
+    1,
+    "scaffolding",
+    16
+   ],
+   [
+    "emerald",
+    2,
+    "sea_lantern",
+    1
+   ],
+   [
+    "emerald",
+    1,
+    "water_bucket",
+    1
+   ],
+   [
+    "raw_copper",
+    16,
+    "emerald",
+    1
+   ],
+   [
+    "copper_ingot",
+    8,
+    "emerald",
+    1
+   ]
+  ]
+ },
+ "carrier": {
+  "display": "Tamsin Reel",
+  "sign": "water carrier",
+  "greeting": "Water, light, bread. The three things the deep runs out of. The Copper Gallery is through the far wall if you came to dig.",
+  "lines": [
+   "Three halls off this cavern. Copper, the Seam, and the Drop. The Drop goes deepest.",
+   "I carried water up that well before there was a pipe. Forty years, two buckets.",
+   "Nobody owns the ore down here. Mind the pillars, they hold the roof."
+  ],
+  "trades": [
+   [
+    "emerald",
+    1,
+    "water_bucket",
+    1
+   ],
+   [
+    "emerald",
+    1,
+    "torch",
+    16
+   ],
+   [
+    "emerald",
+    1,
+    "bread",
+    8
+   ],
+   [
+    "emerald",
+    1,
+    "ladder",
+    8
+   ],
+   [
+    "emerald",
+    3,
+    "iron_pickaxe",
+    1
+   ],
+   [
+    "emerald",
+    1,
+    "glow_berries",
+    8
+   ],
+   [
+    "emerald",
+    1,
+    "kelp",
+    8
+   ],
+   [
+    "emerald",
+    2,
+    "oak_boat",
+    1
+   ],
+   [
+    "raw_iron",
+    8,
+    "emerald",
+    1
+   ],
+   [
+    "coal",
+    16,
+    "emerald",
+    1
+   ],
+   [
+    "raw_copper",
+    16,
+    "emerald",
+    1
+   ]
+  ]
+ },
+ "wellkeep": {
+  "display": "Hollis Dray",
+  "sign": "keeps the well",
+  "greeting": "This town is green because the water comes here. Pull the bell, see for yourself. I sell what grows.",
+  "lines": [
+   "The main runs nine hundred blocks to get here. They built it for us, then forgot which town they meant.",
+   "Saplings, bone meal, moss. Take some back. Keel could be green too.",
+   "The pipe down below is long and dark. Drink this first, you will breathe the whole way."
+  ],
+  "trades": [
+   [
+    "emerald",
+    1,
+    "oak_sapling",
+    4
+   ],
+   [
+    "emerald",
+    1,
+    "bone_meal",
+    16
+   ],
+   [
+    "emerald",
+    1,
+    "moss_block",
+    8
+   ],
+   [
+    "emerald",
+    1,
+    "flowering_azalea",
+    1
+   ],
+   [
+    "emerald",
+    1,
+    "compass",
+    1
+   ],
+   [
+    "emerald",
+    2,
+    "cake",
+    1
+   ],
+   {
+    "buy": [
+     "emerald",
+     2
+    ],
+    "sell": [
+     "potion",
+     1
+    ],
+    "name": "Deep Breath",
+    "lore": "Breathe the whole pipe.",
+    "components": {
+     "minecraft:potion_contents": "{potion:\"minecraft:long_water_breathing\"}"
+    }
+   },
+   [
+    "diamond",
+    1,
+    "emerald",
+    4
+   ]
+  ]
+ }
 }

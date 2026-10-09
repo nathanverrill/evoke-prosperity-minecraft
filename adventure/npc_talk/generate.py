@@ -31,6 +31,9 @@ BUTTONS = {
   "ethan":    ( -26, 65, 185, "stone_button[face=wall,facing=south]"),
   "fredster": ( -23, 65, 197, "stone_button[face=wall,facing=north]"),
   "bouncer":  ( -75, 65, 238, "stone_button[face=floor]"),              # The Last Chance
+  "saltmar":  (  66, 93, 102, "stone_button[face=floor]"),              # Halyard plaza, by the service-lift sign
+  "carrier":  (  80,-45,  57, "stone_button[face=floor]"),              # Freetown, the arrival ruin
+  "wellkeep": ( 549, 65, 292, "stone_button[face=floor]"),              # Ghost Keel, the square by the well
 }
 
 def tellraw(name, text):
@@ -67,7 +70,10 @@ for name, sx, sy, sz, sign in (("chuzz", -32, 67, 185, "oak_wall_sign[facing=sou
                                ("ethan", -26, 67, 185, "oak_wall_sign[facing=south]"),
                                ("fredster", -23, 67, 197, "oak_wall_sign[facing=north]"),
                                ("bouncer", -76, 65, 238, "oak_sign[rotation=8]"),
-                               ("billbot", -100, 67, 150, "oak_wall_sign[facing=east]")):
+                               ("billbot", -100, 67, 150, "oak_wall_sign[facing=east]"),
+                               ("saltmar", 65, 93, 102, "oak_sign[rotation=4]"),
+                               ("carrier", 79, -45, 57, "oak_sign[rotation=4]"),
+                               ("wellkeep", 550, 65, 292, "oak_sign[rotation=12]")):
     label = LINES[name].get("display", name.capitalize())
     last = "" if name == "billbot" else "click: trade"
     place.append(f'setblock {sx} {sy} {sz} minecraft:{sign}{{front_text:{{messages:["{label}","{LINES[name]['sign']}","button: talk","{last}"]}}}}')
@@ -107,6 +113,24 @@ for name, (tx, ty, tz, yaw, prof) in TRADERS.items():
                  f'PersistenceRequired:1b,Silent:1b,Rotation:[{yaw}f,0f],Xp:1,'
                  f'VillagerData:{{profession:"minecraft:{prof}",level:5,type:"minecraft:plains"}},'
                  f'Offers:{{Recipes:[{offers}]}}}}')
+
+# Wandering traders (2026-10-08): the blue robe as a costume, fixed in place
+# like the market traders. The natural ones -- random spawns with llamas that
+# despawn after an hour -- are removed on the tick so only these three exist.
+WANDERERS = {   # name: (x, y, z, yaw)
+  "saltmar":  (66.5, 93, 100.5, 90),     # Halyard plaza, beside the service lift
+  "carrier":  (80.5, -45, 54.5, -90),    # Freetown, the arrival ruin
+  "wellkeep": (547.5, 65, 292.5, 180),   # Ghost Keel, the square by the well
+}
+for name, (tx, ty, tz, yaw) in WANDERERS.items():
+    offers = ",".join(offer(t) for t in LINES[name]["trades"])
+    place.append(f"kill @e[type=minecraft:wandering_trader,tag=npc_body_{name}]")
+    place.append(f'summon minecraft:wandering_trader {tx} {ty} {tz} {{Tags:["npc_body_{name}","npc_trader"],'
+                 f'CustomName:"{LINES[name]["display"]}",CustomNameVisible:1b,NoAI:1b,Invulnerable:1b,'
+                 f'PersistenceRequired:1b,Silent:1b,Rotation:[{yaw}f,0f],DespawnDelay:0,'
+                 f'Offers:{{Recipes:[{offers}]}}}}')
+tick.insert(1, "kill @e[type=minecraft:wandering_trader,tag=!npc_trader]")
+tick.insert(2, "kill @e[type=minecraft:trader_llama]")
 
 # Shops: traders without dialogue (shops.json), same rules as the market
 # traders: no AI, unlimited uses, re-summoned idempotently by place.
