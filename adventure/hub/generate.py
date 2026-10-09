@@ -72,71 +72,176 @@ def sign(x, y, z, rot, lines, wall=None):
     return f'setblock {x} {y} {z} minecraft:oak_sign[rotation={rot}]{{front_text:{{messages:[{msgs}]}}}}'
 
 # ======================================================================
-# 1. KEEL WATERWORKS: the well house, the drop, the bubble column, the gallery
+# 1. KEEL WATERWORKS (rev. 2, 2026-10-08): the funnel, the ledge, the ground pipes
 # ======================================================================
-SX0, SX1, SZ0, SZ1 = -6, 6, 208, 216        # the lot (andesite, y64, open sky)
-DROP = (-3, -1, 211, 213)                   # drop shaft x0 x1 z0 z1
-UP = (-5, 212)                              # bubble column, a rock wall between it and the shaft
-POOL_TOP, POOL_FLOOR = -47, -50             # pool water -49..-47: its surface sits below the gallery floor, so nothing leaks
+# Freetown geometry, copied from adventure/freetown/generate.py, to find the rim
+FCX, FCZ, FRX, FRZ, FBASE, FCEIL = 165, 110, 135, 105, -50, 38
+def f_rn(x, z):
+    edge = 1.0 + 0.14 * (fbm(x, z, 3) - 0.5) * 2
+    return math.hypot((x - FCX) / (FRX * edge), (z - FCZ) / (FRZ * edge))
+def f_floor(x, z):
+    r = f_rn(x, z)
+    if math.hypot(x - 72, z - 46) <= 13: return -45
+    if 60 <= x <= 290 and abs(z - 110) <= 5: return FBASE
+    if 28 <= z <= 192 and abs(x - 110) <= 5: return FBASE
+    if 40 <= z <= 180 and abs(x - 225) <= 5: return FBASE
+    return round(FBASE + 4 * (fbm(x, z, 1) - 0.5) * 2 + 7 * r * r)
+def f_ceil(x, z):
+    r = min(f_rn(x, z), 1.0)
+    dome = 10 + 78 * math.sqrt(max(0.0, 1 - r * r))
+    return min(FCEIL, round(f_floor(x, z) + dome * (0.8 + 0.4 * fbm(x, z, 2))))
+def f_col(x, z):
+    if f_rn(x, z) >= 1.0: return None
+    f, c = f_floor(x, z), f_ceil(x, z)
+    return (f, c) if c > f + 3 else None
+
+SX0, SX1, SZ0, SZ1 = -10, 6, 208, 216       # the lot (andesite, y64, open sky)
+MOUTH = [((-6, 0, 209, 215), 64, 52),        # 7x7, wide
+         ((-5, -1, 210, 214), 51, 36),       # 5x5, narrower
+         ((-4, -2, 211, 213), 35, -10)]      # 3x3, narrow, to the pool
+POOL_TOP, POOL_FLOOR = -10, -13             # water -12..-10; the gallery floor sits at -10, so nothing leaks
+UP = (-8, 212)                              # bubble column, rock between it and the mouth
 build.append("# --- Keel Waterworks: the well house on the lot east of spawn ---")
 build.append(f"fill {SX0} 65 {SZ0} {SX1} 72 {SZ1} minecraft:air")
 build.append(f"fill {SX0} 64 {SZ0} {SX1} 64 {SZ1} minecraft:polished_deepslate")
 build.append(f"fill {SX0+1} 64 {SZ0+1} {SX1-1} 64 {SZ1-1} minecraft:deepslate_tiles")
-build.append(f"fill {DROP[0]} 64 {DROP[2]} {DROP[1]} 64 {DROP[3]} minecraft:air")
 for (px, pz) in ((SX0, SZ0), (SX0, SZ1), (SX1, SZ0), (SX1, SZ1)):
     build.append(f"fill {px} 65 {pz} {px} 70 {pz} minecraft:waxed_oxidized_copper")
 build.append(f"fill {SX0} 71 {SZ0} {SX1} 71 {SZ1} minecraft:waxed_cut_copper")
-for (lx, lz) in ((SX0+1, SZ0+1), (SX1-1, SZ0+1), (SX0+1, SZ1-1), (SX1-1, SZ1-1)):
+for (lx, lz) in ((SX0+1, SZ0+1), (SX1-1, SZ0+1), (SX0+1, SZ1-1), (SX1-1, SZ1-1), (-3, 212)):
     build.append(f"setblock {lx} 70 {lz} minecraft:lantern[hanging=true]")
-# the drop: a 3x3 shaft to a pool, lit every ten blocks, railed at the top
-carve.append("# --- the drop shaft and its pool ---")
-carve.append(f"fill {DROP[0]} {POOL_TOP+1} {DROP[2]} {DROP[1]} 64 {DROP[3]} minecraft:air")
-build.append(f"fill {DROP[0]-1} {POOL_FLOOR} {DROP[2]-1} {DROP[1]+1} {POOL_FLOOR} {DROP[3]+1} minecraft:polished_deepslate")
-build.append(f"fill {DROP[0]} {POOL_FLOOR+1} {DROP[2]} {DROP[1]} {POOL_TOP} {DROP[3]} minecraft:water")
-for y in range(-40, 64, 10):
-    build.append(f"setblock {DROP[0]-1} {y} 212 minecraft:sea_lantern")
-    build.append(f"setblock {DROP[1]+1} {y} 212 minecraft:sea_lantern")
-build.append(f"fill {DROP[0]-1} 65 {DROP[2]-1} {DROP[1]+1} 65 {DROP[2]-1} minecraft:iron_bars")
-build.append(f"fill {DROP[0]-1} 65 {DROP[2]-1} {DROP[0]-1} 65 {DROP[3]+1} minecraft:iron_bars")
-build.append(f"fill {DROP[1]+1} 65 {DROP[2]-1} {DROP[1]+1} 65 {DROP[3]+1} minecraft:iron_bars")
-build.append(sign(DROP[1]+2, 65, DROP[3]+1, 12, ["FREETOWN", "↓ jump ↓", "deep water", "at the bottom"]))
-# the bubble column: soul sand at the pool floor level, water to the lot, glass where it shows
+# the funnel: three nested shafts, each a shelf narrower than the last, lit in the walls
+carve.append("# --- the funnel: wide, narrower, narrow ---")
+for (x0, x1, z0, z1), ytop, ybot in MOUTH:
+    carve.append(f"fill {x0} {ybot} {z0} {x1} {ytop} {z1} minecraft:air")
+build.append(f"fill -6 64 209 0 64 215 minecraft:air")
+for k, ((x0, x1, z0, z1), ytop, ybot) in enumerate(MOUTH):
+    if k + 1 < len(MOUTH):                       # the shelf: pave this level's foot, then cut the narrower level through it
+        (nx0, nx1, nz0, nz1), _, _ = MOUTH[k + 1]
+        build.append(f"fill {x0} {ybot-1} {z0} {x1} {ybot-1} {z1} minecraft:polished_deepslate")
+        build.append(f"fill {nx0} {ybot-1} {nz0} {nx1} {ybot-1} {nz1} minecraft:air")
+    for y in range(ybot + 4, ytop, 8):
+        build.append(f"setblock {x0-1} {y} 212 minecraft:sea_lantern")
+        build.append(f"setblock {x1+1} {y} 212 minecraft:sea_lantern")
+# the pool at the foot of the narrow shaft
+build.append(f"fill -5 {POOL_FLOOR} 210 -1 {POOL_FLOOR} 214 minecraft:polished_deepslate")
+build.append(f"fill -4 {POOL_FLOOR+1} 211 -2 {POOL_TOP} 213 minecraft:water")
+# rail the mouth on three sides; the south edge is where you step off
+build.append(f"fill -7 65 208 1 65 208 minecraft:iron_bars")
+build.append(f"fill -7 65 208 -7 65 216 minecraft:iron_bars")
+build.append(f"fill 1 65 208 1 65 215 minecraft:iron_bars")
+build.append(sign(2, 65, 216, 12, ["FREETOWN", "↓ jump ↓", "the narrow part", "ends in water"]))
+# the bubble column back up: soul sand under the pool level, water to the lot, a water doorway from the pool
 build.append("# --- the bubble column back up ---")
-build.append(f"setblock {UP[0]} {POOL_FLOOR+1} {UP[1]} minecraft:soul_sand")
-build.append(f"fill {UP[0]} {POOL_FLOOR+2} {UP[1]} {UP[0]} 64 {UP[1]} minecraft:water")
-for y in range(POOL_FLOOR+2, 64, 8):
+build.append(f"setblock {UP[0]} {POOL_FLOOR} {UP[1]} minecraft:soul_sand")
+build.append(f"fill {UP[0]} {POOL_FLOOR+1} {UP[1]} {UP[0]} 64 {UP[1]} minecraft:water")
+build.append(f"fill {UP[0]+1} {POOL_FLOOR+1} {UP[1]} -5 {POOL_TOP} {UP[1]} minecraft:water")
+for y in range(POOL_FLOOR + 5, 64, 8):
     build.append(f"setblock {UP[0]} {y} {UP[1]-1} minecraft:sea_lantern")
 build.append(f"fill {UP[0]-1} 65 {UP[1]-1} {UP[0]-1} 66 {UP[1]+1} minecraft:glass")
 build.append(f"fill {UP[0]} 65 {UP[1]-1} {UP[0]} 66 {UP[1]-1} minecraft:glass")
 build.append(f"fill {UP[0]} 65 {UP[1]+1} {UP[0]} 66 {UP[1]+1} minecraft:glass")
 build.append(sign(UP[0], 65, UP[1]+2, 0, ["KEEL", "↑ up ↑", "step in,", "it lifts you"]))
-# the pool's link to the column: the pool is x -3..-1, the column x -5; a water doorway through x -4 at pool level
-build.append(f"fill {UP[0]+1} {POOL_FLOOR+2} {UP[1]} {UP[0]+1} {POOL_TOP} {UP[1]} minecraft:water")
-# the gallery: pool -> Freetown's south-west shore, 3 wide, 3 high, rising 2
-carve.append("# --- the gallery to Freetown ---")
-A, B = (0, 213), (75, 183)
+# the gallery: from the pool down to a ledge in Freetown's south-west wall. Three wide, then two, then one.
+carve.append("# --- the gallery: down to the ledge ---")
+A, B = (-1, 212), (84, 174)
 L = math.hypot(B[0]-A[0], B[1]-A[1]); n = int(L)
-floors = []
+Y_START, Y_END = -9, -30
+steps = []
 for i in range(n + 1):
     t = i / n
     x, z = round(A[0] + (B[0]-A[0]) * t), round(A[1] + (B[1]-A[1]) * t)
-    y = POOL_TOP + round(2 * t)                      # standing level
-    carve.append(f"fill {x-1} {y} {z-1} {x+1} {y+2} {z+1} minecraft:air")
-    floors.append((x, y, z, i))
-for x, y, z, i in floors:
+    y = Y_START + round((Y_END - Y_START) * t)
+    c = f_col(x, z)
+    if c and c[1] >= y - 1:          # the cave's ceiling is above the tunnel here: the mouth
+        break
+    steps.append((x, y, z, i))
+mouth_x, mouth_y, mouth_z, _ = steps[-1]
+dx = 1 if B[0] > A[0] else -1
+def width(i):
+    return 1 if i < n * 0.4 else (0 if i < n * 0.75 else 0)   # half-widths: 3 wide, then 2 wide (0 + bridging), then 1
+prev = None
+for x, y, z, i in steps:
+    w = width(i)
+    two = 1 if n * 0.4 <= i < n * 0.75 else 0
+    carve.append(f"fill {x-w} {y} {z-w} {x+w+two} {y+2} {z+w+two} minecraft:air")
+    if prev and (prev[0] != x and prev[2] != z):            # diagonal step: bridge so the corridor connects
+        carve.append(f"fill {prev[0]} {y} {z} {prev[0]} {y+2} {z} minecraft:air")
+    prev = (x, y, z)
+prev = None
+for x, y, z, i in steps:
+    w = width(i); two = 1 if n * 0.4 <= i < n * 0.75 else 0
     blk = "minecraft:waxed_copper_grate" if i % 10 == 0 else "minecraft:polished_deepslate"
-    build.append(f"fill {x-1} {y-1} {z-1} {x+1} {y-1} {z+1} {blk}")
-for x, y, z, i in floors:
+    build.append(f"fill {x-w} {y-1} {z-w} {x+w+two} {y-1} {z+w+two} {blk}")
+    if prev and (prev[0] != x and prev[2] != z):
+        build.append(f"setblock {prev[0]} {y-1} {z} minecraft:polished_deepslate")
     if i % 8 == 4:
-        build.append(f"setblock {x-1} {y+2} {z-1} minecraft:sea_lantern")
-build.append(sign(1, POOL_TOP+1, 214, 8, ["FREETOWN", "this way →", "", ""]))
-build.append(sign(B[0]+1, -44, B[1]+1, 4, ["KEEL", "← the pipe", "up to the", "well house"]))
-prep_box(-6, POOL_FLOOR-2, 180, 80, -40, 218)
-prep_box(-7, POOL_FLOOR-2, 209, 2, 60, 215)
+        build.append(f"setblock {x} {y+2} {z} minecraft:sea_lantern")
+    prev = (x, y, z)
+build.append(sign(0, Y_START, 213, 8, ["FREETOWN", "this way →", "down, and it", "narrows"]))
+# the ledge: a railed platform out of the wall, then stairs down the wall to the floor
+carve.append("# --- the ledge over Freetown ---")
+lx, ly, lz = mouth_x, mouth_y, mouth_z
+carve.append(f"fill {lx} {ly} {lz-2} {lx+4} {ly+4} {lz+2} minecraft:air")
+build.append(f"fill {lx} {ly-1} {lz-2} {lx+4} {ly-1} {lz+2} minecraft:polished_deepslate")
+build.append(f"fill {lx+4} {ly} {lz-2} {lx+4} {ly} {lz+2} minecraft:iron_bars")
+build.append(f"fill {lx} {ly} {lz+2} {lx+3} {ly} {lz+2} minecraft:iron_bars")
+build.append(f"setblock {lx+2} {ly+3} {lz} minecraft:lantern[hanging=true]")
+build.append(f"fill {lx+1} {ly+4} {lz-1} {lx+3} {ly+4} {lz+1} minecraft:sea_lantern")
+build.append(sign(lx+1, ly, lz-1, 0, ["FREETOWN", "the free town", "stairs down", "on this side"]))
+build.append(sign(lx+2, ly, lz+1, 4, ["KEEL", "← up the gallery", "to the", "Waterworks"]))
+# the stair: from the ledge's south edge, down along z, one step per block, on a pier of deepslate
+fc = f_col(lx + 2, lz - 3)
+floor_y = fc[0] if fc else -43
+sz = lz - 3; sy = ly - 1
+build.append("# --- the stair down the wall ---")
+k = 0
+while sy > floor_y:
+    carve.append(f"fill {lx+1} {sy} {sz} {lx+3} {sy+3} {sz} minecraft:air")
+    build.append(f"fill {lx+1} {sy} {sz} {lx+3} {sy} {sz} minecraft:polished_deepslate_stairs[facing=north]")
+    build.append(f"fill {lx+1} {floor_y-6} {sz} {lx+3} {sy-1} {sz} minecraft:polished_deepslate")
+    build.append(f"setblock {lx+4} {sy+1} {sz} minecraft:iron_bars")
+    if k % 4 == 2: build.append(f"setblock {lx} {sy+2} {sz} minecraft:lantern[hanging=false]")
+    sy -= 1; sz -= 1; k += 1
+# the foot: clear whatever Freetown's decor put here (a mound reached y -40 on the live world) and lay a landing pad
+build.append(f"fill {lx+1} {floor_y} {sz-6} {lx+3} {floor_y+5} {sz} minecraft:air")
+build.append(f"fill {lx+1} {floor_y-1} {sz-6} {lx+3} {floor_y-1} {sz} minecraft:polished_deepslate")
+build.append(f"setblock {lx+4} {floor_y} {sz-3} minecraft:lantern[hanging=false] keep")
+# the ground pipes: a copper main laid in the street from the spawn side of the lot to the well house
+build.append("# --- the ground pipes: follow them to the Waterworks ---")
+SURF = {184: 65, 186: 65, 188: 64, 190: 65, 192: 65, 194: 65, 196: 64, 198: 64, 200: 64, 202: 65, 204: 64, 206: 64}
+for z in range(186, 208):
+    y = SURF.get(z, SURF.get(z - 1, 64))
+    blk = "minecraft:waxed_copper_grate" if z % 4 == 0 else "minecraft:waxed_cut_copper"
+    build.append(f"setblock 0 {y} {z} {blk}")
+    if z % 7 == 0:
+        build.append(f"setblock 0 {y+1} {z} minecraft:waxed_copper_bulb[lit=true]")
+build.append(sign(1, 66, 186, 8, ["WATERWORKS", "follow the pipe", "", ""]))
+build.append(f"setblock 0 64 207 minecraft:waxed_cut_copper")
+prep_box(-7, POOL_FLOOR-2, 205, 3, 60, 218)
+prep_box(-3, -34, 170, 90, -5, 215)
+
+# the live world's first version of the drop (a straight 110-block shaft to a pool at y -47, a gallery at
+# y -46) is filled back: hub/fix_drop, run once before the rev. 2 functions on that world only
+fix = ["# hub/fix_drop: fill the first (2026-10-08 morning) drop, pool, column and gallery back to rock",
+       "fill -5 -50 211 0 -14 213 minecraft:stone",
+       "fill -5 -13 211 -5 64 213 minecraft:stone",
+       "kill @e[type=minecraft:item,x=-8,y=-52,z=205,dx=12,dy=120,dz=12]"]
+oa, ob = (0, 213), (75, 183)
+on = int(math.hypot(ob[0]-oa[0], ob[1]-oa[1]))
+for i in range(on + 1):
+    t = i / on
+    x, z = round(oa[0] + (ob[0]-oa[0]) * t), round(oa[1] + (ob[1]-oa[1]) * t)
+    y = -47 + round(2 * t)
+    if x > 66: break
+    fix.append(f"fill {x-1} {y-1} {z-1} {x+1} {y+2} {z+1} minecraft:stone")
+(OUT / "fix_drop.mcfunction").write_text("\n".join(fix) + "\n")
+print(f"gallery: {len(steps)} steps, mouth at ({mouth_x}, {mouth_y}, {mouth_z}), stair to y {floor_y}, {k} steps")
 
 # ======================================================================
 # 2. THE HALYARD PIPE: swim north, then west, then rise
 # ======================================================================
+build.insert(0, "kill @e[type=minecraft:chest_minecart,tag=hub_cart]")
 build.append("# --- the Halyard pipe: glass shell, water two deep, air above ---")
 PY_FLOOR, PY_W0, PY_W1, PY_A1, PY_CEIL = 62, 63, 64, 66, 67
 # north leg box: walls x 1 and 5, inner x 2..4; z 112..210 inner, south mouth at z 210

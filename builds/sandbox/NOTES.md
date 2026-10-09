@@ -185,7 +185,15 @@ Protect the waterworks, the pipe and the rise (the halls stay diggable):
     /yawp dim minecraft:overworld create local halyardrise Cuboid -28 58 110 -20 98 119
     # each: add flag break-blocks, place-blocks, explosions-blocks, ignite-explosives, place-fluids
 
-Design notes: the pool's surface (y -47) sits one below the gallery's
+Rev. 2 (2026-10-08 evening): the straight 110-block drop became the funnel
+(7x7, 5x5, 3x3 shelves) to a pool at y -12..-10, and the flat gallery
+became a descending one that narrows and breaks out onto a ledge over
+Freetown with stairs down the wall. On the world that had rev. 1, run
+`cavern:hub/fix_drop` first (it fills the old shaft, column and gallery
+back to rock), then the hub functions again. The waterworks region was
+widened: `area set Cuboid -11 -52 208 7 72 217`.
+
+Design notes: the pool's surface (y -10) sits one below the gallery's
 floor so nothing leaks; the bubble column has a rock wall between it and
 the drop shaft; the pipe's water (y 63-64) is level with the lot's floor
 block so the mouth needs no sill; the Halyard rise is glassed through

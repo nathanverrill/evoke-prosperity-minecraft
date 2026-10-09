@@ -104,7 +104,7 @@ only Halyard and leaves Keel free to build.
 | Ritual shrine | `(35-43,142-151,497-505)`; pedestal `(39,146,501)` | easter egg |
 | Admin teleport hub | `(575-576,74,113-121)` | `tag=admin` + `/trigger tphub` |
 | Mirror town (east) | Keel duplicated at ~+648x | |
-| Keel Waterworks | `(-6..6,64,208..216)`; drop `(-3..-1,211..213)`; column `(-5,212)` | the way down; the pipe mouth `(2..4,65,211)` |
+| Keel Waterworks | `(-10..6,64,208..216)`; funnel mouth `(-6..0,209..215)`; column `(-8,212)`; ledge `(68..72,-26,181)` | the way down; the pipe mouth `(2..4,65,211)`; ground pipe along `x 0` from `z 186` |
 | Halyard pipe kiosk | `(-27..-21,91,111..118)`; rise `(-24,114)`; drop `(-25..-24,116..117)` | west terrace, beside the plaza path |
 | Copper Gallery | mouth `(283,-43,150)`; hall `x 302..378, z 122..178` | copper, iron, gold, redstone |
 | Deep Seam | mouth `(160,-43,7)`; hall `x 125..205, z -75..-15` | coal, iron, lapis, redstone, gold |
@@ -196,11 +196,15 @@ and the holes beside it (the old ramp's pit) are filled (cavern:build41).
 The way down from Keel is one drop, and the first thing underground is
 the big cavern; everything else hangs off it.
 
-- **Keel Waterworks** `(-6..6, 64, 208..216)`: a copper well house on the
-  andesite lot east of spawn. A 3x3 drop shaft (`-3..-1, 211..213`) falls
-  110 blocks into a pool; a soul-sand bubble column at `(-5, 212)` lifts
-  you back to the lot. From the pool a lit gallery runs to Freetown's
-  south-west shore, arriving at `(75, -44, 183)`.
+- **Keel Waterworks** `(-10..6, 64, 208..216)`: a copper well house on
+  the andesite lot east of spawn; a copper main laid in the street along
+  `x 0` from `z 186` leads to it (follow the pipe). The drop is a funnel:
+  a 7x7 mouth `(-6..0, 209..215)` to y 52, a 5x5 to y 36, then a 3x3 to a
+  pool at y -12..-10, each step a shelf. A soul-sand bubble column at
+  `(-8, 212)` lifts you back to the lot. From the pool a gallery descends
+  from y -9 to -30, three wide, then two, then one, and breaks out of
+  Freetown's south-west wall onto a railed ledge at `(68..72, -26, 181)`,
+  17 blocks over the floor; railed stairs run down the wall to `(70,-43,162)`.
 - **The Halyard pipe**: a glass pipe you swim, water two deep (y 63-64)
   with air above, from the well house north under the hillside along
   `x 2..4` to `z 113`, then west along `z 113..117` to a cistern under

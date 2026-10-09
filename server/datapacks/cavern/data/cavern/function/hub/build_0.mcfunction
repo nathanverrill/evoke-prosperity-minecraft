@@ -1,160 +1,272 @@
+kill @e[type=minecraft:chest_minecart,tag=hub_cart]
 # --- Keel Waterworks: the well house on the lot east of spawn ---
-fill -6 65 208 6 72 216 minecraft:air
-fill -6 64 208 6 64 216 minecraft:polished_deepslate
-fill -5 64 209 5 64 215 minecraft:deepslate_tiles
-fill -3 64 211 -1 64 213 minecraft:air
-fill -6 65 208 -6 70 208 minecraft:waxed_oxidized_copper
-fill -6 65 216 -6 70 216 minecraft:waxed_oxidized_copper
+fill -10 65 208 6 72 216 minecraft:air
+fill -10 64 208 6 64 216 minecraft:polished_deepslate
+fill -9 64 209 5 64 215 minecraft:deepslate_tiles
+fill -10 65 208 -10 70 208 minecraft:waxed_oxidized_copper
+fill -10 65 216 -10 70 216 minecraft:waxed_oxidized_copper
 fill 6 65 208 6 70 208 minecraft:waxed_oxidized_copper
 fill 6 65 216 6 70 216 minecraft:waxed_oxidized_copper
-fill -6 71 208 6 71 216 minecraft:waxed_cut_copper
-setblock -5 70 209 minecraft:lantern[hanging=true]
+fill -10 71 208 6 71 216 minecraft:waxed_cut_copper
+setblock -9 70 209 minecraft:lantern[hanging=true]
 setblock 5 70 209 minecraft:lantern[hanging=true]
-setblock -5 70 215 minecraft:lantern[hanging=true]
+setblock -9 70 215 minecraft:lantern[hanging=true]
 setblock 5 70 215 minecraft:lantern[hanging=true]
-fill -4 -50 210 0 -50 214 minecraft:polished_deepslate
-fill -3 -49 211 -1 -47 213 minecraft:water
-setblock -4 -40 212 minecraft:sea_lantern
-setblock 0 -40 212 minecraft:sea_lantern
-setblock -4 -30 212 minecraft:sea_lantern
-setblock 0 -30 212 minecraft:sea_lantern
-setblock -4 -20 212 minecraft:sea_lantern
-setblock 0 -20 212 minecraft:sea_lantern
-setblock -4 -10 212 minecraft:sea_lantern
-setblock 0 -10 212 minecraft:sea_lantern
-setblock -4 0 212 minecraft:sea_lantern
-setblock 0 0 212 minecraft:sea_lantern
-setblock -4 10 212 minecraft:sea_lantern
-setblock 0 10 212 minecraft:sea_lantern
-setblock -4 20 212 minecraft:sea_lantern
-setblock 0 20 212 minecraft:sea_lantern
-setblock -4 30 212 minecraft:sea_lantern
-setblock 0 30 212 minecraft:sea_lantern
-setblock -4 40 212 minecraft:sea_lantern
+setblock -3 70 212 minecraft:lantern[hanging=true]
+fill -6 64 209 0 64 215 minecraft:air
+fill -6 51 209 0 51 215 minecraft:polished_deepslate
+fill -5 51 210 -1 51 214 minecraft:air
+setblock -7 56 212 minecraft:sea_lantern
+setblock 1 56 212 minecraft:sea_lantern
+fill -5 35 210 -1 35 214 minecraft:polished_deepslate
+fill -4 35 211 -2 35 213 minecraft:air
+setblock -6 40 212 minecraft:sea_lantern
 setblock 0 40 212 minecraft:sea_lantern
-setblock -4 50 212 minecraft:sea_lantern
-setblock 0 50 212 minecraft:sea_lantern
-setblock -4 60 212 minecraft:sea_lantern
-setblock 0 60 212 minecraft:sea_lantern
-fill -4 65 210 0 65 210 minecraft:iron_bars
-fill -4 65 210 -4 65 214 minecraft:iron_bars
-fill 0 65 210 0 65 214 minecraft:iron_bars
-setblock 1 65 214 minecraft:oak_sign[rotation=12]{front_text:{messages:["FREETOWN","↓ jump ↓","deep water","at the bottom"]}}
+setblock -6 48 212 minecraft:sea_lantern
+setblock 0 48 212 minecraft:sea_lantern
+setblock -5 -6 212 minecraft:sea_lantern
+setblock -1 -6 212 minecraft:sea_lantern
+setblock -5 2 212 minecraft:sea_lantern
+setblock -1 2 212 minecraft:sea_lantern
+setblock -5 10 212 minecraft:sea_lantern
+setblock -1 10 212 minecraft:sea_lantern
+setblock -5 18 212 minecraft:sea_lantern
+setblock -1 18 212 minecraft:sea_lantern
+setblock -5 26 212 minecraft:sea_lantern
+setblock -1 26 212 minecraft:sea_lantern
+setblock -5 34 212 minecraft:sea_lantern
+setblock -1 34 212 minecraft:sea_lantern
+fill -5 -13 210 -1 -13 214 minecraft:polished_deepslate
+fill -4 -12 211 -2 -10 213 minecraft:water
+fill -7 65 208 1 65 208 minecraft:iron_bars
+fill -7 65 208 -7 65 216 minecraft:iron_bars
+fill 1 65 208 1 65 215 minecraft:iron_bars
+setblock 2 65 216 minecraft:oak_sign[rotation=12]{front_text:{messages:["FREETOWN","↓ jump ↓","the narrow part","ends in water"]}}
 # --- the bubble column back up ---
-setblock -5 -49 212 minecraft:soul_sand
-fill -5 -48 212 -5 64 212 minecraft:water
-setblock -5 -48 211 minecraft:sea_lantern
-setblock -5 -40 211 minecraft:sea_lantern
-setblock -5 -32 211 minecraft:sea_lantern
-setblock -5 -24 211 minecraft:sea_lantern
-setblock -5 -16 211 minecraft:sea_lantern
-setblock -5 -8 211 minecraft:sea_lantern
-setblock -5 0 211 minecraft:sea_lantern
-setblock -5 8 211 minecraft:sea_lantern
-setblock -5 16 211 minecraft:sea_lantern
-setblock -5 24 211 minecraft:sea_lantern
-setblock -5 32 211 minecraft:sea_lantern
-setblock -5 40 211 minecraft:sea_lantern
-setblock -5 48 211 minecraft:sea_lantern
-setblock -5 56 211 minecraft:sea_lantern
-fill -6 65 211 -6 66 213 minecraft:glass
-fill -5 65 211 -5 66 211 minecraft:glass
-fill -5 65 213 -5 66 213 minecraft:glass
-setblock -5 65 214 minecraft:oak_sign[rotation=0]{front_text:{messages:["KEEL","↑ up ↑","step in,","it lifts you"]}}
-fill -4 -48 212 -4 -47 212 minecraft:water
-fill -1 -48 212 1 -48 214 minecraft:waxed_copper_grate
-fill 0 -48 212 2 -48 214 minecraft:polished_deepslate
-fill 1 -48 211 3 -48 213 minecraft:polished_deepslate
-fill 2 -48 211 4 -48 213 minecraft:polished_deepslate
-fill 3 -48 211 5 -48 213 minecraft:polished_deepslate
-fill 4 -48 210 6 -48 212 minecraft:polished_deepslate
-fill 5 -48 210 7 -48 212 minecraft:polished_deepslate
-fill 6 -48 209 8 -48 211 minecraft:polished_deepslate
-fill 7 -48 209 9 -48 211 minecraft:polished_deepslate
-fill 7 -48 209 9 -48 211 minecraft:polished_deepslate
-fill 8 -48 208 10 -48 210 minecraft:waxed_copper_grate
-fill 9 -48 208 11 -48 210 minecraft:polished_deepslate
-fill 10 -48 207 12 -48 209 minecraft:polished_deepslate
-fill 11 -48 207 13 -48 209 minecraft:polished_deepslate
-fill 12 -48 207 14 -48 209 minecraft:polished_deepslate
-fill 13 -48 206 15 -48 208 minecraft:polished_deepslate
-fill 14 -48 206 16 -48 208 minecraft:polished_deepslate
-fill 15 -48 206 17 -48 208 minecraft:polished_deepslate
-fill 16 -48 205 18 -48 207 minecraft:polished_deepslate
-fill 17 -48 205 19 -48 207 minecraft:polished_deepslate
-fill 18 -48 205 20 -48 207 minecraft:waxed_copper_grate
-fill 19 -47 204 21 -47 206 minecraft:polished_deepslate
-fill 20 -47 204 22 -47 206 minecraft:polished_deepslate
-fill 21 -47 203 23 -47 205 minecraft:polished_deepslate
-fill 21 -47 203 23 -47 205 minecraft:polished_deepslate
-fill 22 -47 203 24 -47 205 minecraft:polished_deepslate
-fill 23 -47 202 25 -47 204 minecraft:polished_deepslate
-fill 24 -47 202 26 -47 204 minecraft:polished_deepslate
-fill 25 -47 201 27 -47 203 minecraft:polished_deepslate
-fill 26 -47 201 28 -47 203 minecraft:polished_deepslate
-fill 27 -47 201 29 -47 203 minecraft:waxed_copper_grate
-fill 28 -47 200 30 -47 202 minecraft:polished_deepslate
-fill 29 -47 200 31 -47 202 minecraft:polished_deepslate
-fill 30 -47 200 32 -47 202 minecraft:polished_deepslate
-fill 31 -47 199 33 -47 201 minecraft:polished_deepslate
-fill 32 -47 199 34 -47 201 minecraft:polished_deepslate
-fill 33 -47 199 35 -47 201 minecraft:polished_deepslate
-fill 34 -47 198 36 -47 200 minecraft:polished_deepslate
-fill 35 -47 198 37 -47 200 minecraft:polished_deepslate
-fill 36 -47 197 38 -47 199 minecraft:polished_deepslate
-fill 37 -47 197 39 -47 199 minecraft:waxed_copper_grate
-fill 37 -47 197 39 -47 199 minecraft:polished_deepslate
-fill 38 -47 196 40 -47 198 minecraft:polished_deepslate
-fill 39 -47 196 41 -47 198 minecraft:polished_deepslate
-fill 40 -47 195 42 -47 197 minecraft:polished_deepslate
-fill 41 -47 195 43 -47 197 minecraft:polished_deepslate
-fill 42 -47 195 44 -47 197 minecraft:polished_deepslate
-fill 43 -47 194 45 -47 196 minecraft:polished_deepslate
-fill 44 -47 194 46 -47 196 minecraft:polished_deepslate
-fill 45 -47 194 47 -47 196 minecraft:polished_deepslate
-fill 46 -47 193 48 -47 195 minecraft:waxed_copper_grate
-fill 47 -47 193 49 -47 195 minecraft:polished_deepslate
-fill 48 -47 193 50 -47 195 minecraft:polished_deepslate
-fill 49 -47 192 51 -47 194 minecraft:polished_deepslate
-fill 50 -47 192 52 -47 194 minecraft:polished_deepslate
-fill 51 -47 191 53 -47 193 minecraft:polished_deepslate
-fill 51 -47 191 53 -47 193 minecraft:polished_deepslate
-fill 52 -47 191 54 -47 193 minecraft:polished_deepslate
-fill 53 -47 190 55 -47 192 minecraft:polished_deepslate
-fill 54 -47 190 56 -47 192 minecraft:polished_deepslate
-fill 55 -46 189 57 -46 191 minecraft:waxed_copper_grate
-fill 56 -46 189 58 -46 191 minecraft:polished_deepslate
-fill 57 -46 189 59 -46 191 minecraft:polished_deepslate
-fill 58 -46 188 60 -46 190 minecraft:polished_deepslate
-fill 59 -46 188 61 -46 190 minecraft:polished_deepslate
-fill 60 -46 188 62 -46 190 minecraft:polished_deepslate
-fill 61 -46 187 63 -46 189 minecraft:polished_deepslate
-fill 62 -46 187 64 -46 189 minecraft:polished_deepslate
-fill 63 -46 187 65 -46 189 minecraft:polished_deepslate
-fill 64 -46 186 66 -46 188 minecraft:polished_deepslate
-fill 65 -46 186 67 -46 188 minecraft:waxed_copper_grate
-fill 66 -46 185 68 -46 187 minecraft:polished_deepslate
-fill 67 -46 185 69 -46 187 minecraft:polished_deepslate
-fill 67 -46 185 69 -46 187 minecraft:polished_deepslate
-fill 68 -46 184 70 -46 186 minecraft:polished_deepslate
-fill 69 -46 184 71 -46 186 minecraft:polished_deepslate
-fill 70 -46 183 72 -46 185 minecraft:polished_deepslate
-fill 71 -46 183 73 -46 185 minecraft:polished_deepslate
-fill 72 -46 183 74 -46 185 minecraft:polished_deepslate
-fill 73 -46 182 75 -46 184 minecraft:polished_deepslate
-fill 74 -46 182 76 -46 184 minecraft:waxed_copper_grate
-setblock 3 -45 211 minecraft:sea_lantern
-setblock 10 -45 207 minecraft:sea_lantern
-setblock 18 -45 205 minecraft:sea_lantern
-setblock 25 -44 201 minecraft:sea_lantern
-setblock 33 -44 199 minecraft:sea_lantern
-setblock 40 -44 195 minecraft:sea_lantern
-setblock 48 -44 193 minecraft:sea_lantern
-setblock 55 -43 189 minecraft:sea_lantern
-setblock 63 -43 187 minecraft:sea_lantern
-setblock 70 -43 183 minecraft:sea_lantern
-setblock 1 -46 214 minecraft:oak_sign[rotation=8]{front_text:{messages:["FREETOWN","this way →","",""]}}
-setblock 76 -44 184 minecraft:oak_sign[rotation=4]{front_text:{messages:["KEEL","← the pipe","up to the","well house"]}}
+setblock -8 -13 212 minecraft:soul_sand
+fill -8 -12 212 -8 64 212 minecraft:water
+fill -7 -12 212 -5 -10 212 minecraft:water
+setblock -8 -8 211 minecraft:sea_lantern
+setblock -8 0 211 minecraft:sea_lantern
+setblock -8 8 211 minecraft:sea_lantern
+setblock -8 16 211 minecraft:sea_lantern
+setblock -8 24 211 minecraft:sea_lantern
+setblock -8 32 211 minecraft:sea_lantern
+setblock -8 40 211 minecraft:sea_lantern
+setblock -8 48 211 minecraft:sea_lantern
+setblock -8 56 211 minecraft:sea_lantern
+fill -9 65 211 -9 66 213 minecraft:glass
+fill -8 65 211 -8 66 211 minecraft:glass
+fill -8 65 213 -8 66 213 minecraft:glass
+setblock -8 65 214 minecraft:oak_sign[rotation=0]{front_text:{messages:["KEEL","↑ up ↑","step in,","it lifts you"]}}
+fill -2 -10 211 0 -10 213 minecraft:waxed_copper_grate
+fill -1 -10 211 1 -10 213 minecraft:polished_deepslate
+fill 0 -10 210 2 -10 212 minecraft:polished_deepslate
+setblock 0 -10 211 minecraft:polished_deepslate
+fill 1 -11 210 3 -11 212 minecraft:polished_deepslate
+fill 2 -11 209 4 -11 211 minecraft:polished_deepslate
+setblock 2 -11 210 minecraft:polished_deepslate
+setblock 3 -8 210 minecraft:sea_lantern
+fill 3 -11 209 5 -11 211 minecraft:polished_deepslate
+fill 3 -11 209 5 -11 211 minecraft:polished_deepslate
+fill 4 -12 208 6 -12 210 minecraft:polished_deepslate
+setblock 4 -12 209 minecraft:polished_deepslate
+fill 5 -12 208 7 -12 210 minecraft:polished_deepslate
+fill 6 -12 207 8 -12 209 minecraft:polished_deepslate
+setblock 6 -12 208 minecraft:polished_deepslate
+fill 7 -12 207 9 -12 209 minecraft:waxed_copper_grate
+fill 8 -12 207 10 -12 209 minecraft:polished_deepslate
+fill 9 -13 206 11 -13 208 minecraft:polished_deepslate
+setblock 9 -13 207 minecraft:polished_deepslate
+setblock 10 -10 207 minecraft:sea_lantern
+fill 10 -13 206 12 -13 208 minecraft:polished_deepslate
+fill 11 -13 205 13 -13 207 minecraft:polished_deepslate
+setblock 11 -13 206 minecraft:polished_deepslate
+fill 12 -13 205 14 -13 207 minecraft:polished_deepslate
+fill 13 -14 204 15 -14 206 minecraft:polished_deepslate
+setblock 13 -14 205 minecraft:polished_deepslate
+fill 14 -14 204 16 -14 206 minecraft:polished_deepslate
+fill 14 -14 204 16 -14 206 minecraft:polished_deepslate
+fill 15 -14 203 17 -14 205 minecraft:polished_deepslate
+setblock 15 -14 204 minecraft:polished_deepslate
+fill 16 -15 203 18 -15 205 minecraft:waxed_copper_grate
+setblock 17 -12 204 minecraft:sea_lantern
+fill 17 -15 202 19 -15 204 minecraft:polished_deepslate
+setblock 17 -15 203 minecraft:polished_deepslate
+fill 18 -15 202 20 -15 204 minecraft:polished_deepslate
+fill 19 -15 202 21 -15 204 minecraft:polished_deepslate
+fill 20 -15 201 22 -15 203 minecraft:polished_deepslate
+setblock 20 -15 202 minecraft:polished_deepslate
+fill 21 -16 201 23 -16 203 minecraft:polished_deepslate
+fill 22 -16 200 24 -16 202 minecraft:polished_deepslate
+setblock 22 -16 201 minecraft:polished_deepslate
+fill 23 -16 200 25 -16 202 minecraft:polished_deepslate
+fill 24 -16 200 26 -16 202 minecraft:polished_deepslate
+setblock 25 -13 201 minecraft:sea_lantern
+fill 25 -17 199 27 -17 201 minecraft:polished_deepslate
+setblock 25 -17 200 minecraft:polished_deepslate
+fill 25 -17 199 27 -17 201 minecraft:waxed_copper_grate
+fill 26 -17 198 28 -17 200 minecraft:polished_deepslate
+setblock 26 -17 199 minecraft:polished_deepslate
+fill 27 -17 198 29 -17 200 minecraft:polished_deepslate
+fill 28 -17 198 30 -17 200 minecraft:polished_deepslate
+fill 29 -18 197 31 -18 199 minecraft:polished_deepslate
+setblock 29 -18 198 minecraft:polished_deepslate
+fill 30 -18 197 32 -18 199 minecraft:polished_deepslate
+fill 31 -18 196 33 -18 198 minecraft:polished_deepslate
+setblock 31 -18 197 minecraft:polished_deepslate
+setblock 32 -15 197 minecraft:sea_lantern
+fill 32 -18 196 34 -18 198 minecraft:polished_deepslate
+fill 34 -19 196 35 -19 197 minecraft:polished_deepslate
+setblock 33 -19 196 minecraft:polished_deepslate
+fill 35 -19 196 36 -19 197 minecraft:polished_deepslate
+fill 36 -19 196 37 -19 197 minecraft:waxed_copper_grate
+fill 36 -19 195 37 -19 196 minecraft:polished_deepslate
+fill 37 -19 195 38 -19 196 minecraft:polished_deepslate
+fill 38 -20 194 39 -20 195 minecraft:polished_deepslate
+setblock 37 -20 194 minecraft:polished_deepslate
+fill 39 -20 194 40 -20 195 minecraft:polished_deepslate
+setblock 39 -17 194 minecraft:sea_lantern
+fill 40 -20 194 41 -20 195 minecraft:polished_deepslate
+fill 41 -20 193 42 -20 194 minecraft:polished_deepslate
+setblock 40 -20 193 minecraft:polished_deepslate
+fill 42 -21 193 43 -21 194 minecraft:polished_deepslate
+fill 43 -21 192 44 -21 193 minecraft:polished_deepslate
+setblock 42 -21 192 minecraft:polished_deepslate
+fill 44 -21 192 45 -21 193 minecraft:polished_deepslate
+fill 45 -21 192 46 -21 193 minecraft:waxed_copper_grate
+fill 46 -22 191 47 -22 192 minecraft:polished_deepslate
+setblock 45 -22 191 minecraft:polished_deepslate
+fill 47 -22 191 48 -22 192 minecraft:polished_deepslate
+setblock 47 -19 191 minecraft:sea_lantern
+fill 47 -22 190 48 -22 191 minecraft:polished_deepslate
+fill 48 -22 190 49 -22 191 minecraft:polished_deepslate
+fill 49 -22 190 50 -22 191 minecraft:polished_deepslate
+fill 50 -23 189 51 -23 190 minecraft:polished_deepslate
+setblock 49 -23 189 minecraft:polished_deepslate
+fill 51 -23 189 52 -23 190 minecraft:polished_deepslate
+fill 52 -23 188 53 -23 189 minecraft:polished_deepslate
+setblock 51 -23 188 minecraft:polished_deepslate
+fill 53 -23 188 54 -23 189 minecraft:polished_deepslate
+fill 54 -24 187 55 -24 188 minecraft:waxed_copper_grate
+setblock 53 -24 187 minecraft:polished_deepslate
+setblock 54 -21 187 minecraft:sea_lantern
+fill 55 -24 187 56 -24 188 minecraft:polished_deepslate
+fill 56 -24 187 57 -24 188 minecraft:polished_deepslate
+fill 57 -24 186 58 -24 187 minecraft:polished_deepslate
+setblock 56 -24 186 minecraft:polished_deepslate
+fill 57 -24 186 58 -24 187 minecraft:polished_deepslate
+fill 58 -25 185 59 -25 186 minecraft:polished_deepslate
+setblock 57 -25 185 minecraft:polished_deepslate
+fill 59 -25 185 60 -25 186 minecraft:polished_deepslate
+fill 60 -25 185 61 -25 186 minecraft:polished_deepslate
+fill 61 -25 184 62 -25 185 minecraft:polished_deepslate
+setblock 60 -25 184 minecraft:polished_deepslate
+setblock 61 -22 184 minecraft:sea_lantern
+fill 62 -26 184 63 -26 185 minecraft:polished_deepslate
+fill 63 -26 183 63 -26 183 minecraft:waxed_copper_grate
+setblock 62 -26 183 minecraft:polished_deepslate
+fill 64 -26 183 64 -26 183 minecraft:polished_deepslate
+fill 65 -26 183 65 -26 183 minecraft:polished_deepslate
+fill 66 -26 182 66 -26 182 minecraft:polished_deepslate
+setblock 65 -26 182 minecraft:polished_deepslate
+fill 67 -27 182 67 -27 182 minecraft:polished_deepslate
+fill 68 -27 181 68 -27 181 minecraft:polished_deepslate
+setblock 67 -27 181 minecraft:polished_deepslate
+fill 68 -27 181 68 -27 181 minecraft:polished_deepslate
+setblock 68 -24 181 minecraft:sea_lantern
+setblock 0 -9 213 minecraft:oak_sign[rotation=8]{front_text:{messages:["FREETOWN","this way →","down, and it","narrows"]}}
+fill 68 -27 179 72 -27 183 minecraft:polished_deepslate
+fill 72 -26 179 72 -26 183 minecraft:iron_bars
+fill 68 -26 183 71 -26 183 minecraft:iron_bars
+setblock 70 -23 181 minecraft:lantern[hanging=true]
+fill 69 -22 180 71 -22 182 minecraft:sea_lantern
+setblock 69 -26 180 minecraft:oak_sign[rotation=0]{front_text:{messages:["FREETOWN","the free town","stairs down","on this side"]}}
+setblock 70 -26 182 minecraft:oak_sign[rotation=4]{front_text:{messages:["KEEL","← up the gallery","to the","Waterworks"]}}
+# --- the stair down the wall ---
+fill 69 -27 178 71 -27 178 minecraft:polished_deepslate_stairs[facing=north]
+fill 69 -49 178 71 -28 178 minecraft:polished_deepslate
+setblock 72 -26 178 minecraft:iron_bars
+fill 69 -28 177 71 -28 177 minecraft:polished_deepslate_stairs[facing=north]
+fill 69 -49 177 71 -29 177 minecraft:polished_deepslate
+setblock 72 -27 177 minecraft:iron_bars
+fill 69 -29 176 71 -29 176 minecraft:polished_deepslate_stairs[facing=north]
+fill 69 -49 176 71 -30 176 minecraft:polished_deepslate
+setblock 72 -28 176 minecraft:iron_bars
+setblock 68 -27 176 minecraft:lantern[hanging=false]
+fill 69 -30 175 71 -30 175 minecraft:polished_deepslate_stairs[facing=north]
+fill 69 -49 175 71 -31 175 minecraft:polished_deepslate
+setblock 72 -29 175 minecraft:iron_bars
+fill 69 -31 174 71 -31 174 minecraft:polished_deepslate_stairs[facing=north]
+fill 69 -49 174 71 -32 174 minecraft:polished_deepslate
+setblock 72 -30 174 minecraft:iron_bars
+fill 69 -32 173 71 -32 173 minecraft:polished_deepslate_stairs[facing=north]
+fill 69 -49 173 71 -33 173 minecraft:polished_deepslate
+setblock 72 -31 173 minecraft:iron_bars
+fill 69 -33 172 71 -33 172 minecraft:polished_deepslate_stairs[facing=north]
+fill 69 -49 172 71 -34 172 minecraft:polished_deepslate
+setblock 72 -32 172 minecraft:iron_bars
+setblock 68 -31 172 minecraft:lantern[hanging=false]
+fill 69 -34 171 71 -34 171 minecraft:polished_deepslate_stairs[facing=north]
+fill 69 -49 171 71 -35 171 minecraft:polished_deepslate
+setblock 72 -33 171 minecraft:iron_bars
+fill 69 -35 170 71 -35 170 minecraft:polished_deepslate_stairs[facing=north]
+fill 69 -49 170 71 -36 170 minecraft:polished_deepslate
+setblock 72 -34 170 minecraft:iron_bars
+fill 69 -36 169 71 -36 169 minecraft:polished_deepslate_stairs[facing=north]
+fill 69 -49 169 71 -37 169 minecraft:polished_deepslate
+setblock 72 -35 169 minecraft:iron_bars
+fill 69 -37 168 71 -37 168 minecraft:polished_deepslate_stairs[facing=north]
+fill 69 -49 168 71 -38 168 minecraft:polished_deepslate
+setblock 72 -36 168 minecraft:iron_bars
+setblock 68 -35 168 minecraft:lantern[hanging=false]
+fill 69 -38 167 71 -38 167 minecraft:polished_deepslate_stairs[facing=north]
+fill 69 -49 167 71 -39 167 minecraft:polished_deepslate
+setblock 72 -37 167 minecraft:iron_bars
+fill 69 -39 166 71 -39 166 minecraft:polished_deepslate_stairs[facing=north]
+fill 69 -49 166 71 -40 166 minecraft:polished_deepslate
+setblock 72 -38 166 minecraft:iron_bars
+fill 69 -40 165 71 -40 165 minecraft:polished_deepslate_stairs[facing=north]
+fill 69 -49 165 71 -41 165 minecraft:polished_deepslate
+setblock 72 -39 165 minecraft:iron_bars
+fill 69 -41 164 71 -41 164 minecraft:polished_deepslate_stairs[facing=north]
+fill 69 -49 164 71 -42 164 minecraft:polished_deepslate
+setblock 72 -40 164 minecraft:iron_bars
+setblock 68 -39 164 minecraft:lantern[hanging=false]
+fill 69 -42 163 71 -42 163 minecraft:polished_deepslate_stairs[facing=north]
+fill 69 -49 163 71 -43 163 minecraft:polished_deepslate
+setblock 72 -41 163 minecraft:iron_bars
+fill 69 -43 156 71 -38 162 minecraft:air
+fill 69 -44 156 71 -44 162 minecraft:polished_deepslate
+setblock 72 -43 159 minecraft:lantern[hanging=false] keep
+# --- the ground pipes: follow them to the Waterworks ---
+setblock 0 65 186 minecraft:waxed_cut_copper
+setblock 0 65 187 minecraft:waxed_cut_copper
+setblock 0 64 188 minecraft:waxed_copper_grate
+setblock 0 64 189 minecraft:waxed_cut_copper
+setblock 0 65 189 minecraft:waxed_copper_bulb[lit=true]
+setblock 0 65 190 minecraft:waxed_cut_copper
+setblock 0 65 191 minecraft:waxed_cut_copper
+setblock 0 65 192 minecraft:waxed_copper_grate
+setblock 0 65 193 minecraft:waxed_cut_copper
+setblock 0 65 194 minecraft:waxed_cut_copper
+setblock 0 65 195 minecraft:waxed_cut_copper
+setblock 0 64 196 minecraft:waxed_copper_grate
+setblock 0 65 196 minecraft:waxed_copper_bulb[lit=true]
+setblock 0 64 197 minecraft:waxed_cut_copper
+setblock 0 64 198 minecraft:waxed_cut_copper
+setblock 0 64 199 minecraft:waxed_cut_copper
+setblock 0 64 200 minecraft:waxed_copper_grate
+setblock 0 64 201 minecraft:waxed_cut_copper
+setblock 0 65 202 minecraft:waxed_cut_copper
+setblock 0 65 203 minecraft:waxed_cut_copper
+setblock 0 66 203 minecraft:waxed_copper_bulb[lit=true]
+setblock 0 64 204 minecraft:waxed_copper_grate
+setblock 0 64 205 minecraft:waxed_cut_copper
+setblock 0 64 206 minecraft:waxed_cut_copper
+setblock 0 64 207 minecraft:waxed_cut_copper
+setblock 1 66 186 minecraft:oak_sign[rotation=8]{front_text:{messages:["WATERWORKS","follow the pipe","",""]}}
+setblock 0 64 207 minecraft:waxed_cut_copper
 # --- the Halyard pipe: glass shell, water two deep, air above ---
 fill 1 62 112 5 67 211 minecraft:glass
 fill -27 62 112 5 67 118 minecraft:glass
