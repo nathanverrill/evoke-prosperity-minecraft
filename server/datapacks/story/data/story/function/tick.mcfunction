@@ -1,6 +1,6 @@
 # --- everyone respawns at the Keel spawn, set once per player ---
-execute as @a[tag=!spawnset] run spawnpoint @s -29 65 188
-execute as @a[tag=!spawnset] run tp @s -28.5 65 188.5 0 0
+execute as @a[tag=!spawnset] run spawnpoint @s -29 65 188 -160
+execute as @a[tag=!spawnset] run tp @s -28.5 65 188.5 facing 5 115 96
 tag @a[tag=!spawnset] add spawnset
 
 # --- first join: welcome, guide, starter kit ---
