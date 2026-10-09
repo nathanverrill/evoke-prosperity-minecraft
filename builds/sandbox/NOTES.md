@@ -160,6 +160,13 @@ commands, sign place/edit, book-and-quill, and anvils all denied for
 non-ops, fail closed. TESTING NOTE: ops are exempt -- deop the test
 player before verifying the blocks, on BOTH editions.
 
+## Spawn (2026-10-09)
+
+Players spawn in the Keel market street at (-29, 65, 188): the world spawn
+(`setworldspawn`, done live) and the first-join spawnpoint in story:tick,
+which also is where the KEEL LIFT lands. The ridge at (-9, 71, 185) was the
+spawn before.
+
 ## Freetown is the hub (2026-10-08, adventure/hub/generate.py)
 
 Review 2026-10-08 (late): every sign that only narrated or pointed at a

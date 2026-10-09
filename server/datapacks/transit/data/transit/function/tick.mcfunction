@@ -36,6 +36,6 @@ tp @a[x=88,y=136,z=1012,dx=1,dy=1,dz=1] 85.5 24 1008.5 180 0
 tp @a[x=82,y=25,z=1006,dx=0,dy=1,dz=0] 90.5 136 1015.5 90 0
 
 # KEEL LIFT: Ghost Keel, by the well house -> back to Keel's spawn.
-tp @a[x=539,y=65,z=283,dx=1,dy=1,dz=1] -8.5 71 185.5 0 0
+tp @a[x=539,y=65,z=283,dx=1,dy=1,dz=1] -28.5 65 188.5 0 0
 
 schedule function transit:tick 2t replace
