@@ -245,6 +245,13 @@ the big cavern; everything else hangs off it.
   saplings, bone meal, moss, Deep Breath). Natural wandering traders and
   their llamas are removed on the tick.
 
+**Signs** (2026-10-08, cavern:build45): the lore and direction signs of the
+sign pass are gone. What remains instructs: lever and button labels, lift
+pad labels, the three hall mouths, the drop and pipe instructions at the
+Waterworks and the Halyard kiosk, PHANTUM over Adrian's door, QUARRY, and
+the NPC name boards ("button: talk", "click: trade"). The Hall's junction
+sign and the Freetown tunnel mouth point at the story caverns.
+
 ## Traversal (sandbox)
 
 The original CB teleports are replaced by free `transit` pads: Halyard

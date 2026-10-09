@@ -154,6 +154,7 @@ for name, (x, y, z, state) in BUTTONS.items():
         say.append("execute if entity @s[tag=!story_bb] unless items entity @s container.* minecraft:echo_shard unless items entity @s weapon.offhand minecraft:echo_shard run return run function story:bb_locked")
         say.append("execute if entity @s[tag=!story_bb] run return run function story:activate")
         say.append("execute if entity @s[tag=story_bb,tag=!story_measure] if items entity @s container.* minecraft:clock[minecraft:custom_data~{measure:1b}] run return run function story:measure_return")
+        say.append("execute if entity @s[tag=story_bb,tag=!story_measure] unless items entity @s container.* minecraft:trial_key unless items entity @s container.* minecraft:clock[minecraft:custom_data~{measure:1b}] run give @s minecraft:trial_key 1")
     else:
         g = tellraw(name, d["greeting"]).replace("tellraw @s ", "")
         say.append(f'execute if entity @s[tag=!met_{name}] run tag @s add met_{name}')

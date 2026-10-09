@@ -7,7 +7,7 @@ tellraw @s ["",{"text":"Bi11bot: ","color":"gold","bold":true},{"text":"Interest
 tellraw @s ["",{"text":"Bi11bot: ","color":"gold","bold":true},{"text":"I'm Bi11bot. Adrian left behind a great many questions. Some of them are still unanswered.","color":"white"}]
 tellraw @s ["",{"text":"Bi11bot: ","color":"gold","bold":true},{"text":"Adrian hid something in the deepest hall off Freetown. The Measure.","color":"white"}]
 tellraw @s ["",{"text":"Bi11bot: ","color":"gold","bold":true},{"text":"Find it. See what Keel's water system is hiding.","color":"white"}]
-tellraw @s ["",{"text":"Bi11bot: ","color":"gold","bold":true},{"text":"The way down is the Waterworks, the well house on the lot below the ridge, past the market. Jump. Freetown is at the bottom.","color":"white"}]
+tellraw @s ["",{"text":"Bi11bot: ","color":"gold","bold":true},{"text":"The way down is the Waterworks: the copper well house on the lot below the spawn ridge. Follow the pipe in the street. Jump. Freetown is at the bottom.","color":"white"}]
 tellraw @s ["",{"text":"Bi11bot: ","color":"gold","bold":true},{"text":"Halyard's gate opens only for whoever carries it.","color":"white"}]
 give @s minecraft:trial_key 1
 playsound minecraft:block.vault.insert_item master @s ~ ~ ~ 1 1

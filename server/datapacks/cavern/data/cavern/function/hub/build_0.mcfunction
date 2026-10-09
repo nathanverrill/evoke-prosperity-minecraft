@@ -175,14 +175,11 @@ fill 68 -27 181 68 -27 181 minecraft:polished_deepslate
 setblock 67 -27 181 minecraft:polished_deepslate
 fill 68 -27 181 68 -27 181 minecraft:polished_deepslate
 setblock 68 -24 181 minecraft:sea_lantern
-setblock 0 -9 213 minecraft:oak_sign[rotation=8]{front_text:{messages:["FREETOWN","this way →","down, and it","narrows"]}}
 fill 68 -27 179 72 -27 183 minecraft:polished_deepslate
 fill 72 -26 179 72 -26 183 minecraft:iron_bars
 fill 68 -26 183 71 -26 183 minecraft:iron_bars
 setblock 70 -23 181 minecraft:lantern[hanging=true]
 fill 69 -22 180 71 -22 182 minecraft:sea_lantern
-setblock 69 -26 180 minecraft:oak_sign[rotation=0]{front_text:{messages:["FREETOWN","the free town","stairs down","on this side"]}}
-setblock 70 -26 182 minecraft:oak_sign[rotation=4]{front_text:{messages:["KEEL","← up the gallery","to the","Waterworks"]}}
 # --- the stair down the wall ---
 fill 69 -27 178 71 -27 178 minecraft:polished_deepslate_stairs[facing=north]
 fill 69 -49 178 71 -28 178 minecraft:polished_deepslate
@@ -265,7 +262,6 @@ setblock 0 64 204 minecraft:waxed_copper_grate
 setblock 0 64 205 minecraft:waxed_cut_copper
 setblock 0 64 206 minecraft:waxed_cut_copper
 setblock 0 64 207 minecraft:waxed_cut_copper
-setblock 1 66 186 minecraft:oak_sign[rotation=8]{front_text:{messages:["WATERWORKS","follow the pipe","",""]}}
 setblock 0 64 207 minecraft:waxed_cut_copper
 # --- the Halyard pipe: glass shell, water two deep, air above ---
 fill 1 62 112 5 67 211 minecraft:glass
@@ -324,8 +320,6 @@ fill -26 92 116 -26 92 117 minecraft:iron_bars
 fill -25 92 118 -24 92 118 minecraft:iron_bars
 setblock -23 92 117 minecraft:iron_bars
 setblock -23 92 116 minecraft:oak_sign[rotation=0]{front_text:{messages:["KEEL","↓ jump ↓","the cistern","catches you"]}}
-setblock -24 92 112 minecraft:oak_sign[rotation=0]{front_text:{messages:["HALYARD","↑ you are here","the pipe lifts","you out"]}}
-setblock -21 92 114 minecraft:oak_sign[rotation=12]{front_text:{messages:["WATERWORKS","← pipe to Keel","",""]}}
 fill 283 -44 149 283 -44 151 minecraft:polished_deepslate
 fill 284 -44 149 284 -44 151 minecraft:polished_deepslate
 fill 285 -44 149 285 -44 151 minecraft:polished_deepslate

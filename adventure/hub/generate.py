@@ -178,7 +178,6 @@ for x, y, z, i in steps:
     if i % 8 == 4:
         build.append(f"setblock {x} {y+2} {z} minecraft:sea_lantern")
     prev = (x, y, z)
-build.append(sign(0, Y_START, 213, 8, ["FREETOWN", "this way →", "down, and it", "narrows"]))
 # the ledge: a railed platform out of the wall, then stairs down the wall to the floor
 carve.append("# --- the ledge over Freetown ---")
 lx, ly, lz = mouth_x, mouth_y, mouth_z
@@ -188,8 +187,6 @@ build.append(f"fill {lx+4} {ly} {lz-2} {lx+4} {ly} {lz+2} minecraft:iron_bars")
 build.append(f"fill {lx} {ly} {lz+2} {lx+3} {ly} {lz+2} minecraft:iron_bars")
 build.append(f"setblock {lx+2} {ly+3} {lz} minecraft:lantern[hanging=true]")
 build.append(f"fill {lx+1} {ly+4} {lz-1} {lx+3} {ly+4} {lz+1} minecraft:sea_lantern")
-build.append(sign(lx+1, ly, lz-1, 0, ["FREETOWN", "the free town", "stairs down", "on this side"]))
-build.append(sign(lx+2, ly, lz+1, 4, ["KEEL", "← up the gallery", "to the", "Waterworks"]))
 # the stair: from the ledge's south edge, down along z, one step per block, on a pier of deepslate
 fc = f_col(lx + 2, lz - 3)
 floor_y = fc[0] if fc else -43
@@ -216,7 +213,6 @@ for z in range(186, 208):
     build.append(f"setblock 0 {y} {z} {blk}")
     if z % 7 == 0:
         build.append(f"setblock 0 {y+1} {z} minecraft:waxed_copper_bulb[lit=true]")
-build.append(sign(1, 66, 186, 8, ["WATERWORKS", "follow the pipe", "", ""]))
 build.append(f"setblock 0 64 207 minecraft:waxed_cut_copper")
 prep_box(-7, POOL_FLOOR-2, 205, 3, 60, 218)
 prep_box(-3, -34, 170, 90, -5, 215)
@@ -295,8 +291,6 @@ build.append(f"fill -26 92 116 -26 92 117 minecraft:iron_bars")
 build.append(f"fill -25 92 118 -24 92 118 minecraft:iron_bars")
 build.append(f"setblock -23 92 117 minecraft:iron_bars")
 build.append(sign(-23, 92, 116, 0, ["KEEL", "↓ jump ↓", "the cistern", "catches you"]))
-build.append(sign(-24, 92, 112, 0, ["HALYARD", "↑ you are here", "the pipe lifts", "you out"]))
-build.append(sign(-21, 92, 114, 12, ["WATERWORKS", "← pipe to Keel", "", ""]))
 
 # ======================================================================
 # 3. THE MINING HALLS

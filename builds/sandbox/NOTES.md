@@ -162,6 +162,13 @@ player before verifying the blocks, on BOTH editions.
 
 ## Freetown is the hub (2026-10-08, adventure/hub/generate.py)
 
+Review 2026-10-08 (late): every sign that only narrated or pointed at a
+retired route is removed by cavern:build45 (31 of them); what stays is the
+labels on levers, buttons, lift pads and the three hall mouths, the drop
+and pipe instructions, PHANTUM, QUARRY and the NPC name boards. Bi11bot
+re-issues a lost key; ops in creative or spectator pass the Halyard gate;
+Keel's denial message points at the halls under Freetown and the quarry.
+
 The lift house shaft is plugged (cavern:build44, run with chunks x -150..-135,
 z 145..170 loaded): the Waterworks is the only way down. Bi11bot's lines
 and the story activation say so.
@@ -176,6 +183,7 @@ One-time build per world, chunks loaded (each box is under 256 chunks):
     /function cavern:hub/carve_0 .. carve_1
     /function cavern:hub/build_0
     /function npc_talk:place             # the three traders and their buttons
+    /function cavern:build45             # the sign sweep: only instructing signs remain
     /forceload remove (the same four boxes)
 
 The quest vault (The Measure, a clock) is placed by hub/build_0 at

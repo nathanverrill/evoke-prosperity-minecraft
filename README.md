@@ -45,8 +45,10 @@ World saves are deliberately **not** in this repo (700MB+); see
   NPC dialogue now lives IN the world save (`<world>/npc/`).
 - ~~transit datapack~~ DONE; the mines legs became a cart line, then a
   walking ramp to the Hall.
-- Remaining: world border, full Bedrock playtest of the story chain,
-  the Apex rehearsal, the sign pass.
+- Remaining: full Bedrock playtest of the story chain (now: the funnel,
+  the ledge, the pipe, the Measure, the gate), the Apex rehearsal. The
+  sign pass was reversed 2026-10-08 (cavern:build45): only instructing
+  signs remain.
 - ~~Freetown as the hub~~ DONE 2026-10-08: the Keel Waterworks drop, the
   Halyard swim-pipe, three mining halls, three traders (`adventure/hub/`).
 - Build moderation (noted 2026-10-08): add the Ledger mod (Fabric block
