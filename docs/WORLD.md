@@ -232,8 +232,9 @@ The original CB teleports are replaced by free `transit` pads: Halyard
 lift <-> Oasis summit, the service
 lift (pump room <-> Halyard plant), Freetown <-> Oasis lift, the
 CONDUIT LIFT (summit <-> water main) and the KEEL LIFT (Ghost Keel ->
-Keel spawn). There are no carts. The way down from Keel is a walk, the
-only one: from the lift house, stairs down the old shaft, then a ramp
+Keel spawn). There are no carts. **The way down from Keel is the Waterworks drop
+(2026-10-08); the lift house shaft is plugged (cavern:build44)** and the old
+route below is an unreachable ruin: from the lift house, stairs down the old shaft, then a ramp
 (3 wide, half-block steps, lanterns, 184 blocks) to the top of the old
 branch tunnel, which bursts out of the wall high over the Hall; stairs
 with railings run down the old trestle to the floor (cavern:build42). The

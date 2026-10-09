@@ -162,6 +162,10 @@ player before verifying the blocks, on BOTH editions.
 
 ## Freetown is the hub (2026-10-08, adventure/hub/generate.py)
 
+The lift house shaft is plugged (cavern:build44, run with chunks x -150..-135,
+z 145..170 loaded): the Waterworks is the only way down. Bi11bot's lines
+and the story activation say so.
+
 One-time build per world, chunks loaded (each box is under 256 chunks):
 
     /forceload add -30 108 80 220        # waterworks, gallery, pipe, kiosk
