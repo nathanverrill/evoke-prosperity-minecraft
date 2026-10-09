@@ -178,6 +178,10 @@ One-time build per world, chunks loaded (each box is under 256 chunks):
     /function npc_talk:place             # the three traders and their buttons
     /forceload remove (the same four boxes)
 
+The quest vault (Adrian's Lamp) is placed by hub/build_0 at (211,-47,249)
+inside the geode; its loot table is cavern:adrian_lamp. Bi11bot gives the
+trial key at activation and completes the quest on his button.
+
 Protect the waterworks, the pipe and the rise (the halls stay diggable):
 
     /yawp dim minecraft:overworld create local waterworks  Cuboid -7 -52 208 7 72 217

@@ -222,6 +222,16 @@ the big cavern; everything else hangs off it.
   Each has a mother lode, lantern posts, pools, dripstone and a loaded
   chest minecart. The gallery, the pipe and the rise are yawp-protected
   (`waterworks`, `keelpipe`, `halyardrise`); the halls are not.
+- **The quest: Adrian's Lamp** (2026-10-08). When Bi11bot wakes (the chip
+  press, story:activate) he also hands over a trial key and the quest: the
+  lamp is locked in the deepest hall off Freetown, inside the crystal. The
+  vault at the heart of the Glitter Drop's geode `(211,-47,249)` opens for
+  the key once per player (vault blocks track who has been paid) and gives
+  Adrian's Lamp, a named soul lantern (`cavern:adrian_lamp`, custom data
+  `adrian_lamp:1b`). Pressing Bi11bot's button while carrying it runs
+  story:lamp_return once: three lines, a LAMP BEARER title, a firework,
+  the `story_lamp` tag. The player keeps the lamp. `story:reset` clears
+  the tag, the keys and the lamps.
 - **Traders** (npc_talk, wandering-trader costume, fixed, button to talk,
   click to trade): Odalys Mar on the Halyard plaza by the service lift
   (salt and stone: Freetown building materials, buys copper); Tamsin
