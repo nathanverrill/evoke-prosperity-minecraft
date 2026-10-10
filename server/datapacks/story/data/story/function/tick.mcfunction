@@ -98,8 +98,8 @@ execute if block 77 136 1010 minecraft:lectern[has_book=false] run function stor
 execute if block 87 136 1014 minecraft:lectern[has_book=false] run function story:book/conduit_lift
 execute if block 551 65 286 minecraft:lectern[has_book=false] run function story:book/bell
 execute if block -79 66 252 minecraft:lectern[has_book=false] run function story:book/office
-execute if block -46 -39 -91 minecraft:lectern[has_book=false] run function cavern:build16
-execute if block 52 93 96 minecraft:lectern[has_book=false] run function cavern:build19
+execute if block -46 -39 -91 minecraft:lectern[has_book=false] run function story:book/hall
+execute if block 52 93 96 minecraft:lectern[has_book=false] run function story:book/halyard
 
 # --- Halyard's gate: the city (its box above y 88) is for whoever carries the Measure; staff carry the halyard_pass tag ---
 execute as @a[x=-45,y=88,z=50,dx=160,dy=232,dz=142,tag=!halyard_pass,gamemode=!creative,gamemode=!spectator] unless items entity @s container.* minecraft:clock[minecraft:custom_data~{measure:1b}] run function story:halyard_gate

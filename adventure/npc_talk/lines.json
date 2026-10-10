@@ -1,15 +1,16 @@
 {
  "billbot": {
   "lines": [
-   "Adrian's debt first. Five emeralds to Vinnie at the Last Chance. The pickaxe is in the chest by my booth, the mine is by the coal heaps at the far end of town, the market stalls buy what you dig.",
+   "Adrian's debt first. Five emeralds to Vinnie at the Last Chance. The pickaxe is in the chest by my booth, the mine is by the coal heaps at the far end of town, Fredster's stall at the market buys what you dig.",
    "The way down is under the Last Chance, across the lane. Through the bar, the back office, the trapdoor. Jump. The water catches you.",
    "Freetown first. Everything else is off it: the Salt Works, the Hall, Site 6, and the three halls where the ore is.",
    "The Measure is in the deepest hall, inside the crystal. The key I gave you opens it, once each. Bring it to me, and Halyard will let you up."
   ],
-  "sign": "Adrian's helper"
+  "sign": "Adrian's helper",
+  "display": "Bi11bot"
  },
  "jim": {
-  "greeting": "Back from the deep works. Tired. The coal's down there if you want it -- mind, Alpha charges you to sell it back.",
+  "greeting": "Back from the mine at the far end of town, by the coal heaps. Tired. The coal's there if you want it -- mind, Alpha charges you to sell it back.",
   "lines": [
    "The lift's shut. They dug down under the casino instead. Under the casino! More than I can say for half this town.",
    "Watch the drops in the old rooms. The floors were never honest.",
@@ -35,12 +36,6 @@
   "trades": [
    [
     "emerald",
-    2,
-    "iron_pickaxe",
-    1
-   ],
-   [
-    "emerald",
     1,
     "iron_shovel",
     1
@@ -62,11 +57,11 @@
   "sign": "salvage & tools"
  },
  "ethan": {
-  "greeting": "Light and water, whatever made it down the mountain this week. If you're wandering, there's an old casino at the edge of town past the mine road. Vinnie runs the bar now; mind what you touch in there.",
+  "greeting": "Light and water, whatever made it down the mountain this week. If you're wandering, there's an old casino across the lane from the Phantum place. Vinnie runs the bar now; mind what you touch in there.",
   "lines": [
    "There's plenty of water up in Oasis, apparently. Funny how little of it makes it down here.",
-   "Credits don't go far down here. Everything costs more than the sign says.",
-   "Heading down the well? Take food. And bring a friend.",
+   "Emeralds don't go far down here. Everything costs more than the sign says.",
+   "Heading down under the casino? Take food. And bring a friend.",
    "Nobody down here buys soup. Lanterns, though. Everybody needs lanterns."
   ],
   "trades": [
@@ -123,7 +118,7 @@
   "sign": "light & water"
  },
  "fredster": {
-  "greeting": "Used to work the mines. The old lift's shut now; the way down is under the casino, if you're feeling brave. I'd take food.",
+  "greeting": "I buy what you dig: coal, copper, iron, gold, even cobblestone. Used to work the mines myself. The way down is under the casino now, if you're feeling brave.",
   "lines": [
    "Nobody owns the deep caves. There's a town down there with no rent and no Alpha. Just bring a light.",
    "Apparently I'm still responsible for my debts, though.",
@@ -203,8 +198,7 @@
    "Adrian Phantum? Sure I knew him. Sat at those tables like the next hand was going to change his life.",
    "Adrian Phantum died owing this house five emeralds. Settle his debt and the office is yours. There's a door in its floor.",
    "I asked his kid, Alex, if luck runs in the family. Kid said he got the debt instead.",
-   "People came in with credits and left with regrets. The chest in the back is what they left. Help yourself.",
-   "Need a loan? Bar's a bank now. Thirty-two up front, a little more back. Everyone says they'll pay it.",
+   "People came in with emeralds and left with regrets. The chest in the back is what they left. Help yourself.",
    "The house always wins. Except this one, apparently.",
    "The marquee still blinks some nights. Nobody's paid the power in years."
   ],
@@ -417,7 +411,7 @@
  },
  "saltmar": {
   "display": "Odalys Mar",
-  "sign": "salt & stone",
+  "sign": "lift passes & stone",
   "greeting": "Came up the pipe, did you? Everyone does now. I sell what Freetown builds with. Bring copper, I pay for copper.",
   "lines": [
    "The lifts up to the summit take a pass now, thirty-two emeralds. Halyard decides who goes up. Halyard also sells the passes. Funny how that works.",
@@ -503,7 +497,7 @@
   "greeting": "Water, light, bread. The three things the deep runs out of. Build yourself a hideout down here while you're at it: a chest behind a door is the only safe place for your things, and nobody owns the deep.",
   "lines": [
    "Three halls off this cavern. Copper, the Seam, and the Drop. The Drop goes deepest.",
-   "I carried water up that well before there was a pipe. Forty years, two buckets.",
+   "I carried water down from the Salt Works before there was a pipe. Forty years, two buckets.",
    "Nobody owns the ore down here, or the ground. Dig a hideout into the wall, put a door on it, keep your things in it. Mind the pillars, they hold the roof."
   ],
   "trades": [
@@ -578,11 +572,11 @@
  "wellkeep": {
   "display": "Hollis Dray",
   "sign": "keeps the well",
-  "greeting": "This town is green because the water comes here. Pull the bell, see for yourself. I sell what grows.",
+  "greeting": "This town is green because the water comes here. Ring the bell, see for yourself. I sell what grows.",
   "lines": [
    "The main runs nine hundred blocks to get here. They built it for us, then forgot which town they meant.",
    "Saplings, bone meal, moss. Take some back. Keel could be green too.",
-   "The pipe down below is long and dark. Drink this first, you will breathe the whole way."
+   "Keel's swim pipes are long and dark. Drink this first, you will breathe the whole way."
   ],
   "trades": [
    [

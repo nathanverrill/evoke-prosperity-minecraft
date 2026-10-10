@@ -34,7 +34,7 @@
               "entity": "this",
               "lore": [
                 {
-                  "text": "The Oasis lifts open for whoever carries it.",
+                  "text": "The Oasis lifts open for whoever carries it, with a Lift Pass.",
                   "color": "dark_aqua",
                   "italic": false
                 }

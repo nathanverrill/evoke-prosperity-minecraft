@@ -19,7 +19,7 @@ scoreboard objectives add talked_fredster dummy
 scoreboard players set #n rot_fredster 5
 scoreboard objectives add rot_bouncer dummy
 scoreboard objectives add talked_bouncer dummy
-scoreboard players set #n rot_bouncer 7
+scoreboard players set #n rot_bouncer 6
 scoreboard objectives add rot_saltmar dummy
 scoreboard objectives add talked_saltmar dummy
 scoreboard players set #n rot_saltmar 4

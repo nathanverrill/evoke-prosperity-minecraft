@@ -6,3 +6,5 @@ function story:book/valve
 function story:book/conduit_lift
 function story:book/bell
 function story:book/office
+function story:book/hall
+function story:book/halyard

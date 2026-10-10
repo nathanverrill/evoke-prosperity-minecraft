@@ -361,3 +361,27 @@ is built where the water goes:
 Freetown is dark on purpose; the sandbox runs on peaceful. On any other
 difficulty it would fill with mobs.
 
+World audit and cleanup (2026-10-10): the save was read offline (entities and
+block entities parsed from the region files) and cavern:build49
+(adventure/cleanup/generate.py, run with the touched chunks force-loaded)
+removed 499 command and structure blocks (all but the shrine offering at
+x 35..39, y 147..150, z 501; each became the solid block around it), 50
+buttons and levers that only drove them, 73 signs (retired routes, the mob
+arena and admin board, the old lift house and mine rooms, casino and market
+decoration, a player shop sign naming a real gamertag, "find Alex's home"),
+the lit End portal at (146,65,441) and a second beacon on Adrian's roof, and
+put posts under three floating signs. NPCs were reduced to one of each.
+
+Run npc_talk:place only while a player is online. With nobody online the
+server stops ticking entities, so a kill leaves the old body (Health 0)
+in the save. `@e` cannot see it and it finishes dying only when a player
+next loads the area. Bodies like this from earlier runs are still saved at
+each NPC's spot and in the arena and Ender areas. They clear the first time
+a player passes.
+
+The container syncs datapacks from /server/world-datapacks and
+/server/datapack-overlays at every boot (entrypoint.sh). Those copies were
+refreshed from the repo the same day, so a restart keeps today's packs. A
+new container from the old image would not: rebuild the image after
+datapack changes.
+

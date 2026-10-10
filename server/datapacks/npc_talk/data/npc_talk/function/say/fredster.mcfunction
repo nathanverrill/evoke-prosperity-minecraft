@@ -1,6 +1,6 @@
 scoreboard players add @s talked_fredster 1
 execute if entity @s[tag=!met_fredster] run tag @s add met_fredster
-execute if score @s talked_fredster matches 1 run return run tellraw @s ["", {"text": "Fredster: ", "color": "gold", "bold": true}, {"text": "Used to work the mines. The old lift's shut now; the way down is under the casino, if you're feeling brave. I'd take food.", "color": "white"}]
+execute if score @s talked_fredster matches 1 run return run tellraw @s ["", {"text": "Fredster: ", "color": "gold", "bold": true}, {"text": "I buy what you dig: coal, copper, iron, gold, even cobblestone. Used to work the mines myself. The way down is under the casino now, if you're feeling brave.", "color": "white"}]
 scoreboard players add @s rot_fredster 1
 scoreboard players operation @s rot_fredster %= #n rot_fredster
 execute if score @s rot_fredster matches 0 run tellraw @s ["", {"text": "Fredster: ", "color": "gold", "bold": true}, {"text": "Nobody owns the deep caves. There's a town down there with no rent and no Alpha. Just bring a light.", "color": "white"}]
