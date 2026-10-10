@@ -1,6 +1,7 @@
 {
  "billbot": {
   "lines": [
+   "Adrian's debt first. Five emeralds to Vinnie at the Last Chance. Pickaxe from the market, stone from the quarry, sell it at the stalls.",
    "The way down is under the Last Chance, across the lane. Through the bar, the back office, the trapdoor. Jump. The water catches you.",
    "Freetown first. Everything else is off it: the Salt Works, the Hall, Site 6, and the three halls where the ore is.",
    "The Measure is in the deepest hall, inside the crystal. The key I gave you opens it, once each. Bring it to me, and Halyard will let you up."
@@ -197,10 +198,10 @@
  "bouncer": {
   "display": "Vinnie",
   "sign": "the bouncer",
-  "greeting": "Come in. Bar's open, tables aren't. Touch nothing in the office. Especially not the floor.",
+  "greeting": "Come in. Bar's open, tables aren't. The office is for people who've settled up.",
   "lines": [
    "Adrian Phantum? Sure I knew him. Sat at those tables like the next hand was going to change his life.",
-   "There's a door in my office floor. Management put it there. Management is not coming back.",
+   "Adrian Phantum died owing this house five emeralds. Settle his debt and the office is yours. There's a door in its floor.",
    "I asked his kid, Alex, if luck runs in the family. Kid said he got the debt instead.",
    "People came in with credits and left with regrets. The chest in the back is what they left. Help yourself.",
    "Need a loan? Bar's a bank now. Thirty-two up front, a little more back. Everyone says they'll pay it.",
@@ -208,6 +209,18 @@
    "The marquee still blinks some nights. Nobody's paid the power in years."
   ],
   "trades": [
+   {
+    "buy": [
+     "emerald",
+     5
+    ],
+    "sell": [
+     "paper",
+     1
+    ],
+    "name": "Adrian's Debt",
+    "lore": "Paid in full. The office is yours."
+   },
    {
     "buy": [
      "emerald_block",
