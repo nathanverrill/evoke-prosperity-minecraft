@@ -7,7 +7,7 @@ the cave builds: the root chamber, the gallery and the Halyard pipe under
 the Grove, the old works toward the workshop end of town, Freetown below.
 Bedrock cannot be broken in survival, so the wall needs no protection.
 
-The way in is the old quarry site, filled level: a timber headframe over
+The way in is the old quarry site, filled level: the coal heaps by
 a stair drift that runs down toward town to a timbered chamber at y 40.
 The drift above y 48 is protected (keelall5 in adventure/quarry/keel_regions.txt).
 """
@@ -16,6 +16,31 @@ import pathlib, random
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 X0, X1, Z0, Z1, YB, YT = -230, -15, 212, 268, -40, 47        # the mine
 rng = random.Random(47)
+
+def cart(x, y, z):
+    """A coal cart that stays put: one rail, a log at each end, invulnerable."""
+    return [f"setblock {x-1} {y} {z} minecraft:dark_oak_log[axis=x]",
+            f"setblock {x+1} {y} {z} minecraft:dark_oak_log[axis=x]",
+            f"setblock {x} {y} {z} minecraft:rail[shape=east_west]",
+            f"summon minecraft:minecart {x + 0.5} {y} {z + 0.5} {{Invulnerable:1b,Tags:[\"mine_cart\"],DisplayState:{{Name:\"minecraft:coal_block\"}},DisplayOffset:6}}"]
+
+def heaps_and_carts():
+    """The landmark: coal heaps round the mine mouth, loaded carts parked beside it."""
+    out = ["kill @e[type=minecraft:minecart,tag=mine_cart]"]
+    for cx, cz, r, h in ((-208, 236, 5, 9), (-205, 228, 4, 7), (-227, 236, 3, 5), (-226, 227, 3, 4)):
+        for x in range(cx - r, cx + r + 1):
+            for z in range(cz - r, cz + r + 1):
+                d = ((x - cx) ** 2 + (z - cz) ** 2) ** 0.5
+                if d > r + 0.3 or -228 > x or x > -201 or 226 > z or z > 237:
+                    continue
+                if TOPX - 1 <= x <= TOPX + 3 and ZC - 2 <= z <= ZC + 2:
+                    continue                          # keep the mouth clear
+                top = 64 + max(1, round(h * (1 - d / (r + 0.5)) + rng.choice((-1, 0, 0, 1))))
+                out.append(f"fill {x} 65 {z} {x} {top} {z} minecraft:coal_block")
+    for x, z in ((-217, 229), (-217, 233), (-214, 231)):
+        out += cart(x, 65, z)
+    out += cart(-187, 40, 231)                    # one underground, at the end of the chamber's track
+    return out
 C = ["# v47: the Keel mine replaces the quarry (adventure/mine/generate.py). Forceload x -232..-13, z 210..270 first."]
 
 # --- the quarry, gone: pit filled, fence, posts, lanterns and sign down, ground level ---
@@ -54,16 +79,6 @@ C.append(f"fill {TOPX-1} 64 {ZC-2} {TOPX+3} 64 {ZC-2} minecraft:cobblestone")
 C.append(f"fill {TOPX-1} 64 {ZC+2} {TOPX+3} 64 {ZC+2} minecraft:cobblestone")
 C.append(f"fill {TOPX-1} 64 {ZC-1} {TOPX-1} 64 {ZC+1} minecraft:cobblestone")
 
-# --- the headframe over the mouth: four posts, a beam frame, the wheel's chain and lantern ---
-for px in (TOPX - 2, TOPX + 4):
-    for pz in (ZC - 3, ZC + 3):
-        C.append(f"fill {px} 65 {pz} {px} 71 {pz} minecraft:dark_oak_log")
-C += [f"fill {TOPX-2} 72 {ZC-3} {TOPX+4} 72 {ZC-3} minecraft:dark_oak_log[axis=x]",
-      f"fill {TOPX-2} 72 {ZC+3} {TOPX+4} 72 {ZC+3} minecraft:dark_oak_log[axis=x]",
-      f"fill {TOPX+1} 72 {ZC-2} {TOPX+1} 72 {ZC+2} minecraft:dark_oak_log[axis=z]",
-      f"setblock {TOPX+1} 71 {ZC} minecraft:iron_chain",
-      f"setblock {TOPX+1} 70 {ZC} minecraft:lantern[hanging=true]"]
-
 # --- the first chamber at the bottom: timbered, lit, rails, ore showing in the walls ---
 CX0, CX1, CZ0, CZ1, CY = -198, -186, 225, 237, 40
 C.append(f"fill {CX0} {CY} {CZ0} {CX1} {CY+4} {CZ1} minecraft:air")
@@ -74,8 +89,7 @@ for px in (CX0, CX1):
         C.append(f"setblock {px} {CY+4} {pz} minecraft:dark_oak_planks")
 for lx, lz in ((-195, 228), (-195, 234), (-189, 228), (-189, 234)):
     C.append(f"setblock {lx} {CY+4} {lz} minecraft:lantern[hanging=true]")
-C.append(f"fill {CX0+1} {CY} {ZC} {CX1} {CY} {ZC} minecraft:rail")
-C.append(f"setblock {CX1-1} {CY} {ZC} minecraft:minecart" if False else f"summon minecraft:minecart {CX1-1}.5 {CY} {ZC}.5")
+C.append(f"fill {CX0+1} {CY} {ZC} {CX1-2} {CY} {ZC} minecraft:rail[shape=east_west]")
 # ore veins showing in the chamber walls and a little way in
 wall = ([(x, z) for x in range(CX0 - 1, CX1 + 2) for z in (CZ0 - 1, CZ1 + 1)]
         + [(x, z) for x in (CX1 + 1,) for z in range(CZ0, CZ1 + 1)])
@@ -89,6 +103,17 @@ for _ in range(14):
         y = max(CY, min(CY + 3, y + rng.choice((-1, 0, 1))))
         if CX0 <= x <= CX1 and CZ0 <= z <= CZ1:
             break
+C += heaps_and_carts()
 C.append(f"kill @e[type=minecraft:item,x={X0},y={YB},z={Z0},dx={X1-X0},dy={YT-YB+30},dz={Z1-Z0}]")
 (ROOT / "server/datapacks/cavern/data/cavern/function/build47.mcfunction").write_text("\n".join(C) + "\n")
 print("build47:", len(C), "commands")
+
+# v48, for a world that ran the first build47: the headframe and the loose cart out, heaps and carts in
+D = ["# v48: coal heaps and parked carts replace the headframe (adventure/mine/generate.py). Forceload x -232..-180, z 220..242 first.",
+     "fill -224 65 228 -218 72 234 minecraft:air",
+     "kill @e[type=minecraft:minecart,x=-199,y=38,z=224,dx=14,dy=6,dz=14]",
+     "fill -197 40 231 -186 40 231 minecraft:air replace minecraft:rail",
+     "fill -197 40 231 -190 40 231 minecraft:rail[shape=east_west]"]
+D += heaps_and_carts()
+(ROOT / "server/datapacks/cavern/data/cavern/function/build48.mcfunction").write_text("\n".join(D) + "\n")
+print("build48:", len(D), "commands")

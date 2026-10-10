@@ -156,8 +156,9 @@ town boxes). The quarry is gone (cavern:build47).
 x -230..-15, z 212..268, y -40..47, nothing is protected; players dig
 anywhere. A bedrock wall (sides and floor) separates it from the cave
 builds under the Grove and the old works, so no digging reaches them;
-lava inside was turned to stone. The way in is at the old quarry site:
-a timber headframe over a stair drift that runs down toward town to a
+lava inside was turned to stone. The way in is at the old quarry site,
+by coal heaps and parked coal carts (fixed: one rail between two logs,
+invulnerable): a stair drift that runs down toward town to a
 timbered chamber at y 40 with ore in its walls.
 
 **Keel Fuel Works** (v28, `adventure/works/`) — the old factory on the

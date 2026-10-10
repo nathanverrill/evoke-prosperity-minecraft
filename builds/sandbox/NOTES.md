@@ -349,7 +349,8 @@ is built where the water goes:
     fills the old one), then adventure/quarry/keel_regions.txt (keelall1..4).
     The Keel mine replaces the quarry (2026-10-10): forceload x -232..-13,
     z 210..270, run cavern:build47, then the keelall5 lines of
-    adventure/quarry/keel_regions.txt. (The quarryfloor/quarryw1..4 regions
+    adventure/quarry/keel_regions.txt. Then cavern:build48 (coal heaps and
+    parked carts replace the timber frame over the mouth). (The quarryfloor/quarryw1..4 regions
     from the day before had their flags removed; yawp delete needs a click.)
     Bi11bot's talk button moved with the apartment to (-104,66,231): after
     regenerating npc_talk, run npc_talk:place.
