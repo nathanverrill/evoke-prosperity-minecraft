@@ -7,12 +7,12 @@ tag @a[tag=!spawnset] add spawnset
 execute as @a[tag=!story_journal] run function story:give_journal
 
 # --- Adrian's chip: always one in the workshop chest, so nobody takes the last ---
-execute if block -103 65 147 minecraft:chest unless items block -103 65 147 container.* minecraft:echo_shard unless items block -103 65 147 container.13 * run item replace block -103 65 147 container.13 with minecraft:echo_shard[minecraft:custom_name={text:"The Chip",color:"aqua",italic:false}]
-execute if block -103 65 147 minecraft:chest unless items block -103 65 147 container.* minecraft:echo_shard if items block -103 65 147 container.13 * unless items block -103 65 147 container.14 * run item replace block -103 65 147 container.14 with minecraft:echo_shard[minecraft:custom_name={text:"The Chip",color:"aqua",italic:false}]
+execute if block -107 65 229 minecraft:chest unless items block -107 65 229 container.* minecraft:echo_shard unless items block -107 65 229 container.13 * run item replace block -107 65 229 container.13 with minecraft:echo_shard[minecraft:custom_name={text:"The Chip",color:"aqua",italic:false}]
+execute if block -107 65 229 minecraft:chest unless items block -107 65 229 container.* minecraft:echo_shard if items block -107 65 229 container.13 * unless items block -107 65 229 container.14 * run item replace block -107 65 229 container.14 with minecraft:echo_shard[minecraft:custom_name={text:"The Chip",color:"aqua",italic:false}]
 
 # --- the workshop: each player's own pickaxe, on first entry ---
 # (Bi11bot wakes from his button, npc_talk, when the presser carries a chip)
-execute as @a[tag=!story_kit,x=-103,y=64,z=147,dx=9,dy=4,dz=6] run function story:workshop_kit
+execute as @a[tag=!story_kit,x=-107,y=64,z=229,dx=9,dy=4,dz=6] run function story:workshop_kit
 
 # --- Site 6: three optional readouts, any order; one line per press ---
 execute if block -91 -27 -85 #minecraft:buttons[powered=true] positioned -91 -27 -85 as @p[distance=..5,tag=!pr_sense] run function story:sense
@@ -87,10 +87,14 @@ execute if block 66 -45 90 #minecraft:buttons[powered=true] positioned 66 -45 90
 execute unless block 66 -45 90 #minecraft:buttons[powered=true] run tag @a remove pr_lamp_pool
 
 # --- lecterns keep their books: a reader may take a copy, the next finds one ---
-execute if block -92 65 149 minecraft:lectern[has_book=false] run function story:lectern_letter
+execute if block -96 65 231 minecraft:lectern[has_book=false] run function story:lectern_letter
 execute if block -46 -39 -91 minecraft:lectern[has_book=false] run function cavern:build16
 execute if block 52 93 96 minecraft:lectern[has_book=false] run function cavern:build19
 
 # --- Halyard's gate: the city (its box above y 88) is for whoever carries the Measure; staff carry the halyard_pass tag ---
 execute as @a[x=-45,y=88,z=50,dx=160,dy=232,dz=142,tag=!halyard_pass,gamemode=!creative,gamemode=!spectator] unless items entity @s container.* minecraft:clock[minecraft:custom_data~{measure:1b}] run function story:halyard_gate
+# --- the casino's chest of lost things: refills five minutes after it is emptied, if nobody is in the office ---
+scoreboard players add #lost story_state 1
+execute if score #lost story_state matches 3000.. if block -76 66 252 minecraft:chest unless items block -76 66 252 container.* * unless entity @a[x=-81,y=64,z=246,dx=10,dy=8,dz=8] run setblock -76 66 252 minecraft:chest[facing=north]{LootTable:"cavern:lost_things"}
+execute if score #lost story_state matches 3000.. run scoreboard players set #lost story_state 0
 schedule function story:tick 2t replace

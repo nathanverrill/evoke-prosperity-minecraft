@@ -19,9 +19,9 @@ execute unless block -26 65 185 #minecraft:buttons[powered=true] run tag @a remo
 execute if block -23 65 197 #minecraft:buttons[powered=true] positioned -23 65 197 as @p[distance=..8,tag=!pr_fredster] run function npc_talk:say/fredster
 execute if block -23 65 197 #minecraft:buttons[powered=true] positioned -23 65 197 run tag @p[distance=..8] add pr_fredster
 execute unless block -23 65 197 #minecraft:buttons[powered=true] run tag @a remove pr_fredster
-execute if block -75 65 238 #minecraft:buttons[powered=true] positioned -75 65 238 as @p[distance=..8,tag=!pr_bouncer] run function npc_talk:say/bouncer
-execute if block -75 65 238 #minecraft:buttons[powered=true] positioned -75 65 238 run tag @p[distance=..8] add pr_bouncer
-execute unless block -75 65 238 #minecraft:buttons[powered=true] run tag @a remove pr_bouncer
+execute if block -62 66 250 #minecraft:buttons[powered=true] positioned -62 66 250 as @p[distance=..8,tag=!pr_bouncer] run function npc_talk:say/bouncer
+execute if block -62 66 250 #minecraft:buttons[powered=true] positioned -62 66 250 run tag @p[distance=..8] add pr_bouncer
+execute unless block -62 66 250 #minecraft:buttons[powered=true] run tag @a remove pr_bouncer
 execute if block 66 93 102 #minecraft:buttons[powered=true] positioned 66 93 102 as @p[distance=..8,tag=!pr_saltmar] run function npc_talk:say/saltmar
 execute if block 66 93 102 #minecraft:buttons[powered=true] positioned 66 93 102 run tag @p[distance=..8] add pr_saltmar
 execute unless block 66 93 102 #minecraft:buttons[powered=true] run tag @a remove pr_saltmar

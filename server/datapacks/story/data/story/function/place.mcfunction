@@ -25,7 +25,7 @@ fill -104 69 146 -88 69 154 minecraft:cut_sandstone
 fill -97 70 149 -95 70 151 minecraft:iron_block
 setblock -96 71 150 minecraft:beacon
 setblock -96 72 150 minecraft:yellow_stained_glass
-fill -103 65 147 -89 68 153 minecraft:air
+fill -107 65 229 -89 68 153 minecraft:air
 # door + windows (east room only; the workshop shows no windows)
 setblock -91 65 154 minecraft:spruce_door[half=lower,facing=north]
 setblock -91 66 154 minecraft:spruce_door[half=upper,facing=north]
@@ -45,7 +45,7 @@ setblock -93 65 150 minecraft:iron_door[half=lower,facing=east]
 setblock -93 66 150 minecraft:iron_door[half=upper,facing=east]
 setblock -92 67 150 minecraft:lever[face=wall,facing=east]
 # the workshop wing, behind the shelf -- B1llbot's room
-setblock -103 65 147 minecraft:chest[facing=south]
+setblock -107 65 229 minecraft:chest[facing=south]
 setblock -103 65 149 minecraft:crafting_table
 setblock -103 65 151 minecraft:smithing_table
 setblock -103 65 153 minecraft:grindstone[face=floor]

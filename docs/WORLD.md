@@ -191,14 +191,33 @@ counts in the main inventory or the off-hand. Adrian's front door
 house are gone (the one further west, toward the lift house, stays),
 and the holes beside it (the old ramp's pit) are filled (cavern:build41).
 
+## The opening (2026-10-09, `adventure/opening/`)
+
+Spawn is the market. The centre of town is **the Grove**, dead: dried
+ground with rises and hollows, a dry streambed, a dry basin at
+`(-92,64,186)`, dead trees of every size with one great split-trunk tree,
+roots at the surface. A **beacon** on Adrian's apartment draws the player
+across it. **Adrian's apartment** (the old house by the cart cutting,
+cloned) stands at `x -110..-90, z 226..239`, its door `(-95,65,236)` with
+PHANTUM over it facing **the Last Chance** across a lane. The casino is
+open: tables, a bar with Vinnie behind it, a back office with the chest
+of lost things `(-76,66,252)` and under its rug the trapdoor `(-78,65,250)`:
+a timbered mine tunnel runs down to **the root chamber** under the Grove,
+where the trees' roots come through the ceiling and the funnel (7x7, 5x5,
+3x3) drops to the pool at y -10. From the pool the gallery runs to
+Freetown's ledge, and a bubble column at `(-97,183)` rises into the
+Halyard swim-pipe (y 56-57 under the streets, to the cistern under the
+terrace). The lot east of spawn is a lot again. **Wellspring**'s centre is
+the same Grove alive, around the well house.
+
 ## Freetown is the hub (2026-10-08, `adventure/hub/`)
 
 The way down from Keel is one drop, and the first thing underground is
 the big cavern; everything else hangs off it.
 
-- **Keel Waterworks** `(-10..6, 64, 208..216)`: a copper well house on
-  the andesite lot east of spawn; a copper main laid in the street along
-  `x 0` from `z 186` leads to it (follow the pipe). The drop is a funnel:
+- **Keel Waterworks** (superseded 2026-10-09 by the root chamber under the
+  Grove, see The opening above; kept here for the record): a copper well
+  house on the lot east of spawn. The drop is a funnel:
   a 7x7 mouth `(-6..0, 209..215)` to y 52, a 5x5 to y 36, then a 3x3 to a
   pool at y -12..-10, each step a shelf. A soul-sand bubble column at
   `(-8, 212)` lifts you back to the lot. From the pool a gallery descends

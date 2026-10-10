@@ -51,6 +51,9 @@ World saves are deliberately **not** in this repo (700MB+); see
   signs remain.
 - ~~Freetown as the hub~~ DONE 2026-10-08: the Keel Waterworks drop, the
   Halyard swim-pipe, three mining halls, three traders (`adventure/hub/`).
+- ~~The opening re-sited~~ DONE 2026-10-09 (`adventure/opening/`): the Grove,
+  the root chamber, the casino as the door, the apartment and beacon,
+  Wellspring's living Grove. The win path DONE the same day (build46).
 - Wellspring (noted 2026-10-09): the mirror town at +648x is renamed
   Wellspring (was Ghost Keel) and is the end of the win path (Keel: the
   Measure; Halyard: the Schematic; Oasis: the Conduit; Wellspring: ring the

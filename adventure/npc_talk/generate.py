@@ -30,7 +30,7 @@ BUTTONS = {
   "chuzz":    ( -32, 65, 185, "stone_button[face=wall,facing=south]"),   # stall fronts, street side
   "ethan":    ( -26, 65, 185, "stone_button[face=wall,facing=south]"),
   "fredster": ( -23, 65, 197, "stone_button[face=wall,facing=north]"),
-  "bouncer":  ( -75, 65, 238, "stone_button[face=floor]"),              # The Last Chance
+  "bouncer":  ( -62, 66, 250, "stone_button[face=floor]"),              # The Last Chance, at the bar
   "saltmar":  (  66, 93, 102, "stone_button[face=floor]"),              # Halyard plaza, by the service-lift sign
   "carrier":  (  80,-45,  57, "stone_button[face=floor]"),              # Freetown, the arrival ruin
   "wellkeep": ( 549, 65, 292, "stone_button[face=floor]"),              # Ghost Keel, the square by the well
@@ -69,7 +69,7 @@ for x, y, z in ((-34, 66, 181), (-31, 66, 181), (-27, 66, 182), (-34, 65, 182), 
 for name, sx, sy, sz, sign in (("chuzz", -32, 67, 185, "oak_wall_sign[facing=south]"),
                                ("ethan", -26, 67, 185, "oak_wall_sign[facing=south]"),
                                ("fredster", -23, 67, 197, "oak_wall_sign[facing=north]"),
-                               ("bouncer", -76, 65, 238, "oak_sign[rotation=8]"),
+                               ("bouncer", -63, 66, 250, "oak_sign[rotation=0]"),
                                ("billbot", -100, 67, 150, "oak_wall_sign[facing=east]"),
                                ("saltmar", 65, 93, 102, "oak_sign[rotation=4]"),
                                ("carrier", 79, -45, 57, "oak_sign[rotation=4]"),
@@ -86,7 +86,7 @@ TRADERS = {   # name: (x, y, z, yaw, profession)  -- behind each serving window
   "chuzz":    (-31.5, 65, 183.5,   0, "toolsmith"),
   "ethan":    (-25.5, 65, 183.5,   0, "farmer"),
   "fredster": (-22.5, 65, 199.5, 180, "mason"),
-  "bouncer":  (-72.5, 65, 238.5, 180, "weaponsmith"),   # The Last Chance's door
+  "bouncer":  (-61.5, 66, 252.5, 180, "weaponsmith"),   # behind the bar
 }
 def offer(t):
     """[buy, n, sell, n], or a dict for named items, a second price slot or item components."""

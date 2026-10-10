@@ -160,6 +160,48 @@ commands, sign place/edit, book-and-quill, and anvils all denied for
 non-ops, fail closed. TESTING NOTE: ops are exempt -- deop the test
 player before verifying the blocks, on BOTH editions.
 
+## The opening, re-sited (2026-10-09, phases 1-3 and 6a; adventure/opening/generate.py)
+
+Keel's centre is the Grove (dead), the way down is under the Last Chance,
+Adrian's apartment faces the casino across a lane with a beacon on its
+roof, Wellspring's centre is the same Grove alive. One-time per world,
+chunks loaded (x -120..-50 z 140..260; x -95..70 z 165..195; x -100..-20
+z 110..190; x -12..8 z 108..220; x 520..580 z 255..310):
+
+    /function cavern:opening/fix_lot        # only on a world that had the lot drop (rev 1/2)
+    /function cavern:opening/prep_0
+    /function cavern:opening/carve_0
+    /function cavern:opening/build_0 .. build_1
+    /function cavern:opening/clone          # the apartment: clone, beacon, old house gone, golem moved
+    /function cavern:opening/wellspring_0
+    /function npc_talk:place                # Vinnie at the bar
+    /function story:lectern_letter          # the letter in the new workshop
+    /yawp local minecraft:overworld waterworks area set Cuboid -110 -14 167 -74 58 199
+    /yawp local minecraft:overworld keelpipe   area set Cuboid -100 53 180 -20 62 186
+    /yawp dim minecraft:overworld create local keelpipetwo Cuboid -27 53 115 -21 62 186
+    /yawp dim minecraft:overworld create local casinoway   Cuboid -96 38 192 -74 66 256
+    # both: add flag break-blocks, place-blocks, explosions-blocks, ignite-explosives, place-fluids
+
+Where things are now: the Grove, centre (-92, 64, 183), rx 22 rz 19, the dry
+basin at (-92, 186); the root chamber under it, centre (-92, 47, 183),
+funnel mouth 7x7 at (-95..-89, 180..186) from the chamber floor (y 38),
+pool at y -12..-10; the gallery from (-90, -9, 183) to the ledge (68, -26,
+181); the Halyard pipe: soul-sand column at (-97, 183) from the pool to a
+swim-pipe at y 56..57 (air 58..59) along z 183 to x -24 then along x -24 to
+the cistern at z 117; the Last Chance's doors at (-69..-68, 66, 241), the
+office door (-72, 66, 249), the chest of lost things (-76, 66, 252,
+cavern:lost_things, refills five minutes after emptied with nobody in the
+office), the trapdoor (-78, 65, 250), the mine tunnel to the chamber's edge
+at (-92, 44, 195); Adrian's apartment at x -110..-90, z 226..239 (offset
+-4, +82 from the old house): the door (-95, 65, 236), PHANTUM over it, the
+beacon (-99, 71, 234), Bi11bot (-105.5, 65, 232.5), his button (-104, 66,
+231), the chip chest (-107, 65, 229), the lectern (-96, 65, 231); Vinnie
+behind the bar (-61.5, 66, 252.5), his button (-62, 66, 250).
+
+Gotcha found live: a stray fill left the Halyard rise column solid from
+y 68 up; restored by hand (glass box -25..-23 x 113..115 y 65..91, water
+-24 y 61..91, soul sand at 60). The old lot east of spawn is andesite again.
+
 ## The win path (2026-10-09, phase 4 of the Opening and Win Path doc)
 
 Keel > the Measure > Halyard > the Schematic > Oasis > the Conduit >

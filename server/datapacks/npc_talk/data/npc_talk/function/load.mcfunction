@@ -4,7 +4,7 @@ scoreboard objectives add talked_billbot dummy
 scoreboard players set #n rot_billbot 3
 scoreboard objectives add rot_jim dummy
 scoreboard objectives add talked_jim dummy
-scoreboard players set #n rot_jim 3
+scoreboard players set #n rot_jim 4
 scoreboard objectives add rot_beth dummy
 scoreboard objectives add talked_beth dummy
 scoreboard players set #n rot_beth 3
