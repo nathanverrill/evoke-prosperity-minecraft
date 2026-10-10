@@ -438,7 +438,7 @@ for _ in range(14):
     build.append(f"fill {ax} {ay} {az} {ax} {ay} {az} minecraft:budding_amethyst replace minecraft:amethyst_block")
 for (ax, ay, az, face) in ((gx, gy-4, gz, "up"), (gx+1, gy-4, gz+1, "up"), (gx-1, gy-4, gz-1, "up"), (gx, gy+4, gz, "down"), (gx+2, gy, gz-3, "south")):
     build.append(f"setblock {ax} {ay} {az} minecraft:amethyst_cluster[facing={face}]")
-build.append(f"fill {gx-8} {gy-3} {gz} {gx-4} {gy-1} {gz} minecraft:air")   # a way in from the hall side
+# no carved way in (2026-10-10): the shell is calcite over amethyst, and you dig through it with Adrian's pickaxe
 # The Measure: the quest vault at the heart of the geode, once per player, opened by the key Bi11bot gives
 build.append(f"setblock {gx} {gy-4} {gz} minecraft:amethyst_block")
 build.append(f'setblock {gx} {gy-3} {gz} minecraft:vault{{config:{{key_item:{{id:"minecraft:trial_key",count:1}},loot_table:"cavern:the_measure"}}}}')

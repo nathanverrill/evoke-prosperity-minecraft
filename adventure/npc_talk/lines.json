@@ -437,12 +437,6 @@
    [
     "emerald",
     1,
-    "copper_block",
-    4
-   ],
-   [
-    "emerald",
-    1,
     "tuff",
     32
    ],
@@ -493,11 +487,11 @@
  "carrier": {
   "display": "Tamsin Reel",
   "sign": "water carrier",
-  "greeting": "Water, light, bread. The three things the deep runs out of. The Copper Gallery is through the far wall if you came to dig.",
+  "greeting": "Water, light, bread. The three things the deep runs out of. Build yourself a hideout down here while you're at it: a chest behind a door is the only safe place for your things, and nobody owns the deep.",
   "lines": [
    "Three halls off this cavern. Copper, the Seam, and the Drop. The Drop goes deepest.",
    "I carried water up that well before there was a pipe. Forty years, two buckets.",
-   "Nobody owns the ore down here. Mind the pillars, they hold the roof."
+   "Nobody owns the ore down here, or the ground. Dig a hideout into the wall, put a door on it, keep your things in it. Mind the pillars, they hold the roof."
   ],
   "trades": [
    [

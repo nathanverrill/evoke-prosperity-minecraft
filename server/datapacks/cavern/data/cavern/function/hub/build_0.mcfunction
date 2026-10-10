@@ -2630,7 +2630,6 @@ setblock 212 -48 250 minecraft:amethyst_cluster[facing=up]
 setblock 210 -48 248 minecraft:amethyst_cluster[facing=up]
 setblock 211 -40 249 minecraft:amethyst_cluster[facing=down]
 setblock 213 -44 246 minecraft:amethyst_cluster[facing=south]
-fill 203 -47 249 207 -45 249 minecraft:air
 setblock 211 -48 249 minecraft:amethyst_block
 setblock 211 -47 249 minecraft:vault{config:{key_item:{id:"minecraft:trial_key",count:1},loot_table:"cavern:the_measure"}}
 setblock 211 -46 249 minecraft:air

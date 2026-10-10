@@ -198,6 +198,13 @@ beacon (-99, 71, 234), Bi11bot (-105.5, 65, 232.5), his button (-104, 66,
 231), the chip chest (-107, 65, 229), the lectern (-96, 65, 231); Vinnie
 behind the bar (-61.5, 66, 252.5), his button (-62, 66, 250).
 
+Mining is on the path (2026-10-10): the geode has no carved way in, you
+dig through its calcite and amethyst shell with Adrian's pickaxe (live:
+fill 203 -47 249 207 -45 249 calcite); no shop sells copper blocks any
+more (Parts & Copper, Odalys), so the Schematic's ingot comes from the
+Copper Gallery. Tamsin and the funnel book nudge players to dig a hideout
+in Freetown for their things.
+
 Station books (2026-10-10): one lectern beside each switch, the hint text
 in one function each under story:book/ (funnel, freetown_booth, plant,
 valve, conduit_lift, bell, office), placed by `story:book/place_all` and
