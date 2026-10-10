@@ -185,7 +185,7 @@ talks only about the way down: the lift house west of the workshop, the
 water, the Measure. Pressed without Adrian's chip he bleeps and says
 he needs it; the chip (The Chip, an echo shard) waits in the workshop
 chest by the bench, which always puts another one back, so nobody takes
-the last. On entering the workshop players get only Adrian's pickaxe. The chip
+the last. The workshop gives nothing; Adrian's pickaxe is in the casino office, lost at the tables (story:office_kit, once per player, on entering the office: an iron pickaxe with hidden Efficiency V, Fortune III, Unbreaking III, no glint). The chip
 counts in the main inventory or the off-hand. Adrian's front door
 (-91,65,154) has PHANTUM over it; the "Mines" signs that stood by the
 house are gone (the one further west, toward the lift house, stays),

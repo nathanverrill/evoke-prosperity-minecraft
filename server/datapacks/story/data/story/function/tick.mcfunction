@@ -12,7 +12,7 @@ execute if block -107 65 229 minecraft:chest unless items block -107 65 229 cont
 
 # --- the workshop: each player's own pickaxe, on first entry ---
 # (Bi11bot wakes from his button, npc_talk, when the presser carries a chip)
-execute as @a[tag=!story_kit,x=-107,y=64,z=229,dx=9,dy=4,dz=6] run function story:workshop_kit
+execute as @a[tag=!story_kit,x=-80,y=65,z=247,dx=7,dy=3,dz=5] run function story:office_kit
 
 # --- Site 6: three optional readouts, any order; one line per press ---
 execute if block -91 -27 -85 #minecraft:buttons[powered=true] positioned -91 -27 -85 as @p[distance=..5,tag=!pr_sense] run function story:sense
