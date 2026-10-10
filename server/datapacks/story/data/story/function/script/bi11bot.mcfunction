@@ -3,6 +3,6 @@
 tellraw @s ["",{"text":"Bi11bot: ","color":"gold","bold":true},{"text":"Core recognized. Adrian's chip. Wait. You're not Alex Phantum.","color":"white"}]
 tellraw @s ["",{"text":"Bi11bot: ","color":"gold","bold":true},{"text":"Adrian hid something in the deepest hall under Keel. The Measure. The way down is in the back office of the Last Chance, the casino across the lane.","color":"white"}]
 tellraw @s ["",{"text":"Bi11bot: ","color":"gold","bold":true},{"text":"Adrian died owing the Last Chance. Vinnie still has his debt on the books. Five emeralds.","color":"white"}]
-tellraw @s ["",{"text":"Bi11bot: ","color":"gold","bold":true},{"text":"Buy a pickaxe at the market. Dig in the quarry. Sell what you dig at the market stalls. Pay Vinnie.","color":"white"}]
+tellraw @s ["",{"text":"Bi11bot: ","color":"gold","bold":true},{"text":"There's a pickaxe in the chest by my booth. Take it. Dig in the quarry past the edge of town, sell what you dig at the market stalls, and pay Vinnie.","color":"white"}]
 tellraw @s ["",{"text":"Bi11bot: ","color":"gold","bold":true},{"text":"Take this key. The Measure is locked in the crystal at the bottom of the Glitter Drop. Bring it to me before you go up.","color":"white"}]
 tellraw @s ["",{"text":"[quest] ","color":"aqua","bold":true},{"text":"Earn five emeralds, pay Adrian's debt to Vinnie at the Last Chance, then find the Measure below.","color":"aqua"}]

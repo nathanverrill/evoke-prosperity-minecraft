@@ -10,10 +10,11 @@ do not read them, so a rewrite is a text edit plus `/reload`.
 | Adrian's Debt (Vinnie's trade: price, name, lore) | `lines.json`, `bouncer.trades[0]` |
 | Entering the back office (Adrian's pickaxe) | `story/function/script/office_find.mcfunction` |
 | Station books (office, funnel, Freetown, plant, valve, lift, bell) | `story/function/book/*.mcfunction` |
+| The quarry (ore, refill) | `adventure/quarry/refill.py`, not story text |
 | Explorer's Guide and starting emeralds | `story/function/give_journal.mcfunction` |
 
 Nothing is enforced between Bi11bot and the office: the debt is a reason
 to mine and sell, not a lock. The office opens whether or not the debt is
-paid. "The Last Chance" and "casino" appear only in text, so the building
+paid. The free pickaxe is in the chest by Bi11bot (`story/function/tick.mcfunction`). "The Last Chance" and "casino" appear only in text, so the building
 can become something else by editing these files (the slot machines,
 bar and marquee are blocks in `adventure/opening/`).

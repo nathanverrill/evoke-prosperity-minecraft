@@ -1,5 +1,5 @@
 # One-shot: the buttons (and pen name signs) beside each NPC.
-setblock -100 66 149 minecraft:stone_button[face=wall,facing=east]
+setblock -104 66 231 minecraft:stone_button[face=wall,facing=east]
 setblock -139 65 169 minecraft:polished_deepslate
 setblock -139 66 169 minecraft:stone_button[face=floor]
 setblock -46 69 159 minecraft:polished_deepslate
@@ -25,7 +25,7 @@ setblock -32 67 185 minecraft:oak_wall_sign[facing=south]{front_text:{messages:[
 setblock -26 67 185 minecraft:oak_wall_sign[facing=south]{front_text:{messages:["Lucia Doss","light & water","button: talk","click: trade"]}}
 setblock -23 67 197 minecraft:oak_wall_sign[facing=north]{front_text:{messages:["Fredster","buys logs & ore","button: talk","click: trade"]}}
 setblock -63 66 250 minecraft:oak_sign[rotation=0]{front_text:{messages:["Vinnie","the bouncer","button: talk","click: trade"]}}
-setblock -100 67 150 minecraft:oak_wall_sign[facing=east]{front_text:{messages:["Billbot","Adrian's helper","button: talk",""]}}
+setblock -104 67 232 minecraft:oak_wall_sign[facing=east]{front_text:{messages:["Billbot","Adrian's helper","button: talk",""]}}
 setblock 65 93 102 minecraft:oak_sign[rotation=4]{front_text:{messages:["Odalys Mar","salt & stone","button: talk","click: trade"]}}
 setblock 79 -45 57 minecraft:oak_sign[rotation=4]{front_text:{messages:["Tamsin Reel","water carrier","button: talk","click: trade"]}}
 setblock 550 65 292 minecraft:oak_sign[rotation=12]{front_text:{messages:["Hollis Dray","keeps the well","button: talk","click: trade"]}}

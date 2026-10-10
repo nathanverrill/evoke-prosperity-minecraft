@@ -9,8 +9,13 @@ execute as @a[tag=!story_journal] run function story:give_journal
 # --- Adrian's chip: always one in the workshop chest, so nobody takes the last ---
 execute if block -107 65 229 minecraft:chest unless items block -107 65 229 container.* minecraft:echo_shard unless items block -107 65 229 container.13 * run item replace block -107 65 229 container.13 with minecraft:echo_shard[minecraft:custom_name={text:"The Chip",color:"aqua",italic:false}]
 execute if block -107 65 229 minecraft:chest unless items block -107 65 229 container.* minecraft:echo_shard if items block -107 65 229 container.13 * unless items block -107 65 229 container.14 * run item replace block -107 65 229 container.14 with minecraft:echo_shard[minecraft:custom_name={text:"The Chip",color:"aqua",italic:false}]
+# a plain iron pickaxe in the same chest, free, always another one
+execute if block -107 65 229 minecraft:chest unless items block -107 65 229 container.* minecraft:iron_pickaxe unless items block -107 65 229 container.15 * run item replace block -107 65 229 container.15 with minecraft:iron_pickaxe
+# the quarry: whole again once a minute while nobody is in the pit (story:quarry/refill)
+execute if loaded -215 50 231 run scoreboard players add #quarry story_state 1
+execute if score #quarry story_state matches 600.. if loaded -215 50 231 unless entity @a[x=-228,y=39,z=226,dx=27,dy=25,dz=11] run function story:quarry/refill
 
-# --- the workshop: each player's own pickaxe, on first entry ---
+# --- the casino office: Adrian's pickaxe, once per player, on first entry ---
 # (Bi11bot wakes from his button, npc_talk, when the presser carries a chip)
 execute as @a[tag=!story_kit,x=-80,y=65,z=247,dx=7,dy=3,dz=5] run function story:office_kit
 

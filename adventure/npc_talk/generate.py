@@ -24,7 +24,7 @@ LINES = json.loads(SRC.read_text())
 
 # (name, button x y z, button blockstate)  -- live ground-checked
 BUTTONS = {
-  "billbot":  (-100, 66, 149, "stone_button[face=wall,facing=east]"),   # on his booth, beside the window
+  "billbot":  (-104, 66, 231, "stone_button[face=wall,facing=east]"),   # on his booth in the apartment (moved with the house, cavern:opening/clone)
   "jim":      (-139, 66, 169, "stone_button[face=floor]"),
   "beth":     ( -46, 70, 159, "stone_button[face=floor]"),
   "chuzz":    ( -32, 65, 185, "stone_button[face=wall,facing=south]"),   # stall fronts, street side
@@ -70,7 +70,7 @@ for name, sx, sy, sz, sign in (("chuzz", -32, 67, 185, "oak_wall_sign[facing=sou
                                ("ethan", -26, 67, 185, "oak_wall_sign[facing=south]"),
                                ("fredster", -23, 67, 197, "oak_wall_sign[facing=north]"),
                                ("bouncer", -63, 66, 250, "oak_sign[rotation=0]"),
-                               ("billbot", -100, 67, 150, "oak_wall_sign[facing=east]"),
+                               ("billbot", -104, 67, 232, "oak_wall_sign[facing=east]"),
                                ("saltmar", 65, 93, 102, "oak_sign[rotation=4]"),
                                ("carrier", 79, -45, 57, "oak_sign[rotation=4]"),
                                ("wellkeep", 550, 65, 292, "oak_sign[rotation=12]")):

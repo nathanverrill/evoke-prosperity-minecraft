@@ -22,3 +22,5 @@ clear @a minecraft:trial_key
 clear @a minecraft:clock[minecraft:custom_data~{measure:1b}]
 function story:pump_end
 tellraw @a ["",{"text":"[story] players reset","color":"gray","italic":true}]
+# the quarry, whole
+function story:quarry/refill

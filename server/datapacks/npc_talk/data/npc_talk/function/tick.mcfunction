@@ -1,9 +1,9 @@
 # One press = one line. Latch per button; rotation per player per NPC.
 kill @e[type=minecraft:wandering_trader,tag=!npc_trader]
 kill @e[type=minecraft:trader_llama]
-execute if block -100 66 149 #minecraft:buttons[powered=true] positioned -100 66 149 as @p[distance=..8,tag=!pr_billbot] run function npc_talk:say/billbot
-execute if block -100 66 149 #minecraft:buttons[powered=true] positioned -100 66 149 run tag @p[distance=..8] add pr_billbot
-execute unless block -100 66 149 #minecraft:buttons[powered=true] run tag @a remove pr_billbot
+execute if block -104 66 231 #minecraft:buttons[powered=true] positioned -104 66 231 as @p[distance=..8,tag=!pr_billbot] run function npc_talk:say/billbot
+execute if block -104 66 231 #minecraft:buttons[powered=true] positioned -104 66 231 run tag @p[distance=..8] add pr_billbot
+execute unless block -104 66 231 #minecraft:buttons[powered=true] run tag @a remove pr_billbot
 execute if block -139 66 169 #minecraft:buttons[powered=true] positioned -139 66 169 as @p[distance=..8,tag=!pr_jim] run function npc_talk:say/jim
 execute if block -139 66 169 #minecraft:buttons[powered=true] positioned -139 66 169 run tag @p[distance=..8] add pr_jim
 execute unless block -139 66 169 #minecraft:buttons[powered=true] run tag @a remove pr_jim

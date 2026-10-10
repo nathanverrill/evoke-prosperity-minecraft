@@ -152,7 +152,11 @@ re-check after any terrain change.
 `keelall1..4` boxes (adventure/quarry/keel_regions.txt) on top of the
 town boxes. The quarry is a stepped pit in the far south-west corner
 (x -228..-201, z 226..237), walkable in and out, the one place in Keel
-to dig.
+to dig. Its rock (y 40-63, stone with coal, iron and copper veins) is rebuilt by
+`story:quarry/refill` (adventure/quarry/refill.py) once a minute while
+nobody is in the pit, and on reset, so a whole class can mine it. A stone
+shell protected by yawp (`quarryfloor`, `quarryw1..4`,
+adventure/quarry/shell_regions.txt) seals it from the caves under town.
 
 **Keel Fuel Works** (v28, `adventure/works/`) — the old factory on the
 retired train-station lot north of town (gate `(-135,65,127)`): two
@@ -185,7 +189,7 @@ talks only about the way down: the lift house west of the workshop, the
 water, the Measure. Pressed without Adrian's chip he bleeps and says
 he needs it; the chip (The Chip, an echo shard) waits in the workshop
 chest by the bench, which always puts another one back, so nobody takes
-the last. The workshop gives nothing. Bi11bot sends the player to pay Adrian's debt (five emeralds, Vinnie's first trade; not enforced), so they buy a pickaxe, dig the quarry and sell at the market first. Adrian's pickaxe waits in the casino office (story:office_kit, once per player, hidden Efficiency V, Fortune III, Unbreaking III, no glint). Story text: docs/STORY.md. The chip
+the last. The same chest always holds a plain iron pickaxe, free. Bi11bot sends the player to pay Adrian's debt (five emeralds, Vinnie's first trade; not enforced), so they take the pickaxe, dig the quarry and sell at the market first. Adrian's pickaxe waits in the casino office (story:office_kit, once per player, hidden Efficiency V, Fortune III, Unbreaking III, no glint). Story text: docs/STORY.md. The chip
 counts in the main inventory or the off-hand. Adrian's front door
 (-91,65,154) has PHANTUM over it; the "Mines" signs that stood by the
 house are gone (the one further west, toward the lift house, stays),
