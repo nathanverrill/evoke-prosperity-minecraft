@@ -1,7 +1,7 @@
 {
  "billbot": {
   "lines": [
-   "Adrian's debt first. Five emeralds to Vinnie at the Last Chance. The pickaxe is in the chest by my booth, the stone is in the quarry, the market stalls buy it.",
+   "Adrian's debt first. Five emeralds to Vinnie at the Last Chance. The pickaxe is in the chest by my booth, the mine is under the headframe at the far end of town, the market stalls buy what you dig.",
    "The way down is under the Last Chance, across the lane. Through the bar, the back office, the trapdoor. Jump. The water catches you.",
    "Freetown first. Everything else is off it: the Salt Works, the Hall, Site 6, and the three halls where the ore is.",
    "The Measure is in the deepest hall, inside the crystal. The key I gave you opens it, once each. Bring it to me, and Halyard will let you up."
@@ -62,7 +62,7 @@
   "sign": "salvage & tools"
  },
  "ethan": {
-  "greeting": "Light and water, whatever made it down the mountain this week. If you're wandering, there's an old casino at the edge of town past the quarry road. Vinnie runs the bar now; mind what you touch in there.",
+  "greeting": "Light and water, whatever made it down the mountain this week. If you're wandering, there's an old casino at the edge of town past the mine road. Vinnie runs the bar now; mind what you touch in there.",
   "lines": [
    "There's plenty of water up in Oasis, apparently. Funny how little of it makes it down here.",
    "Credits don't go far down here. Everything costs more than the sign says.",
