@@ -54,6 +54,11 @@ World saves are deliberately **not** in this repo (700MB+); see
 - ~~The opening re-sited~~ DONE 2026-10-09 (`adventure/opening/`): the Grove,
   the root chamber, the casino as the door, the apartment and beacon,
   Wellspring's living Grove. The win path DONE the same day (build46).
+- ~~A reason to mine~~ DONE 2026-10-10: Bi11bot sends players to pay
+  Adrian's debt to Vinnie (five emeralds, not enforced); a free iron pickaxe
+  in the chest by Bi11bot; the quarry replaced by the Keel mine under the
+  town, open to dig, bedrock-walled from the caves, marked by coal heaps
+  and parked carts (build47, build48). Story text is listed in docs/STORY.md.
 - Wellspring (noted 2026-10-09): the mirror town at +648x is renamed
   Wellspring (was Ghost Keel) and is the end of the win path (Keel: the
   Measure; Halyard: the Schematic; Oasis: the Conduit; Wellspring: ring the

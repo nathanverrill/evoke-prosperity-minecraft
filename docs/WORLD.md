@@ -281,7 +281,7 @@ arrival lectern carries the lift and plant pages. Functions under
 **Signs** (2026-10-08, cavern:build45): the lore and direction signs of the
 sign pass are gone. What remains instructs: lever and button labels, lift
 pad labels, the three hall mouths, the drop and pipe instructions at the
-Waterworks and the Halyard kiosk, PHANTUM over Adrian's door, QUARRY, and
+Waterworks and the Halyard kiosk, PHANTUM over Adrian's door, and
 the NPC name boards ("button: talk", "click: trade"). The Hall's junction
 sign and the Freetown tunnel mouth point at the story caverns.
 
