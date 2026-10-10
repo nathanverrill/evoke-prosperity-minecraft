@@ -272,7 +272,7 @@ for i in range(n + 1):
 carve.append("# --- the gallery to the ledge ---")
 prev = None
 for x, y, z, i in steps:
-    w = 1 if i < n * 0.45 else 0; two = 1 if n * 0.45 <= i < n * 0.8 else 0
+    w, two = 0, 1                                   # two wide throughout: it still feels narrow, nothing can wedge
     carve.append(f"fill {x-w} {y} {z-w} {x+w+two} {y+2} {z+w+two} minecraft:air")
     if prev and prev[0] != x and prev[2] != z:
         carve.append(f"fill {prev[0]} {y} {z} {prev[0]} {y+2} {z} minecraft:air")
@@ -280,12 +280,12 @@ for x, y, z, i in steps:
 build.append("# --- the gallery's floor, timbers, lights, ore ---")
 prev = None
 for x, y, z, i in steps:
-    w = 1 if i < n * 0.45 else 0; two = 1 if n * 0.45 <= i < n * 0.8 else 0
+    w, two = 0, 1
     blk = "minecraft:dark_oak_planks" if i % 12 == 0 else "minecraft:polished_deepslate"
     build.append(f"fill {x-w} {y-1} {z-w} {x+w+two} {y-1} {z+w+two} {blk}")
     if prev and prev[0] != x and prev[2] != z:
         build.append(f"setblock {prev[0]} {y-1} {z} minecraft:polished_deepslate")
-    if i % 12 == 0 and w == 1:    # a timber frame
+    if i % 12 == 0:    # a timber frame at the walls
         build.append(f"setblock {x-1} {y} {z-1} minecraft:dark_oak_fence"); build.append(f"setblock {x-1} {y+1} {z-1} minecraft:dark_oak_fence")
         build.append(f"setblock {x+1} {y} {z+1} minecraft:dark_oak_fence"); build.append(f"setblock {x+1} {y+1} {z+1} minecraft:dark_oak_fence")
     if i % 8 == 4:
@@ -402,13 +402,18 @@ for x, y, z, i in tsteps:
     if i % 6 == 0:
         build.append(f"fill {x-1} {y} {z} {x-1} {y+1} {z} minecraft:dark_oak_fence replace minecraft:air")
         build.append(f"fill {x+1} {y} {z} {x+1} {y+1} {z} minecraft:dark_oak_fence replace minecraft:air")
-        build.append(f"fill {x-1} {y+2} {z} {x+1} {y+2} {z} minecraft:dark_oak_planks replace minecraft:air")
     if i % 6 == 3:
         build.append(f"setblock {x} {y+2} {z} minecraft:lantern[hanging=true] keep")
     if i % 2 == 0:
         build.append(f"setblock {x} {y} {z} minecraft:rail keep")
     prev = (x, y, z)
 prep_box(-96, 38, 192, -74, 66, 256)
+# simplify (2026-10-10): the lintels placed by the first build come out; headroom is three blocks everywhere
+simp = ["# opening/simplify: lintels out of the mine tunnel (one-off on a world that had them)"]
+for x, y, z, i in tsteps:
+    if i % 6 == 0:
+        simp.append(f"fill {x-1} {y+2} {z} {x+1} {y+2} {z} minecraft:air replace minecraft:dark_oak_planks")
+(OUT / "simplify.mcfunction").write_text("\n".join(simp) + "\n")
 
 # ======================================================================
 # ADRIAN'S APARTMENT: the clone, the beacon, the old house gone

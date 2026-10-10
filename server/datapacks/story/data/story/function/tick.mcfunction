@@ -93,8 +93,4 @@ execute if block 52 93 96 minecraft:lectern[has_book=false] run function cavern:
 
 # --- Halyard's gate: the city (its box above y 88) is for whoever carries the Measure; staff carry the halyard_pass tag ---
 execute as @a[x=-45,y=88,z=50,dx=160,dy=232,dz=142,tag=!halyard_pass,gamemode=!creative,gamemode=!spectator] unless items entity @s container.* minecraft:clock[minecraft:custom_data~{measure:1b}] run function story:halyard_gate
-# --- the casino's chest of lost things: refills five minutes after it is emptied, if nobody is in the office ---
-scoreboard players add #lost story_state 1
-execute if score #lost story_state matches 3000.. if block -76 66 252 minecraft:chest unless items block -76 66 252 container.* * unless entity @a[x=-81,y=64,z=246,dx=10,dy=8,dz=8] run setblock -76 66 252 minecraft:chest[facing=north]{LootTable:"cavern:lost_things"}
-execute if score #lost story_state matches 3000.. run scoreboard players set #lost story_state 0
 schedule function story:tick 2t replace

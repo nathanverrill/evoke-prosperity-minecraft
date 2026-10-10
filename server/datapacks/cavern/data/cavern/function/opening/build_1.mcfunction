@@ -974,127 +974,131 @@ setblock -87 38 188 minecraft:oak_sign[rotation=12]{front_text:{messages:["FREET
 fill -94 -13 181 -90 -13 185 minecraft:polished_deepslate
 fill -93 -12 182 -91 -10 184 minecraft:water
 # --- the gallery's floor, timbers, lights, ore ---
-fill -91 -10 182 -89 -10 184 minecraft:dark_oak_planks
+fill -90 -10 183 -89 -10 184 minecraft:dark_oak_planks
 setblock -91 -9 182 minecraft:dark_oak_fence
 setblock -91 -8 182 minecraft:dark_oak_fence
 setblock -89 -9 184 minecraft:dark_oak_fence
 setblock -89 -8 184 minecraft:dark_oak_fence
-fill -90 -10 182 -88 -10 184 minecraft:polished_deepslate
-fill -89 -10 182 -87 -10 184 minecraft:polished_deepslate
-fill -88 -10 182 -86 -10 184 minecraft:polished_deepslate
-fill -87 -11 182 -85 -11 184 minecraft:polished_deepslate
+fill -89 -10 183 -88 -10 184 minecraft:polished_deepslate
+fill -88 -10 183 -87 -10 184 minecraft:polished_deepslate
+fill -87 -10 183 -86 -10 184 minecraft:polished_deepslate
+fill -86 -11 183 -85 -11 184 minecraft:polished_deepslate
 setblock -86 -8 183 minecraft:sea_lantern
-fill -86 -11 182 -84 -11 184 minecraft:polished_deepslate
-fill -85 -11 182 -83 -11 184 minecraft:polished_deepslate
-fill -84 -11 182 -82 -11 184 minecraft:polished_deepslate
-fill -85 -10 181 -85 -9 181 minecraft:deepslate_copper_ore replace minecraft:deepslate
-fill -85 -10 181 -85 -9 181 minecraft:copper_ore replace minecraft:stone
-fill -83 -11 182 -81 -11 184 minecraft:polished_deepslate
-fill -82 -11 182 -80 -11 184 minecraft:polished_deepslate
-fill -81 -11 182 -79 -11 184 minecraft:polished_deepslate
-fill -80 -11 182 -78 -11 184 minecraft:polished_deepslate
-fill -79 -12 182 -77 -12 184 minecraft:dark_oak_planks
+fill -85 -11 183 -84 -11 184 minecraft:polished_deepslate
+fill -84 -11 183 -83 -11 184 minecraft:polished_deepslate
+fill -83 -11 183 -82 -11 184 minecraft:polished_deepslate
+fill -84 -10 182 -84 -9 182 minecraft:deepslate_copper_ore replace minecraft:deepslate
+fill -84 -10 182 -84 -9 182 minecraft:copper_ore replace minecraft:stone
+fill -82 -11 183 -81 -11 184 minecraft:polished_deepslate
+fill -81 -11 183 -80 -11 184 minecraft:polished_deepslate
+fill -80 -11 183 -79 -11 184 minecraft:polished_deepslate
+fill -79 -11 183 -78 -11 184 minecraft:polished_deepslate
+fill -78 -12 183 -77 -12 184 minecraft:dark_oak_planks
 setblock -79 -11 182 minecraft:dark_oak_fence
 setblock -79 -10 182 minecraft:dark_oak_fence
 setblock -77 -11 184 minecraft:dark_oak_fence
 setblock -77 -10 184 minecraft:dark_oak_fence
 setblock -78 -9 183 minecraft:sea_lantern
-fill -78 -12 182 -76 -12 184 minecraft:polished_deepslate
-fill -77 -12 182 -75 -12 184 minecraft:polished_deepslate
-fill -76 -12 182 -74 -12 184 minecraft:polished_deepslate
-fill -75 -12 182 -73 -12 184 minecraft:polished_deepslate
-fill -74 -12 182 -72 -12 184 minecraft:polished_deepslate
-fill -75 -11 181 -75 -10 181 minecraft:deepslate_copper_ore replace minecraft:deepslate
-fill -75 -11 181 -75 -10 181 minecraft:copper_ore replace minecraft:stone
-fill -73 -12 182 -71 -12 184 minecraft:polished_deepslate
-fill -72 -13 182 -70 -13 184 minecraft:polished_deepslate
-fill -71 -13 182 -69 -13 184 minecraft:polished_deepslate
+fill -77 -12 183 -76 -12 184 minecraft:polished_deepslate
+fill -76 -12 183 -75 -12 184 minecraft:polished_deepslate
+fill -75 -12 183 -74 -12 184 minecraft:polished_deepslate
+fill -74 -12 183 -73 -12 184 minecraft:polished_deepslate
+fill -73 -12 183 -72 -12 184 minecraft:polished_deepslate
+fill -74 -11 182 -74 -10 182 minecraft:deepslate_copper_ore replace minecraft:deepslate
+fill -74 -11 182 -74 -10 182 minecraft:copper_ore replace minecraft:stone
+fill -72 -12 183 -71 -12 184 minecraft:polished_deepslate
+fill -71 -13 183 -70 -13 184 minecraft:polished_deepslate
+fill -70 -13 183 -69 -13 184 minecraft:polished_deepslate
 setblock -70 -10 183 minecraft:sea_lantern
-fill -70 -13 182 -68 -13 184 minecraft:polished_deepslate
-fill -69 -13 182 -67 -13 184 minecraft:polished_deepslate
-fill -68 -13 182 -66 -13 184 minecraft:polished_deepslate
-fill -67 -13 182 -65 -13 184 minecraft:dark_oak_planks
+fill -69 -13 183 -68 -13 184 minecraft:polished_deepslate
+fill -68 -13 183 -67 -13 184 minecraft:polished_deepslate
+fill -67 -13 183 -66 -13 184 minecraft:polished_deepslate
+fill -66 -13 183 -65 -13 184 minecraft:dark_oak_planks
 setblock -67 -12 182 minecraft:dark_oak_fence
 setblock -67 -11 182 minecraft:dark_oak_fence
 setblock -65 -12 184 minecraft:dark_oak_fence
 setblock -65 -11 184 minecraft:dark_oak_fence
-fill -66 -13 182 -64 -13 184 minecraft:polished_deepslate
-fill -65 -13 182 -63 -13 184 minecraft:polished_deepslate
-fill -64 -14 182 -62 -14 184 minecraft:polished_deepslate
-fill -65 -13 181 -65 -12 181 minecraft:deepslate_copper_ore replace minecraft:deepslate
-fill -65 -13 181 -65 -12 181 minecraft:copper_ore replace minecraft:stone
-fill -63 -14 182 -61 -14 184 minecraft:polished_deepslate
+fill -65 -13 183 -64 -13 184 minecraft:polished_deepslate
+fill -64 -13 183 -63 -13 184 minecraft:polished_deepslate
+fill -63 -14 183 -62 -14 184 minecraft:polished_deepslate
+fill -64 -13 182 -64 -12 182 minecraft:deepslate_copper_ore replace minecraft:deepslate
+fill -64 -13 182 -64 -12 182 minecraft:copper_ore replace minecraft:stone
+fill -62 -14 183 -61 -14 184 minecraft:polished_deepslate
 setblock -62 -11 183 minecraft:sea_lantern
-fill -62 -14 182 -60 -14 184 minecraft:polished_deepslate
-fill -61 -14 182 -59 -14 184 minecraft:polished_deepslate
-fill -60 -14 182 -58 -14 184 minecraft:polished_deepslate
-fill -59 -14 182 -57 -14 184 minecraft:polished_deepslate
-fill -58 -14 182 -56 -14 184 minecraft:polished_deepslate
-fill -57 -15 182 -55 -15 184 minecraft:polished_deepslate
-fill -56 -15 182 -54 -15 184 minecraft:polished_deepslate
-fill -55 -15 182 -53 -15 184 minecraft:dark_oak_planks
+fill -61 -14 183 -60 -14 184 minecraft:polished_deepslate
+fill -60 -14 183 -59 -14 184 minecraft:polished_deepslate
+fill -59 -14 183 -58 -14 184 minecraft:polished_deepslate
+fill -58 -14 183 -57 -14 184 minecraft:polished_deepslate
+fill -57 -14 183 -56 -14 184 minecraft:polished_deepslate
+fill -56 -15 183 -55 -15 184 minecraft:polished_deepslate
+fill -55 -15 183 -54 -15 184 minecraft:polished_deepslate
+fill -54 -15 183 -53 -15 184 minecraft:dark_oak_planks
 setblock -55 -14 182 minecraft:dark_oak_fence
 setblock -55 -13 182 minecraft:dark_oak_fence
 setblock -53 -14 184 minecraft:dark_oak_fence
 setblock -53 -13 184 minecraft:dark_oak_fence
 setblock -54 -12 183 minecraft:sea_lantern
-fill -54 -15 182 -52 -15 184 minecraft:polished_deepslate
-fill -55 -14 181 -55 -13 181 minecraft:deepslate_copper_ore replace minecraft:deepslate
-fill -55 -14 181 -55 -13 181 minecraft:copper_ore replace minecraft:stone
-fill -53 -15 182 -51 -15 184 minecraft:polished_deepslate
-fill -52 -15 182 -50 -15 184 minecraft:polished_deepslate
-fill -51 -15 181 -49 -15 183 minecraft:polished_deepslate
+fill -53 -15 183 -52 -15 184 minecraft:polished_deepslate
+fill -54 -14 182 -54 -13 182 minecraft:deepslate_copper_ore replace minecraft:deepslate
+fill -54 -14 182 -54 -13 182 minecraft:copper_ore replace minecraft:stone
+fill -52 -15 183 -51 -15 184 minecraft:polished_deepslate
+fill -51 -15 183 -50 -15 184 minecraft:polished_deepslate
+fill -50 -15 182 -49 -15 183 minecraft:polished_deepslate
 setblock -51 -15 182 minecraft:polished_deepslate
-fill -50 -15 181 -48 -15 183 minecraft:polished_deepslate
-fill -49 -16 181 -47 -16 183 minecraft:polished_deepslate
-fill -48 -16 181 -46 -16 183 minecraft:polished_deepslate
-fill -47 -16 181 -45 -16 183 minecraft:polished_deepslate
+fill -49 -15 182 -48 -15 183 minecraft:polished_deepslate
+fill -48 -16 182 -47 -16 183 minecraft:polished_deepslate
+fill -47 -16 182 -46 -16 183 minecraft:polished_deepslate
+fill -46 -16 182 -45 -16 183 minecraft:polished_deepslate
 setblock -46 -13 182 minecraft:sea_lantern
-fill -46 -16 181 -44 -16 183 minecraft:polished_deepslate
-fill -45 -16 181 -43 -16 183 minecraft:polished_deepslate
-fill -44 -16 181 -42 -16 183 minecraft:polished_deepslate
-fill -45 -15 180 -45 -14 180 minecraft:deepslate_copper_ore replace minecraft:deepslate
-fill -45 -15 180 -45 -14 180 minecraft:copper_ore replace minecraft:stone
-fill -43 -16 181 -41 -16 183 minecraft:dark_oak_planks
+fill -45 -16 182 -44 -16 183 minecraft:polished_deepslate
+fill -44 -16 182 -43 -16 183 minecraft:polished_deepslate
+fill -43 -16 182 -42 -16 183 minecraft:polished_deepslate
+fill -44 -15 181 -44 -14 181 minecraft:deepslate_copper_ore replace minecraft:deepslate
+fill -44 -15 181 -44 -14 181 minecraft:copper_ore replace minecraft:stone
+fill -42 -16 182 -41 -16 183 minecraft:dark_oak_planks
 setblock -43 -15 181 minecraft:dark_oak_fence
 setblock -43 -14 181 minecraft:dark_oak_fence
 setblock -41 -15 183 minecraft:dark_oak_fence
 setblock -41 -14 183 minecraft:dark_oak_fence
-fill -42 -17 181 -40 -17 183 minecraft:polished_deepslate
-fill -41 -17 181 -39 -17 183 minecraft:polished_deepslate
-fill -40 -17 181 -38 -17 183 minecraft:polished_deepslate
-fill -39 -17 181 -37 -17 183 minecraft:polished_deepslate
+fill -41 -17 182 -40 -17 183 minecraft:polished_deepslate
+fill -40 -17 182 -39 -17 183 minecraft:polished_deepslate
+fill -39 -17 182 -38 -17 183 minecraft:polished_deepslate
+fill -38 -17 182 -37 -17 183 minecraft:polished_deepslate
 setblock -38 -14 182 minecraft:sea_lantern
-fill -38 -17 181 -36 -17 183 minecraft:polished_deepslate
-fill -37 -17 181 -35 -17 183 minecraft:polished_deepslate
-fill -36 -17 181 -34 -17 183 minecraft:polished_deepslate
-fill -35 -17 181 -33 -17 183 minecraft:polished_deepslate
-fill -34 -18 181 -32 -18 183 minecraft:polished_deepslate
-fill -35 -17 180 -35 -16 180 minecraft:deepslate_copper_ore replace minecraft:deepslate
-fill -35 -17 180 -35 -16 180 minecraft:copper_ore replace minecraft:stone
-fill -33 -18 181 -31 -18 183 minecraft:polished_deepslate
-fill -32 -18 181 -30 -18 183 minecraft:polished_deepslate
-fill -31 -18 181 -29 -18 183 minecraft:dark_oak_planks
+fill -37 -17 182 -36 -17 183 minecraft:polished_deepslate
+fill -36 -17 182 -35 -17 183 minecraft:polished_deepslate
+fill -35 -17 182 -34 -17 183 minecraft:polished_deepslate
+fill -34 -17 182 -33 -17 183 minecraft:polished_deepslate
+fill -33 -18 182 -32 -18 183 minecraft:polished_deepslate
+fill -34 -17 181 -34 -16 181 minecraft:deepslate_copper_ore replace minecraft:deepslate
+fill -34 -17 181 -34 -16 181 minecraft:copper_ore replace minecraft:stone
+fill -32 -18 182 -31 -18 183 minecraft:polished_deepslate
+fill -31 -18 182 -30 -18 183 minecraft:polished_deepslate
+fill -30 -18 182 -29 -18 183 minecraft:dark_oak_planks
 setblock -31 -17 181 minecraft:dark_oak_fence
 setblock -31 -16 181 minecraft:dark_oak_fence
 setblock -29 -17 183 minecraft:dark_oak_fence
 setblock -29 -16 183 minecraft:dark_oak_fence
 setblock -30 -15 182 minecraft:sea_lantern
-fill -30 -18 181 -28 -18 183 minecraft:polished_deepslate
-fill -29 -18 181 -27 -18 183 minecraft:polished_deepslate
-fill -28 -18 181 -26 -18 183 minecraft:polished_deepslate
-fill -27 -19 181 -25 -19 183 minecraft:polished_deepslate
-fill -26 -19 181 -24 -19 183 minecraft:polished_deepslate
-fill -25 -19 181 -23 -19 183 minecraft:polished_deepslate
-fill -24 -19 181 -22 -19 183 minecraft:polished_deepslate
-fill -25 -18 180 -25 -17 180 minecraft:deepslate_copper_ore replace minecraft:deepslate
-fill -25 -18 180 -25 -17 180 minecraft:copper_ore replace minecraft:stone
-fill -23 -19 181 -21 -19 183 minecraft:polished_deepslate
+fill -29 -18 182 -28 -18 183 minecraft:polished_deepslate
+fill -28 -18 182 -27 -18 183 minecraft:polished_deepslate
+fill -27 -18 182 -26 -18 183 minecraft:polished_deepslate
+fill -26 -19 182 -25 -19 183 minecraft:polished_deepslate
+fill -25 -19 182 -24 -19 183 minecraft:polished_deepslate
+fill -24 -19 182 -23 -19 183 minecraft:polished_deepslate
+fill -23 -19 182 -22 -19 183 minecraft:polished_deepslate
+fill -24 -18 181 -24 -17 181 minecraft:deepslate_copper_ore replace minecraft:deepslate
+fill -24 -18 181 -24 -17 181 minecraft:copper_ore replace minecraft:stone
+fill -22 -19 182 -21 -19 183 minecraft:polished_deepslate
 setblock -22 -16 182 minecraft:sea_lantern
-fill -22 -19 181 -20 -19 183 minecraft:polished_deepslate
-fill -21 -19 181 -19 -19 183 minecraft:polished_deepslate
-fill -20 -19 181 -18 -19 183 minecraft:polished_deepslate
+fill -21 -19 182 -20 -19 183 minecraft:polished_deepslate
+fill -20 -19 182 -19 -19 183 minecraft:polished_deepslate
+fill -19 -19 182 -18 -19 183 minecraft:polished_deepslate
 fill -18 -20 182 -17 -20 183 minecraft:dark_oak_planks
+setblock -19 -19 181 minecraft:dark_oak_fence
+setblock -19 -18 181 minecraft:dark_oak_fence
+setblock -17 -19 183 minecraft:dark_oak_fence
+setblock -17 -18 183 minecraft:dark_oak_fence
 fill -17 -20 182 -16 -20 183 minecraft:polished_deepslate
 fill -16 -20 182 -15 -20 183 minecraft:polished_deepslate
 fill -15 -20 182 -14 -20 183 minecraft:polished_deepslate
@@ -1110,6 +1114,10 @@ fill -9 -21 182 -8 -21 183 minecraft:polished_deepslate
 fill -8 -21 182 -7 -21 183 minecraft:polished_deepslate
 fill -7 -21 182 -6 -21 183 minecraft:polished_deepslate
 fill -6 -21 182 -5 -21 183 minecraft:dark_oak_planks
+setblock -7 -20 181 minecraft:dark_oak_fence
+setblock -7 -19 181 minecraft:dark_oak_fence
+setblock -5 -20 183 minecraft:dark_oak_fence
+setblock -5 -19 183 minecraft:dark_oak_fence
 setblock -6 -18 182 minecraft:sea_lantern
 fill -5 -21 182 -4 -21 183 minecraft:polished_deepslate
 fill -4 -21 182 -3 -21 183 minecraft:polished_deepslate
@@ -1126,6 +1134,10 @@ fill 3 -22 182 4 -22 183 minecraft:polished_deepslate
 fill 4 -22 182 5 -22 183 minecraft:polished_deepslate
 fill 5 -23 182 6 -23 183 minecraft:polished_deepslate
 fill 6 -23 182 7 -23 183 minecraft:dark_oak_planks
+setblock 5 -22 181 minecraft:dark_oak_fence
+setblock 5 -21 181 minecraft:dark_oak_fence
+setblock 7 -22 183 minecraft:dark_oak_fence
+setblock 7 -21 183 minecraft:dark_oak_fence
 fill 7 -23 182 8 -23 183 minecraft:polished_deepslate
 fill 6 -22 181 6 -21 181 minecraft:deepslate_copper_ore replace minecraft:deepslate
 fill 6 -22 181 6 -21 181 minecraft:copper_ore replace minecraft:stone
@@ -1143,6 +1155,10 @@ fill 17 -24 182 18 -24 183 minecraft:polished_deepslate
 fill 16 -23 181 16 -22 181 minecraft:deepslate_copper_ore replace minecraft:deepslate
 fill 16 -23 181 16 -22 181 minecraft:copper_ore replace minecraft:stone
 fill 18 -24 182 19 -24 183 minecraft:dark_oak_planks
+setblock 17 -23 181 minecraft:dark_oak_fence
+setblock 17 -22 181 minecraft:dark_oak_fence
+setblock 19 -23 183 minecraft:dark_oak_fence
+setblock 19 -22 183 minecraft:dark_oak_fence
 setblock 18 -21 182 minecraft:sea_lantern
 fill 19 -24 182 20 -24 183 minecraft:polished_deepslate
 fill 20 -25 182 21 -25 183 minecraft:polished_deepslate
@@ -1160,6 +1176,10 @@ fill 28 -26 182 29 -26 183 minecraft:polished_deepslate
 fill 29 -26 181 30 -26 182 minecraft:polished_deepslate
 setblock 28 -26 181 minecraft:polished_deepslate
 fill 30 -26 181 31 -26 182 minecraft:dark_oak_planks
+setblock 29 -25 180 minecraft:dark_oak_fence
+setblock 29 -24 180 minecraft:dark_oak_fence
+setblock 31 -25 182 minecraft:dark_oak_fence
+setblock 31 -24 182 minecraft:dark_oak_fence
 fill 31 -26 181 32 -26 182 minecraft:polished_deepslate
 fill 32 -26 181 33 -26 182 minecraft:polished_deepslate
 fill 33 -26 181 34 -26 182 minecraft:polished_deepslate
@@ -1167,45 +1187,57 @@ fill 34 -26 181 35 -26 182 minecraft:polished_deepslate
 setblock 34 -23 181 minecraft:sea_lantern
 fill 35 -27 181 36 -27 182 minecraft:polished_deepslate
 fill 36 -27 181 37 -27 182 minecraft:polished_deepslate
-fill 37 -27 181 37 -27 181 minecraft:polished_deepslate
+fill 37 -27 181 38 -27 182 minecraft:polished_deepslate
 fill 36 -26 180 36 -25 180 minecraft:deepslate_copper_ore replace minecraft:deepslate
 fill 36 -26 180 36 -25 180 minecraft:copper_ore replace minecraft:stone
-fill 38 -27 181 38 -27 181 minecraft:polished_deepslate
-fill 39 -27 181 39 -27 181 minecraft:polished_deepslate
-fill 40 -27 181 40 -27 181 minecraft:polished_deepslate
-fill 41 -27 181 41 -27 181 minecraft:polished_deepslate
-fill 42 -28 181 42 -28 181 minecraft:dark_oak_planks
+fill 38 -27 181 39 -27 182 minecraft:polished_deepslate
+fill 39 -27 181 40 -27 182 minecraft:polished_deepslate
+fill 40 -27 181 41 -27 182 minecraft:polished_deepslate
+fill 41 -27 181 42 -27 182 minecraft:polished_deepslate
+fill 42 -28 181 43 -28 182 minecraft:dark_oak_planks
+setblock 41 -27 180 minecraft:dark_oak_fence
+setblock 41 -26 180 minecraft:dark_oak_fence
+setblock 43 -27 182 minecraft:dark_oak_fence
+setblock 43 -26 182 minecraft:dark_oak_fence
 setblock 42 -25 181 minecraft:sea_lantern
-fill 43 -28 181 43 -28 181 minecraft:polished_deepslate
-fill 44 -28 181 44 -28 181 minecraft:polished_deepslate
-fill 45 -28 181 45 -28 181 minecraft:polished_deepslate
-fill 46 -28 181 46 -28 181 minecraft:polished_deepslate
-fill 47 -28 181 47 -28 181 minecraft:polished_deepslate
+fill 43 -28 181 44 -28 182 minecraft:polished_deepslate
+fill 44 -28 181 45 -28 182 minecraft:polished_deepslate
+fill 45 -28 181 46 -28 182 minecraft:polished_deepslate
+fill 46 -28 181 47 -28 182 minecraft:polished_deepslate
+fill 47 -28 181 48 -28 182 minecraft:polished_deepslate
 fill 46 -27 180 46 -26 180 minecraft:deepslate_copper_ore replace minecraft:deepslate
 fill 46 -27 180 46 -26 180 minecraft:copper_ore replace minecraft:stone
-fill 48 -28 181 48 -28 181 minecraft:polished_deepslate
-fill 49 -28 181 49 -28 181 minecraft:polished_deepslate
-fill 50 -29 181 50 -29 181 minecraft:polished_deepslate
+fill 48 -28 181 49 -28 182 minecraft:polished_deepslate
+fill 49 -28 181 50 -28 182 minecraft:polished_deepslate
+fill 50 -29 181 51 -29 182 minecraft:polished_deepslate
 setblock 50 -26 181 minecraft:sea_lantern
-fill 51 -29 181 51 -29 181 minecraft:polished_deepslate
-fill 52 -29 181 52 -29 181 minecraft:polished_deepslate
-fill 53 -29 181 53 -29 181 minecraft:polished_deepslate
-fill 54 -29 181 54 -29 181 minecraft:dark_oak_planks
-fill 55 -29 181 55 -29 181 minecraft:polished_deepslate
-fill 56 -29 181 56 -29 181 minecraft:polished_deepslate
-fill 57 -30 181 57 -30 181 minecraft:polished_deepslate
+fill 51 -29 181 52 -29 182 minecraft:polished_deepslate
+fill 52 -29 181 53 -29 182 minecraft:polished_deepslate
+fill 53 -29 181 54 -29 182 minecraft:polished_deepslate
+fill 54 -29 181 55 -29 182 minecraft:dark_oak_planks
+setblock 53 -28 180 minecraft:dark_oak_fence
+setblock 53 -27 180 minecraft:dark_oak_fence
+setblock 55 -28 182 minecraft:dark_oak_fence
+setblock 55 -27 182 minecraft:dark_oak_fence
+fill 55 -29 181 56 -29 182 minecraft:polished_deepslate
+fill 56 -29 181 57 -29 182 minecraft:polished_deepslate
+fill 57 -30 181 58 -30 182 minecraft:polished_deepslate
 fill 56 -29 180 56 -28 180 minecraft:deepslate_copper_ore replace minecraft:deepslate
 fill 56 -29 180 56 -28 180 minecraft:copper_ore replace minecraft:stone
-fill 58 -30 181 58 -30 181 minecraft:polished_deepslate
+fill 58 -30 181 59 -30 182 minecraft:polished_deepslate
 setblock 58 -27 181 minecraft:sea_lantern
-fill 59 -30 181 59 -30 181 minecraft:polished_deepslate
-fill 60 -30 181 60 -30 181 minecraft:polished_deepslate
-fill 61 -30 181 61 -30 181 minecraft:polished_deepslate
-fill 62 -30 181 62 -30 181 minecraft:polished_deepslate
-fill 63 -30 181 63 -30 181 minecraft:polished_deepslate
-fill 64 -30 181 64 -30 181 minecraft:polished_deepslate
-fill 65 -31 181 65 -31 181 minecraft:polished_deepslate
-fill 66 -31 181 66 -31 181 minecraft:dark_oak_planks
+fill 59 -30 181 60 -30 182 minecraft:polished_deepslate
+fill 60 -30 181 61 -30 182 minecraft:polished_deepslate
+fill 61 -30 181 62 -30 182 minecraft:polished_deepslate
+fill 62 -30 181 63 -30 182 minecraft:polished_deepslate
+fill 63 -30 181 64 -30 182 minecraft:polished_deepslate
+fill 64 -30 181 65 -30 182 minecraft:polished_deepslate
+fill 65 -31 181 66 -31 182 minecraft:polished_deepslate
+fill 66 -31 181 67 -31 182 minecraft:dark_oak_planks
+setblock 65 -30 180 minecraft:dark_oak_fence
+setblock 65 -29 180 minecraft:dark_oak_fence
+setblock 67 -30 182 minecraft:dark_oak_fence
+setblock 67 -29 182 minecraft:dark_oak_fence
 setblock 66 -28 181 minecraft:sea_lantern
 fill -88 -10 182 -86 -10 184 minecraft:polished_deepslate
 # --- the Halyard pipe: column from the pool, swim-pipe to the cistern ---
@@ -1326,7 +1358,6 @@ setblock -78 65 251 minecraft:dark_oak_planks
 fill -79 60 248 -77 60 250 minecraft:cobbled_deepslate
 fill -79 61 249 -79 62 249 minecraft:dark_oak_fence replace minecraft:air
 fill -77 61 249 -77 62 249 minecraft:dark_oak_fence replace minecraft:air
-fill -79 63 249 -77 63 249 minecraft:dark_oak_planks replace minecraft:air
 setblock -78 61 249 minecraft:rail keep
 fill -79 60 247 -77 60 249 minecraft:cobbled_deepslate
 fill -80 59 246 -78 59 248 minecraft:cobbled_deepslate
@@ -1341,7 +1372,6 @@ fill -81 58 242 -79 58 244 minecraft:cobbled_deepslate
 setblock -79 58 243 minecraft:cobbled_deepslate
 fill -81 59 243 -81 60 243 minecraft:dark_oak_fence replace minecraft:air
 fill -79 59 243 -79 60 243 minecraft:dark_oak_fence replace minecraft:air
-fill -81 61 243 -79 61 243 minecraft:dark_oak_planks replace minecraft:air
 setblock -80 59 243 minecraft:rail keep
 fill -81 58 241 -79 58 243 minecraft:cobbled_deepslate
 fill -81 58 240 -79 58 242 minecraft:cobbled_deepslate
@@ -1355,7 +1385,6 @@ fill -82 57 237 -80 57 239 minecraft:cobbled_deepslate
 fill -82 56 236 -80 56 238 minecraft:cobbled_deepslate
 fill -82 57 237 -82 58 237 minecraft:dark_oak_fence replace minecraft:air
 fill -80 57 237 -80 58 237 minecraft:dark_oak_fence replace minecraft:air
-fill -82 59 237 -80 59 237 minecraft:dark_oak_planks replace minecraft:air
 setblock -81 57 237 minecraft:rail keep
 fill -82 56 235 -80 56 237 minecraft:cobbled_deepslate
 fill -83 56 234 -81 56 236 minecraft:cobbled_deepslate
@@ -1370,7 +1399,6 @@ fill -84 54 230 -82 54 232 minecraft:cobbled_deepslate
 setblock -82 54 231 minecraft:cobbled_deepslate
 fill -84 55 231 -84 56 231 minecraft:dark_oak_fence replace minecraft:air
 fill -82 55 231 -82 56 231 minecraft:dark_oak_fence replace minecraft:air
-fill -84 57 231 -82 57 231 minecraft:dark_oak_planks replace minecraft:air
 setblock -83 55 231 minecraft:rail keep
 fill -84 54 229 -82 54 231 minecraft:cobbled_deepslate
 fill -84 54 228 -82 54 230 minecraft:cobbled_deepslate
@@ -1384,7 +1412,6 @@ fill -85 53 225 -83 53 227 minecraft:cobbled_deepslate
 fill -85 53 224 -83 53 226 minecraft:cobbled_deepslate
 fill -85 54 225 -85 55 225 minecraft:dark_oak_fence replace minecraft:air
 fill -83 54 225 -83 55 225 minecraft:dark_oak_fence replace minecraft:air
-fill -85 56 225 -83 56 225 minecraft:dark_oak_planks replace minecraft:air
 setblock -84 54 225 minecraft:rail keep
 fill -85 52 223 -83 52 225 minecraft:cobbled_deepslate
 fill -86 52 222 -84 52 224 minecraft:cobbled_deepslate
@@ -1399,7 +1426,6 @@ fill -87 51 219 -85 51 221 minecraft:cobbled_deepslate
 setblock -85 51 220 minecraft:cobbled_deepslate
 fill -87 52 220 -87 53 220 minecraft:dark_oak_fence replace minecraft:air
 fill -85 52 220 -85 53 220 minecraft:dark_oak_fence replace minecraft:air
-fill -87 54 220 -85 54 220 minecraft:dark_oak_planks replace minecraft:air
 setblock -86 52 220 minecraft:rail keep
 fill -87 50 218 -85 50 220 minecraft:cobbled_deepslate
 fill -87 50 217 -85 50 219 minecraft:cobbled_deepslate
@@ -1413,7 +1439,6 @@ fill -88 49 214 -86 49 216 minecraft:cobbled_deepslate
 fill -88 49 213 -86 49 215 minecraft:cobbled_deepslate
 fill -88 50 214 -88 51 214 minecraft:dark_oak_fence replace minecraft:air
 fill -86 50 214 -86 51 214 minecraft:dark_oak_fence replace minecraft:air
-fill -88 52 214 -86 52 214 minecraft:dark_oak_planks replace minecraft:air
 setblock -87 50 214 minecraft:rail keep
 fill -88 49 212 -86 49 214 minecraft:cobbled_deepslate
 fill -89 48 211 -87 48 213 minecraft:cobbled_deepslate
@@ -1428,7 +1453,6 @@ fill -90 47 207 -88 47 209 minecraft:cobbled_deepslate
 setblock -88 47 208 minecraft:cobbled_deepslate
 fill -90 48 208 -90 49 208 minecraft:dark_oak_fence replace minecraft:air
 fill -88 48 208 -88 49 208 minecraft:dark_oak_fence replace minecraft:air
-fill -90 50 208 -88 50 208 minecraft:dark_oak_planks replace minecraft:air
 setblock -89 48 208 minecraft:rail keep
 fill -90 47 206 -88 47 208 minecraft:cobbled_deepslate
 fill -90 46 205 -88 46 207 minecraft:cobbled_deepslate
@@ -1442,7 +1466,6 @@ fill -91 45 202 -89 45 204 minecraft:cobbled_deepslate
 fill -91 45 201 -89 45 203 minecraft:cobbled_deepslate
 fill -91 46 202 -91 47 202 minecraft:dark_oak_fence replace minecraft:air
 fill -89 46 202 -89 47 202 minecraft:dark_oak_fence replace minecraft:air
-fill -91 48 202 -89 48 202 minecraft:dark_oak_planks replace minecraft:air
 setblock -90 46 202 minecraft:rail keep
 fill -91 45 200 -89 45 202 minecraft:cobbled_deepslate
 fill -92 45 199 -90 45 201 minecraft:cobbled_deepslate
@@ -1457,6 +1480,5 @@ fill -93 43 195 -91 43 197 minecraft:cobbled_deepslate
 setblock -91 43 196 minecraft:cobbled_deepslate
 fill -93 44 196 -93 45 196 minecraft:dark_oak_fence replace minecraft:air
 fill -91 44 196 -91 45 196 minecraft:dark_oak_fence replace minecraft:air
-fill -93 46 196 -91 46 196 minecraft:dark_oak_planks replace minecraft:air
 setblock -92 44 196 minecraft:rail keep
 fill -93 43 194 -91 43 196 minecraft:cobbled_deepslate

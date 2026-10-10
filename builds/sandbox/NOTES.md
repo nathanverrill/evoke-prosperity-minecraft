@@ -198,6 +198,12 @@ beacon (-99, 71, 234), Bi11bot (-105.5, 65, 232.5), his button (-104, 66,
 231), the chip chest (-107, 65, 229), the lectern (-96, 65, 231); Vinnie
 behind the bar (-61.5, 66, 252.5), his button (-62, 66, 250).
 
+Simplified 2026-10-10 (less to test): the mine tunnel has no lintels, so
+headroom is three blocks everywhere (cavern:opening/simplify removes the
+ones a world already had); the gallery is two wide throughout; a refused
+lift pad says its line and nudges the player a step back (no latch tag);
+the casino's chest refills only on story:reset.
+
 Gotcha found live: a stray fill left the Halyard rise column solid from
 y 68 up; restored by hand (glass box -25..-23 x 113..115 y 65..91, water
 -24 y 61..91, soul sand at 60). The old lot east of spawn is andesite again.
