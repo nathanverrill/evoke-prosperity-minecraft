@@ -264,6 +264,13 @@ the big cavern; everything else hangs off it.
   saplings, bone meal, moss, Deep Breath). Natural wandering traders and
   their llamas are removed on the tick.
 
+**Station books** (2026-10-10): a lectern beside each switch with a three-page
+book (what this is, what you need, where it comes from): the funnel in the
+root chamber, the Freetown lift booth, the Assembly Plant doors, the Great
+Valve, the Conduit Lift, Wellspring's bell, the casino office; the Halyard
+arrival lectern carries the lift and plant pages. Functions under
+`story:book/`; the tick refills them.
+
 **Signs** (2026-10-08, cavern:build45): the lore and direction signs of the
 sign pass are gone. What remains instructs: lever and button labels, lift
 pad labels, the three hall mouths, the drop and pipe instructions at the

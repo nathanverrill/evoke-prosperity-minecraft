@@ -198,6 +198,14 @@ beacon (-99, 71, 234), Bi11bot (-105.5, 65, 232.5), his button (-104, 66,
 231), the chip chest (-107, 65, 229), the lectern (-96, 65, 231); Vinnie
 behind the bar (-61.5, 66, 252.5), his button (-62, 66, 250).
 
+Station books (2026-10-10): one lectern beside each switch, the hint text
+in one function each under story:book/ (funnel, freetown_booth, plant,
+valve, conduit_lift, bell, office), placed by `story:book/place_all` and
+put back by the tick when a copy is taken. The Halyard arrival lectern
+(cavern:build19) carries the lift and plant pages, since the lift pad is
+an alcove with no floor for a lectern. To change a hint after a playtest:
+edit the function, /reload, run it.
+
 Simplified 2026-10-10 (less to test): the mine tunnel has no lintels, so
 headroom is three blocks everywhere (cavern:opening/simplify removes the
 ones a world already had); the gallery is two wide throughout; a refused

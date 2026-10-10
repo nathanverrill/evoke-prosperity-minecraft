@@ -970,7 +970,6 @@ fill -95 37 180 -89 38 186 minecraft:air
 fill -96 38 179 -88 38 179 minecraft:iron_bars
 fill -96 38 179 -96 38 187 minecraft:iron_bars
 fill -88 38 179 -88 38 187 minecraft:iron_bars
-setblock -87 38 188 minecraft:oak_sign[rotation=12]{front_text:{messages:["FREETOWN","↓ jump ↓","the narrow part","ends in water"]}}
 fill -94 -13 181 -90 -13 185 minecraft:polished_deepslate
 fill -93 -12 182 -91 -10 184 minecraft:water
 # --- the gallery's floor, timbers, lights, ore ---

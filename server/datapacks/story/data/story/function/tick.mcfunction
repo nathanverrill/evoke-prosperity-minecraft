@@ -88,6 +88,14 @@ execute unless block 66 -45 90 #minecraft:buttons[powered=true] run tag @a remov
 
 # --- lecterns keep their books: a reader may take a copy, the next finds one ---
 execute if block -96 65 231 minecraft:lectern[has_book=false] run function story:lectern_letter
+# --- the station books: one lectern per switch; a copy comes back when the book is taken ---
+execute if block -92 38 187 minecraft:lectern[has_book=false] run function story:book/funnel
+execute if block 61 -45 54 minecraft:lectern[has_book=false] run function story:book/freetown_booth
+execute if block 51 95 91 minecraft:lectern[has_book=false] run function story:book/plant
+execute if block 77 136 1010 minecraft:lectern[has_book=false] run function story:book/valve
+execute if block 87 136 1014 minecraft:lectern[has_book=false] run function story:book/conduit_lift
+execute if block 551 65 286 minecraft:lectern[has_book=false] run function story:book/bell
+execute if block -79 66 252 minecraft:lectern[has_book=false] run function story:book/office
 execute if block -46 -39 -91 minecraft:lectern[has_book=false] run function cavern:build16
 execute if block 52 93 96 minecraft:lectern[has_book=false] run function cavern:build19
 
