@@ -1,0 +1,52 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "functions": [
+            {
+              "function": "minecraft:set_book_cover",
+              "title": "The Schematic",
+              "author": "A. Phantum",
+              "generation": 0
+            },
+            {
+              "function": "minecraft:set_written_book_pages",
+              "pages": [
+                {
+                  "text": "THE SCHEMATIC\n\nA. Phantum, from the plant's own drawings.\n\nThe main leaves the reservoir under the summit and runs nine hundred blocks, buried, to a well in a town the company does not name."
+                },
+                {
+                  "text": "THE PLANT\n\nEvery bulb on these walls is wired to the main's pressure. When the water ran, the line ran. When it stopped, they said the plant had failed.\n\nThe plant had not failed."
+                },
+                {
+                  "text": "THE VALVE\n\nOn the summit, beside the riser, one wheel decides where the water goes. It has been turned one way for eleven years.\n\nCarry this up and see."
+                }
+              ],
+              "mode": "replace_all"
+            },
+            {
+              "function": "minecraft:set_lore",
+              "mode": "replace_all",
+              "entity": "this",
+              "lore": [
+                {
+                  "text": "The Oasis lifts open for whoever carries it.",
+                  "color": "dark_aqua",
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "function": "minecraft:set_custom_data",
+              "tag": "{schematic:1b}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

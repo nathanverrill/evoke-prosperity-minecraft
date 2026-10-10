@@ -10,4 +10,4 @@ setblock 557 66 284 minecraft:yellow_stained_glass
 setblock 531 66 290 minecraft:magenta_stained_glass
 playsound minecraft:ui.toast.challenge_complete master @a 545 70 285 4 1
 playsound minecraft:block.beacon.activate master @a 545 70 285 4 0.8
-title @a[x=515,y=50,z=255,dx=60,dy=60,dz=60] actionbar {text:"GHOST KEEL",color:"green",bold:true}
+title @a[x=515,y=50,z=255,dx=60,dy=60,dz=60] actionbar {text:"WELLSPRING",color:"green",bold:true}

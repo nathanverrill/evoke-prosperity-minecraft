@@ -43,7 +43,7 @@ survival building everywhere else and under everything, a walking ramp
 down to the caverns and transit pads, the Site 6 investigation (reset with
 `/function story:reset`), button NPCs, emerald-key reward vaults, and a
 world border. A four-stop water journey (Keel pump, Halyard plant,
-Oasis valve, Ghost Keel bell; see [WORLD.md](WORLD.md)) shows where the
+Oasis valve, Wellspring bell; see [WORLD.md](WORLD.md)) shows where the
 water goes, each stop a lever and a show that resets itself. Freetown,
 the flooded cave town under Halyard, is open ground for building. The
 Last Chance, Keel's closed casino, is a landmark only: no gambling. Chat and all free-text entry are disabled;

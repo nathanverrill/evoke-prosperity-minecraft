@@ -160,6 +160,22 @@ commands, sign place/edit, book-and-quill, and anvils all denied for
 non-ops, fail closed. TESTING NOTE: ops are exempt -- deop the test
 player before verifying the blocks, on BOTH editions.
 
+## The win path (2026-10-09, phase 4 of the Opening and Win Path doc)
+
+Keel > the Measure > Halyard > the Schematic > Oasis > the Conduit >
+Wellspring > ring the bell with all three > PROSPERITY. One-time per world,
+chunks loaded (the plant 40..70 x 75..100, the valve 70..95 x 1005..1020,
+the geode 205..217 x 243..255):
+
+    /function cavern:build46            # the three vaults (reset re-runs it)
+    /function npc_talk:place            # Odalys sells the Lift Pass
+
+Gates live in transit:tick (the two Oasis pads want the Schematic and a
+Lift Pass; the Conduit Lift wants the Conduit) and story:tick (the bell:
+story:bell_press, story:win). Loot tables: cavern:the_schematic,
+the_conduit, prosperity. The mirror town is Wellspring now (was Ghost
+Keel): the finale's title, the docs; the yawp region names stay.
+
 ## Spawn (2026-10-09)
 
 Players spawn in the Keel market street at (-29, 65, 188): the world spawn

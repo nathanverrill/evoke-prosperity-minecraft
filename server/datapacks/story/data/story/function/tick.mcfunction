@@ -44,6 +44,10 @@ execute if score #valve story_state matches 1.. run function story:valve_run
 
 # --- the bell at Ghost Keel: the grand finale ---
 execute if block 549 66 285 #minecraft:buttons[powered=true] if score #final story_state matches 0 run function story:final_start
+# the bell, per player: with all three Things it is the win; without, it says what is missing
+execute if block 549 66 285 #minecraft:buttons[powered=true] positioned 549 66 285 as @p[distance=..6,tag=!pr_bell] run function story:bell_press
+execute if block 549 66 285 #minecraft:buttons[powered=true] positioned 549 66 285 run tag @p[distance=..6] add pr_bell
+execute unless block 549 66 285 #minecraft:buttons[powered=true] run tag @a remove pr_bell
 execute if score #final story_state matches 1.. run function story:final_run
 execute if score #final story_state matches 0 if score #dry story_state matches 99 run function story:final_end
 

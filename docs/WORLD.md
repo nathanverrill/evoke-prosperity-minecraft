@@ -121,7 +121,7 @@ Nothing is first-come; nothing gates anything else.
 | 1. Keel pump | Site 6 pump room `(-95,-31,-75)`, glowing door off the Hall | lever OPEN KEEL WATER | lamps, pump sounds, beacon over Keel; Freetown floods; 60 s |
 | 2. Halyard plant | Assembly Plant `(54,96,92)`, signposted at the service-lift arrival | lever START ASSEMBLY LINE | 90 copper bulbs in climbing waves; 60 s |
 | 3. Oasis valve | summit beside the riser `(79,137,1010)` | lever OPEN THE GREAT VALVE | aqueduct waterfall into the riser, 100-block plunge; Freetown floods; 60 s |
-| 4. Ghost Keel | bell post at the well house `(549,66,285)` | button RING THE BELL | four beacons, fireworks, spray; 90 s |
+| 4. Wellspring | bell post at the well house `(549,66,285)` | button RING THE BELL | four beacons, fireworks, spray; 90 s |
 
 The loop: Keel → the lift house ramp → the Hall → pump room → service lift
 to Halyard → Halyard lift to the summit → valve → CONDUIT LIFT down →
@@ -211,7 +211,7 @@ the big cavern; everything else hangs off it.
   Halyard's west terrace. A bubble column at `(-24, 114)` rises into a
   copper kiosk on the terrace `(-27..-21, 91, 111..118)` beside the plaza
   path; the 2x2 drop at `(-25..-24, 116..117)` falls back into the
-  cistern. Deep Breath potions (Hollis Dray, Ghost Keel) make it easy.
+  cistern. Deep Breath potions (Hollis Dray, Wellspring) make it easy.
 - **Three mining halls** off Freetown's rim, outside every protected
   region, each signposted at its shore mouth:
   the Copper Gallery (east, mouth `(283,-43,150)`, hall x 302..378,
@@ -241,7 +241,7 @@ the big cavern; everything else hangs off it.
   click to trade): Odalys Mar on the Halyard plaza by the service lift
   (salt and stone: Freetown building materials, buys copper); Tamsin
   Reel at the Freetown ruin (water carrier: water, light, bread, tools,
-  buys ore); Hollis Dray on the Ghost Keel square (keeps the well:
+  buys ore); Hollis Dray on the Wellspring square (keeps the well:
   saplings, bone meal, moss, Deep Breath). Natural wandering traders and
   their llamas are removed on the tick.
 
@@ -252,12 +252,33 @@ Waterworks and the Halyard kiosk, PHANTUM over Adrian's door, QUARRY, and
 the NPC name boards ("button: talk", "click: trade"). The Hall's junction
 sign and the Freetown tunnel mouth point at the story caverns.
 
+## The win path (2026-10-09)
+
+Keel, Halyard, Oasis, Wellspring, in that order, because each city's
+object is what the next city's lift checks for (transit tick). Vaults pay
+once per player; `cavern:build46` places all three and `story:reset` runs
+it so they forget. Wellspring is the mirror town at +648x (formerly Ghost
+Keel; the finale's title says WELLSPRING).
+
+| Stage | Where | The Thing | Key | Opens |
+|---|---|---|---|---|
+| Keel | the Glitter Drop's geode `(211,-47,249)` | The Measure (clock) | Bi11bot's trial key | Halyard (story tick gate) |
+| Halyard | inside the Assembly Plant behind its copper doors `(54,95,85)` | The Schematic (a three-page book, `cavern:the_schematic`) | a copper ingot | the Oasis lifts, with a Lift Pass |
+| Oasis | beside the Great Valve `(76,136,1013)` | The Conduit (`cavern:the_conduit`) | a bucket of water | the Conduit Lift |
+| Wellspring | the bell `(549,66,285)` | Prosperity (a nether star, `cavern:prosperity`) | ring it carrying all three | the win: PROSPERITY title, `story_won` |
+
+The Lift Pass: paper with custom data `liftpass`, 32 emeralds from Odalys
+on the Halyard plaza; the two Oasis pads want it beside the Schematic. A
+gated pad stepped on without its item says one line, once per visit
+(`transit:refused_*`, the `lift_told` latch). The bell without the three
+says what is missing (`story:bell_press`).
+
 ## Traversal (sandbox)
 
 The original CB teleports are replaced by free `transit` pads: Halyard
 lift <-> Oasis summit, the service
 lift (pump room <-> Halyard plant), Freetown <-> Oasis lift, the
-CONDUIT LIFT (summit <-> water main) and the KEEL LIFT (Ghost Keel ->
+CONDUIT LIFT (summit <-> water main) and the KEEL LIFT (Wellspring ->
 Keel spawn, the market). There are no carts. **The way down from Keel is the Waterworks drop
 (2026-10-08); the lift house shaft is plugged (cavern:build44)** and the old
 route below is an unreachable ruin: from the lift house, stairs down the old shaft, then a ramp

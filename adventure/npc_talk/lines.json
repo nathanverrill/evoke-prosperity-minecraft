@@ -394,11 +394,27 @@
   "sign": "salt & stone",
   "greeting": "Came up the pipe, did you? Everyone does now. I sell what Freetown builds with. Bring copper, I pay for copper.",
   "lines": [
+   "The lifts up to the summit take a pass now, thirty-two emeralds. Halyard decides who goes up. Halyard also sells the passes. Funny how that works.",
    "The pipe runs where the old water main ran. They never filled it in. They never fill anything in.",
    "Glass, copper, tuff. Build something down there that outlasts the company.",
    "The canals in Freetown fill when the pumps run. Watch where you put a floor."
   ],
   "trades": [
+   {
+    "buy": [
+     "emerald",
+     32
+    ],
+    "sell": [
+     "paper",
+     1
+    ],
+    "name": "Lift Pass",
+    "lore": "One pass up. Halyard decides who goes.",
+    "components": {
+     "minecraft:custom_data": "{liftpass:1b}"
+    }
+   },
    [
     "emerald",
     1,
