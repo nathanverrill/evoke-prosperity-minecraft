@@ -393,3 +393,11 @@ z -260..-110). About 38,000 built blocks went to air, or to stone where they
 lay under natural rock. The Freetown party (the `party`-tagged entities by
 (184,-50,136)) was killed. Both runs happened with nobody online, so the
 bodies finish dying the first time a player loads those areas.
+
+log-ips (2026-10-10): the live server.properties still said log-ips=true,
+because the container's copy of the template predated the fix. The copy was
+refreshed and the container restarted, and the join line no longer carries an
+address. Files copied into the world volume with `docker cp` arrive owned by
+root. The boot script runs as uid 999 and stops when it cannot replace them,
+so after any `docker cp` into the volume run
+`chown -R 999 /var/lib/docker/volumes/evoke-mc-sandbox-data/_data/oasis/datapacks`.
