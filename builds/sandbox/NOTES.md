@@ -385,3 +385,11 @@ refreshed from the repo the same day, so a restart keeps today's packs. A
 new container from the old image would not: rebuild the image after
 datapack changes.
 
+
+Retired builds removed (2026-10-10, cavern:build50, adventure/cleanup/remove_legacy.py):
+the old mob arena (x 334..474, z 770..930, up to y 176), the "CEO office"
+(x 122..150, z -234..-120) and the old villager pen and plots (x 286..334,
+z -260..-110). About 38,000 built blocks went to air, or to stone where they
+lay under natural rock. The Freetown party (the `party`-tagged entities by
+(184,-50,136)) was killed. Both runs happened with nobody online, so the
+bodies finish dying the first time a player loads those areas.
