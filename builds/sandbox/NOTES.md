@@ -412,3 +412,16 @@ lit (Levels 1, full base, open sky); a Bedrock player had not seen the beam.
 Re-running the generator on a fresh copy fills 0 columns.
 A lone glowstone block floating ten up over the market lane (-49,75,209), no
 support and nothing around it, was set to air by hand the same day.
+
+Floating blocks (2026-10-12, cavern:build52): adventure/cleanup/floatscan.py
+(numpy + scipy, in a venv) lists every block group above y 40 that touches
+nothing grounded, corner contact counting as touching; fill_floating.py
+turns the junk into build52 (4,387 blocks to air): the old arena's leftover
+rock, dirt and lava sheet, the old beacon's yellow glass over Keel, the sky
+markers (2x2 glowstone, single glass), the CEO office's water columns and a
+glowstone clump by Wellspring. Kept on purpose (user's call): the sky pods
+and towers over Halyard, Oasis and Wellspring, the crafting factory island,
+and the 18 prismarine parkour steps on Halyard's hillside. Run with each
+touched chunk force-loaded singly. A re-scan of a fresh copy finds only
+those. Region files from before the run: the volume's
+oasis-backup-20261012-prefloat/ on the VM.
