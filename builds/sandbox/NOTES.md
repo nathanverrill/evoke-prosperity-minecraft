@@ -410,3 +410,5 @@ pipe trenches and the mine mouth stay. The same run put yellow stained glass
 on the apartment's beacon (-99,72,234): a gold beam. The beacon was already
 lit (Levels 1, full base, open sky); a Bedrock player had not seen the beam.
 Re-running the generator on a fresh copy fills 0 columns.
+A lone glowstone block floating ten up over the market lane (-49,75,209), no
+support and nothing around it, was set to air by hand the same day.
