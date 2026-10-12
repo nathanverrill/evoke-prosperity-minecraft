@@ -401,3 +401,12 @@ address. Files copied into the world volume with `docker cp` arrive owned by
 root. The boot script runs as uid 999 and stops when it cannot replace them,
 so after any `docker cp` into the volume run
 `chown -R 999 /var/lib/docker/volumes/evoke-mc-sandbox-data/_data/oasis/datapacks`.
+
+Keel's holes filled (2026-10-12, cavern:build51, adventure/cleanup/fill_holes.py,
+run with x -252..14, z 25..273 force-loaded in two halves): the old cart
+cutting beside the Grove, the fenced stone pit and about fifteen small pits
+went to street level (soul soil over dirt, air only replaced). The copper
+pipe trenches and the mine mouth stay. The same run put yellow stained glass
+on the apartment's beacon (-99,72,234): a gold beam. The beacon was already
+lit (Levels 1, full base, open sky); a Bedrock player had not seen the beam.
+Re-running the generator on a fresh copy fills 0 columns.
