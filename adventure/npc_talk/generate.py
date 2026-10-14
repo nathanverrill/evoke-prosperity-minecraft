@@ -75,7 +75,7 @@ for name, sx, sy, sz, sign in (("chuzz", -32, 67, 185, "oak_wall_sign[facing=sou
                                ("carrier", 79, -45, 57, "oak_sign[rotation=4]"),
                                ("wellkeep", 550, 65, 292, "oak_sign[rotation=12]")):
     label = LINES[name].get("display", "Bi11bot" if name == "billbot" else name.capitalize())
-    last = "" if name == "billbot" else "tap: pay debt" if name == "bouncer" else "click: trade"
+    last = "" if name == "billbot" else "tap: trade" if name == "bouncer" else "click: trade"
     place.append(f'setblock {sx} {sy} {sz} minecraft:{sign}{{front_text:{{messages:["{label}","{LINES[name]['sign']}","button: talk","{last}"]}}}}')
 
 # Market traders: a body behind each pen button, trades from lines.json.

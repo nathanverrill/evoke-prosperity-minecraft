@@ -16,7 +16,7 @@ clear @a minecraft:paper[minecraft:custom_data~{liftpass:1b}]
 clear @a minecraft:nether_star[minecraft:custom_data~{prosperity:1b}]
 # the vaults forget who they paid when re-placed
 function cavern:build46
-# the casino's chest of lost things, full again
+# the back room's chest of left things, full again
 setblock -76 66 252 minecraft:chest[facing=north]{LootTable:"cavern:lost_things"}
 clear @a minecraft:trial_key
 clear @a minecraft:clock[minecraft:custom_data~{measure:1b}]

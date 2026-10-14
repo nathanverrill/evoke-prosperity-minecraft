@@ -5,17 +5,20 @@ do not read them, so a rewrite is a text edit plus `/reload`.
 
 | Beat | Text lives in |
 |---|---|
-| Bi11bot wakes (the debt, the mine, the Measure) | `server/datapacks/story/data/story/function/script/bi11bot.mcfunction` |
+| Bi11bot wakes (Adrian's savings, Vinnie, the Measure) | `server/datapacks/story/data/story/function/script/bi11bot.mcfunction` |
 | Bi11bot's repeat lines, Vinnie, every other NPC | `adventure/npc_talk/lines.json`, then `python3 adventure/npc_talk/generate.py` |
-| Adrian's Debt (Vinnie's trade: price, name, lore) | `lines.json`, `bouncer.trades[0]` |
-| Entering the back office (Adrian's pickaxe) | `story/function/script/office_find.mcfunction` |
+| Adrian's Pickaxe (Vinnie's first trade: price, name, lore, enchantments) | `lines.json`, `bouncer.trades[0]` |
+| The back room's chest (pawn-ticket lore on each item) | `cavern/loot_table/lost_things.json` |
 | Station books (office, funnel, Freetown, plant, valve, lift, bell) | `story/function/book/*.mcfunction` |
 | Explorer's Guide and starting emeralds | `story/function/give_journal.mcfunction` |
 
-Nothing is enforced between Bi11bot and the office: the debt is a reason
-to mine and sell, not a lock. The office opens whether or not the debt is
-paid. The free pickaxe is in the chest by Bi11bot (`story/function/tick.mcfunction`). Player text never says "casino" or "bar". Vinnie calls the place "the Last
+The player starts rich, to get them exploring fast: Adrian's savings, a stack
+of emeralds, wait in the chest by Bi11bot, which puts another stack back when
+it is empty (`story/function/tick.mcfunction`). Bi11bot sends them to Vinnie,
+who sells Adrian's pickaxe (20 emeralds) and points them at Freetown and the
+way up to Oasis. Nothing is locked: the office and trapdoor are open to all.
+Vinnie's Last Chance is never called a pawn shop either; the ticket numbers on
+the back room's things say it. Player text never says "casino" or "bar". Vinnie calls the place "the Last
 Chance"; everyone else (Bi11bot, the other NPCs, the books) says "Vinnie's Last
-Chance". Text that sends a player to pay says how: tap or right-click Vinnie
-and take the trade called Adrian's Debt. (The tables, counter and marquee are
+Chance". Text that sends a player to Vinnie's trades says how: tap or right-click him. (The tables, counter and marquee are
 blocks in `adventure/opening/` and `adventure/casino/`.)

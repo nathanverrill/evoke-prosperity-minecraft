@@ -26,7 +26,7 @@
               "entity": "this",
               "lore": [
                 {
-                  "text": "Left on the table. Not the hand.",
+                  "text": "Ticket 12. Back for it Friday, he said.",
                   "color": "gray",
                   "italic": true
                 }
@@ -53,7 +53,7 @@
               "entity": "this",
               "lore": [
                 {
-                  "text": "The watch went first.",
+                  "text": "Ticket 31. The watch went first.",
                   "color": "gray",
                   "italic": true
                 }
@@ -80,7 +80,7 @@
               "entity": "this",
               "lore": [
                 {
-                  "text": "Third floor. Someone else lives there now.",
+                  "text": "Ticket 7. Third floor. Someone else lives there now.",
                   "color": "gray",
                   "italic": true
                 }
@@ -107,7 +107,7 @@
               "entity": "this",
               "lore": [
                 {
-                  "text": "Still works. He didn't.",
+                  "text": "Ticket 58. Still works.",
                   "color": "gray",
                   "italic": true
                 }
@@ -134,7 +134,7 @@
               "entity": "this",
               "lore": [
                 {
-                  "text": "Walked in. Didn't walk out.",
+                  "text": "Ticket 64. He went home barefoot.",
                   "color": "gray",
                   "italic": true
                 }
@@ -161,7 +161,7 @@
               "entity": "this",
               "lore": [
                 {
-                  "text": "Nobody came back for it.",
+                  "text": "Ticket 70. Nobody came back for it.",
                   "color": "gray",
                   "italic": true
                 }
@@ -188,7 +188,7 @@
               "entity": "this",
               "lore": [
                 {
-                  "text": "Pressed every hand. Never helped.",
+                  "text": "Ticket 88. Not lucky enough.",
                   "color": "gray",
                   "italic": true
                 }
@@ -215,7 +215,7 @@
               "entity": "this",
               "lore": [
                 {
-                  "text": "Someone left without it.",
+                  "text": "Ticket 90. Someone left without it.",
                   "color": "gray",
                   "italic": true
                 }
@@ -242,7 +242,7 @@
               "entity": "this",
               "lore": [
                 {
-                  "text": "Bet it all. This came back.",
+                  "text": "Ticket 3. Three generations. Thirty days.",
                   "color": "gray",
                   "italic": true
                 }
@@ -259,7 +259,7 @@
               "function": "minecraft:set_name",
               "entity": "this",
               "name": {
-                "text": "A Sure Thing",
+                "text": "A Promise",
                 "italic": false
               }
             },
@@ -269,7 +269,7 @@
               "entity": "this",
               "lore": [
                 {
-                  "text": "It was not.",
+                  "text": "Ticket 101. Signed. Not kept.",
                   "color": "gray",
                   "italic": true
                 }
@@ -296,7 +296,7 @@
               "entity": "this",
               "lore": [
                 {
-                  "text": "Everyone in it is smiling.",
+                  "text": "Ticket 45. Everyone in it is smiling.",
                   "color": "gray",
                   "italic": true
                 }
@@ -323,7 +323,7 @@
               "entity": "this",
               "lore": [
                 {
-                  "text": "Three emeralds. Then the tables.",
+                  "text": "Ticket 99. A week's pay, for a week.",
                   "color": "gray",
                   "italic": true
                 }

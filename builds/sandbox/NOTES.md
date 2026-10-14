@@ -443,3 +443,10 @@ cavern:build55 (chunk [-5,15] force-loaded): the shaft ladder under the
 office hung facing=south, its edge across the way into the tunnel, with fence
 posts either side: a player at the foot could not leave. Ladder now on the
 back wall (facing=north, also in adventure/opening/generate.py), posts out.
+
+The opening re-done (2026-10-14): no debt. Adrian's savings (64 emeralds,
+refilled when empty) in the chest by Bi11bot; Vinnie sells Adrian's pickaxe
+(trade 0) and sends players to Freetown; the back room's things carry pawn
+ticket numbers. Deployed: npc_talk, story and the lost_things loot table
+copied in, reload, npc_talk:place (a player online), the savings put in slot
+16 by hand, the back room chest re-placed with its loot table.
