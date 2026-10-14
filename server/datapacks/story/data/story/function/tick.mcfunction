@@ -11,6 +11,8 @@ execute if block -107 65 229 minecraft:chest unless items block -107 65 229 cont
 execute if block -107 65 229 minecraft:chest unless items block -107 65 229 container.* minecraft:echo_shard if items block -107 65 229 container.13 * unless items block -107 65 229 container.14 * run item replace block -107 65 229 container.14 with minecraft:echo_shard[minecraft:custom_name={text:"The Chip",color:"aqua",italic:false}]
 # a plain iron pickaxe in the same chest, free, always another one
 execute if block -107 65 229 minecraft:chest unless items block -107 65 229 container.* minecraft:iron_pickaxe unless items block -107 65 229 container.15 * run item replace block -107 65 229 container.15 with minecraft:iron_pickaxe
+# five emeralds in the same chest, always another five: enough for Adrian's debt without mining (playtest speed)
+execute if block -107 65 229 minecraft:chest unless items block -107 65 229 container.* minecraft:emerald unless items block -107 65 229 container.16 * run item replace block -107 65 229 container.16 with minecraft:emerald 5
 
 # --- the casino office: Adrian's pickaxe, once per player, on first entry ---
 # (Bi11bot wakes from his button, npc_talk, when the presser carries a chip)
