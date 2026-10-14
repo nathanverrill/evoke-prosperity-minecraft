@@ -433,3 +433,8 @@ back. Vinnie's sign now reads "tap: pay debt" and his souvenir trade is
 "Priceless Souvenir" (set with data modify, no npc_talk:place needed). The
 npc_talk and story packs were copied in and reloaded: player text drops
 "casino" and "bar", and says how to pay Vinnie.
+
+The same day, cavern:build54 (chunk [-5,15] force-loaded): a second table
+stood inside the back office, at (-76,250), and one of its chairs sat on the
+trapdoor (-78,65,250), so "under the rug" showed nothing. Table and chairs
+out, rug back, the trapdoor bare.
