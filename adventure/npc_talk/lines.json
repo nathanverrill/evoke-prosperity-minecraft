@@ -1,7 +1,7 @@
 {
  "billbot": {
   "lines": [
-   "Alex's savings are in the chest by my booth: a stack of emeralds, and Alex's patents. You're in Alex's place here, so they're yours. Spend them at Vinnie's Last Chance, across the lane. Tell Vinnie I sent you.",
+   "Alex's savings are in the chest by my booth: years of repair work and three patents, saved a few emeralds at a time. You're in Alex's place here, so they're yours. Spend them at Vinnie's Last Chance, across the lane. Tell Vinnie I sent you.",
    "The way down is under Vinnie's Last Chance. Through the back office, the trapdoor under the rug. Jump. The water catches you.",
    "Freetown first. Everything else is off it: the Salt Works, the Hall, Site 6, and the three halls where the ore is.",
    "The Measure is in the deepest hall, inside the crystal. The key I gave you opens it, once each. Bring it to me, and Halyard will let you up."
@@ -29,8 +29,8 @@
  "chuzz": {
   "greeting": "Tools, torches, scrap. If you're looking for the Phantum place, follow the beam. Sandstone house across the lane from Vinnie's Last Chance, his name over the door.",
   "lines": [
-   "Alex Phantum? Clever kid. Fixed a pump with junk I wouldn't sell.",
-   "If it looks valuable, someone from Oasis probably owns it.",
+   "Alex Phantum? Clever kid. Fixed a pump with junk I wouldn't sell, then sold me the design.",
+   "Started with one cart of scrap. Fixed it up, sold it, bought two. Now I've got the stall.",
    "Salvaged tools, fair prices. Fair-ish."
   ],
   "trades": [
@@ -60,7 +60,7 @@
   "greeting": "Light and water, whatever made it down the mountain this week. If you're wandering, there's Vinnie's Last Chance across the lane from the Phantum place. Vinnie runs it; mind what you touch in there.",
   "lines": [
    "There's plenty of water up in Oasis, apparently. Funny how little of it makes it down here.",
-   "Emeralds don't go far down here. Everything costs more than the sign says.",
+   "Started with one lantern and a borrowed table. Saved every emerald. The stall's mine now.",
    "Heading down under Vinnie's Last Chance? Take food. And bring a friend.",
    "Nobody down here buys soup. Lanterns, though. Everybody needs lanterns."
   ],
@@ -123,8 +123,8 @@
    "Nobody owns the deep caves. There's a town down there with no rent and no Alpha. Just bring a light.",
    "Apparently I'm still responsible for my debts, though.",
    "They sealed the old workings years ago. Still hear machinery down there sometimes.",
-   "If anyone asks, I'm actively seeking employment. Very actively.",
-   "See that city up the mountain? That's where all my money went."
+   "Twenty years in the mines, a little put by every shift. That's how I bought this stall.",
+   "Alex sold me a pump design once. Best thing I ever bought. Paid for itself in a month."
   ],
   "trades": [
    [
@@ -200,7 +200,7 @@
    "Freetown's right under us. Back office, the trapdoor under the rug, down the ladder, through the tunnel. Jump where it ends. The water catches you.",
    "Everything in the back room, somebody meant to come back for. Take what you like. They won't.",
    "Adrian Phantum? Sure I knew him. Always one more try away from something big.",
-   "I asked his kid, Alex, about him once. Kid didn't want to talk about it."
+   "Alex? Nothing like Adrian. Saved every emerald, fixed pumps nobody else would touch. That kid made it."
   ],
   "trades": [
    {
