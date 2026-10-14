@@ -438,3 +438,8 @@ The same day, cavern:build54 (chunk [-5,15] force-loaded): a second table
 stood inside the back office, at (-76,250), and one of its chairs sat on the
 trapdoor (-78,65,250), so "under the rug" showed nothing. Table and chairs
 out, rug back, the trapdoor bare.
+
+cavern:build55 (chunk [-5,15] force-loaded): the shaft ladder under the
+office hung facing=south, its edge across the way into the tunnel, with fence
+posts either side: a player at the foot could not leave. Ladder now on the
+back wall (facing=north, also in adventure/opening/generate.py), posts out.

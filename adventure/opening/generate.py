@@ -375,7 +375,7 @@ build.append(sign(-75, 66, 252, 0, ["LOST", "everything they", "left behind", "t
 build.append("setblock -78 65 250 minecraft:spruce_trapdoor[facing=north,half=top,open=false]")
 build.append("fill -78 62 250 -78 64 250 minecraft:air")
 build.append("fill -79 61 249 -77 61 251 minecraft:cobbled_deepslate")
-build.append("fill -78 62 250 -78 64 250 minecraft:ladder[facing=south] replace minecraft:air")
+build.append("fill -78 62 250 -78 64 250 minecraft:ladder[facing=north] replace minecraft:air")   # on the back wall, so its edge is not across the way out
 build.append("setblock -78 65 251 minecraft:dark_oak_planks")
 # the mine tunnel: from under the office (-78, 61, 250) to the chamber's edge, descending, timbered, a rail
 T0, T1 = (-78, 61, 249), (-92, 44, 195)
