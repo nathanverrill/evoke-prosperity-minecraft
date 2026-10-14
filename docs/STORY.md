@@ -14,6 +14,8 @@ do not read them, so a rewrite is a text edit plus `/reload`.
 
 Nothing is enforced between Bi11bot and the office: the debt is a reason
 to mine and sell, not a lock. The office opens whether or not the debt is
-paid. The free pickaxe is in the chest by Bi11bot (`story/function/tick.mcfunction`). "The Last Chance" and "casino" appear only in text, so the building
-can become something else by editing these files (the slot machines,
-bar and marquee are blocks in `adventure/opening/`).
+paid. The free pickaxe is in the chest by Bi11bot (`story/function/tick.mcfunction`). Player text never says "casino" or "bar". Vinnie calls the place "the Last
+Chance"; everyone else (Bi11bot, the other NPCs, the books) says "Vinnie's Last
+Chance". Text that sends a player to pay says how: tap or right-click Vinnie
+and take the trade called Adrian's Debt. (The tables, counter and marquee are
+blocks in `adventure/opening/` and `adventure/casino/`.)

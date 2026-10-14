@@ -30,7 +30,7 @@ BUTTONS = {
   "chuzz":    ( -32, 65, 185, "stone_button[face=wall,facing=south]"),   # stall fronts, street side
   "ethan":    ( -26, 65, 185, "stone_button[face=wall,facing=south]"),
   "fredster": ( -23, 65, 197, "stone_button[face=wall,facing=north]"),
-  "bouncer":  ( -62, 66, 250, "stone_button[face=floor]"),              # The Last Chance, at the bar
+  "bouncer":  ( -62, 66, 250, "stone_button[face=floor]"),              # The Last Chance, at the counter
   "saltmar":  (  66, 93, 102, "stone_button[face=floor]"),              # Halyard plaza, by the service-lift sign
   "carrier":  (  80,-45,  57, "stone_button[face=floor]"),              # Freetown, the arrival ruin
   "wellkeep": ( 549, 65, 292, "stone_button[face=floor]"),              # Ghost Keel, the square by the well
@@ -75,7 +75,7 @@ for name, sx, sy, sz, sign in (("chuzz", -32, 67, 185, "oak_wall_sign[facing=sou
                                ("carrier", 79, -45, 57, "oak_sign[rotation=4]"),
                                ("wellkeep", 550, 65, 292, "oak_sign[rotation=12]")):
     label = LINES[name].get("display", "Bi11bot" if name == "billbot" else name.capitalize())
-    last = "" if name == "billbot" else "click: trade"
+    last = "" if name == "billbot" else "tap: pay debt" if name == "bouncer" else "click: trade"
     place.append(f'setblock {sx} {sy} {sz} minecraft:{sign}{{front_text:{{messages:["{label}","{LINES[name]['sign']}","button: talk","{last}"]}}}}')
 
 # Market traders: a body behind each pen button, trades from lines.json.
@@ -86,7 +86,7 @@ TRADERS = {   # name: (x, y, z, yaw, profession)  -- behind each serving window
   "chuzz":    (-31.5, 65, 183.5,   0, "toolsmith"),
   "ethan":    (-25.5, 65, 183.5,   0, "farmer"),
   "fredster": (-22.5, 65, 199.5, 180, "mason"),
-  "bouncer":  (-61.5, 66, 252.5, 180, "weaponsmith"),   # behind the bar
+  "bouncer":  (-61.5, 66, 252.5, 180, "weaponsmith"),   # behind the counter
 }
 def offer(t):
     """[buy, n, sell, n], or a dict for named items, a second price slot or item components."""

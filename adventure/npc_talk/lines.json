@@ -1,8 +1,8 @@
 {
  "billbot": {
   "lines": [
-   "Adrian's debt first. Five emeralds to Vinnie at the Last Chance. The pickaxe is in the chest by my booth, the mine is by the coal heaps at the far end of town, Fredster's stall at the market buys what you dig.",
-   "The way down is under the Last Chance, across the lane. Through the bar, the back office, the trapdoor. Jump. The water catches you.",
+   "Adrian's debt first. Five emeralds to Vinnie at Vinnie's Last Chance: tap or right-click Vinnie and take the trade called Adrian's Debt. The pickaxe is in the chest by my booth, the mine is by the coal heaps at the far end of town, Fredster's stall at the market buys what you dig.",
+   "The way down is under Vinnie's Last Chance, across the lane. Through the back office, the trapdoor under the rug. Jump. The water catches you.",
    "Freetown first. Everything else is off it: the Salt Works, the Hall, Site 6, and the three halls where the ore is.",
    "The Measure is in the deepest hall, inside the crystal. The key I gave you opens it, once each. Bring it to me, and Halyard will let you up."
   ],
@@ -12,7 +12,7 @@
  "jim": {
   "greeting": "Back from the mine at the far end of town, by the coal heaps. Tired. The coal's there if you want it -- mind, Alpha charges you to sell it back.",
   "lines": [
-   "The lift's shut. They dug down under the casino instead. Under the casino! More than I can say for half this town.",
+   "The lift's shut. They dug down under Vinnie's Last Chance instead. Under Vinnie's! More than I can say for half this town.",
    "Watch the drops in the old rooms. The floors were never honest.",
    "Found a cavern under the mines once. Lights I couldn't explain. Never told the foreman.",
    "Adrian Phantum worked the Fuel Works before the merger. Half of what he knew about water he learned in that pump cellar. It's locked up now. Mostly."
@@ -27,7 +27,7 @@
   ]
  },
  "chuzz": {
-  "greeting": "Tools, torches, scrap. If you're looking for the Phantum place, follow the beam. Sandstone house across the lane from the casino, his name over the door.",
+  "greeting": "Tools, torches, scrap. If you're looking for the Phantum place, follow the beam. Sandstone house across the lane from Vinnie's Last Chance, his name over the door.",
   "lines": [
    "Alex Phantum? Clever kid. Fixed a pump with junk I wouldn't sell.",
    "If it looks valuable, someone from Oasis probably owns it.",
@@ -57,11 +57,11 @@
   "sign": "salvage & tools"
  },
  "ethan": {
-  "greeting": "Light and water, whatever made it down the mountain this week. If you're wandering, there's an old casino across the lane from the Phantum place. Vinnie runs the bar now; mind what you touch in there.",
+  "greeting": "Light and water, whatever made it down the mountain this week. If you're wandering, there's Vinnie's Last Chance across the lane from the Phantum place. Vinnie runs it; mind what you touch in there.",
   "lines": [
    "There's plenty of water up in Oasis, apparently. Funny how little of it makes it down here.",
    "Emeralds don't go far down here. Everything costs more than the sign says.",
-   "Heading down under the casino? Take food. And bring a friend.",
+   "Heading down under Vinnie's Last Chance? Take food. And bring a friend.",
    "Nobody down here buys soup. Lanterns, though. Everybody needs lanterns."
   ],
   "trades": [
@@ -118,7 +118,7 @@
   "sign": "light & water"
  },
  "fredster": {
-  "greeting": "I buy what you dig: coal, copper, iron, gold, even cobblestone. Used to work the mines myself. The way down is under the casino now, if you're feeling brave.",
+  "greeting": "I buy what you dig: coal, copper, iron, gold, even cobblestone. Used to work the mines myself. The way down is under Vinnie's Last Chance now, if you're feeling brave.",
   "lines": [
    "Nobody owns the deep caves. There's a town down there with no rent and no Alpha. Just bring a light.",
    "Apparently I'm still responsible for my debts, though.",
@@ -193,13 +193,13 @@
  "bouncer": {
   "display": "Vinnie",
   "sign": "the bouncer",
-  "greeting": "Come in. Bar's open, tables aren't. The office is for people who've settled up.",
+  "greeting": "Come in. Adrian Phantum owed the Last Chance five emeralds. To settle up, tap or right-click me and take the trade called Adrian's Debt. Then the office is yours.",
   "lines": [
    "Adrian Phantum? Sure I knew him. Sat at those tables like the next hand was going to change his life.",
-   "Adrian Phantum died owing this house five emeralds. Settle his debt and the office is yours. There's a door in its floor.",
+   "Adrian Phantum died owing the Last Chance five emeralds. Tap or right-click me, take Adrian's Debt, and the office is yours. There's a door in its floor.",
    "I asked his kid, Alex, if luck runs in the family. Kid said he got the debt instead.",
    "People came in with emeralds and left with regrets. The chest in the back is what they left. Help yourself.",
-   "The house always wins. Except this one, apparently.",
+   "Nobody leaves the Last Chance owing. Except Adrian, apparently.",
    "The marquee still blinks some nights. Nobody's paid the power in years."
   ],
   "trades": [
@@ -256,7 +256,7 @@
      "gold_block",
      1
     ],
-    "name": "Priceless Casino Souvenir",
+    "name": "Priceless Souvenir",
     "lore": "Genuine. Probably."
    },
    {

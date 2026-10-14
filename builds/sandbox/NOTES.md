@@ -425,3 +425,11 @@ and the 18 prismarine parkour steps on Halyard's hillside. Run with each
 touched chunk force-loaded singly. A re-scan of a fresh copy finds only
 those. Region files from before the run: the volume's
 oasis-backup-20261012-prefloat/ on the VM.
+
+Vinnie's Last Chance (2026-10-14, cavern:build53, run with chunks [-5,15] and
+[-4,15] force-loaded): the table at (-70,250) stood right in front of the
+office door, its top in the way; it and two of its stools came out, carpet
+back. Vinnie's sign now reads "tap: pay debt" and his souvenir trade is
+"Priceless Souvenir" (set with data modify, no npc_talk:place needed). The
+npc_talk and story packs were copied in and reloaded: player text drops
+"casino" and "bar", and says how to pay Vinnie.
