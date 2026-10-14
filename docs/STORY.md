@@ -5,16 +5,16 @@ do not read them, so a rewrite is a text edit plus `/reload`.
 
 | Beat | Text lives in |
 |---|---|
-| Bi11bot wakes (Adrian's savings, Vinnie, the Measure) | `server/datapacks/story/data/story/function/script/bi11bot.mcfunction` |
+| Bi11bot wakes (Alex's savings and patents, Vinnie, the Measure) | `server/datapacks/story/data/story/function/script/bi11bot.mcfunction` |
 | Bi11bot's repeat lines, Vinnie, every other NPC | `adventure/npc_talk/lines.json`, then `python3 adventure/npc_talk/generate.py` |
 | Adrian's Pickaxe (Vinnie's first trade: price, name, lore, enchantments) | `lines.json`, `bouncer.trades[0]` |
 | The back room's chest (pawn-ticket lore on each item) | `cavern/loot_table/lost_things.json` |
 | Station books (office, funnel, Freetown, plant, valve, lift, bell) | `story/function/book/*.mcfunction` |
 | Explorer's Guide and starting emeralds | `story/function/give_journal.mcfunction` |
 
-The player starts rich, to get them exploring fast: Adrian's savings, a stack
-of emeralds, wait in the chest by Bi11bot, which puts another stack back when
-it is empty (`story/function/tick.mcfunction`). Bi11bot sends them to Vinnie,
+The player starts rich, to get them exploring fast: the simulation puts them
+in Alex's place, so Alex's savings (a stack of emeralds) and three patents
+(papers) wait in the chest by Bi11bot, which puts each back when it is gone (`story/function/tick.mcfunction`). Bi11bot sends them to Vinnie,
 who sells Adrian's pickaxe (20 emeralds) and points them at Freetown and the
 way up to Oasis. Nothing is locked: the office and trapdoor are open to all.
 Vinnie's Last Chance is never called a pawn shop either; the ticket numbers on

@@ -192,7 +192,7 @@ talks only about the way down: the lift house west of the workshop, the
 water, the Measure. Pressed without Adrian's chip he bleeps and says
 he needs it; the chip (The Chip, an echo shard) waits in the workshop
 chest by the bench, which always puts another one back, so nobody takes
-the last. The same chest always holds a plain iron pickaxe, free, and Adrian's savings: a stack of emeralds, another stack whenever it is empty. Bi11bot sends the player to Vinnie, whose first trade is Adrian's pickaxe (20 emeralds, diamond, Efficiency V, Fortune III, Unbreaking III); Vinnie points them down to Freetown. (story:office_kit, the old free pickaxe in the back office, is retired.) Story text: docs/STORY.md. The chip
+the last. The same chest always holds a plain iron pickaxe, free, and Alex's savings and patents (the player stands in for Alex): a stack of emeralds, another stack whenever it is empty, and three patent papers, each put back when gone. Bi11bot sends the player to Vinnie, whose first trade is Adrian's pickaxe (20 emeralds, diamond, Efficiency V, Fortune III, Unbreaking III); Vinnie points them down to Freetown. (story:office_kit, the old free pickaxe in the back office, is retired.) Story text: docs/STORY.md. The chip
 counts in the main inventory or the off-hand. Adrian's front door
 (-91,65,154) has PHANTUM over it; the "Mines" signs that stood by the
 house are gone (the one further west, toward the lift house, stays),
