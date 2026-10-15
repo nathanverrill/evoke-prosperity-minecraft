@@ -1,5 +1,5 @@
-# --- full reset (2026-10-15, generation g1): each player once, online now or when they next join ---
-execute as @a[tag=!reset_g1] run function story:reset_player
+# --- full reset (generation g2, 2026-10-15): each player once, online now or when they next join ---
+execute as @a[tag=!reset_g2] run function story:reset_player
 
 # --- everyone joins and respawns in Bi11bot's room in Adrian's apartment, set once per player ---
 execute as @a[tag=!spawnset] run spawnpoint @s -101 65 232 90 0

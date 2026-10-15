@@ -489,3 +489,6 @@ Bi11bot gives three keys. Everyone joins and respawns in Bi11bot's room at
 (-101,65,232), facing him (spawnset4); the Keel lift and Halyard's gate still
 land on the ridge. Region file backed up first:
 oasis-backup-20261015-apartment/ in the volume.
+
+Second full reset the same day (generation reset_g2, build60 again): every player
+starts fresh in Bi11bot's room with the new first-time path.

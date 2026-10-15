@@ -79,4 +79,5 @@ tag @s remove pr_bell
 effect give @s minecraft:instant_health 1 10 true
 effect give @s minecraft:saturation 1 10 true
 # spawnset and story_journal are gone: story:tick sends them to spawn and gives the kit again
-tag @s add reset_g1
+tag @s remove reset_g1
+tag @s add reset_g2
