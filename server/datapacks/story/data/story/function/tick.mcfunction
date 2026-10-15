@@ -1,7 +1,10 @@
 # --- everyone respawns at the Keel spawn, set once per player ---
-execute as @a[tag=!spawnset] run spawnpoint @s -29 65 188 -160 0
-execute as @a[tag=!spawnset] run tp @s -28.5 65 188.5 facing 5 115 96
+execute as @a[tag=!spawnset] run spawnpoint @s -8 71 184 -172 0
+execute as @a[tag=!spawnset] run tp @s -7.5 71 184.5 facing 5 115 96
 tag @a[tag=!spawnset] add spawnset
+# the spawn moved (2026-10-15): players set before then get the new spawnpoint once, without being moved
+execute as @a[tag=!spawnset2] run spawnpoint @s -8 71 184 -172 0
+tag @a[tag=!spawnset2] add spawnset2
 
 # --- first join: welcome, guide, starter kit ---
 execute as @a[tag=!story_journal] run function story:give_journal

@@ -246,6 +246,11 @@ Players spawn in the Keel market street at (-29, 65, 188): the world spawn
 which also is where the KEEL LIFT lands. The ridge at (-9, 71, 185) was the
 spawn before.
 
+Moved 2026-10-15 to the ridge above the market, (-8, 71, 184), facing the
+mountain (the user's pick): world spawn, first-join spawnpoint, the KEEL
+LIFT and Halyard's gate all land there. Players set before get the new
+spawnpoint once (tag spawnset2) without being moved.
+
 ## Freetown is the hub (2026-10-08, adventure/hub/generate.py)
 
 Review 2026-10-08 (late): every sign that only narrated or pointed at a
