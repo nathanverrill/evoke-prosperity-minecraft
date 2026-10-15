@@ -6,6 +6,7 @@ tag @a remove lamp_ruin
 tag @a remove lamp_pool
 tag @a remove reward_tank
 tag @a remove reward_halyard
+clear @a minecraft:clock[minecraft:custom_data~{watch:1b}]
 clear @a minecraft:clock[minecraft:custom_name={text:"Alex's Watch",italic:false}]
 clear @a minecraft:written_book
 tag @a remove story_measure

@@ -12,6 +12,13 @@ execute as @a[tag=!story_journal] run function story:give_journal
 # --- Bi11bot wakes when a player walks up to him, once per player ---
 execute as @a[tag=!story_bb,x=-105.5,y=66,z=232.5,distance=..4] run function story:activate
 
+# --- Adrian's Watch: hold it and crouch for three seconds to go back to Bi11bot's room (any clock but the Measure) ---
+tag @a remove watch_ok
+execute as @a[predicate=story:sneaking] if items entity @s weapon.mainhand minecraft:clock unless items entity @s weapon.mainhand minecraft:clock[minecraft:custom_data~{measure:1b}] run tag @s add watch_ok
+scoreboard players reset @a[tag=!watch_ok] watch_hold
+execute as @a[tag=watch_ok] unless score @s watch_cd matches 1.. run function story:watch/hold
+scoreboard players remove @a[scores={watch_cd=1..}] watch_cd 1
+
 # --- the bookshelf door to Bi11bot closes itself when nobody is near, so every player finds it the same way ---
 execute if block -96 67 232 minecraft:lever[powered=true] unless entity @a[x=-100.5,y=66,z=232.5,distance=..10] run function story:shelf_close
 

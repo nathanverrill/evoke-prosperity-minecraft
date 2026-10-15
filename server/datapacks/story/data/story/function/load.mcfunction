@@ -1,5 +1,8 @@
 # #pump / #plant / #valve / #final (story_state): remaining steps of each show; 0 = resting.
 scoreboard objectives add story_state dummy
+# Adrian's Watch: ticks held while crouching, and the cooldown after a restart
+scoreboard objectives add watch_hold dummy
+scoreboard objectives add watch_cd dummy
 # a first join lands in the Keel market, not at the save's old world spawn
 setworldspawn -7 71 184
 gamerule respawn_radius 0
