@@ -468,3 +468,11 @@ cavern:lost_things) vaults; story:reset re-places them. Bi11bot wakes on
 approach (no chip, the chip refill gone) and gives two trial keys; every
 player starts with Alex's Watch. A re-scan of a fresh copy finds no wooden
 or copper doors.
+
+Full reset of every player (2026-10-15): story:reset_player runs once per
+player from story:tick for anyone without the tag reset_g1, online then or on
+their next join (inventory, ender chest, XP, advancements, recipes, scores,
+story tags; op kept). cavern:build60 is the world side: every vault re-placed
+(build46, build57; chunks [13,15], [-7,14], [-5,15] force-loaded), the shows
+back at rest. For the next full reset, change reset_g1 to a new tag in both
+files and run build60 again.
