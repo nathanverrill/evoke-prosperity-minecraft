@@ -1,6 +1,6 @@
 scoreboard players add @s talked_bouncer 1
 execute if entity @s[tag=!met_bouncer] run tag @s add met_bouncer
-execute if score @s talked_bouncer matches 1 run return run tellraw @s ["", {"text": "Vinnie: ", "color": "gold", "bold": true}, {"text": "Ah, Bi11bot sent you, did he? Amazing that old thing's still running after all these years. Come here. I'm letting you in on a secret.", "color": "white"}]
+execute if score @s talked_bouncer matches 1 run return run tellraw @s ["", {"text": "Vinnie: ", "color": "gold", "bold": true}, {"text": "Let me guess, Bi11bot sent you? Amazing that old thing's still running after all these years. Here's a secret: there's a way down to Freetown in my back office, and I hear there's a way up to Oasis from there.", "color": "white"}]
 scoreboard players add @s rot_bouncer 1
 scoreboard players operation @s rot_bouncer %= #n rot_bouncer
 execute if score @s rot_bouncer matches 0 run tellraw @s ["", {"text": "Vinnie: ", "color": "gold", "bold": true}, {"text": "Adrian left his pickaxe with me. Best one in Keel. Tap or right-click me and it's yours, for twenty emeralds.", "color": "white"}]

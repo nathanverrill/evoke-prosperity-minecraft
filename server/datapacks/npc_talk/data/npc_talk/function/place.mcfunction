@@ -24,7 +24,7 @@ setblock -27 65 183 minecraft:air
 setblock -32 67 185 minecraft:oak_wall_sign[facing=south]{front_text:{messages:["Mateo Reed","salvage & tools","button: talk","click: trade"]}}
 setblock -26 67 185 minecraft:oak_wall_sign[facing=south]{front_text:{messages:["Lucia Doss","light & water","button: talk","click: trade"]}}
 setblock -23 67 197 minecraft:oak_wall_sign[facing=north]{front_text:{messages:["Fredster","buys logs & ore","button: talk","click: trade"]}}
-setblock -63 66 250 minecraft:oak_sign[rotation=0]{front_text:{messages:["Vinnie","the bouncer","button: talk","tap: trade"]}}
+setblock -63 66 250 minecraft:oak_sign[rotation=0]{front_text:{messages:["Vinnie","the owner","button: talk","tap: trade"]}}
 setblock -104 67 232 minecraft:oak_wall_sign[facing=east]{front_text:{messages:["Bi11bot","Adrian's helper","button: talk",""]}}
 setblock 65 93 102 minecraft:oak_sign[rotation=4]{front_text:{messages:["Odalys Mar","lift passes & stone","button: talk","click: trade"]}}
 setblock 79 -45 57 minecraft:oak_sign[rotation=4]{front_text:{messages:["Tamsin Reel","water carrier","button: talk","click: trade"]}}
