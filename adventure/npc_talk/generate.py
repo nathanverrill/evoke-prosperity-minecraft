@@ -151,8 +151,9 @@ for name, (x, y, z, state) in BUTTONS.items():
     say = []
     say.append(f"scoreboard players add @s talked_{name} 1")
     if name == "billbot":
-        # he wakes when a player walks up (story:tick), not from the button; the button talks,
+        # he wakes when a player walks up (story:tick) or presses his button; then the button talks,
         # and takes the Measure from whoever carries it
+        say.append("execute if entity @s[tag=!story_bb] run return run function story:activate")
         say.append("execute if entity @s[tag=!story_measure] if items entity @s container.* minecraft:clock[minecraft:custom_data~{measure:1b}] run return run function story:measure_return")
     else:
         g = tellraw(name, d["greeting"]).replace("tellraw @s ", "")

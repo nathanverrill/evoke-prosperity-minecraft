@@ -1,10 +1,10 @@
 {
  "billbot": {
   "lines": [
-   "Alex's savings are in the lockbox by my booth: years of repair work and three patents, saved a few emeralds at a time. One of the keys I gave you opens it. Another opens Adrian's strongbox, up the stairs. Spend the emeralds at Vinnie's Last Chance, across the lane. Tell Vinnie I sent you.",
+   "Adrian's savings and his watch are in the lockbox by my booth. Then the market: a pickaxe from Mateo, a lantern and food from Lucia. Then the back room of Vinnie's Last Chance, across the lane.",
    "The way down is under Vinnie's Last Chance. Through the back office, down the hole in the floor. Jump at the end. The water catches you.",
    "Freetown first. Everything else is off it: the Salt Works, the Hall, Site 6, and the three halls where the ore is.",
-   "The Measure is in the deepest hall, inside the crystal. The other key I gave you opens it. Bring it to me, and Halyard will let you up."
+   "The Measure is in the deepest hall, inside the crystal. One of the keys I gave you opens it. Bring it to me, and Halyard will let you up."
   ],
   "sign": "Adrian's helper",
   "display": "Bi11bot"
@@ -36,6 +36,12 @@
   "trades": [
    [
     "emerald",
+    3,
+    "iron_pickaxe",
+    1
+   ],
+   [
+    "emerald",
     1,
     "iron_shovel",
     1
@@ -65,6 +71,18 @@
    "Nobody down here buys soup. Lanterns, though. Everybody needs lanterns."
   ],
   "trades": [
+   [
+    "emerald",
+    1,
+    "bread",
+    6
+   ],
+   [
+    "emerald",
+    1,
+    "baked_potato",
+    8
+   ],
    [
     "emerald",
     1,

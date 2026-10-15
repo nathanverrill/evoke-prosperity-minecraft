@@ -20,7 +20,38 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "minecraft:iron_pickaxe"
+          "name": "minecraft:clock",
+          "functions": [
+            {
+              "function": "minecraft:set_name",
+              "entity": "this",
+              "name": {
+                "text": "Adrian's Watch",
+                "italic": false
+              }
+            },
+            {
+              "function": "minecraft:set_lore",
+              "mode": "replace_all",
+              "entity": "this",
+              "lore": [
+                {
+                  "text": "Still keeps Keel time.",
+                  "color": "gray",
+                  "italic": false
+                },
+                {
+                  "text": "Stuck? Hold it and crouch: back to Bi11bot.",
+                  "color": "gray",
+                  "italic": false
+                }
+              ]
+            },
+            {
+              "function": "minecraft:set_custom_data",
+              "tag": "{watch:1b}"
+            }
+          ]
         }
       ]
     },
