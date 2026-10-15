@@ -29,7 +29,7 @@ fill -96 65 224 -96 66 225 minecraft:spruce_planks
 fill -96 67 224 -96 67 225 minecraft:spruce_stairs[facing=west]
 fill -97 65 224 -97 67 225 minecraft:spruce_planks
 fill -97 68 224 -97 68 225 minecraft:spruce_stairs[facing=west]
-fill -97 69 224 -96 69 225 minecraft:air
+fill -97 69 224 -94 69 225 minecraft:air
 # second floor walls, windows, the new roof
 fill -108 70 223 -92 73 223 minecraft:smooth_sandstone
 fill -108 70 236 -92 73 236 minecraft:smooth_sandstone
@@ -67,8 +67,8 @@ fill -101 75 229 -99 75 231 minecraft:iron_block
 setblock -100 76 230 minecraft:beacon
 setblock -100 77 230 minecraft:yellow_stained_glass
 # the study: a rail round the stairwell, a rug, lanterns, Adrian's books, his vault
-fill -97 70 226 -96 70 226 minecraft:spruce_fence
-fill -95 70 224 -95 70 225 minecraft:spruce_fence
+fill -97 70 226 -94 70 226 minecraft:spruce_fence
+fill -93 70 224 -93 70 225 minecraft:spruce_fence
 fill -107 70 227 -93 70 235 minecraft:brown_carpet replace minecraft:air
 fill -107 70 224 -98 70 226 minecraft:brown_carpet replace minecraft:air
 setblock -104 73 226 minecraft:lantern[hanging=true]
@@ -81,5 +81,9 @@ setblock -96 73 234 minecraft:lantern[hanging=true]
 fill -107 70 229 -107 72 235 minecraft:bookshelf
 fill -93 70 229 -93 72 235 minecraft:bookshelf
 setblock -107 71 225 minecraft:oak_wall_sign[facing=east]{front_text:{messages:["","ADRIAN'S","STUDY",""]}}
+# the red bed from the living room, upstairs against the front wall
+fill -93 65 229 -93 65 230 minecraft:air replace minecraft:red_bed
+setblock -101 70 234 minecraft:red_bed[facing=south,part=foot]
+setblock -101 70 235 minecraft:red_bed[facing=south,part=head]
 function cavern:build62
 kill @e[type=minecraft:item,x=-110,y=60,z=221,dx=22,dy=20,dz=18]
