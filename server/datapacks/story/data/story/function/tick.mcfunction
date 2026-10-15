@@ -9,20 +9,13 @@ tag @a[tag=!spawnset2] add spawnset2
 # --- first join: welcome, guide, starter kit ---
 execute as @a[tag=!story_journal] run function story:give_journal
 
-# --- Adrian's chip: always one in the workshop chest, so nobody takes the last ---
-execute if block -107 65 229 minecraft:chest unless items block -107 65 229 container.* minecraft:echo_shard unless items block -107 65 229 container.13 * run item replace block -107 65 229 container.13 with minecraft:echo_shard[minecraft:custom_name={text:"The Chip",color:"aqua",italic:false}]
-execute if block -107 65 229 minecraft:chest unless items block -107 65 229 container.* minecraft:echo_shard if items block -107 65 229 container.13 * unless items block -107 65 229 container.14 * run item replace block -107 65 229 container.14 with minecraft:echo_shard[minecraft:custom_name={text:"The Chip",color:"aqua",italic:false}]
-# a plain iron pickaxe in the same chest, free, always another one
-execute if block -107 65 229 minecraft:chest unless items block -107 65 229 container.* minecraft:iron_pickaxe unless items block -107 65 229 container.15 * run item replace block -107 65 229 container.15 with minecraft:iron_pickaxe
-# Alex's savings (the player stands in for Alex): a stack of emeralds in the same chest, always another stack (spent at Vinnie's Last Chance)
-execute if block -107 65 229 minecraft:chest unless items block -107 65 229 container.* minecraft:emerald unless items block -107 65 229 container.16 * run item replace block -107 65 229 container.16 with minecraft:emerald 64
-# Alex's patents: three papers in the same chest, each put back when taken
-execute if block -107 65 229 minecraft:chest unless items block -107 65 229 container.* minecraft:paper[minecraft:custom_data~{patent:1b}] unless items block -107 65 229 container.17 * run item replace block -107 65 229 container.17 with minecraft:paper[minecraft:custom_name={text:"Patent: Scrap-Fed Pump",italic:false},minecraft:lore=[{text:"Alex Phantum, inventor.",color:"gray",italic:false},{text:"Runs on what Keel throws away.",color:"gray",italic:true},{text:"Licensed. Pays a little every month.",color:"gray",italic:false}],minecraft:custom_data={patent:1b}]
-execute if block -107 65 229 minecraft:chest unless items block -107 65 229 container.* minecraft:paper[minecraft:custom_data~{patent:2b}] unless items block -107 65 229 container.18 * run item replace block -107 65 229 container.18 with minecraft:paper[minecraft:custom_name={text:"Patent: Leak Finder",italic:false},minecraft:lore=[{text:"Alex Phantum, inventor.",color:"gray",italic:false},{text:"Hears a drip through a wall.",color:"gray",italic:true},{text:"Licensed. Pays a little every month.",color:"gray",italic:false}],minecraft:custom_data={patent:2b}]
-execute if block -107 65 229 minecraft:chest unless items block -107 65 229 container.* minecraft:paper[minecraft:custom_data~{patent:3b}] unless items block -107 65 229 container.19 * run item replace block -107 65 229 container.19 with minecraft:paper[minecraft:custom_name={text:"Patent: Fog Catcher",italic:false},minecraft:lore=[{text:"Alex Phantum, inventor.",color:"gray",italic:false},{text:"Pulls water out of the air.",color:"gray",italic:true},{text:"Licensed. Pays a little every month.",color:"gray",italic:false}],minecraft:custom_data={patent:3b}]
+# --- Bi11bot wakes when a player walks up to him, once per player ---
+execute as @a[tag=!story_bb,x=-105.5,y=66,z=232.5,distance=..4] run function story:activate
+
+# --- the bookshelf door to Bi11bot closes itself when nobody is near, so every player finds it the same way ---
+execute if block -96 67 232 minecraft:lever[powered=true] unless entity @a[x=-100.5,y=66,z=232.5,distance=..10] run function story:shelf_close
 
 # (Adrian's pickaxe is Vinnie's first trade now, not a gift in the back office: story:office_kit is retired)
-# (Bi11bot wakes from his button, npc_talk, when the presser carries a chip)
 
 # --- Site 6: three optional readouts, any order; one line per press ---
 execute if block -91 -27 -85 #minecraft:buttons[powered=true] positioned -91 -27 -85 as @p[distance=..5,tag=!pr_sense] run function story:sense

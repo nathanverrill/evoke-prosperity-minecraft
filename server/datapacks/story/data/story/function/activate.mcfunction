@@ -1,7 +1,7 @@
-# Bi11bot wakes for a chip carrier. The words are in story:script/bi11bot.
+# Bi11bot wakes when a player walks up to him (story:tick), once per player. The words are in story:script/bi11bot.
 tag @s add story_bb
-clear @s minecraft:echo_shard 1
 playsound minecraft:block.beacon.activate master @s ~ ~ ~ 1 1.2
 function story:script/bi11bot
-give @s minecraft:trial_key 1
+# two keys: one for Alex's lockbox by the booth, one for the Measure's vault
+give @s minecraft:trial_key 2
 playsound minecraft:block.vault.insert_item master @s ~ ~ ~ 1 1

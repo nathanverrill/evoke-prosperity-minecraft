@@ -189,11 +189,12 @@ alcove had an iron-bar window like the market stalls until cavern:build43;
 he trades nothing, and on him it read as a cell. He is NoAI and
 Invulnerable, so nothing holds him.) He
 talks only about the way down: the lift house west of the workshop, the
-water, the Measure. Pressed without Adrian's chip he bleeps and says
-he needs it; the chip (The Chip, an echo shard) waits in the workshop
-chest by the bench, which always puts another one back, so nobody takes
-the last. The same chest always holds a plain iron pickaxe, free, and Alex's savings and patents (the player stands in for Alex): a stack of emeralds, another stack whenever it is empty, and three patent papers, each put back when gone. Bi11bot sends the player to Vinnie, whose first trade is Adrian's pickaxe (20 emeralds, diamond, Efficiency V, Fortune III, Unbreaking III); Vinnie points them down to Freetown. (story:office_kit, the old free pickaxe in the back office, is retired.) Story text: docs/STORY.md. The chip
-counts in the main inventory or the off-hand. Adrian's front door
+water, the Measure. He wakes when a player walks up to him (story:tick ->
+story:activate, once per player; no chip, no button) and gives two trial
+keys. Beside his booth, Alex's lockbox `(-107,65,229)` is a vault (one trial
+key, once per player): a plain iron pickaxe and Alex's savings and patents
+(the player stands in for Alex): a stack of emeralds and three patent papers. Bi11bot sends the player to Vinnie, whose first trade is Adrian's pickaxe (20 emeralds, diamond, Efficiency V, Fortune III, Unbreaking III); Vinnie points them down to Freetown. (story:office_kit, the old free pickaxe in the back office, is retired.) Story text: docs/STORY.md.
+Every player starts with Alex's Watch (a clock) in their inventory. Adrian's front door
 (-91,65,154) has PHANTUM over it; the "Mines" signs that stood by the
 house are gone (the one further west, toward the lift house, stays),
 and the holes beside it (the old ramp's pit) are filled (cavern:build41).
@@ -208,7 +209,8 @@ across it. **Adrian's apartment** (the old house by the cart cutting,
 cloned) stands at `x -110..-90, z 226..239`, its door `(-95,65,236)` with
 PHANTUM over it facing **the Last Chance** across a lane. The casino is
 open: tables, a bar with Vinnie behind it, a back office with the chest
-of lost things `(-76,66,252)` and under its rug the trapdoor `(-78,65,250)`:
+of lost things `(-76,66,252)` (a vault: one emerald, once per player) and a hole in
+the floor `(-78,65,250)` over the ladder:
 a timbered mine tunnel runs down to **the root chamber** under the Grove,
 where the trees' roots come through the ceiling and the funnel (7x7, 5x5,
 3x3) drops to the pool at y -10. From the pool the gallery runs to
@@ -248,8 +250,8 @@ the big cavern; everything else hangs off it.
   Each has a mother lode, lantern posts, pools, dripstone and a loaded
   chest minecart. The gallery, the pipe and the rise are yawp-protected
   (`waterworks`, `keelpipe`, `halyardrise`); the halls are not.
-- **The quest: The Measure** (2026-10-08). When Bi11bot wakes (the chip
-  press, story:activate) he hands over a trial key: the Measure is locked
+- **The quest: The Measure** (2026-10-08). When Bi11bot wakes (a player
+  walks up, story:activate) he hands over two trial keys, one for Alex's lockbox: the Measure is locked
   inside the crystal at the bottom of the Glitter Drop. The vault at the
   heart of the geode `(211,-47,249)` opens for the key once per player
   (vault blocks track who has been paid) and gives The Measure: a clock,

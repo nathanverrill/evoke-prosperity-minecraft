@@ -455,3 +455,15 @@ refilled when empty) in the chest by Bi11bot; Vinnie sells Adrian's pickaxe
 ticket numbers. Deployed: npc_talk, story and the lost_things loot table
 copied in, reload, npc_talk:place (a player online), the savings put in slot
 16 by hand, the back room chest re-placed with its loot table.
+
+Same for every player (2026-10-15): cavern:build56 (adventure/archways/,
+from a door scan of every region; 105 chunks force-loaded singly) took out
+all 505 wooden and copper doors, leaving archways, and the back office hatch
+(a hole over the ladder now). The 21 iron doors stay; the one behind Adrian's
+bookshelf is the way to Bi11bot and story:shelf_close shuts it when nobody
+is within 10. cavern:build57 made Alex's lockbox (-107,65,229, trial key,
+cavern:alex_lockbox) and the back room's box (-76,66,252, one emerald,
+cavern:lost_things) vaults; story:reset re-places them. Bi11bot wakes on
+approach (no chip, the chip refill gone) and gives two trial keys; every
+player starts with Alex's Watch. A re-scan of a fresh copy finds no wooden
+or copper doors.

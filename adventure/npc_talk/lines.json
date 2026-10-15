@@ -1,10 +1,10 @@
 {
  "billbot": {
   "lines": [
-   "Alex's savings are in the chest by my booth: years of repair work and three patents, saved a few emeralds at a time. You're in Alex's place here, so they're yours. Spend them at Vinnie's Last Chance, across the lane. Tell Vinnie I sent you.",
-   "The way down is under Vinnie's Last Chance. Through the back office, the trapdoor under the rug. Jump. The water catches you.",
+   "Alex's savings are in the lockbox by my booth: years of repair work and three patents, saved a few emeralds at a time. One of the keys I gave you opens it. Spend the emeralds at Vinnie's Last Chance, across the lane. Tell Vinnie I sent you.",
+   "The way down is under Vinnie's Last Chance. Through the back office, down the hole in the floor. Jump at the end. The water catches you.",
    "Freetown first. Everything else is off it: the Salt Works, the Hall, Site 6, and the three halls where the ore is.",
-   "The Measure is in the deepest hall, inside the crystal. The key I gave you opens it, once each. Bring it to me, and Halyard will let you up."
+   "The Measure is in the deepest hall, inside the crystal. The other key I gave you opens it. Bring it to me, and Halyard will let you up."
   ],
   "sign": "Adrian's helper",
   "display": "Bi11bot"
@@ -197,8 +197,8 @@
   "lines": [
    "Adrian left his pickaxe with me. Best one in Keel. Tap or right-click me and it's yours, for twenty emeralds.",
    "You looked up and saw Oasis, did ya? Well, I hear there's a way up there from Freetown.",
-   "Freetown's right under us. Back office, the trapdoor under the rug, down the ladder, through the tunnel. Jump where it ends. The water catches you.",
-   "Everything in the back room, somebody meant to come back for. Take what you like. They won't.",
+   "Freetown's right under us. Back office, down the hole in the floor, down the ladder, through the tunnel. Jump where it ends. The water catches you.",
+   "Everything in the back room, somebody meant to come back for. One emerald in the box and it gives you something. They won't be back.",
    "Adrian Phantum? Sure I knew him. Always one more try away from something big.",
    "Alex? Nothing like Adrian. Saved every emerald, fixed pumps nobody else would touch. That kid made it."
   ],

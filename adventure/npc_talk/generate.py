@@ -5,8 +5,8 @@ plays the NPC's greeting once per player, then rotates their lines in
 order. Pure datapack -- tellraw from functions, per-player rotation via
 one scoreboard per NPC, greeting via a tag. The runtime has no JSON and
 no mod involvement. Button coordinates are frozen after live ground
-checks. Bi11bot is silent until the presser carries a chip; that press
-wakes him (story:activate).
+checks. Bi11bot wakes when a player walks up to him (story:tick ->
+story:activate); his button only talks.
 """
 import json, pathlib
 
@@ -151,10 +151,9 @@ for name, (x, y, z, state) in BUTTONS.items():
     say = []
     say.append(f"scoreboard players add @s talked_{name} 1")
     if name == "billbot":
-        say.append("execute if entity @s[tag=!story_bb] unless items entity @s container.* minecraft:echo_shard unless items entity @s weapon.offhand minecraft:echo_shard run return run function story:bb_locked")
-        say.append("execute if entity @s[tag=!story_bb] run return run function story:activate")
-        say.append("execute if entity @s[tag=story_bb,tag=!story_measure] if items entity @s container.* minecraft:clock[minecraft:custom_data~{measure:1b}] run return run function story:measure_return")
-        say.append("execute if entity @s[tag=story_bb,tag=!story_measure] unless items entity @s container.* minecraft:trial_key unless items entity @s container.* minecraft:clock[minecraft:custom_data~{measure:1b}] run give @s minecraft:trial_key 1")
+        # he wakes when a player walks up (story:tick), not from the button; the button talks,
+        # and takes the Measure from whoever carries it
+        say.append("execute if entity @s[tag=!story_measure] if items entity @s container.* minecraft:clock[minecraft:custom_data~{measure:1b}] run return run function story:measure_return")
     else:
         g = tellraw(name, d["greeting"]).replace("tellraw @s ", "")
         say.append(f'execute if entity @s[tag=!met_{name}] run tag @s add met_{name}')
