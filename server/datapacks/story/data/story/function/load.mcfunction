@@ -1,7 +1,7 @@
 # #pump / #plant / #valve / #final (story_state): remaining steps of each show; 0 = resting.
 scoreboard objectives add story_state dummy
 # a first join lands in the Keel market, not at the save's old world spawn
-setworldspawn -8 71 184
+setworldspawn -7 71 184
 gamerule respawn_radius 0
 scoreboard players set #ten story_state 10
 forceload add -97 -72

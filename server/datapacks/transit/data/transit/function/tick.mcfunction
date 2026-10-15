@@ -41,6 +41,6 @@ execute as @a[x=88,y=136,z=1012,dx=1,dy=1,dz=1] unless items entity @s container
 tp @a[x=82,y=25,z=1006,dx=0,dy=1,dz=0] 90.5 136 1015.5 90 0
 
 # KEEL LIFT: Ghost Keel, by the well house -> back to Keel's spawn.
-tp @a[x=539,y=65,z=283,dx=1,dy=1,dz=1] -7.5 71 184.5 facing 5 115 96
+tp @a[x=539,y=65,z=283,dx=1,dy=1,dz=1] -6.5 71 184.5 facing 5 115 96
 
 schedule function transit:tick 2t replace
