@@ -1,13 +1,13 @@
 # --- full reset (2026-10-15, generation g1): each player once, online now or when they next join ---
 execute as @a[tag=!reset_g1] run function story:reset_player
 
-# --- everyone respawns at the Keel spawn, set once per player ---
-execute as @a[tag=!spawnset] run spawnpoint @s -7 71 184 -172 0
-execute as @a[tag=!spawnset] run tp @s -6.5 71 184.5 facing 5 115 96
+# --- everyone joins and respawns in Bi11bot's room in Adrian's apartment, set once per player ---
+execute as @a[tag=!spawnset] run spawnpoint @s -101 65 232 90 0
+execute as @a[tag=!spawnset] run tp @s -100.5 65 232.5 facing -105.5 66.5 232.5
 tag @a[tag=!spawnset] add spawnset
-# the spawn moved (2026-10-15, then one block off a lamp post): players set before get the new spawnpoint once, without being moved
-execute as @a[tag=!spawnset3] run spawnpoint @s -7 71 184 -172 0
-tag @a[tag=!spawnset3] add spawnset3
+# the spawn moved (2026-10-15, to Bi11bot's room): players set before get the new spawnpoint once, without being moved
+execute as @a[tag=!spawnset4] run spawnpoint @s -101 65 232 90 0
+tag @a[tag=!spawnset4] add spawnset4
 
 # --- first join: welcome, guide, starter kit ---
 execute as @a[tag=!story_journal] run function story:give_journal
@@ -21,9 +21,6 @@ execute as @a[predicate=story:sneaking] if items entity @s weapon.mainhand minec
 scoreboard players reset @a[tag=!watch_ok] watch_hold
 execute as @a[tag=watch_ok] unless score @s watch_cd matches 1.. run function story:watch/hold
 scoreboard players remove @a[scores={watch_cd=1..}] watch_cd 1
-
-# --- the bookshelf door to Bi11bot closes itself when nobody is near, so every player finds it the same way ---
-execute if block -96 67 232 minecraft:lever[powered=true] unless entity @a[x=-100.5,y=66,z=232.5,distance=..10] run function story:shelf_close
 
 # (Adrian's pickaxe is Vinnie's first trade now, not a gift in the back office: story:office_kit is retired)
 

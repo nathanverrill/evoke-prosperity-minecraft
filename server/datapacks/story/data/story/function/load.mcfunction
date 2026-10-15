@@ -4,7 +4,7 @@ scoreboard objectives add story_state dummy
 scoreboard objectives add watch_hold dummy
 scoreboard objectives add watch_cd dummy
 # a first join lands in the Keel market, not at the save's old world spawn
-setworldspawn -7 71 184
+setworldspawn -101 65 232
 gamerule respawn_radius 0
 scoreboard players set #ten story_state 10
 forceload add -97 -72

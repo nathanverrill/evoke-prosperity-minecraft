@@ -476,3 +476,16 @@ story tags; op kept). cavern:build60 is the world side: every vault re-placed
 (build46, build57; chunks [13,15], [-7,14], [-5,15] force-loaded), the shows
 back at rest. For the next full reset, change reset_g1 to a new tag in both
 files and run build60 again.
+
+Adrian's apartment, bigger and open (2026-10-15, cavern:build61 and build62,
+adventure/apartment/generate.py, chunks [-7..-6, 13..14] force-loaded). The
+bookshelf door, lever and button are gone (a three-wide archway; the
+shelf_close tick is retired). The building runs back to z 223 (17 x 14): a
+back room with two-wide stairs, a second floor (Adrian's study: bookshelves,
+lanterns, windows, a vault for a trial key, cavern:adrian_study: spyglass, a
+compass to the Glitter Drop, diving boots and helmet, night vision, an
+enchanted golden apple, a record). The roof is at y 74 with the beacon on it.
+Bi11bot gives three keys. Everyone joins and respawns in Bi11bot's room at
+(-101,65,232), facing him (spawnset4); the Keel lift and Halyard's gate still
+land on the ridge. Region file backed up first:
+oasis-backup-20261015-apartment/ in the volume.

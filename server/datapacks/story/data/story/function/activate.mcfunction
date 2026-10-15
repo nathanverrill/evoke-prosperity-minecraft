@@ -2,6 +2,6 @@
 tag @s add story_bb
 playsound minecraft:block.beacon.activate master @s ~ ~ ~ 1 1.2
 function story:script/bi11bot
-# two keys: one for Alex's lockbox by the booth, one for the Measure's vault
-give @s minecraft:trial_key 2
+# three keys: Alex's lockbox by the booth, Adrian's study upstairs, the Measure's vault
+give @s minecraft:trial_key 3
 playsound minecraft:block.vault.insert_item master @s ~ ~ ~ 1 1

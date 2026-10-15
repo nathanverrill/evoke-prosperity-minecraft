@@ -19,6 +19,7 @@ clear @a minecraft:nether_star[minecraft:custom_data~{prosperity:1b}]
 function cavern:build46
 # Alex's lockbox and the back room's box forget who they paid
 function cavern:build57
+function cavern:build62
 clear @a minecraft:trial_key
 clear @a minecraft:clock[minecraft:custom_data~{measure:1b}]
 function story:pump_end

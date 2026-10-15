@@ -64,6 +64,7 @@ tag @s remove roomB
 tag @s remove spawnset
 tag @s remove spawnset2
 tag @s remove spawnset3
+tag @s remove spawnset4
 tag @s remove story_bb
 tag @s remove story_journal
 tag @s remove story_kit
