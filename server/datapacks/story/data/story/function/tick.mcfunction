@@ -12,7 +12,10 @@ tag @a[tag=!spawnset4] add spawnset4
 # --- first join: welcome, guide, starter kit ---
 execute as @a[tag=!story_journal] run function story:give_journal
 
-# --- Bi11bot wakes when a player walks up to him, once per player ---
+# --- Adrian's study, upstairs in the apartment: its gear once per player, on walking in ---
+execute as @a[tag=!story_study,x=-107,y=70,z=224,dx=14,dy=3,dz=11] run function story:study
+
+# --- Bi11bot greets a player who walks up to him, once per player ---
 execute as @a[tag=!story_bb,x=-105.5,y=66,z=232.5,distance=..4] run function story:activate
 
 # --- Adrian's Watch: hold it and crouch for three seconds to go back to Bi11bot's room (any clock but the Measure) ---
@@ -97,7 +100,6 @@ execute if block 66 -45 90 #minecraft:buttons[powered=true] positioned 66 -45 90
 execute unless block 66 -45 90 #minecraft:buttons[powered=true] run tag @a remove pr_lamp_pool
 
 # --- lecterns keep their books: a reader may take a copy, the next finds one ---
-execute if block -96 65 231 minecraft:lectern[has_book=false] run function story:lectern_letter
 execute if block -106 65 229 minecraft:lectern[has_book=false] run function story:book/watch
 # --- the station books: one lectern per switch; a copy comes back when the book is taken ---
 execute if block -92 38 187 minecraft:lectern[has_book=false] run function story:book/funnel

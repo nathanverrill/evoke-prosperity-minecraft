@@ -1,4 +1,4 @@
-"""Adrian's apartment, bigger and open (2026-10-15): writes cavern:build61 and cavern:build62.
+"""Adrian's apartment, bigger and open (2026-10-15): writes cavern:build61.
 
 - The bookshelf wall between the living room and Bi11bot's room loses its iron
   door, lever and inside button: a three-wide archway (x -97, z 231..233).
@@ -7,11 +7,9 @@
   The new back room holds a staircase (two wide, rising toward Bi11bot's end);
   two archways in the old back wall lead to it, one from each room.
 - A second floor, y 70..73, over the whole footprint: Adrian's study, with
-  windows, lanterns, bookshelves and a vault (build62) for a trial key.
+  windows, lanterns and bookshelves; story:study gives each player its gear on walking in.
 - The roof moves up to y 74; the beacon (3x3 iron, yellow glass) moves onto it.
 
-build62 is the study vault alone, so story:reset and the full reset can
-re-place it (a vault forgets who it paid when re-placed).
 Run with chunks [-7,13], [-7,14], [-6,13], [-6,14] force-loaded.
 """
 import pathlib
@@ -80,11 +78,6 @@ a("# the red bed from the living room, upstairs against the front wall")
 a("fill -93 65 229 -93 65 230 minecraft:air replace minecraft:red_bed")
 a("setblock -101 70 234 minecraft:red_bed[facing=south,part=foot]")
 a("setblock -101 70 235 minecraft:red_bed[facing=south,part=head]")
-a("function cavern:build62")
 a(f"kill @e[type=minecraft:item,x={X0-2},y=60,z={Z0-2},dx=22,dy=20,dz=18]")
 (OUT / "build61.mcfunction").write_text("\n".join(C) + "\n")
-(OUT / "build62.mcfunction").write_text(
-    "# v62: the vault in Adrian's study (second floor of the apartment): a trial key (Bi11bot gives three), once per player. Re-placing it forgets who it paid. Force-load chunk [-7,14] first.\n"
-    "setblock -106 70 225 minecraft:air\n"
-    "setblock -106 70 225 minecraft:vault[facing=east]{config:{key_item:{id:\"minecraft:trial_key\",count:1},loot_table:\"cavern:adrian_study\"}}\n")
 print("build61:", len(C), "commands")

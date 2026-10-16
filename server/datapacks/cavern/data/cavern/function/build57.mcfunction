@@ -1,7 +1,4 @@
-# v57: Alex's lockbox and the back room's box are vaults: once per player, the same for everyone. Re-placing a vault forgets who it paid (story:reset runs this). Force-load chunks [-7,14] and [-5,15] first.
-# Alex's lockbox, by Bi11bot's booth: a trial key (Bi11bot gives two: this and the Measure)
-setblock -107 65 229 minecraft:air
-setblock -107 65 229 minecraft:vault[facing=south]{config:{key_item:{id:"minecraft:trial_key",count:1},loot_table:"cavern:alex_lockbox"}}
+# v57: the back room's box is a vault: once per player, the same for everyone. Re-placing a vault forgets who it paid (story:reset runs this). Force-load chunk [-5,15] first. (It placed Alex's lockbox too, until build66 retired it.)
 # the back room of Vinnie's Last Chance: one emerald, something somebody left
 setblock -76 66 252 minecraft:air
 setblock -76 66 252 minecraft:vault[facing=north]{config:{key_item:{id:"minecraft:emerald",count:1},loot_table:"cavern:lost_things"}}

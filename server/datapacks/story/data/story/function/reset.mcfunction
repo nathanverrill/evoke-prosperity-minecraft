@@ -17,9 +17,8 @@ clear @a minecraft:paper[minecraft:custom_data~{liftpass:1b}]
 clear @a minecraft:nether_star[minecraft:custom_data~{prosperity:1b}]
 # the vaults forget who they paid when re-placed
 function cavern:build46
-# Alex's lockbox and the back room's box forget who they paid
+# the back room's box forgets who it paid
 function cavern:build57
-function cavern:build62
 clear @a minecraft:trial_key
 clear @a minecraft:clock[minecraft:custom_data~{measure:1b}]
 function story:pump_end

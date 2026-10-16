@@ -492,3 +492,11 @@ oasis-backup-20261015-apartment/ in the volume.
 
 Second full reset the same day (generation reset_g2, build60 again): every player
 starts fresh in Bi11bot's room with the new first-time path.
+
+The opening simplified (2026-10-16, cavern:build66): Bi11bot greets each player
+(story:script/bi11bot) and gives the kit once (story:gift: emeralds, Adrian's
+Watch, one trial key for the Measure). The lockbox vault by his booth, the
+study's vault and the lectern with Adrian's letter are gone; the study gives
+cavern:adrian_study once per player on entry (story:study). Players who had
+already met Bi11bot were tagged story_gift by hand so a watch restart does
+not pay the kit twice.

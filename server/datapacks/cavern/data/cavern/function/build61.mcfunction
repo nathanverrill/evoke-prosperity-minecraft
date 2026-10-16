@@ -85,5 +85,4 @@ setblock -107 71 225 minecraft:oak_wall_sign[facing=east]{front_text:{messages:[
 fill -93 65 229 -93 65 230 minecraft:air replace minecraft:red_bed
 setblock -101 70 234 minecraft:red_bed[facing=south,part=foot]
 setblock -101 70 235 minecraft:red_bed[facing=south,part=head]
-function cavern:build62
 kill @e[type=minecraft:item,x=-110,y=60,z=221,dx=22,dy=20,dz=18]
