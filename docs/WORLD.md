@@ -254,7 +254,7 @@ the big cavern; everything else hangs off it.
 - **The quest: The Measure** (2026-10-08). When Bi11bot wakes (a player
   walks up, story:activate) he hands over two trial keys, one for Alex's lockbox: the Measure is locked
   inside the crystal at the bottom of the Glitter Drop. The vault at the
-  heart of the geode `(211,-47,249)` opens for the key once per player
+  heart of the geode `(211,-47,249)` (the geode protected, one stair doorway in from the hall floor, cavern:build68) opens for the key once per player
   (vault blocks track who has been paid) and gives The Measure: a clock,
   the gauge, named in dark aqua with the lore "A. PHANTUM / It reads what
   the gauges will not / Halyard opens for whoever carries it" (loot table

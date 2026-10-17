@@ -507,3 +507,11 @@ z 211 and 269, y -41..47, and its floor at y -41) is deepslate below y 0 and
 stone above; a second run filled nothing, so none is left. Players may dig
 anywhere underground. Region file backed up first:
 oasis-backup-20261016-minewall/ in the volume.
+
+The geode protected (2026-10-16): cavern:build68 cut the only way in, three
+polished deepslate stairs (x 217..215, z 249..250) from the Glitter Drop's
+floor up through the shell to the vault's floor. Then, over RCON:
+    yawp dim minecraft:overworld create local geode Cuboid 203 -52 241 219 -36 257
+    yawp local minecraft:overworld geode add flag break-blocks   (and place-blocks,
+      explosions-blocks, place-fluids, ignite-explosives)
+The rest of the hall stays open to dig.
