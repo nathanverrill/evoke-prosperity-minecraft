@@ -1,11 +1,10 @@
 """The Keel mine (cavern:build47), replacing the quarry.
 
 Under the town, x -230..-15, z 212..268, y -40..47, nothing is protected:
-players dig anywhere in it. Keel's yawp boxes start at y 48, so the town
-above is safe. A bedrock wall (sides and floor) separates the mine from
-the cave builds: the root chamber, the gallery and the Halyard pipe under
-the Grove, the old works toward the workshop end of town, Freetown below.
-Bedrock cannot be broken in survival, so the wall needs no protection.
+players dig anywhere in it. Nothing separates it from the cave builds
+(the root chamber, the gallery and the Halyard pipe under the Grove, the old
+works toward the workshop end of town, Freetown below): players may dig
+anywhere underground. A bedrock wall closed it off until cavern:build67.
 
 The way in is the old quarry site, filled level: the coal heaps by
 a stair drift that runs down toward town to a timbered chamber at y 40.
@@ -50,12 +49,7 @@ C += ["fill -228 39 226 -201 63 237 minecraft:stone replace minecraft:air",
       "setblock -199 65 228 minecraft:air",
       "kill @e[type=minecraft:item,x=-232,y=55,z=222,dx=36,dy=20,dz=20]"]
 
-# --- the wall: bedrock sides and floor ---
-C += [f"fill {X0-1} {YB-1} {Z0-1} {X0-1} {YT} {Z1+1} minecraft:bedrock",
-      f"fill {X1+1} {YB-1} {Z0-1} {X1+1} {YT} {Z1+1} minecraft:bedrock",
-      f"fill {X0-1} {YB-1} {Z0-1} {X1+1} {YT} {Z0-1} minecraft:bedrock",
-      f"fill {X0-1} {YB-1} {Z1+1} {X1+1} {YT} {Z1+1} minecraft:bedrock",
-      f"fill {X0-1} {YB-1} {Z0-1} {X1+1} {YB-1} {Z1+1} minecraft:bedrock"]
+# (the bedrock wall that once closed the mine off from the caves is gone: cavern:build67, 2026-10-16)
 # no lava in the mine
 for x in range(X0, X1 + 1, 16):
     for z in range(Z0, Z1 + 1, 16):

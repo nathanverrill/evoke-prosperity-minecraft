@@ -500,3 +500,10 @@ study's vault and the lectern with Adrian's letter are gone; the study gives
 cavern:adrian_study once per player on entry (story:study). Players who had
 already met Bi11bot were tagged story_gift by hand so a watch restart does
 not pay the kit twice.
+
+The mine opened to the caves (2026-10-16, cavern:build67, chunks [-15..-1,
+13..16] force-loaded): the bedrock wall round the Keel mine (x -231 and -14,
+z 211 and 269, y -41..47, and its floor at y -41) is deepslate below y 0 and
+stone above; a second run filled nothing, so none is left. Players may dig
+anywhere underground. Region file backed up first:
+oasis-backup-20261016-minewall/ in the volume.

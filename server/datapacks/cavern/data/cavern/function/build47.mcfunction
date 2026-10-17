@@ -4,11 +4,6 @@ fill -229 64 225 -200 64 238 minecraft:soul_soil
 fill -229 65 225 -200 67 238 minecraft:air
 setblock -199 65 228 minecraft:air
 kill @e[type=minecraft:item,x=-232,y=55,z=222,dx=36,dy=20,dz=20]
-fill -231 -41 211 -231 47 269 minecraft:bedrock
-fill -14 -41 211 -14 47 269 minecraft:bedrock
-fill -231 -41 211 -14 47 211 minecraft:bedrock
-fill -231 -41 269 -14 47 269 minecraft:bedrock
-fill -231 -41 211 -14 -41 269 minecraft:bedrock
 fill -230 -40 212 -215 47 227 minecraft:stone replace minecraft:lava
 fill -230 -40 228 -215 47 243 minecraft:stone replace minecraft:lava
 fill -230 -40 244 -215 47 259 minecraft:stone replace minecraft:lava

@@ -154,8 +154,9 @@ town boxes). The quarry is gone (cavern:build47).
 
 **The Keel mine** (2026-10-10, `adventure/mine/`): under the town,
 x -230..-15, z 212..268, y -40..47, nothing is protected; players dig
-anywhere. A bedrock wall (sides and floor) separates it from the cave
-builds under the Grove and the old works, so no digging reaches them;
+anywhere. Nothing separates it from the cave builds under the Grove, the
+old works or Freetown: players may dig anywhere underground (the bedrock
+wall that once closed it off became rock again, cavern:build67, 2026-10-16);
 lava inside was turned to stone. The way in is at the old quarry site,
 by coal heaps and parked coal carts (fixed: one rail between two logs,
 invulnerable): a stair drift that runs down toward town to a
