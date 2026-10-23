@@ -515,3 +515,15 @@ floor up through the shell to the vault's floor. Then, over RCON:
     yawp local minecraft:overworld geode add flag break-blocks   (and place-blocks,
       explosions-blocks, place-fluids, ignite-explosives)
 The rest of the hall stays open to dig.
+
+Lifts fixed and the towns protected again (2026-10-23). The refused-pad
+functions (refused_schematic, refused_pass, refused_conduit) were called
+with `execute as` but no `at @s`, so their step back off the pad ran from
+world spawn and put players in Bi11bot's room; they now run `at @s`. The
+Site 6 service lift refuses at its own pad without the Measure
+(transit:refused_measure) instead of dropping the player into Halyard's
+gate; halyard_pass, creative and spectator ride free. The Keel lift from
+Wellspring brings players home to Bi11bot's room. The 35 town YAWP regions
+switched off on 2026-10-15 are on again
+(`yawp local minecraft:overworld <name> state enable true`); with the 66 rim
+regions and `geode`, all 102 are on.
