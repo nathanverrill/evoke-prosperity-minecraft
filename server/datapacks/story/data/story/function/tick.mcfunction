@@ -1,6 +1,12 @@
 # --- full reset (generation g2, 2026-10-15): each player once, online now or when they next join ---
 execute as @a[tag=!reset_g2] run function story:reset_player
 
+# --- builders: players tagged `builder` stay in creative (the server resets everyone to survival on join).
+# To stop: tag <name> remove builder, then gamemode survival <name>. Names listed here get the tag when they next join.
+tag @a[name=spicy_farkel,tag=!builder] add builder
+tag @a[name=".prettyPRVLG8260",tag=!builder] add builder
+gamemode creative @a[tag=builder,gamemode=survival]
+
 # --- everyone joins and respawns in Bi11bot's room in Adrian's apartment, set once per player ---
 execute as @a[tag=!spawnset] run spawnpoint @s -101 65 232 90 0
 execute as @a[tag=!spawnset] run tp @s -100.5 65 232.5 facing -105.5 66.5 232.5
