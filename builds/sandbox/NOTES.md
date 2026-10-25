@@ -527,3 +527,21 @@ Wellspring brings players home to Bi11bot's room. The 35 town YAWP regions
 switched off on 2026-10-15 are on again
 (`yawp local minecraft:overworld <name> state enable true`); with the 66 rim
 regions and `geode`, all 102 are on.
+
+The Freetown harbor, pilot (2026-10-25, adventure/harbor/, cavern:harbor/build_0..2
+then the one-off harbor/fix_1, chunks [0..6, 7..13] force-loaded). In the corner
+under the arrival ledge: a lagoon (water y -55..-48, glowing bed of sea lanterns,
+sea pickles, kelp, seagrass, six still glow squid tagged harbor_squid), a spruce
+promenade at y -47 with lamp posts, six piers and six moored boats, a market row
+of six striped-awning stalls on the shore at z 124..128, a white tower on an
+island (86..92, 147..153, up to y -21, orange roof, smoke), an arched footbridge
+at z 165, glow-berry vines and lanterns on chains from the ceiling, teal and gold
+banners, and cliff houses in 2-4 tiers carved into the wall beside the ledge
+stairs (slots z 146..168) and the wall at the lagoon's far end (slots x 74..96),
+with stairs up the gaps between them. The first build let gravel in the rock fall
+into the carved cliffs and its roofs overhung the stair gaps; the generator now
+turns gravel above each cliff to stone first, clears a plaza in front, keeps roofs
+in their slot and cuts the stairs last, and fix_1 cleared the old overhangs.
+Protected: yawp region `harbor` (Cuboid 8 -60 112 104 40 216; break, place,
+explosions, fluids, ignite). Region file backed up first:
+oasis-backup-20261025-harbor/ in the volume.
