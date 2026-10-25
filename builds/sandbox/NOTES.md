@@ -545,3 +545,12 @@ in their slot and cuts the stairs last, and fix_1 cleared the old overhangs.
 Protected: yawp region `harbor` (Cuboid 8 -60 112 104 40 216; break, place,
 explosions, fluids, ignite). Region file backed up first:
 oasis-backup-20261025-harbor/ in the volume.
+
+Ops bypass protection (2026-10-25): `op_bypass_flags = true` in the YAWP config
+(server/config/yawp-common.toml, which the image copies into the world's
+config/ at boot; the live file was edited and the container restarted). The
+ops are spicy_farkel and .prettyPRVLG8260, both level 4, so both build in
+protected areas; any future op will too. spicy_farkel is also an owner of the
+overworld dimension region (`yawp dim minecraft:overworld add player owners
+<name>`, online players only). Both are tagged `builder` and kept in creative by
+story:tick.
