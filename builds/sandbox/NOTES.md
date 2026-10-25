@@ -554,3 +554,14 @@ protected areas; any future op will too. spicy_farkel is also an owner of the
 overworld dimension region (`yawp dim minecraft:overworld add player owners
 <name>`, online players only). Both are tagged `builder` and kept in creative by
 story:tick.
+
+The root chamber cleared (2026-10-25, by hand over RCON): x -112..-72,
+y 28..54, z 158..192 to air (gravel and sand above it, y 55..63, turned to
+stone first; the swim pipe at y 55..57 and the ground untouched; one natural
+water block at (-112,35,157) that leaked into the space plugged with stone).
+The tunnel from Vinnie's back office still arrives at z 195. Found while doing
+it, already broken before: the pool under the funnel (-93..-91, -12..-10,
+182..184) is dry (its floor is there), and the Halyard bubble column at
+(-97,183) with its glass casing is gone, so the funnel jump lands on stone and
+the swim route to Halyard has no way up. Region file backed up first:
+oasis-backup-20261025-rootclear/ in the volume.
