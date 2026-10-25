@@ -17,6 +17,7 @@ chat-disabled, free-build survival server with no minigames — see
 |---|---|---|
 | `builds/` | the three deployment profiles — `sandbox` (disconnected, no minigames), `npc` (+ talking NPCs), `full` (minigames + economy). Each is env + pack list + jar list + notes; one shared image underneath | per-build `NOTES.md` |
 | `server/` | the server image: Dockerfile, boot entrypoint, config, whitelist seed | [docs/SERVER.md](docs/SERVER.md) |
+| the live world | where it runs, releases and restore, where each setting lives, the deploy pattern, admin jobs | [docs/LIVE_WORLD.md](docs/LIVE_WORLD.md) |
 | `monitor/` | the ONE custom mod: the fail-closed free-text guard (chat, whispers, signs, quill books, anvils) | [docs/MODS.md](docs/MODS.md) |
 | `server/datapacks/` + `datapack-sets/` + `datapack-overlays/` | all world datapacks and the per-world selection mechanism | [docs/DATAPACKS.md](docs/DATAPACKS.md) |
 | `tools/` | `whitelist.py` (RCON whitelist admin) and `world-tools/` (NBT/region scanners) | [docs/WORLD.md](docs/WORLD.md) |
