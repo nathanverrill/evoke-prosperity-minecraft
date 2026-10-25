@@ -52,7 +52,7 @@ from files that live only on the server.
 | YAWP settings (`op_bypass_flags = true`, `hierarchy_ownership = true`) | `server/config/yawp-common.toml` in the repo, copied to the volume's `config/` at boot | no |
 | Server properties (survival, force game mode, peaceful, PvP off, view distance 10, pause when empty) | `builds/sandbox/build.env` -> `server.properties` at boot | no |
 | Ops (`spicy_farkel`, `.prettyPRVLG8260`, both level 4) | `ops.json` in the volume, outside `oasis/` | **no: only on the server** |
-| Whitelist | `whitelist.json` in the volume (seeded once from `server/whitelist-source/`) | no. The live server currently runs with the whitelist off; check `server.properties` |
+| Whitelist | off for now (`WHITE_LIST=false` in `builds/sandbox/build.env`, matching the live server); when on, `whitelist.json` in the volume, seeded once from `server/whitelist-source/` | no |
 | Builders kept in creative | `story:tick` (the `builder` tag; names listed there) | via the repo |
 
 ## Talking to the server (RCON)
