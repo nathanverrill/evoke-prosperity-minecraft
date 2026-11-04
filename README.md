@@ -22,6 +22,7 @@ chat-disabled, free-build survival server with no minigames — see
 | `server/datapacks/` + `datapack-sets/` + `datapack-overlays/` | all world datapacks and the per-world selection mechanism | [docs/DATAPACKS.md](docs/DATAPACKS.md) |
 | `tools/` | `whitelist.py` (RCON whitelist admin) and `world-tools/` (NBT/region scanners) | [docs/WORLD.md](docs/WORLD.md) |
 | `docs/` | the documentation above, plus the world guide with every known coordinate | [docs/WORLD.md](docs/WORLD.md) |
+| building | techniques studied from synn0's videos: terrain, trees, underground light, harbors, sightlines | [docs/BUILD_TECHNIQUES.md](docs/BUILD_TECHNIQUES.md) |
 | `adventure/` | the exploration-sandbox work (transit datapack, world prep) | [docs/EXPLORATION_SANDBOX.md](docs/EXPLORATION_SANDBOX.md) |
 
 World saves are deliberately **not** in this repo (700MB+); see
