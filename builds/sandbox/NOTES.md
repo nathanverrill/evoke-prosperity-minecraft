@@ -565,3 +565,25 @@ it, already broken before: the pool under the funnel (-93..-91, -12..-10,
 (-97,183) with its glass casing is gone, so the funnel jump lands on stone and
 the swim route to Halyard has no way up. Region file backed up first:
 oasis-backup-20261025-rootclear/ in the volume.
+
+The Wellspring doline (2026-11-04, `adventure/doline/`, cavern:doline/build_0,
+8946 commands). A skylit cavern under the field east of Wellspring, centre
+(618, 326), floor y 16 to a dome at y 50: a spring rises under a mossy rock at
+(638,65,332) and runs west into a hole in the field (opening radius about 5 at
+(628,64,332)), falling 48 blocks into a sunlit pool (y 13..16, four deep, wider
+than the opening, so a jump from the field lands in water). A jungle grows in
+the light round the pool; a creek runs south to a grotto (617,345) where it
+ends at a glowing glass wall (z 349..351). The way in: the pump room at the
+foot of Wellspring's well (x 539..545, y 24); a tunnel leaves its east wall at
+(546,24,291), bends, goes dark, narrows to a one-wide crawl and comes out on a
+ledge at (597..599, 23, 325..327), then stairs to the floor and a path to the
+pool. Survey from a copy of r.1.0.mca (`survey.py` -> site.json): gravel, an
+aquifer and lava beside the box are sealed with stone and tuff. Run with
+chunks 34..40 x 18..22 force-loaded, minus the two already held, (34,18) and
+(35,18), so the forceload remove leaves the 29 standing ones; the server
+pauses ticking when empty, so the spring starts falling when a player first
+loads the chunk. Checked against the saved region file: 37,784 cells, 4
+glow-berry tips reshaped by the game. Protected: yawp region `doline`
+(Cuboid 546 8 288 645 47 352; break, place, explosions, fluids, ignite); the
+rim and the spring sit inside `keelghost`. Region file backed up first:
+oasis-backup-20261104-doline/ in the volume (6,463,488 bytes).

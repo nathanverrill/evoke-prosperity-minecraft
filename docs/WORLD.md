@@ -200,6 +200,14 @@ Every player starts with Alex's Watch (a clock) in their inventory. Adrian's fro
 house are gone (the one further west, toward the lift house, stays),
 and the holes beside it (the old ramp's pit) are filled (cavern:build41).
 
+**The Wellspring doline** (2026-11-04, `adventure/doline/`): under the
+field east of Wellspring, a cavern lit by a hole in the field. A spring at
+`(638,65,332)` runs into the hole and falls into a sunlit pool; a jungle
+grows round it; a creek runs to a grotto with a glowing wall `(617,19,349)`.
+The way in is the pump room at the foot of Wellspring's well: a tunnel off
+its east wall to a ledge high in the cavern's west wall `(598,24,326)`.
+Jumping in from the field lands in the pool. Protected (yawp `doline`).
+
 ## The opening (2026-10-09, `adventure/opening/`)
 
 Spawn is the market. The centre of town is **the Grove**, dead: dried
