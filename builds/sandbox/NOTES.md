@@ -587,3 +587,19 @@ glow-berry tips reshaped by the game. Protected: yawp region `doline`
 (Cuboid 546 8 288 645 47 352; break, place, explosions, fluids, ignite); the
 rim and the spring sit inside `keelghost`. Region file backed up first:
 oasis-backup-20261104-doline/ in the volume (6,463,488 bytes).
+
+Bedrock 26.60 (2026-11-04). Phones on Bedrock 26.60 (released 2026-10-27)
+got "wrong version": Geyser-Fabric b1248 and MCXboxBroadcast 159 stopped at
+26.50/26.52, and 26.60 connects only over NetherNet. Geyser added 26.60 in
+2.12.1, which speaks Java 26.3 (protocol 777), and yawp has no 26.3 build, so
+the server stayed on 26.2: geyser-fabric out, ViaFabric 0.4.22+188 in (it
+echoes protocol 777 on a status ping), and Geyser Standalone 2.12.1-b1284 with
+MCXboxBroadcast 162 as the new `evoke-geyser` container (`geyser/`, host
+network, volume `evoke-geyser-data`: Floodgate key copied from the server,
+the broadcaster's Xbox sign-in carried over, so no new device-code login).
+Firewall rule `evoke-minecraft-bedrock` now allows tcp:19132 too (NetherNet
+signaling); `webrtc-port` pinned to 19132 so the game port is the one the
+firewall opens. Verified: .prettyPRVLG8260 joined on Bedrock 26.60 at 01:57
+UTC with the usual Floodgate UUID. Rollback: the old container is kept,
+stopped, as `evoke-mc-sandbox-old`, and the old image is tagged
+`evoke-mc-sandbox:rollback-20261104`.

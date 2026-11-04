@@ -1,4 +1,5 @@
-# Custom Basin Simulation server: Fabric + Geyser + Floodgate + B1llbot mod.
+# Custom Basin Simulation server: Fabric + Floodgate + ViaFabric (Bedrock join
+# is the geyser/ image, its own container).
 # Replaces itzg/minecraft-server per BUILD_PLAN.md directive #1 — full version
 # control instead of itzg's mod-manager machinery.
 #
@@ -34,14 +35,14 @@ ARG MINECRAFT_VERSION=26.2
 ARG FABRIC_LOADER_VERSION=0.19.5
 ARG FABRIC_INSTALLER_VERSION=1.1.2
 ARG FABRIC_API_URL=https://cdn.modrinth.com/data/P7dR8mSH/versions/ewUK83HI/fabric-api-0.161.0%2B26.2.jar
-ARG GEYSER_FABRIC_URL=https://cdn.modrinth.com/data/wKkoqHrH/versions/Bk0AyxjP/Geyser-Fabric-2.11.3-b1248.jar
+# Bedrock players come in through Geyser Standalone, its own container
+# (geyser/), not a Geyser mod in this server: Bedrock 26.60 needs Geyser
+# 2.12.1+, which speaks Java 26.3, and yawp has no 26.3 build. ViaFabric
+# lets this 26.2 server accept 26.3 connections (Geyser's, and 26.3 Java
+# clients'). Floodgate stays here: it reads the Bedrock identity Geyser
+# forwards, using the key.pem both share.
+ARG VIAFABRIC_URL=https://cdn.modrinth.com/data/YlKdE5VK/versions/z1FVDMnq/ViaFabric-0.4.22%2B188-26.x.jar
 ARG FLOODGATE_FABRIC_URL=https://cdn.modrinth.com/data/bWrNNfkb/versions/urOFTrVX/Floodgate-Fabric-2.2.6-b67.jar
-# Geyser extension: broadcasts the server as an Xbox Live game session so
-# console players (no add-server UI) join via the Friends tab. Needs a spare
-# Xbox account signed in once at first boot -- the device-code link prints in
-# the server log; the token then persists in the volume under
-# config/Geyser-Fabric/extensions/MCXboxBroadcast/.
-ARG MCXBOX_BROADCAST_URL=https://github.com/MCXboxBroadcast/Broadcaster/releases/download/159/MCXboxBroadcastExtension.jar
 # Region protection: yawp -- the mod the original true_oasis build used.
 # It sat out the whole 1.21.11 era (which is why basin_qol carries a
 # gamemode-flip fallback, now commented out there); 26.x builds exist
@@ -57,16 +58,14 @@ RUN apt-get update && apt-get install -y --no-install-recommends curl ca-certifi
 RUN curl -fsSL -o fabric-server-launch.jar \
       "https://meta.fabricmc.net/v2/versions/loader/${MINECRAFT_VERSION}/${FABRIC_LOADER_VERSION}/${FABRIC_INSTALLER_VERSION}/server/jar" \
     && curl -fsSL -o mods/fabric-api.jar --create-dirs "${FABRIC_API_URL}" \
-    && curl -fsSL -o mods/geyser-fabric.jar "${GEYSER_FABRIC_URL}" \
+    && curl -fsSL -o mods/viafabric.jar "${VIAFABRIC_URL}" \
     && curl -fsSL -o mods/floodgate-fabric.jar "${FLOODGATE_FABRIC_URL}" \
-    && curl -fsSL -o geyser-extensions/MCXboxBroadcastExtension.jar --create-dirs "${MCXBOX_BROADCAST_URL}" \
     && curl -fsSL -o mods/yawp.jar "${YAWP_URL}" \
     && curl -fsSL -o mods/forge-config-api-port.jar "${FORGE_CONFIG_PORT_URL}" \
     && test -s fabric-server-launch.jar \
     && test -s mods/fabric-api.jar \
-    && test -s mods/geyser-fabric.jar \
+    && test -s mods/viafabric.jar \
     && test -s mods/floodgate-fabric.jar \
-    && test -s geyser-extensions/MCXboxBroadcastExtension.jar \
     && test -s mods/yawp.jar \
     && test -s mods/forge-config-api-port.jar
 
@@ -79,7 +78,6 @@ COPY --from=downloader /downloads/fabric-server-launch.jar /server/fabric-server
 COPY --from=downloader /downloads/mods/ /server/mods/
 COPY mods/evoke-monitor-1.0.0.jar /server/mods/evoke-monitor-1.0.0.jar
 COPY config/ /server/config/
-COPY --from=downloader /downloads/geyser-extensions/ /server/config/Geyser-Fabric/extensions/
 COPY datapacks/ /server/world-datapacks/
 # The deployment's starting whitelist. Baked in, and seeded into the game dir
 # only when the server has none of its own (see entrypoint.sh) -- so a fresh
@@ -105,8 +103,8 @@ RUN mkdir -p /server/world-data \
 
 VOLUME ["/server/world-data"]
 
-# 25565 Java, 19132/udp Bedrock (Geyser), 25575 RCON
-EXPOSE 25565 19132/udp 25575
+# 25565 Java, 25575 RCON (Bedrock is the geyser/ container's)
+EXPOSE 25565 25575
 
 USER minecraft
 ENTRYPOINT ["/server/entrypoint.sh"]

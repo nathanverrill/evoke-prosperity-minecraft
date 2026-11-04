@@ -17,6 +17,7 @@ chat-disabled, free-build survival server with no minigames — see
 |---|---|---|
 | `builds/` | the three deployment profiles — `sandbox` (disconnected, no minigames), `npc` (+ talking NPCs), `full` (minigames + economy). Each is env + pack list + jar list + notes; one shared image underneath | per-build `NOTES.md` |
 | `server/` | the server image: Dockerfile, boot entrypoint, config, whitelist seed | [docs/SERVER.md](docs/SERVER.md) |
+| `geyser/` | the Bedrock front door: Geyser Standalone + MCXboxBroadcast, its own container | [docs/LIVE_WORLD.md](docs/LIVE_WORLD.md) |
 | the live world | where it runs, releases and restore, where each setting lives, the deploy pattern, admin jobs | [docs/LIVE_WORLD.md](docs/LIVE_WORLD.md) |
 | `monitor/` | the ONE custom mod: the fail-closed free-text guard (chat, whispers, signs, quill books, anvils) | [docs/MODS.md](docs/MODS.md) |
 | `server/datapacks/` + `datapack-sets/` + `datapack-overlays/` | all world datapacks and the per-world selection mechanism | [docs/DATAPACKS.md](docs/DATAPACKS.md) |
@@ -41,8 +42,9 @@ World saves are deliberately **not** in this repo (700MB+); see
 ## Known work items
 
 - ~~Version bump to Minecraft 26.2~~ DONE 2026-10-05 and boot-tested;
-  pins and history in `builds/sandbox/TARGET.md` (26.3 still waits on
-  a Geyser build).
+  pins and history in `builds/sandbox/TARGET.md`. The server stays on
+  26.2 until yawp ships 26.3; Bedrock 26.60 joins through the `geyser/`
+  container and ViaFabric (2026-11-04).
 - ~~dialog offline~~ superseded: the mods are fully network-free, and
   NPC dialogue now lives IN the world save (`<world>/npc/`).
 - ~~transit datapack~~ DONE; the mines legs became a cart line, then a

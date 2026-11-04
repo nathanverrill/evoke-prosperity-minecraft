@@ -22,7 +22,7 @@ the upgrade; if a 26.3 build exists by then, bump everything below.
 | Fabric loader | 0.19.5 (stable) | meta.fabricmc.net |
 | Fabric installer | 1.1.2 | meta.fabricmc.net |
 | Fabric API | 0.161.0+26.2 | `https://cdn.modrinth.com/data/P7dR8mSH/versions/ewUK83HI/fabric-api-0.161.0%2B26.2.jar` |
-| Geyser-Fabric | 2.11.3-b1248 | `https://cdn.modrinth.com/data/wKkoqHrH/versions/Bk0AyxjP/Geyser-Fabric-2.11.3-b1248.jar` |
+| Geyser-Fabric | 2.11.3-b1248 (replaced 2026-11-04 by Geyser Standalone 2.12.1-b1284 in its own container, `geyser/`, plus ViaFabric 0.4.22+188 here: Bedrock 26.60 needed it) | `https://cdn.modrinth.com/data/wKkoqHrH/versions/Bk0AyxjP/Geyser-Fabric-2.11.3-b1248.jar` |
 | Floodgate-Fabric | 2.2.6-b67 | `https://cdn.modrinth.com/data/bWrNNfkb/versions/urOFTrVX/Floodgate-Fabric-2.2.6-b67.jar` |
 
 No savs-common-economy pin needed — the sandbox excludes it.

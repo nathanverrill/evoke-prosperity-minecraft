@@ -1,8 +1,8 @@
 # Jar set for this build. Pinned URLs: server/Dockerfile.
 fabric-api
-geyser-fabric                 # Bedrock join
+viafabric                     # accepts Java 26.3 connections (Geyser 2.12, newer Java clients)
 floodgate-fabric              # Bedrock accounts under online-mode
-mcxboxbroadcast (extension)   # console join via Friends tab
 yawp + forge-config-api-port  # town protection
 evoke-monitor                 # the free-text guard: chat, whispers, signs, books, anvils
 # NO savs-common-economy: no $ economy in this build.
+# Bedrock join (Geyser Standalone + MCXboxBroadcast) is its own container: geyser/

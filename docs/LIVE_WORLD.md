@@ -9,14 +9,45 @@ and the everyday admin jobs. The world guide (places and coordinates) is
 | What | Value |
 |---|---|
 | Machine | GCP VM `prosperity-playtest-2`, zone `us-central1-a` (`gcloud compute ssh prosperity-playtest-2 --zone us-central1-a`) |
-| Container | `evoke-mc-sandbox` (Fabric 26.2, Geyser + Floodgate, YAWP) |
+| Containers | `evoke-mc-sandbox` (Fabric 26.2, ViaFabric, Floodgate, YAWP; image `evoke-mc-sandbox:26.2-via`) and `evoke-geyser` (Geyser Standalone 2.12.1 + MCXboxBroadcast 162, host network; volume `evoke-geyser-data`) |
 | World folder | the docker volume `evoke-mc-sandbox-data`: `/var/lib/docker/volumes/evoke-mc-sandbox-data/_data/oasis/` on the VM (`/server/world-data/oasis` inside the container). Needs `sudo`. |
 | Java address | `34.72.226.12:25565` |
-| Bedrock address | `34.72.226.12:19132`, or add **Azro Leclaire** as a friend in Minecraft and join from the Friends tab |
+| Bedrock address | `34.72.226.12:19132` (NetherNet: TCP 19132 signaling, UDP 19132 game; both open in firewall rule `evoke-minecraft-bedrock`), or add **Azro Leclaire** as a friend in Minecraft and join from the Friends tab. A first join may ask "Trust on First Use?" |
 | RCON | `127.0.0.1:25576` on the VM only; the password is the container's `RCON_PASSWORD` env |
 
 The server pauses all ticking 60 s after the last player leaves, so story
 ticks, shows and refills only run while someone is on.
+
+## Bedrock: the Geyser container (since 2026-11-04)
+
+Bedrock 26.60 (2026-10-27) only connects over NetherNet and needs Geyser
+2.12.1+, which speaks Java 26.3; yawp has no 26.3 build, so the server stays
+on 26.2 and accepts 26.3 through ViaFabric. Geyser runs beside it as
+`evoke-geyser` (image from `geyser/`), on the VM's host network, and reaches
+the server at `127.0.0.1:25565`. Its volume `evoke-geyser-data` holds
+`config.yml` (`webrtc-port: 19132`, `advertise-addresses: [34.72.226.12]`),
+`key.pem` (a copy of the server's `config/floodgate/key.pem`; they must
+match), `nethernet/identity.pem` (lose it and every player is asked to trust
+the server again) and the broadcaster's Xbox sign-in
+(`extensions/mcxboxbroadcast/cache.json`). Geyser opens its UDP game port
+only when the first player connects.
+
+When a new Bedrock release locks phones out again ("wrong version"): bump
+`GEYSER_URL`/`GEYSER_SHA256` and `MCXBOX_BROADCAST_URL` in
+`geyser/Dockerfile` to builds that name the new release, check that Geyser's
+Java protocol is one ViaFabric accepts (a status ping with that protocol
+number is echoed back when it is), rebuild, `docker load` on the VM, and
+recreate only `evoke-geyser`:
+
+```
+sudo docker rm -f evoke-geyser
+sudo docker run -d --name evoke-geyser --restart unless-stopped --network host \
+  -e ADVERTISE_ADDRESS=34.72.226.12 -v evoke-geyser-data:/geyser-data evoke-geyser:<tag>
+```
+
+Recreating `evoke-mc-sandbox` takes its env from the old container
+(`docker inspect`), `-p 25565:25565 -p 127.0.0.1:25576:25575`, the
+`evoke-mc-sandbox-data` volume and `--restart unless-stopped`; no 19132.
 
 ## The world is the release, not the scripts
 

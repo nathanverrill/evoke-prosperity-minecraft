@@ -11,8 +11,8 @@ not carry is a world (see "Worlds" below).
 |---|---|
 | Minecraft **26.2**, Fabric loader **0.19.5**, Java 25 | Fabric meta server (pinned `ARG`s in the Dockerfile) |
 | Fabric API 0.161.0 | Modrinth, URL-pinned |
-| Geyser + Floodgate | Modrinth, URL-pinned — Bedrock (Xbox / iOS / Android / console) cross-play |
-| MCXboxBroadcast extension | GitHub release, pinned — console join through the Friends tab |
+| ViaFabric | Modrinth, URL-pinned — accepts Java 26.3 connections: Geyser 2.12's, and 26.3 Java clients' |
+| Floodgate | Modrinth, URL-pinned — Bedrock players' Xbox identity, forwarded by the Geyser container |
 | yawp + Forge Config API Port | Modrinth, URL-pinned — town protection |
 | `evoke-monitor` | prebuilt jar committed in `server/mods/` — the free-text guard (see [MODS.md](MODS.md)) |
 | All datapacks + per-world sets | `server/datapacks/`, `server/datapack-sets/` (see [DATAPACKS.md](DATAPACKS.md)) |
@@ -21,7 +21,9 @@ not carry is a world (see "Worlds" below).
 
 Upgrading the Minecraft version is a deliberate diff: bump the `ARG`s,
 find matching Modrinth URLs for every mod, rebuild the two custom mods,
-re-verify. The loader version matters — a newer loader without published
+re-verify. Bedrock itself is not in this image: Geyser Standalone and the
+MCXboxBroadcast extension are the `geyser/` image, run as their own
+container (see [LIVE_WORLD.md](LIVE_WORLD.md), Bedrock). The loader version matters — a newer loader without published
 mappings for the target Minecraft version will not build the custom mods
 (this has happened; see the Dockerfile header).
 
@@ -40,7 +42,7 @@ Order matters and several of these are traps if you forget them:
    **A world with no set file gets ALL packs** — every new level name
    needs its own set file, even an empty one.
 3. **Re-syncs mod config** from the image (only the dirs the image
-   ships — Geyser/Floodgate's generated files are left alone).
+   ships — Floodgate's generated files are left alone).
 4. **Seeds the whitelist** from `whitelist-source/` — only when the
    server has none. After that the server's own `whitelist.json` is the
    live list; the seed never overwrites it.
@@ -64,12 +66,11 @@ Order matters and several of these are traps if you forget them:
 | `ONLINE_MODE` | `false` | `true` = Java players authenticate with Mojang |
 | `ENFORCE_SECURE_PROFILE` | follows `ONLINE_MODE` | avoids the "chat can't be verified" client toast |
 | `WHITE_LIST` / `ENFORCE_WHITELIST` | `false` / `false` | |
-| `GEYSER_AUTH_TYPE` | — | `floodgate` = Bedrock players authenticate with Xbox Live. **Must** be `floodgate` when `ONLINE_MODE=true` or Bedrock players cannot join |
 | `SKIP_DATAPACKS` | `false` | `true` = exploration instance, no datapacks at all |
 | `MOTD`, `MAX_PLAYERS`, `JAVA_MAX_MEMORY` | | cosmetic / sizing |
 
-**Production pairing:** `ONLINE_MODE=true` + `GEYSER_AUTH_TYPE=floodgate`
-moves together. Flipping online-mode changes every player's UUID, which
+**Production pairing:** `ONLINE_MODE=true`, with the Geyser container on
+`auth-type: floodgate` (its entrypoint writes that). Flipping online-mode changes every player's UUID, which
 orphans whitelist entries and playerdata — empty `whitelist.json` first
 (entries dedupe on *name*, so a stale entry silently blocks its
 replacement).
@@ -80,7 +81,7 @@ and time, never the connecting address, so no personal data is logged.
 ## Ports
 
 - `25565/tcp` — Java
-- `19132/udp` — Bedrock (Geyser)
+- Bedrock is the Geyser container's, not this one's: TCP and UDP 19132
 - `25575/tcp` — RCON. Full server control; never expose it off-host.
 
 ## Whitelist
