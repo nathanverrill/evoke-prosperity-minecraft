@@ -10,7 +10,7 @@ dark, narrows to a crawl and opens on a ledge high in the cavern's west
 wall, looking at the light; stairs lead down to the floor. A player who
 jumps into the hole from the field lands in the pool.
 
-Built after synn0 (docs/BUILD_TECHNIQUES.md): one focal point (the shaft
+Built after synn0 (docs/builders/synn0.md): one focal point (the shaft
 of light on the pool), squeeze and release on the way in, walls shaded
 by value from the light (tuff low and far, calcite high and near), airy
 custom trees, hidden light (glow berries, glow lichen) at the edges,

@@ -1,0 +1,89 @@
+# World config — the Basin
+
+The builder agents in `.claude/agents/` and their skills hold technique
+and know nothing about this world; this file holds the world. It is
+applied separately: the `world-check` agent reviews every build against
+it before the build is done, and its rules win over any technique. A
+different world gets its own file; the builders do not change.
+
+## The world
+
+- **Name:** the Basin, saved as the world `oasis` (the true_oasis build).
+- **Server:** Fabric 26.2, survival, difficulty **peaceful**. Java
+  clients on 26.3 join through ViaFabric; Bedrock clients through the
+  Geyser container (Floodgate auth). Server and versions:
+  [docs/SERVER.md](docs/SERVER.md).
+- **Free text is off:** no chat, whispers, sign editing, book writing or
+  anvil renaming ([docs/MODS.md](docs/MODS.md)).
+
+## Story references
+
+| What | Where |
+|---|---|
+| Every place, coordinate and how it plays (the gazetteer) | [docs/WORLD.md](docs/WORLD.md) |
+| Story text and where each line lives | [docs/STORY.md](docs/STORY.md) |
+| The sandbox journey and its goal | [docs/EXPLORATION_SANDBOX.md](docs/EXPLORATION_SANDBOX.md) |
+| What has been built, per build | `builds/sandbox/NOTES.md` |
+| The builder agents, and each creator's techniques and how they fit here | [docs/builders/README.md](docs/builders/README.md), `docs/builders/<creator>.md` |
+| Map | [docs/basin-map.png](docs/basin-map.png) |
+
+The places, in story order: Keel (the low city, rent and debt), the
+descent (Vinnie's back room, the mine tunnel, the root chamber, the
+funnel, the pool), Freetown (the hub, a cave town under Halyard, its
+canals), Halyard (the mid-tier city, the Assembly Plant), the Oasis (the summit, the
+Great Valve), and Wellspring (the mirror town at +648x, the end of the
+win path, with the doline cavern under it). The win path: the Measure
+(Keel), the Schematic (Halyard), the Conduit (Oasis), then ring the bell
+in Wellspring. Water, who owns it, and who pays for it, is the theme;
+every new build should say something about it.
+
+## Rules that override any technique
+
+- **Story text.** The player is never Alex; nothing is written in
+  Adrian's voice; never "casino" or "bar" in player-facing text. Signs
+  only instruct (lever and button labels, lift pads, names). No lore
+  signs, books or letters: tell the story with blocks. A sign made of
+  blocks is fine.
+- **Light.** Peaceful, so light is for looks and wayfinding, never
+  spawn-proofing. Held lanterns give night vision (`story:lamps`), so
+  dark is allowed, but every route needs a lit thread to follow.
+- **Blocks and clients.** Everything must read on Bedrock (through
+  Geyser) as well as Java. Check any 2026-drop block (poplar, cushion,
+  wool stairs and slabs, sulfur, cinnabar, copper golem statue) exists
+  on 26.2 and maps in Geyser before using it. Entity tricks (armor
+  stands, item frames as detail, leashed hidden mobs, boats) cost
+  performance and render differently on Bedrock: use few, and look at
+  them on a Bedrock client. Render distance differs too: test a reveal
+  at a short render distance.
+- **Protection.** Halyard and the story routes are yawp regions and
+  their look is set; Keel, Freetown and the mining halls are free build,
+  so new work there must coexist with player builds. A set piece people
+  should not wreck gets its own yawp region (as `geode`, `harbor` and
+  `doline` did). Commands: [docs/LIVE_WORLD.md](docs/LIVE_WORLD.md).
+- **Never break a route.** The win path, the lifts and every way in and
+  out must still work. After anything that changes floors, walls or
+  water, run the reachability checks in `tools/claude-helpers/scripts/`
+  (`undernet2.py` underground, `basintrap.py` inside Keel's basin).
+  Freetown's canals flood during the pump and valve shows: anything at
+  canal level must survive water and not block it.
+- **World data.** Never read or write the live world directly; survey a
+  copy. Back up the region files a build touches
+  (`oasis-backup-YYYYMMDD-<what>/`, compare with `cmp`), never overwrite
+  a world, report byte counts.
+- **Deploys.** Nothing goes to the VM without the user's explicit go.
+
+## Conventions
+
+- **Generators:** `adventure/<name>/generate.py`, seeded, writing
+  functions under the `cavern:` namespace in
+  `server/datapacks/cavern/data/cavern/function/<name>/`. A survey of the
+  real terrain goes to `adventure/<name>/site.json`
+  (`adventure/doline/survey.py` is a self-contained region reader to
+  copy).
+- **Header docstring** on every generator: what it builds, what it keeps
+  clear of, what to force-load, which region protects it.
+- **Deploy pattern** (backup, copy into both datapack paths, chown,
+  `reload`, force-load, run, verify against the saved region):
+  [docs/LIVE_WORLD.md](docs/LIVE_WORLD.md).
+- **Record the build** in `builds/sandbox/NOTES.md` and the place in
+  `docs/WORLD.md`.

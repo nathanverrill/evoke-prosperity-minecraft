@@ -1,11 +1,11 @@
 ---
 name: synn0-nature
-description: Use when placing or generating trees, bushes, flowers, fields, marsh, overgrowth or any planting in the Basin Minecraft world, including the Grove, Wellspring, Freetown and cave gardens. synn0's custom trees, leaf rule, branch taper, muffled colour and marsh kit.
+description: Use when placing or generating trees, bushes, flowers, fields, marsh, overgrowth or any planting in Minecraft, including cave gardens. synn0's custom trees, leaf rule, branch taper, muffled colour and marsh kit.
 ---
 
 # Trees and plants
 
-Source: `docs/BUILD_TECHNIQUES.md` (qfN-6Xzxy7E, MauBauLq7GY,
+Source: `docs/builders/synn0.md` (qfN-6Xzxy7E, MauBauLq7GY,
 ClkUenB1m0w, 56UPKxl9uzc, tBWxHZ5MfwU, QiHOgKpZ0AM, p_BpR4JFk38,
 CxrBHVySi1o, bmgE9Bp7n6M).
 
@@ -67,8 +67,7 @@ CxrBHVySi1o, bmgE9Bp7n6M).
 
 - Black candles floating in the air as birds (sparingly).
 - Floating green candles as leaves blowing off in wind, on a windy edge.
-- Copper golem statues under moss carpet as mushrooms (2026 block:
-  check it exists and maps on Bedrock first).
+- Copper golem statues under moss carpet as mushrooms (2026 block).
 
 ## In generator code
 

@@ -1,11 +1,11 @@
 ---
 name: synn0-architecture
-description: Use when building or generating structures in the Basin Minecraft world - houses, towers, stalls, docks, harbors, bridges, roofs, walls, windows, paths, interiors, functional builds. synn0's palettes, wood gradients, banner framing, trim, harbor kit and interior tricks.
+description: Use when building or generating structures in Minecraft - houses, towers, stalls, docks, harbors, bridges, roofs, walls, windows, paths, interiors, functional builds. synn0's palettes, wood gradients, banner framing, trim, harbor kit and interior tricks.
 ---
 
 # Architecture, paths and interiors
 
-Source: `docs/BUILD_TECHNIQUES.md` (MauBauLq7GY, Nu-gKbHxtaA,
+Source: `docs/builders/synn0.md` (MauBauLq7GY, Nu-gKbHxtaA,
 56UPKxl9uzc, MZbmIuXG8Bc, ClkUenB1m0w, CxrBHVySi1o, aC6yDoVmaUI,
 J7JUrGh69nw, 6YOcn98AuTg, le_fPW838XE, 9kG4REVThI0).
 
@@ -82,12 +82,3 @@ everything else on top. No symmetry.
 - Tables: trapdoors; crates: signs on chests; rugs to break a
   repetitive floor; paintings extended with colour-matched blocks.
 - Every building has a purpose and every district a third space.
-
-## Basin notes
-
-- Signs only instruct here: no lore signs, no shop names in sign text.
-  A sign made of blocks (the cod) is fine.
-- Halyard is protected and its look is set; Keel and Freetown are free
-  build, so new architecture there must coexist with player builds.
-- Entities (armor-stand statues and tables, leashed mobs, boats) cost
-  performance and may differ on Bedrock: use few, and check on Bedrock.

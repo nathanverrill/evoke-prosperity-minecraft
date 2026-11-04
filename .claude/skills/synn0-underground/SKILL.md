@@ -1,11 +1,11 @@
 ---
 name: synn0-underground
-description: Use when building or generating anything underground in the Basin Minecraft world - caverns, Freetown, the mining halls, the root chamber, tunnels, pump rooms, vaults, hidden entrances, ways down and up, and how they are lit. synn0's cave shaping, hidden light, sunlight shafts, glowing glass walls and entrances.
+description: Use when building or generating anything underground in Minecraft - caverns, mining halls, tunnels, pump rooms, vaults, hidden entrances, ways down and up, and how they are lit. synn0's cave shaping, hidden light, sunlight shafts, glowing glass walls and entrances.
 ---
 
 # Underground
 
-Source: `docs/BUILD_TECHNIQUES.md` (le_fPW838XE, tBWxHZ5MfwU,
+Source: `docs/builders/synn0.md` (le_fPW838XE, tBWxHZ5MfwU,
 bmgE9Bp7n6M, I7y25UqTs8I, OpQ17LDTdwM, CxrBHVySi1o, QiHOgKpZ0AM).
 
 ## Shaping
@@ -49,20 +49,3 @@ bmgE9Bp7n6M, I7y25UqTs8I, OpQ17LDTdwM, CxrBHVySi1o, QiHOgKpZ0AM).
   launcher out with vines at the top. Where a route must stay simple
   for every player, simple wins.
 - The way out surfaces at a sightline piece, not a bare hole.
-
-## For the Basin
-
-- Peaceful difficulty: light is for looks and wayfinding, never
-  spawn-proofing. Held lanterns give night vision (`story:lamps`), and
-  Bi11bot tells players to take one, so caves may be dark, but each
-  route needs a lit thread to follow.
-- The underground is the story's spine (the Measure in the Glitter
-  Drop's geode, the pump room, Freetown, the water main): use the
-  squeeze-and-release sequence (`synn0-composition`) on every descent,
-  and make each story object the lit focal point of its room.
-- Freetown's canals flood during the pump and valve shows: anything
-  built at canal level must survive water and not block it.
-- Protect set pieces with a yawp region; the mining halls stay open to
-  dig. Re-run the underground reachability checks
-  (`tools/claude-helpers/scripts/undernet2.py`) after any change on a
-  route.

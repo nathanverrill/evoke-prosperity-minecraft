@@ -1,11 +1,11 @@
 ---
 name: synn0-composition
-description: Use when laying out or reviewing a Minecraft build's sightlines, framing, reveals and approach - placing a focal landmark, sequencing a walk or descent, checking a silhouette, or doing the final review pass on any Basin build. Spatial cinematography after synn0.
+description: Use when laying out or reviewing a Minecraft build's sightlines, framing, reveals and approach - placing a focal landmark, sequencing a walk or descent, checking a silhouette, or doing the final review pass on any build. Spatial cinematography after synn0.
 ---
 
 # Composition and cinematography
 
-Source: `docs/BUILD_TECHNIQUES.md` (videos aC6yDoVmaUI, Nu-gKbHxtaA,
+Source: `docs/builders/synn0.md` (videos aC6yDoVmaUI, Nu-gKbHxtaA,
 CxrBHVySi1o, QiHOgKpZ0AM, le_fPW838XE, 56UPKxl9uzc).
 
 ## Rules
@@ -41,16 +41,6 @@ CxrBHVySi1o, QiHOgKpZ0AM, le_fPW838XE, 56UPKxl9uzc).
 - **Low detail at distance.** Far cliffs and skyline get simple trees and
   bold shapes; detail goes where players stand.
 
-## For the Basin
-
-- The descent (Vinnie's back room → the mine tunnel → the root chamber →
-  the funnel → the pool → Freetown) is a squeeze-and-release sequence.
-  Each arrival should open on one landmark.
-- Each city's object (Measure, Schematic, Conduit, bell) is a natural
-  weenie for its final room: light it, frame it, keep it unobstructed.
-- Bedrock and Java render distance differ: test a reveal at a short
-  render distance too, so it does not depend on seeing far.
-
 ## Review checklist (run on every build)
 
 1. From the main approach, is there exactly one focal point? What
@@ -64,6 +54,4 @@ CxrBHVySi1o, QiHOgKpZ0AM, le_fPW838XE, 56UPKxl9uzc).
 6. Are the quiet parts quiet (paths, plain walls), or is it block vomit?
 7. Does the build share a material or technique with its neighbours?
 8. Is the purpose legible without words?
-9. Basin checks: routes still reachable, Bedrock-safe blocks, no player
-   text, protection set if it is a set piece.
-10. What one change would improve it most? Make it, then look again.
+9. What one change would improve it most? Make it, then look again.

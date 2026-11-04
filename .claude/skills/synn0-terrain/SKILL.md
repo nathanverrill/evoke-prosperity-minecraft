@@ -1,11 +1,11 @@
 ---
 name: synn0-terrain
-description: Use when terraforming or texturing ground in the Basin Minecraft world - cliffs, rock faces, boulders, shorelines, pond and canal edges, sea and lagoon floors, stone blotches, cave walls. synn0's terrain and rock techniques with exact block palettes.
+description: Use when terraforming or texturing ground in Minecraft - cliffs, rock faces, boulders, shorelines, pond and canal edges, sea and lagoon floors, stone blotches, cave walls. synn0's terrain and rock techniques with exact block palettes.
 ---
 
 # Terrain and rock
 
-Source: `docs/BUILD_TECHNIQUES.md` (p_BpR4JFk38, iGqPnNdDAiQ,
+Source: `docs/builders/synn0.md` (p_BpR4JFk38, iGqPnNdDAiQ,
 56UPKxl9uzc, aC6yDoVmaUI, Nu-gKbHxtaA, 6YOcn98AuTg).
 
 Terrain comes before buildings. Clear what does not belong (out-of-place
@@ -52,5 +52,3 @@ icebergs, stray pillars, floating junk), then shape, then texture.
   short blotch list; never sprinkle single blocks uniformly.
 - Survey the real surface first and build to it; record keep-out boxes
   for routes, stairs and canals so terraforming never blocks a way.
-- Re-run the reachability checks (`tools/claude-helpers/`) after any
-  terrain change near a route, and the trap check inside Keel's basin.
