@@ -603,3 +603,27 @@ firewall opens. Verified: .prettyPRVLG8260 joined on Bedrock 26.60 at 01:57
 UTC with the usual Floodgate UUID. Rollback: the old container is kept,
 stopped, as `evoke-mc-sandbox-old`, and the old image is tagged
 `evoke-mc-sandbox:rollback-20261104`.
+
+The underground set (2026-11-04): three caverns in solid rock south of Keel
+and Freetown, joined by four long one-wide tunnels (adventure/rootcathedral,
+hoard, undercity, undertunnels; sites in adventure/undertunnels/SITES.md).
+Each was briefed by architect and look-designer agents (BRIEF.md in each
+folder) and built by builder agents as a seeded generator. The Root
+Cathedral (x -200..-120, z 290..360): a root nave on catenary arches round a
+taproot standing in a glowing spring. The Hoard (x 0..90, z 300..360): the
+Company's reservoir, 112 columns in still water under shallow domes, one
+oculus shaft of daylight on the gauge column; five glass-capped shafts reach
+the badlands floor at y 64. The Undercity (x 200..295, z 330..407): squatters'
+homes and stalls in the abandoned pipes and pump hall, round the Great Valve.
+Tunnels: the root way off the waterworks gallery's south wall at (-40,-16,184),
+the company cut, the old pipe, and the miners' crawl into the Glitter Drop
+hall's south wall at (188,-50,282). Every block id and state was checked
+against the server first. Run with 130 chunks force-loaded (none of them
+already held), then released. Checked against the saved region files:
+199,081 cells; 3 door-face cells rewritten by the tunnels, as intended, and
+15 cells of running water round the Undercity standpipe's tap. Protected:
+yawp `rootcathedral` (Cuboid -200 -60 290 -120 -4 360), `hoard` (0 -46 300
+90 70 360, up to the shaft caps), `undercity` (200 -57 330 295 -27 407);
+break, place, explosions, fluids, ignite. The tunnels are not protected.
+Region files backed up first: oasis-backup-20261104-underground/ in the
+volume (r.-1.0 5,443,584 bytes; r.0.0 5,718,016 bytes).

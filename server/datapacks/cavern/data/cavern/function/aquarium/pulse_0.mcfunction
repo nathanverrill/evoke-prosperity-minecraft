@@ -1,0 +1,8 @@
+execute if block 36 -8 455 minecraft:light run setblock 36 -8 455 minecraft:light[level=9,waterlogged=true]
+execute if block 36 -8 461 minecraft:light run setblock 36 -8 461 minecraft:light[level=9,waterlogged=true]
+execute if block 42 -8 455 minecraft:light run setblock 42 -8 455 minecraft:light[level=9,waterlogged=true]
+execute if block 42 -8 461 minecraft:light run setblock 42 -8 461 minecraft:light[level=9,waterlogged=true]
+execute if block 48 -8 455 minecraft:light run setblock 48 -8 455 minecraft:light[level=9,waterlogged=true]
+execute if block 48 -8 461 minecraft:light run setblock 48 -8 461 minecraft:light[level=9,waterlogged=true]
+execute if block 54 -8 455 minecraft:light run setblock 54 -8 455 minecraft:light[level=9,waterlogged=true]
+execute if block 54 -8 461 minecraft:light run setblock 54 -8 461 minecraft:light[level=9,waterlogged=true]

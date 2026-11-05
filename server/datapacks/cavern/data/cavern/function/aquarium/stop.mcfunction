@@ -1,0 +1,16 @@
+schedule clear cavern:aquarium/ambient
+scoreboard players set #phase aq_pulse 0
+execute if block 36 -8 455 minecraft:light run setblock 36 -8 455 minecraft:light[level=9,waterlogged=true]
+execute if block 36 -8 461 minecraft:light run setblock 36 -8 461 minecraft:light[level=9,waterlogged=true]
+execute if block 40 -42 448 minecraft:light run setblock 40 -42 448 minecraft:light[level=9,waterlogged=false]
+execute if block 42 -38 449 minecraft:light run setblock 42 -38 449 minecraft:light[level=12,waterlogged=false]
+execute if block 42 -8 455 minecraft:light run setblock 42 -8 455 minecraft:light[level=9,waterlogged=true]
+execute if block 42 -8 461 minecraft:light run setblock 42 -8 461 minecraft:light[level=9,waterlogged=true]
+execute if block 45 -34 447 minecraft:light run setblock 45 -34 447 minecraft:light[level=10,waterlogged=false]
+execute if block 46 -30 448 minecraft:light run setblock 46 -30 448 minecraft:light[level=13,waterlogged=false]
+execute if block 48 -8 455 minecraft:light run setblock 48 -8 455 minecraft:light[level=9,waterlogged=true]
+execute if block 48 -8 461 minecraft:light run setblock 48 -8 461 minecraft:light[level=9,waterlogged=true]
+execute if block 49 -38 447 minecraft:light run setblock 49 -38 447 minecraft:light[level=8,waterlogged=false]
+execute if block 50 -34 449 minecraft:light run setblock 50 -34 449 minecraft:light[level=11,waterlogged=false]
+execute if block 54 -8 455 minecraft:light run setblock 54 -8 455 minecraft:light[level=9,waterlogged=true]
+execute if block 54 -8 461 minecraft:light run setblock 54 -8 461 minecraft:light[level=9,waterlogged=true]

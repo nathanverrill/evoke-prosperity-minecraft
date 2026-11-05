@@ -44,6 +44,12 @@ every new build should say something about it.
   only instruct (lever and button labels, lift pads, names). No lore
   signs, books or letters: tell the story with blocks. A sign made of
   blocks is fine.
+- **Story lives between areas.** Tell the story in the passages that join
+  places (tunnels, approaches, stairs), told with blocks; keep the places
+  themselves calm and readable. Passages are comfortable: at least 3 wide
+  and 4 high, on smooth curves, never a one-wide zigzag.
+- **Restraint.** A place reads from about five main blocks plus a few
+  decorative ones; noise is a failure, not richness.
 - **Light.** Peaceful, so light is for looks and wayfinding, never
   spawn-proofing. Held lanterns give night vision (`story:lamps`), so
   dark is allowed, but every route needs a lit thread to follow.

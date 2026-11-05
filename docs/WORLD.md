@@ -317,6 +317,23 @@ gated pad stepped on without its item says one line, once per visit
 (`transit:refused_*`, the `lift_told` latch). The bell without the three
 says what is missing (`story:bell_press`).
 
+## The underground set (2026-11-04)
+
+South of Keel and Freetown, deep in the rock, three caverns on one long
+walk. From the waterworks gallery (the descent from the root chamber's pool),
+a narrow root way breaks off the south wall at `(-40,-16,184)` and winds 226
+blocks down to **the Root Cathedral** `(-200..-120, z 290..360)`: a nave of
+roots on catenary arches, a taproot in a glowing spring at the crossing. Its
+east door leads by the company cut (152 blocks of tiled deepslate, soul
+lanterns) to **the Hoard** `(0..90, z 300..360)`: the Company's reservoir,
+columns in still black water, the walk at y -38, one shaft of daylight on the
+gauge under the central dome. The old pipe (149 blocks, copper-lined) goes on
+to **the Undercity** `(200..295, z 330..407)`: people living in the
+abandoned pipes, stalls on the trunk main, the square round the Great Valve.
+The miners' crawl (110 blocks) climbs out of its north door into the Glitter
+Drop hall's south wall `(188,-50,282)`. The caverns are protected (yawp
+`rootcathedral`, `hoard`, `undercity`); briefs in each `adventure/` folder.
+
 ## Traversal (sandbox)
 
 The original CB teleports are replaced by free `transit` pads: Halyard
