@@ -334,6 +334,17 @@ The miners' crawl (110 blocks) climbs out of its north door into the Glitter
 Drop hall's south wall `(188,-50,282)`. The caverns are protected (yawp
 `rootcathedral`, `hoard`, `undercity`); briefs in each `adventure/` folder.
 
+**Revised 2026-11-05.** The tunnels are rebuilt 3 wide and 4 high on smooth
+curves, and the story of each passage is told in its blocks
+(`adventure/undertunnels/STORY.md`); the caverns stay quiet. The Undercity is
+cut back to a few main blocks, the Root Cathedral opened up, its spring raised
+to y -42. A fifth passage, the keeper's way, leaves the Hoard by the back of
+the gauge house `(44..46, z 338..359)` and runs south to **the Aquarium**
+`(-5..95, z 410..505)`: one great room cut inside living water, glass between
+rock ribs, fish and glow squid beyond, terraces round a gold shrine over a
+spring. Its door is in the north wall at `(45,-38,410)`. Protected as yawp
+`aquarium`.
+
 ## Traversal (sandbox)
 
 The original CB teleports are replaced by free `transit` pads: Halyard

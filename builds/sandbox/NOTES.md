@@ -627,3 +627,22 @@ yawp `rootcathedral` (Cuboid -200 -60 290 -120 -4 360), `hoard` (0 -46 300
 break, place, explosions, fluids, ignite. The tunnels are not protected.
 Region files backed up first: oasis-backup-20261104-underground/ in the
 volume (r.-1.0 5,443,584 bytes; r.0.0 5,718,016 bytes).
+
+The underground set, second pass, and the Aquarium (2026-11-05). After a
+walk-through: the Undercity cut to five main blocks, the Root Cathedral made
+airier (spring at y -42), the tunnels rebuilt 3x4 on Catmull-Rom curves with
+their story in the blocks (adventure/undertunnels/STORY.md), and a fifth
+tunnel, the keeper's way, from the Hoard's gauge house (south spur x 44..46,
+z 338..359) to the Aquarium (adventure/aquarium; x -5..95, z 410..505, door
+45,-38,410). Run order: rootcathedral, undercity, hoard, aquarium build_0..3,
+undertunnels, aquarium/life (48 fish and squid, PersistenceRequired, tag
+aquarium_life). The Aquarium's ambient loop (haze, light pulse) starts from
+cavern's load tag (minecraft:load -> cavern:aquarium/start). Every block id
+and state checked against the server first. Run with 195 chunks force-loaded
+(none already held), then released; back to the 29 standing. The server
+pauses with nobody online and force-loaded chunks do not load while paused:
+the run waited until all 195 tested loaded. Checked against the saved region
+files, last write wins: 889,450 cells, 0 differ. Protected: yawp `aquarium`
+(Cuboid -5 -59 410 95 8 505), the same five flags. The tunnels are still not
+protected. Region files backed up first: oasis-backup-20261105-underground2b/
+in the volume (r.-1.0 5,468,495 bytes; r.0.0 5,954,862 bytes).
