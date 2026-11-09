@@ -8,7 +8,12 @@ none of them knows more than its own job:
 | Architect | one per architect, listed in [docs/architects/README.md](docs/architects/README.md) | architecture only: what a place should be, look and feel like; nothing about Minecraft |
 | Look designer | one per film designer, listed in [docs/designers/README.md](docs/designers/README.md) | how a place, vehicle or object should look and feel; nothing about Minecraft |
 | Builder | one per creator, listed in [docs/builders/README.md](docs/builders/README.md) | Minecraft technique; nothing about this world |
+| Roblox builder | `roblox-builder` (skill `roblox-build`) | Roblox technique; nothing about this world. Takes the same briefs |
 | World check | `world-check` | this world's rules, from [WORLD_CONFIG.md](WORLD_CONFIG.md) |
+
+The same order holds for Roblox: the briefs do not change, the Roblox
+builder takes the Minecraft builder's place, and world-check applies the
+Roblox section of WORLD_CONFIG.md along with the story rules.
 
 ## The order
 

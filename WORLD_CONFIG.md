@@ -93,3 +93,36 @@ every new build should say something about it.
   [docs/LIVE_WORLD.md](docs/LIVE_WORLD.md).
 - **Record the build** in `builds/sandbox/NOTES.md` and the place in
   `docs/WORLD.md`.
+
+## Roblox
+
+The same world, story and story rules, built in Roblox for an audience
+over 18. Everything above still holds where it is about the story or the
+walk (story text, story between areas, restraint, light, never break a
+route). What is about Minecraft (blocks and clients, yawp protection,
+region files, datapacks, the VM) is replaced by this section.
+
+- **Audience and access.** Over 18. The place is private: shared by the
+  owner with a Roblox group or named people. Fill in Roblox's maturity
+  questionnaire truthfully; nothing in the lore calls for a restricted
+  rating. No account linking and no OAuth: players are Roblox accounts,
+  and the platform never learns who they are.
+- **No free text.** Chat window, input bar and bubbles are off
+  (TextChatService), and so is the Chat core GUI. Nothing is written in
+  the world: no TextLabel, BillboardGui, SurfaceGui, or decal with words.
+- **Passages** at least 3 m wide and 4 m high (9 by 12 studs), checked
+  against the carved terrain, as in Minecraft.
+- **Water.** Still (waves off). A walk with no rail over deep water has a
+  way back: anyone left in that water is returned to the walk.
+- **Light.** Future lighting. Every route has a lit thread. No light
+  that a brief forbids, including on the player.
+- **Units.** 3 studs to the metre. Terrain voxels are 4 studs (1.33 m):
+  water tops sit on that grid.
+- **Builds** are seeded generators under `roblox/<name>/generate.py`,
+  writing `roblox/<name>/out/<Name>.rbxmx` (inserted into
+  ServerScriptService), with the checks in the generator and
+  `test_build.py` run every time.
+- **Publishing.** Studio saves and publishes; nothing is published,
+  made public or shared with anyone new without the user's explicit go.
+  Roblox keeps a version history for each place: the previous version is
+  the rollback.
