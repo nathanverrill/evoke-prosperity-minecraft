@@ -1096,13 +1096,14 @@ def boxes(cells):
         by.setdefault(b, set()).add(c)
     out = []
     for b, cs in by.items():
-        runs = []
+        runs, covered = [], set()
         for (x, y, z) in sorted(cs, key=lambda c: (c[1], c[2], c[0])):
-            if (x - 1, y, z) in cs:
+            if (x, y, z) in covered:      # already in a run; a run capped at 32 restarts at the next cell
                 continue
             x1 = x
             while (x1 + 1, y, z) in cs and x1 - x < 31:
                 x1 += 1
+            covered.update((xx, y, z) for xx in range(x, x1 + 1))
             runs.append((x, x1, y, z))
         rs = set(runs); used = set(); planes = []
         for r in sorted(runs, key=lambda r: (r[2], r[3], r[0])):
@@ -1153,6 +1154,21 @@ cmds += [cmd(b) for b in boxes(air)]
 cmds += [cmd(b) for b in sorted(boxes(water), key=lambda b: b[1])]
 cmds += [f"setblock {x} {y} {z} {b}" for (x, y, z), b in sorted(stand.items(), key=lambda kv: kv[0][1])]
 cmds += [f"setblock {x} {y} {z} {b}" for (x, y, z), b in sorted(hang.items(), key=lambda kv: -kv[0][1])]
+
+# the commands, expanded, must write exactly the intended cells (last write wins)
+want = {}
+for layer in (solids, gravity, air, water, stand, hang):
+    want.update(layer)
+got = {}
+for line in cmds:
+    t = line.split()
+    a = list(map(int, t[1:4] * 2 if t[0] == "setblock" else t[1:7]))
+    for x in range(a[0], a[3] + 1):
+        for y in range(a[1], a[4] + 1):
+            for z in range(a[2], a[5] + 1):
+                got[(x, y, z)] = t[-1]
+assert got == want, ("commands do not write the intended cells", len(set(want) ^ set(got)),
+                     sum(got.get(c) != b for c, b in want.items()))
 
 OUT.mkdir(parents=True, exist_ok=True)
 for f in OUT.glob("build_*.mcfunction"):

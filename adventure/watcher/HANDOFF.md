@@ -1,6 +1,6 @@
 # Handoff: the Watcher's Hall (2026-11-12)
 
-State: **deployed live 2026-11-12** (see builds/sandbox/NOTES.md). The tunnel bug below is still open.
+State: **deployed live 2026-11-12**; the tunnel bug below was fixed and deployed the same day (see builds/sandbox/NOTES.md).
 Request (user, 2026-11-11): a statue with a chainmail headpiece like the
 photographed magazine cover, in a Dune-like cavern in an empty underground
 area, lit by skylights so the metal glints, made with the builder agents'

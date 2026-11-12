@@ -348,6 +348,7 @@ fill 60 -41 401 65 -41 402 deepslate
 fill 60 -41 403 63 -41 403 deepslate
 fill 61 -41 400 64 -41 400 deepslate
 fill 61 -41 404 64 -41 404 deepslate
+setblock 62 -41 389 clay
 fill 62 -41 390 68 -41 390 clay
 setblock 65 -41 403 deepslate
 fill 66 -41 400 70 -41 400 clay
@@ -476,6 +477,7 @@ setblock -91 -40 328 deepslate_tiles
 fill -91 -40 329 -60 -40 331 polished_deepslate
 setblock -68 -40 332 deepslate_tiles
 fill -67 -40 333 -46 -39 333 deepslate_tiles
+fill -59 -40 329 -38 -40 331 polished_deepslate
 setblock -45 -40 333 deepslate
 setblock -44 -40 332 deepslate
 fill 11 -40 380 14 -40 380 polished_tuff
@@ -501,9 +503,11 @@ setblock 27 -40 390 tuff_bricks
 fill 28 -40 391 29 -39 391 tuff_bricks
 fill 30 -40 386 61 -40 386 polished_tuff
 fill 30 -40 390 61 -39 390 tuff_bricks
+fill 48 -40 388 71 -40 388 polished_tuff
 fill 50 -40 401 60 -40 402 polished_tuff
 fill 50 -40 403 51 -40 403 polished_tuff
 fill 52 -40 400 60 -40 400 polished_tuff
+fill 56 -40 387 67 -40 387 polished_tuff
 fill 61 -40 401 64 -40 403 glass
 fill 62 -40 391 67 -39 391 tuff_bricks
 fill 63 -40 389 73 -40 389 polished_tuff
@@ -687,6 +691,8 @@ fill -92 -39 327 -92 -38 327 deepslate_bricks
 fill -92 -39 336 -61 -37 336 deepslate
 fill -91 -39 328 -60 -39 328 deepslate_tiles
 fill -91 -39 332 -68 -39 332 deepslate_tiles
+fill -60 -39 336 -59 -37 336 deepslate
+fill -59 -39 328 -38 -39 328 deepslate_tiles
 fill -59 -39 335 -58 -37 335 deepslate
 fill -58 -39 334 -39 -37 334 deepslate
 fill -45 -39 332 -45 -38 332 iron_bars[waterlogged=false]
@@ -700,6 +706,7 @@ fill -33 -39 327 -32 -37 327 deepslate
 fill -32 -39 326 -31 -37 326 deepslate
 fill -31 -39 325 -30 -37 325 deepslate
 fill -30 -39 324 -29 -37 324 deepslate
+fill -5 -39 329 0 -39 331 polished_deepslate
 fill 10 -39 380 10 -39 383 tuff_bricks
 setblock 11 -39 379 tuff_bricks
 setblock 11 -39 384 tuff_bricks
@@ -971,6 +978,7 @@ fill -93 -38 331 -92 -38 331 deepslate_bricks
 fill -91 -38 328 -60 -38 328 deepslate_bricks
 fill -91 -38 332 -68 -38 332 deepslate_bricks
 fill -67 -38 333 -46 -38 333 deepslate_bricks
+fill -59 -38 328 -40 -38 328 deepslate_bricks
 fill -44 -38 332 -40 -38 332 deepslate_bricks
 fill -39 -38 328 -8 -38 328 deepslate_tiles
 fill -39 -38 332 -8 -38 332 deepslate_tiles
@@ -978,6 +986,8 @@ fill -29 -38 323 -28 -36 323 deepslate
 fill -28 -38 322 -8 -36 322 deepslate
 fill -8 -38 323 -7 -36 323 deepslate
 fill -7 -38 324 -6 -36 324 deepslate
+fill -7 -38 328 0 -38 328 deepslate_tiles
+fill -7 -38 332 -1 -38 332 deepslate_tiles
 fill -6 -38 325 -5 -36 325 deepslate
 fill -5 -38 326 -4 -36 326 deepslate
 fill -4 -38 327 -3 -37 327 deepslate
@@ -1227,7 +1237,10 @@ setblock -92 -37 327 polished_basalt[axis=x]
 fill -91 -37 328 -60 -37 328 polished_basalt[axis=x]
 fill -91 -37 332 -68 -37 332 polished_basalt[axis=x]
 fill -67 -37 333 -46 -37 333 polished_basalt[axis=x]
+fill -59 -37 328 -28 -37 328 polished_basalt[axis=x]
 fill -45 -37 332 -14 -37 332 polished_basalt[axis=x]
+fill -27 -37 328 -1 -37 328 polished_basalt[axis=x]
+fill -13 -37 332 -1 -37 332 polished_basalt[axis=x]
 setblock 0 -37 328 deepslate_bricks
 setblock 0 -37 332 deepslate_tiles
 fill 19 -37 373 20 -36 373 stone_bricks
@@ -1426,7 +1439,9 @@ setblock -92 -36 327 deepslate_bricks
 fill -91 -36 328 -60 -36 328 deepslate_bricks
 fill -91 -36 332 -68 -36 332 deepslate_bricks
 fill -67 -36 333 -46 -36 333 deepslate_bricks
+fill -59 -36 328 -28 -36 328 deepslate_bricks
 fill -45 -36 332 -15 -36 332 deepslate_bricks
+fill -27 -36 328 -10 -36 328 deepslate_bricks
 fill -14 -36 332 -10 -36 332 cracked_deepslate_bricks
 fill -9 -36 328 0 -35 328 deepslate_tiles
 fill -9 -36 332 0 -36 332 deepslate_tiles
@@ -1643,6 +1658,8 @@ fill -93 -35 329 -62 -35 330 deepslate_tiles
 setblock -92 -35 328 deepslate_tiles
 fill -91 -35 331 -60 -35 331 deepslate_tiles
 fill -67 -35 332 -46 -35 332 deepslate_tiles
+fill -61 -35 329 -40 -35 330 deepslate_tiles
+fill -59 -35 331 -40 -35 331 deepslate_tiles
 fill -39 -35 328 -10 -35 328 deepslate_bricks
 fill -39 -35 332 -16 -35 332 deepslate_bricks
 fill -15 -35 332 -11 -35 332 cracked_deepslate_bricks
@@ -1666,11 +1683,14 @@ setblock 20 -35 373 stone_bricks
 fill 24 -35 387 55 -35 387 stone_bricks
 fill 28 -35 390 29 -35 390 stone_bricks
 fill 30 -35 386 61 -35 386 stone_bricks
+fill 48 -35 388 71 -35 388 stone_bricks
+fill 49 -35 389 73 -35 389 stone_bricks
 fill 52 -35 399 54 -35 399 stone_bricks
 fill 52 -35 403 54 -35 403 stone_bricks
 fill 55 -35 400 60 -35 400 stone_bricks
 fill 55 -35 401 75 -35 401 stone_bricks
 fill 55 -35 402 73 -35 402 stone_bricks
+fill 56 -35 387 67 -35 387 stone_bricks
 fill 61 -35 403 70 -35 403 stone_bricks
 fill 62 -35 390 74 -35 390 stone_bricks
 fill 66 -35 400 77 -35 400 stone_bricks
@@ -1860,6 +1880,8 @@ setblock -109 -34 239 tuff
 fill -108 -34 239 -107 -34 239 moss_block
 setblock -107 -34 236 tuff
 fill -39 -34 329 -8 -34 331 deepslate_tiles
+fill -7 -34 329 0 -34 330 deepslate_tiles
+fill -7 -34 331 -1 -34 331 deepslate_tiles
 setblock 0 -34 331 deepslate_bricks
 fill 20 -34 374 38 -34 374 stone_bricks
 fill 20 -34 375 23 -34 375 stone_bricks
@@ -3050,6 +3072,9 @@ fill -94 -39 329 -63 -37 329 air
 fill -93 -39 330 -62 -37 330 air
 fill -91 -39 331 -60 -36 331 air
 fill -67 -39 332 -46 -36 332 air
+fill -62 -39 329 -40 -39 329 air
+fill -61 -39 330 -40 -39 330 air
+fill -59 -39 331 -40 -39 331 air
 fill 11 -39 380 14 -36 383 air
 fill 12 -39 379 15 -36 379 air
 fill 12 -39 384 14 -36 384 air
@@ -3066,9 +3091,12 @@ setblock 19 -39 374 air
 fill 24 -39 387 55 -36 387 air
 fill 28 -39 390 29 -36 390 air
 fill 30 -39 386 61 -36 386 air
+fill 48 -39 388 71 -36 388 air
+fill 49 -39 389 73 -36 389 air
 fill 55 -39 400 60 -39 400 air
 fill 55 -39 401 75 -39 401 air
 fill 55 -39 402 73 -39 402 air
+fill 56 -39 387 67 -36 387 air
 fill 61 -39 403 70 -36 403 air
 fill 62 -39 390 74 -36 390 air
 fill 66 -39 400 77 -36 400 air
@@ -3112,12 +3140,19 @@ fill 167 -39 369 198 -38 369 air
 fill 169 -39 370 199 -38 370 air
 fill 172 -39 371 199 -38 371 air
 fill 177 -39 372 193 -38 372 air
+fill 199 -39 369 199 -38 369 air
 fill 243 -39 308 245 -39 308 air
 setblock 244 -39 307 air
 fill -158 -38 274 -156 -36 274 air
 fill -157 -38 272 -154 -35 272 air
 fill -157 -38 273 -155 -35 273 air
 fill -156 -38 271 -154 -38 271 air
+fill -62 -38 329 -31 -37 329 air
+fill -61 -38 330 -30 -37 330 air
+fill -59 -38 331 -28 -36 331 air
+fill -30 -38 329 0 -37 329 air
+fill -29 -38 330 0 -37 330 air
+fill -27 -38 331 0 -36 331 air
 fill 17 -38 375 23 -36 375 air
 fill 19 -38 374 38 -36 374 air
 fill 21 -38 373 41 -35 373 air
@@ -3140,6 +3175,7 @@ fill 90 -38 330 119 -38 330 air
 fill 90 -38 331 121 -38 331 air
 fill 116 -38 332 125 -38 332 air
 fill 120 -38 333 127 -38 333 air
+setblock 122 -38 331 air
 fill 123 -38 334 128 -38 334 air
 fill 125 -38 335 129 -38 335 air
 fill 127 -38 336 131 -38 336 air
@@ -3186,6 +3222,8 @@ fill 96 -37 328 114 -36 328 air
 fill 96 -37 332 127 -36 332 air
 fill 117 -37 333 128 -36 333 air
 fill 121 -37 334 130 -36 334 air
+fill 122 -37 330 122 -36 330 air
+fill 122 -37 331 125 -36 331 air
 fill 123 -37 335 131 -36 335 air
 fill 125 -37 336 132 -36 336 air
 fill 127 -37 337 133 -36 337 air
@@ -3213,6 +3251,8 @@ fill -151 -36 265 -149 -36 265 air
 setblock -150 -36 264 air
 fill -93 -36 329 -62 -36 330 air
 setblock -92 -36 328 air
+fill -61 -36 329 -30 -36 330 air
+fill -29 -36 329 0 -36 330 air
 fill 133 -36 342 138 -36 342 air
 fill 135 -36 343 139 -36 343 air
 fill 136 -36 344 141 -36 344 air
@@ -3246,6 +3286,7 @@ fill -149 -35 263 -144 -32 263 air
 fill -148 -35 262 -145 -35 262 air
 fill -147 -35 261 -146 -35 261 air
 fill -39 -35 329 -8 -35 331 air
+fill -7 -35 329 0 -35 331 air
 fill 20 -35 374 38 -35 374 air
 fill 20 -35 375 23 -35 375 air
 fill 47 -35 402 54 -35 402 air
@@ -3256,6 +3297,7 @@ fill 90 -35 330 119 -35 330 air
 fill 90 -35 331 121 -35 331 air
 fill 116 -35 332 125 -35 332 air
 fill 120 -35 333 127 -35 333 air
+setblock 122 -35 331 air
 fill 123 -35 334 128 -35 334 air
 fill 125 -35 335 129 -35 335 air
 fill 127 -35 336 131 -35 336 air

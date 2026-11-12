@@ -665,3 +665,22 @@ yawp `watcher` (Cuboid -100 -59 376 -30 65 450), `watcherspur` (-72 -41 333
 flags. Region files backed up first: oasis-backup-20261112-watcher/ in the
 volume (r.-1.0 region 5,618,677 bytes, entities 679,936, poi 102,400).
 Ledge view: tp -59.5 -15 386.5 facing -56 -8 420.
+
+The tunnel fix (2026-11-12). adventure/undertunnels/generate.py boxes()
+capped each x run at 32 cells and then skipped the rest of the run, so the
+2026-11-05 build_0 never wrote 1,348 of its cells (894 air, 454 lining,
+seals and backfill): the company cut was rock from x -62 to 0, with gaps in
+the keeper's way and the old pipe. Fixed (a capped run restarts at the next
+cell), and the generator now asserts that its expanded commands write
+exactly the intended cells. Regenerating without the fix reproduced the
+deployed build_0 byte for byte; the fixed build_0 is the full set. Deployed
+only the difference, as cavern:undertunnels/fix_20261112 (solids first,
+then air; none of the cells had been written by any earlier run, none
+overlap the Watcher's Hall). Before running, all 1,348 live cells were
+compared with the 2026-11-05 release: 1,347 unchanged, one the Hoard's own
+door brick at (0,-38,329), opened by the tunnel as designed. Three lava
+cells at (-39,-40,329..330) and (48,-35,388) are sealed by the fix's
+solids. Run with 10 chunks force-loaded, then released (29 standing).
+Checked after: 1,348 / 1,348. A full re-run of build_0 is not needed and
+would reline the Watcher's doorway: never re-run it without
+cavern:watcher after.
