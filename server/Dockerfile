@@ -77,6 +77,8 @@ WORKDIR /server
 COPY --from=downloader /downloads/fabric-server-launch.jar /server/fabric-server-launch.jar
 COPY --from=downloader /downloads/mods/ /server/mods/
 COPY mods/evoke-monitor-1.0.0.jar /server/mods/evoke-monitor-1.0.0.jar
+# Loaded by entrypoint.sh only when EVOKE_API_URL and EVOKE_MONITOR_KEY are set.
+COPY mods-optional/ /server/mods-optional/
 COPY config/ /server/config/
 COPY datapacks/ /server/world-datapacks/
 # The deployment's starting whitelist. Baked in, and seeded into the game dir

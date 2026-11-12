@@ -18,8 +18,31 @@ NPC dialogue is NOT a mod anymore: the `npc_talk` datapack gives every
 character a physical button (press → greeting once, then rotating
 canned lines, all tellraw from functions). Authoring source is
 `adventure/npc_talk/lines.json`; `generate.py` there emits the pack.
-The old `evoke-dialog` mod is retired (the platform-connected variant
-lives on only in the evoke-prosperity repo).
+The old `evoke-dialog` mod is retired; its source is in this repo's
+history (`6d8d7d0`).
+
+## The optional reporter
+
+`evoke-reporter` (built from `reporter/`, single Java file) reports raw
+facts to an EVOKE platform: score changes, region entries, joins and
+leaves. It knows nothing about quests; the platform decides what a fact
+means. What to watch comes from the platform
+(`GET /api/minecraft/monitor-config`), and facts go to
+`POST /api/minecraft/observations`, both with the `X-Monitor-Key` header.
+
+It is off unless a deployment turns it on. `server/entrypoint.sh` puts
+`server/mods-optional/evoke-reporter-1.0.0.jar` on the classpath only
+when both of these are set; otherwise the jar never loads and the server
+talks to no platform:
+
+| Setting | Value |
+|---|---|
+| `EVOKE_API_URL` | the platform's base URL, e.g. `http://host.docker.internal:18000` for a platform on the same machine |
+| `EVOKE_MONITOR_KEY` | the same secret as the platform's `MINECRAFT_MONITOR_KEY` |
+
+It never touches chat or free text; that stays `evoke-monitor`'s job,
+unconditionally. Rebuild after changes: `gradle build` in `reporter/`
+(Java 25), copy the jar into `server/mods-optional/`.
 
 Rebuild after changes: `./gradlew build` in `monitor/` (Java 25,
 Mojang names — 26.1+ ships unobfuscated), copy the jar into

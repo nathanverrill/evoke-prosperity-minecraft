@@ -1,0 +1,33 @@
+# Standalone project -- deliberately NOT part of the local stack
+# (deploy/test-stack). This is an external observer/test client sitting
+# outside it, the same way a second browser or a debugging script would: it
+# attaches to the stack's network (evoke-test_default) to reach Postgres,
+# Redpanda, the API and the Minecraft server by their service names, but
+# nothing in the stack knows this container exists. Bring up/tear down
+# independently:
+#
+#   docker compose -f tools/test-harness/docker-compose.yml up -d --build
+#   docker compose -f tools/test-harness/docker-compose.yml down
+#
+# Requires `make up` (and the `minecraft` profile, for the RCON buttons).
+name: minecraft-test-harness
+
+services:
+  harness:
+    build: .
+    ports:
+      - "8500:8500"
+    networks:
+      - evoke-test_default
+    environment:
+      MINECRAFT_BRIDGE_HOST: ${MINECRAFT_BRIDGE_HOST:-minecraft}
+      MINECRAFT_BRIDGE_RCON_PORT: ${MINECRAFT_BRIDGE_RCON_PORT:-25575}
+      MINECRAFT_BRIDGE_RCON_PASSWORD: ${MC_RCON_PASSWORD:-devsecret123}
+      EVOKE_APP_BASE: http://api:8000
+      EVOKE_DB_URL: postgresql://evoke:devsecret123@postgres:5432/evoke
+      REDPANDA_BROKER: redpanda:29092
+      SESSION_SECRET: ${SESSION_SECRET:-evoke-test-stack-session-secret}
+
+networks:
+  evoke-test_default:
+    external: true

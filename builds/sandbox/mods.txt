@@ -4,5 +4,7 @@ viafabric                     # accepts Java 26.3 connections (Geyser 2.12, newe
 floodgate-fabric              # Bedrock accounts under online-mode
 yawp + forge-config-api-port  # town protection
 evoke-monitor                 # the free-text guard: chat, whispers, signs, books, anvils
+# evoke-reporter is never in the default set: it loads only when
+# EVOKE_API_URL and EVOKE_MONITOR_KEY are set (docs/MODS.md).
 # NO savs-common-economy: no $ economy in this build.
 # Bedrock join (Geyser Standalone + MCXboxBroadcast) is its own container: geyser/

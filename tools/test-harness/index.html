@@ -1,0 +1,411 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Minecraft Integration Test Harness</title>
+<style>
+  :root {
+    color-scheme: dark;
+    --bg: #0f0f1e;
+    --panel: #1a1a2e;
+    --panel-dark: #10101c;
+    --ink: #f1faee;
+    --muted: #8d99ae;
+    --red: #e63946;
+    --blue: #4cc9f0;
+    --gold: #ffd60a;
+    --green: #06d6a0;
+  }
+  * { box-sizing: border-box; }
+  body {
+    font-family: "Courier New", ui-monospace, "SF Mono", monospace;
+    background: var(--bg);
+    color: var(--ink);
+    margin: 0;
+    position: relative;
+  }
+  /* faint CRT scanlines -- decorative only, kept low-opacity so it never fights legibility */
+  body::before {
+    content: "";
+    position: fixed; inset: 0; pointer-events: none; z-index: 999;
+    background: repeating-linear-gradient(180deg, rgba(255,255,255,.025) 0px, transparent 1px, transparent 3px);
+  }
+
+  h1, h2 { margin: 0; text-transform: uppercase; letter-spacing: .06em; }
+
+  select, button, input { font: inherit; }
+  select, input[type=text] {
+    width: 100%; padding: 8px; border: 2px solid #000; background: var(--panel-dark);
+    color: var(--ink); box-sizing: border-box;
+  }
+
+  button {
+    padding: 9px 16px; border: 3px solid #fff; background: #2a3140; color: #fff;
+    cursor: pointer; font-weight: 700; text-transform: uppercase; letter-spacing: .04em;
+    box-shadow: 3px 3px 0 #000;
+    transition: transform .05s, box-shadow .05s;
+  }
+  button:hover { filter: brightness(1.15); }
+  button:active { transform: translate(2px, 2px); box-shadow: 1px 1px 0 #000; }
+  button.danger { background: var(--red); }
+  button.primary { background: var(--green); color: #05261d; }
+  button.gold { background: var(--gold); color: #3a2f00; }
+  button.armed { background: var(--gold); color: #000; animation: blink .5s step-start infinite; }
+  button.menu-btn { display: block; width: 100%; margin: 6px 0; text-align: center; }
+  @keyframes blink { 50% { filter: brightness(1.4); } }
+
+  code {
+    background: var(--panel-dark); padding: 2px 6px; border: 2px solid #000; color: var(--gold);
+    overflow-wrap: anywhere;
+  }
+  .code-big { display: block; font-size: 22px; padding: 10px; margin: 8px 0; text-align: center; font-weight: 700; }
+
+  /* ---------- Top HUD bar ---------- */
+  .topbar {
+    display: flex; align-items: stretch; gap: 14px; flex-wrap: wrap;
+    padding: 16px 20px; background: linear-gradient(180deg, #1a1a2e, #0f0f1e);
+    border-bottom: 4px solid var(--gold);
+  }
+  .brand { display: flex; flex-direction: column; justify-content: center; margin-right: 8px; }
+  .brand h1 { font-size: 19px; color: var(--gold); text-shadow: 2px 2px 0 #000; }
+  .brand .sub { color: var(--muted); font-size: 11px; margin-top: 4px; max-width: 220px; }
+  .led { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 6px; box-shadow: 0 0 6px currentColor; }
+  .led.on { background: var(--green); color: var(--green); }
+  .led.off { background: var(--red); color: var(--red); }
+
+  .hud-panel {
+    background: var(--panel); border: 3px solid #fff; box-shadow: 4px 4px 0 #000;
+    padding: 12px 14px; width: 210px; flex: 0 0 210px;
+  }
+  .hud-panel.wide { width: 300px; flex-basis: 300px; }
+  .hud-panel h2 { font-size: 11px; color: var(--blue); margin-bottom: 8px; }
+
+  /* ---------- Main layout ---------- */
+  .main {
+    display: grid; grid-template-columns: 1fr 340px; gap: 16px;
+    padding: 20px; align-items: start;
+  }
+  .main > div { min-width: 0; }
+  .card {
+    background: var(--panel); border: 3px solid #fff; box-shadow: 4px 4px 0 #000;
+    padding: 16px; margin-bottom: 16px;
+  }
+  .card h2 { font-size: 13px; color: var(--blue); margin-bottom: 12px; }
+
+  .row { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 9px 0; border-bottom: 2px dotted #333; flex-wrap: wrap; }
+  .row:last-child { border-bottom: none; }
+  .row > div:first-child { min-width: 0; flex: 1 1 260px; }
+  .row > div:last-child { flex: 0 0 auto; }
+
+  .badge { font-size: 10px; padding: 2px 8px; border: 2px solid #000; white-space: nowrap; text-transform: uppercase; font-weight: 700; }
+  .badge.kind { background: #2a2f3a; color: var(--muted); }
+  .badge.done { background: var(--green); color: #05261d; }
+  .badge.side { background: var(--gold); color: #3a2f00; }
+
+  .muted { color: var(--muted); font-size: 12px; }
+  .pill { display: inline-block; padding: 3px 10px; font-size: 11px; border: 2px solid #000; text-transform: uppercase; font-weight: 700; }
+  .pill.linked { background: var(--green); color: #05261d; }
+  .pill.unlinked { background: var(--red); color: #fff; }
+
+  .log {
+    max-height: 220px; overflow-y: auto; font-size: 11px; color: var(--green);
+    background: var(--panel-dark); border: 2px solid #000; padding: 8px;
+  }
+  .log div { padding: 2px 0; border-bottom: 1px dotted #222; }
+
+  .placeholder {
+    text-align: center; padding: 40px 20px; color: var(--muted);
+  }
+  .placeholder .big { font-size: 32px; margin-bottom: 10px; }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="brand">
+    <h1>◆ EVOKE ▸ MC TEST CARTRIDGE ◆</h1>
+    <div class="sub">External harness. Talks to the live app/DB/Kafka only — never part of either real stack.</div>
+  </div>
+
+  <div class="hud-panel">
+    <h2>Player Select</h2>
+    <select id="userSelect"></select>
+    <div class="muted" id="userEmail" style="margin-top:6px;"></div>
+  </div>
+
+  <div class="hud-panel">
+    <h2>Server to Join</h2>
+    <div id="connectInfo" class="muted">loading…</div>
+  </div>
+
+  <div class="hud-panel wide">
+    <h2><span id="linkLed" class="led off"></span>Account Link <span id="linkPill" class="pill unlinked" style="margin-left:6px;">checking…</span></h2>
+    <div id="linkArea"></div>
+  </div>
+</div>
+
+<div class="main">
+  <div>
+    <div class="card">
+      <h2>Quest Progress</h2>
+      <div id="questList" class="muted">loading…</div>
+    </div>
+  </div>
+
+  <div>
+    <div class="card">
+      <h2>Activity</h2>
+      <div id="log" class="log"></div>
+    </div>
+
+    <div class="card">
+      <h2>Kafka Event Stream <span class="muted" style="text-transform:none;">(evoke-events + minecraft-events)</span></h2>
+      <div id="kafkaEvents" class="log"></div>
+    </div>
+  </div>
+</div>
+
+<script>
+let currentUser = null;
+let quests = [];
+let pollTimer = null;
+let lastLinkSignature = null;
+
+function log(msg) {
+  const el = document.getElementById('log');
+  const line = document.createElement('div');
+  line.textContent = `[${new Date().toLocaleTimeString()}] ${msg}`;
+  el.prepend(line);
+}
+
+async function api(path, opts) {
+  const r = await fetch(path, opts);
+  let body;
+  try { body = await r.json(); } catch (e) { body = null; }
+  if (!r.ok) throw new Error((body && (body.detail || JSON.stringify(body))) || r.statusText);
+  return body;
+}
+
+async function loadUsers() {
+  const users = await api('/api/users');
+  const sel = document.getElementById('userSelect');
+  sel.innerHTML = users.map(u => `<option value="${u.id}">${u.display_name}</option>`).join('');
+  sel.onchange = onUserChange;
+  if (users.length) {
+    currentUser = users[0];
+    sel.value = users[0].id;
+    document.getElementById('userEmail').textContent = users[0].email || '';
+  }
+}
+
+function onUserChange() {
+  const sel = document.getElementById('userSelect');
+  const id = sel.value;
+  api('/api/users').then(users => {
+    currentUser = users.find(u => u.id === id);
+    document.getElementById('userEmail').textContent = currentUser ? (currentUser.email || '') : '';
+    lastLinkSignature = null; // force a redraw of the link panel for the new player
+    refreshStatus();
+  });
+}
+
+async function loadConnectInfo() {
+  try {
+    const info = await api('/api/connect-info');
+    document.getElementById('connectInfo').innerHTML =
+      `Java: <code>${info.java_address}</code><br>Bedrock: <code>${info.bedrock_address}</code>`;
+  } catch (e) {
+    document.getElementById('connectInfo').textContent = 'Could not reach the app — is it running?';
+  }
+}
+
+async function loadQuests() {
+  try {
+    const data = await api('/api/quests');
+    quests = data.quests || [];
+  } catch (e) {
+    log('Failed to load quests: ' + e.message);
+  }
+}
+
+// Read-only -- quest completion is only ever driven by real in-game
+// activity (evoke-minecraft-bridge's RCON scoreboard polling) or a
+// learner's own self-report through the real app. This harness never
+// marks a quest complete itself.
+function renderQuests(status) {
+  const el = document.getElementById('questList');
+  if (!status.link.linked) {
+    el.innerHTML = '<div class="placeholder"><div class="big">🔌</div>Link a player above to see quest progress.</div>';
+    return;
+  }
+  if (!quests.length) { el.textContent = 'No quests found.'; return; }
+  const completions = status.completions;
+  el.innerHTML = quests.map(q => {
+    const done = completions[q.id];
+    return `<div class="row">
+      <div>
+        <div><strong>${q.title}</strong> <span class="badge ${q.kind === 'side_quest' ? 'side' : 'kind'}">${q.kind}</span></div>
+        <div class="muted">${q.description || ''}</div>
+        ${done ? `<div class="muted">completed ${new Date(done).toLocaleString()}</div>` : ''}
+      </div>
+      <div>
+        ${done ? `<span class="badge done">★ complete</span>` : `<span class="muted">—</span>`}
+      </div>
+    </div>`;
+  }).join('');
+}
+
+// Two-click confirm for destructive actions (Restart, Unlink) -- no native
+// confirm() dialog, which blocks browser automation and is an easy
+// mis-click otherwise. First click arms the button for 4s; a second click
+// within that window fires the action.
+function armTwoClick(btn, armedLabel, action) {
+  const original = btn.textContent;
+  let armed = false;
+  btn.onclick = async () => {
+    if (!armed) {
+      armed = true;
+      btn.textContent = armedLabel;
+      btn.classList.add('armed');
+      setTimeout(() => { armed = false; btn.textContent = original; btn.classList.remove('armed'); }, 8000);
+      return;
+    }
+    armed = false;
+    btn.textContent = original;
+    btn.classList.remove('armed');
+    await action();
+  };
+}
+
+function renderLinkArea(status) {
+  const pill = document.getElementById('linkPill');
+  const led = document.getElementById('linkLed');
+  const area = document.getElementById('linkArea');
+
+  // Skip rebuilding the DOM if nothing about the link state actually
+  // changed since the last render -- refreshStatus polls every 5s, and
+  // rebuilding mid-confirm would clobber an armed Restart/Unlink button.
+  const sig = JSON.stringify(status.link) + JSON.stringify(status.pending_link);
+  if (sig === lastLinkSignature) return;
+  lastLinkSignature = sig;
+
+  if (status.link.linked) {
+    pill.textContent = `linked: ${status.link.username}`;
+    pill.className = 'pill linked';
+    led.className = 'led on';
+    area.innerHTML = `
+      <div class="muted" style="margin-bottom:8px;">Linked Player: <strong>${status.link.username}</strong></div>
+      <button class="primary menu-btn" id="teleportBtn">🧭 Teleport to Spawn</button>
+      <button class="danger menu-btn" id="restartBtn">⏻ Restart Player</button>
+      <button class="gold menu-btn" id="unlinkBtn">⛓ Unlink Player</button>
+    `;
+    document.getElementById('teleportBtn').onclick = async () => {
+      try {
+        const res = await api(`/api/teleport-spawn/${currentUser.id}`, {method: 'POST'});
+        log(`Teleported ${res.username} to spawn`);
+      } catch (e) {
+        log('Teleport failed: ' + e.message);
+      }
+    };
+    armTwoClick(document.getElementById('restartBtn'), '⚠ CONFIRM RESTART', async () => {
+      await api(`/api/restart/${currentUser.id}`, {method: 'POST'});
+      log(`Restarted ${currentUser.display_name}: cleared EVOKE progress + in-game state (still linked)`);
+      lastLinkSignature = null;
+      refreshStatus();
+    });
+    armTwoClick(document.getElementById('unlinkBtn'), '⚠ CONFIRM UNLINK', async () => {
+      await api(`/api/unlink/${currentUser.id}`, {method: 'POST'});
+      log(`Unlinked ${currentUser.display_name}'s Minecraft account`);
+      lastLinkSignature = null;
+      refreshStatus();
+    });
+    return;
+  }
+
+  pill.textContent = 'not linked';
+  pill.className = 'pill unlinked';
+  led.className = 'led off';
+
+  if (status.pending_link && status.pending_link.pending) {
+    area.innerHTML = `
+      <div class="muted">Step 2 of 2 — in-game match found: <strong>${status.pending_link.minecraft_username}</strong></div>
+      <button class="primary menu-btn" id="acceptBtn">Accept</button>
+      <button class="danger menu-btn" id="denyBtn">Deny</button>`;
+    document.getElementById('acceptBtn').onclick = () => confirmLink(true);
+    document.getElementById('denyBtn').onclick = () => confirmLink(false);
+  } else {
+    area.innerHTML = `
+      <div class="muted" style="margin-bottom:8px;">Step 1 of 2 — link this player's Minecraft account.</div>
+      <button class="primary menu-btn" id="getCodeBtn">Get Link Code</button>
+      <div id="codeArea"></div>`;
+    document.getElementById('getCodeBtn').onclick = getLinkCode;
+  }
+}
+
+async function getLinkCode() {
+  if (!currentUser) return;
+  try {
+    const res = await api(`/api/link-code/${currentUser.id}`, {method: 'POST'});
+    document.getElementById('codeArea').innerHTML =
+      `<code class="code-big">${res.command}</code><div class="muted">Type this in-game as ${currentUser.display_name}. Expires in ${res.expires_in_s}s.</div>`;
+    log(`Minted link code ${res.code} for ${currentUser.display_name}`);
+  } catch (e) {
+    log('Failed to get link code: ' + e.message);
+  }
+}
+
+async function confirmLink(accept) {
+  if (!currentUser) return;
+  try {
+    const res = await api(`/api/link-confirm/${currentUser.id}`, {
+      method: 'POST',
+      headers: {'Content-Type': 'application/json'},
+      body: JSON.stringify({accept})
+    });
+    log(`Link ${res.status} for ${currentUser.display_name}`);
+    lastLinkSignature = null;
+    refreshStatus();
+  } catch (e) {
+    log('Confirm failed: ' + e.message);
+  }
+}
+
+async function refreshStatus() {
+  if (!currentUser) return;
+  try {
+    const status = await api(`/api/status/${currentUser.id}`);
+    renderLinkArea(status);
+    renderQuests(status);
+  } catch (e) {
+    log('Status refresh failed: ' + e.message);
+  }
+}
+
+async function refreshKafkaEvents() {
+  try {
+    const events = await api('/api/kafka-events');
+    const el = document.getElementById('kafkaEvents');
+    if (!events.length) { el.innerHTML = '<div class="muted">no events observed yet</div>'; return; }
+    el.innerHTML = events.map(e => {
+      const d = e.data || {};
+      const fmt = v => (v !== null && typeof v === 'object') ? JSON.stringify(v) : v;
+      const bits = Object.entries(d).map(([k, v]) => `${k}=${fmt(v)}`).join(' ');
+      return `<div><strong>${e.event_type}</strong> <span class="muted">[${e.topic}]</span> ${bits}</div>`;
+    }).join('');
+  } catch (e) {
+    // Kafka consumer may still be connecting on a fresh container start; quiet-retry.
+  }
+}
+
+(async function init() {
+  await loadUsers();
+  await loadConnectInfo();
+  await loadQuests();
+  await refreshStatus();
+  await refreshKafkaEvents();
+  pollTimer = setInterval(refreshStatus, 5000);
+  setInterval(refreshKafkaEvents, 3000);
+})();
+</script>
+</body>
+</html>

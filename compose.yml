@@ -1,0 +1,47 @@
+# The Basin server on one machine: EULA=true docker compose up -d --build
+# Java at localhost:25565, RCON on 127.0.0.1:25575 only. Docker is the only
+# dependency. The profile is builds/<BUILD>/build.env (sandbox by default).
+#
+# World: on a fresh clone the volume is empty and the server generates a
+# vanilla world named oasis. To run the real Basin, put a COPY of an oasis
+# release in the volume (server stopped; docs/WORLD.md) -- never the live
+# world. WORLD_DATA can be a volume name (default) or a host path.
+#
+# Running it anywhere else is done outside this repo.
+name: basin
+
+services:
+  minecraft:
+    build:
+      context: server
+    env_file:
+      - builds/${BUILD:-sandbox}/build.env
+    environment:
+      # Mojang's EULA (https://aka.ms/MinecraftEULA): whoever runs the server
+      # accepts it, by starting it with EULA=true. Unset, the server stops.
+      EULA: ${EULA:-false}
+      RCON_PASSWORD: ${RCON_PASSWORD:-devsecret123}
+      # build.env asks for Mojang sign-in (production pairing). Locally any
+      # account works with it on; set ONLINE_MODE=false for headless test
+      # clients.
+      ONLINE_MODE: ${ONLINE_MODE:-true}
+      JAVA_MAX_MEMORY: ${JAVA_MAX_MEMORY:-3G}
+      # The platform this world reports to, if any. Both unset (the default):
+      # evoke-reporter is not loaded and the server talks to no platform.
+      # A platform on this machine is http://host.docker.internal:<its port>.
+      EVOKE_API_URL: ${EVOKE_API_URL:-}
+      EVOKE_MONITOR_KEY: ${EVOKE_MONITOR_KEY:-}
+    ports:
+      - "${JAVA_PORT:-25565}:25565"
+      - "127.0.0.1:${RCON_PORT:-25575}:25575"
+    volumes:
+      - ${WORLD_DATA:-basin-world}:/server/world-data
+    healthcheck:
+      test: ["CMD-SHELL", "bash -c 'echo > /dev/tcp/127.0.0.1/25575' || exit 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+      start_period: 120s
+
+volumes:
+  basin-world:

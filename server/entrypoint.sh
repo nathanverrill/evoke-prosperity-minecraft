@@ -127,4 +127,13 @@ sed \
   -e "s|__PAUSE_WHEN_EMPTY_SECONDS__|${PAUSE_WHEN_EMPTY_SECONDS:-60}|g" \
   /server/server.properties.template > server.properties
 
-exec java -Xmx${JAVA_MAX_MEMORY:-4G} -jar /server/fabric-server-launch.jar nogui
+# evoke-reporter loads only when it has somewhere to report to. Without both
+# settings the jar is never on the classpath, so the server makes no network
+# connection to any platform.
+EXTRA_MODS=()
+if [ -n "${EVOKE_API_URL:-}" ] && [ -n "${EVOKE_MONITOR_KEY:-}" ]; then
+  EXTRA_MODS=(-Dfabric.addMods=/server/mods-optional/evoke-reporter-1.0.0.jar)
+  echo "evoke-reporter on: reporting to ${EVOKE_API_URL}"
+fi
+
+exec java -Xmx${JAVA_MAX_MEMORY:-4G} "${EXTRA_MODS[@]}" -jar /server/fabric-server-launch.jar nogui

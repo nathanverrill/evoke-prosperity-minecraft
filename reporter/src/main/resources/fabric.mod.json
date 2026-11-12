@@ -1,0 +1,19 @@
+{
+	"schemaVersion": 1,
+	"id": "evoke-reporter",
+	"version": "${version}",
+	"name": "EVOKE Reporter",
+	"description": "Reports raw facts about the world to the EVOKE platform -- scores, regions and joins. Knows nothing about quests: the platform decides what facts mean. Inert unless EVOKE_API_URL and EVOKE_MONITOR_KEY are both set.",
+	"authors": ["Nathan Verrill, EVOKE Network"],
+	"contact": {},
+	"license": "MIT",
+	"environment": "server",
+	"entrypoints": {
+		"main": ["com.evoke.reporter.EvokeReporter"]
+	},
+	"depends": {
+		"fabricloader": ">=0.16.0",
+		"minecraft": ">=26.1",
+		"fabric-api": "*"
+	}
+}
