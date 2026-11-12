@@ -646,3 +646,22 @@ files, last write wins: 889,450 cells, 0 differ. Protected: yawp `aquarium`
 (Cuboid -5 -59 410 95 8 505), the same five flags. The tunnels are still not
 protected. Region files backed up first: oasis-backup-20261105-underground2b/
 in the volume (r.-1.0 5,468,495 bytes; r.0.0 5,954,862 bytes).
+
+The Watcher's Hall (2026-11-12): a statue cavern off the company cut
+(adventure/watcher; hall x -93..-37, z 384..444, floor y -40, roof y 11;
+spur from (-71..-69,-39,332) to the door at x -66..-64, z 383). Briefed by
+the vermette and fraser agents (BRIEF_vermette.md, BRIEF_fraser.md,
+reconciled in BRIEF.md), built by synn0 with pearl's skills for the
+statue, fixed by world-check. A 38-tall bust with a chainmail cap of iron
+discs and trapdoor tokens, a rosette and a 58-strand chain fringe; four
+glass-capped shafts at y 64 light only her; 107 hidden light blocks keep
+light 4..8 on all 841 route cells. Run: cavern:watcher/build_0, build_1
+(3,346 commands) with 32 chunks force-loaded (none already held,
+-96 320 -33 447), then released; back to the 29 standing. Must run after
+cavern:undertunnels (a tunnel re-run relines and closes its doorway).
+Checked: 300 cells sampled from the 172,528 written, 0 differ. Protected:
+yawp `watcher` (Cuboid -100 -59 376 -30 65 450), `watcherspur` (-72 -41 333
+-68 -35 340), `watcherspur2` (-72 -41 341 -60 -35 375); the same five
+flags. Region files backed up first: oasis-backup-20261112-watcher/ in the
+volume (r.-1.0 region 5,618,677 bytes, entities 679,936, poi 102,400).
+Ledge view: tp -59.5 -15 386.5 facing -56 -8 420.

@@ -345,6 +345,20 @@ rock ribs, fish and glow squid beyond, terraces round a gold shrine over a
 spring. Its door is in the north wall at `(45,-38,410)`. Protected as yawp
 `aquarium`.
 
+**The Watcher's Hall (2026-11-12).** A 52-block spur leaves the company cut's
+side wall at `(-71..-69, -39, 332)` and curves to **the Watcher's Hall**
+`(-93..-37, z 384..444)`, a stepped cavern in bands of pale sandstone, red
+sandstone and brown terracotta. In the middle stands one bust, 38 tall, on
+a blackstone plinth in a dry sunk basin. She wears an egg-shaped chainmail cap
+of iron with a round rosette and a fringe of chain at the shoulders, and she
+faces the Hoard and its reservoir. Four glass-capped shafts from the badlands
+light only her; a thin thread of hidden light marks the route. The spur's
+last stretch is dressed sandstone with six empty cup niches and a dry
+cauldron. A stair inside the entry wall climbs to a ledge at y -15
+`(-75..-51, z 384..386)`, level with her face. No signs, no text. Protected
+as yawp `watcher`, `watcherspur`, `watcherspur2`; brief and generator in
+`adventure/watcher/`.
+
 ## Traversal (sandbox)
 
 The original CB teleports are replaced by free `transit` pads: Halyard
