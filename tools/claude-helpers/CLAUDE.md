@@ -52,7 +52,7 @@ reference, superseded by the ones above.
    new `cavern:buildNN`, verify with `execute if block ...` and a check
    script. `docker cp` packs into BOTH `/server/world-datapacks/<pack>`
    (synced on boot) and `/server/world-data/oasis/datapacks/<pack>`.
-2. Tar the packs plus a command file, `gcloud compute scp` to the VM,
+2. Tar the packs plus a command file, copy them to the live host (how: the deploy repo),
    `docker cp` them into `evoke-mc-sandbox` (both paths), `chown -R
    minecraft`, run the command file with `runcmds.py` on the VM against
    `127.0.0.1:25576`. No restart needed.

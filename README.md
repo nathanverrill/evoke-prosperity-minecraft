@@ -7,6 +7,21 @@ tools. Extracted from the `evoke-prosperity` repo (commit 9b82c23) to
 stand alone — nothing here depends on, or talks to, anything outside
 Minecraft.
 
+## Run it
+
+```sh
+EULA=true docker compose up -d --build   # Java at localhost:25565, RCON on 127.0.0.1:25575
+docker compose logs -f minecraft
+```
+
+`EULA=true` is you accepting Mojang's EULA; without it the server stops.
+Docker is the only dependency. A fresh clone generates a vanilla world
+named `oasis`; for the real Basin, put a copy of an `oasis` release in the
+volume first (`docs/LIVE_WORLD.md`, "The world is the release"). `BUILD`
+picks the profile in `builds/` (default `sandbox`), `WORLD_DATA` the
+world's volume or host path. Where the live server runs is kept with the
+deployment, not here.
+
 The current goal is the **exploration sandbox**: the built world as a
 chat-disabled, free-build survival server with no minigames — see
 [docs/EXPLORATION_SANDBOX.md](docs/EXPLORATION_SANDBOX.md).
