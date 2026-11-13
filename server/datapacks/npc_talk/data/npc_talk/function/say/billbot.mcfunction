@@ -1,6 +1,6 @@
 scoreboard players add @s talked_billbot 1
 execute if entity @s[tag=!story_bb] run return run function story:activate
-execute if entity @s[tag=!story_measure] if items entity @s container.* minecraft:clock[minecraft:custom_data~{measure:1b}] run return run function story:measure_return
+execute if entity @s[tag=!story_measure] if predicate story:carries_measure run return run function story:measure_return
 scoreboard players add @s rot_billbot 1
 scoreboard players operation @s rot_billbot %= #n rot_billbot
 execute if score @s rot_billbot matches 0 run tellraw @s ["", {"text": "Bi11bot: ", "color": "gold", "bold": true}, {"text": "Adrian's study is up the stairs. Go and look.", "color": "white"}]

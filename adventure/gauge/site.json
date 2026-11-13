@@ -1,0 +1,2858 @@
+{
+"source": "/private/tmp/claude-501/-Users-nathanverrill-evoke-prosperity-minecraft/1dada193-6480-4656-ba83-1ab1b98a2b7f/scratchpad/r13/oasis/dimensions/minecraft/overworld/region",
+"note": "surface top (y, block), x -50..-20, z 90..112",
+"top": {
+"-50,90": [
+75,
+"white_terracotta"
+],
+"-50,91": [
+75,
+"terracotta"
+],
+"-50,92": [
+66,
+"soul_soil"
+],
+"-50,93": [
+66,
+"soul_soil"
+],
+"-50,94": [
+66,
+"soul_soil"
+],
+"-50,95": [
+65,
+"soul_soil"
+],
+"-50,96": [
+68,
+"soul_soil"
+],
+"-50,97": [
+70,
+"soul_soil"
+],
+"-50,98": [
+68,
+"soul_soil"
+],
+"-50,99": [
+67,
+"soul_soil"
+],
+"-50,100": [
+65,
+"terracotta"
+],
+"-50,101": [
+73,
+"mossy_stone_brick_stairs"
+],
+"-50,102": [
+74,
+"stone_bricks"
+],
+"-50,103": [
+76,
+"mossy_stone_brick_stairs"
+],
+"-50,104": [
+76,
+"mossy_stone_brick_stairs"
+],
+"-50,105": [
+74,
+"stone_bricks"
+],
+"-50,106": [
+73,
+"mossy_stone_brick_stairs"
+],
+"-50,107": [
+64,
+"soul_soil"
+],
+"-50,108": [
+65,
+"terracotta"
+],
+"-50,109": [
+65,
+"soul_soil"
+],
+"-50,110": [
+65,
+"cracked_stone_bricks"
+],
+"-50,111": [
+65,
+"soul_soil"
+],
+"-50,112": [
+65,
+"soul_soil"
+],
+"-49,90": [
+75,
+"terracotta"
+],
+"-49,91": [
+75,
+"terracotta"
+],
+"-49,92": [
+75,
+"terracotta"
+],
+"-49,93": [
+67,
+"soul_soil"
+],
+"-49,94": [
+66,
+"soul_soil"
+],
+"-49,95": [
+65,
+"soul_soil"
+],
+"-49,96": [
+70,
+"soul_soil"
+],
+"-49,97": [
+70,
+"soul_soil"
+],
+"-49,98": [
+71,
+"soul_soil"
+],
+"-49,99": [
+68,
+"soul_soil"
+],
+"-49,100": [
+68,
+"soul_soil"
+],
+"-49,101": [
+73,
+"mossy_stone_brick_stairs"
+],
+"-49,102": [
+73,
+"stone_bricks"
+],
+"-49,103": [
+74,
+"stone_bricks"
+],
+"-49,104": [
+74,
+"stone_bricks"
+],
+"-49,105": [
+73,
+"stone_bricks"
+],
+"-49,106": [
+73,
+"mossy_stone_brick_stairs"
+],
+"-49,107": [
+67,
+"terracotta"
+],
+"-49,108": [
+67,
+"terracotta"
+],
+"-49,109": [
+66,
+"soul_soil"
+],
+"-49,110": [
+65,
+"soul_soil"
+],
+"-49,111": [
+65,
+"soul_soil"
+],
+"-49,112": [
+65,
+"soul_soil"
+],
+"-48,90": [
+75,
+"terracotta"
+],
+"-48,91": [
+75,
+"terracotta"
+],
+"-48,92": [
+75,
+"white_terracotta"
+],
+"-48,93": [
+68,
+"soul_soil"
+],
+"-48,94": [
+66,
+"soul_soil"
+],
+"-48,95": [
+67,
+"soul_soil"
+],
+"-48,96": [
+66,
+"soul_soil"
+],
+"-48,97": [
+66,
+"soul_soil"
+],
+"-48,98": [
+71,
+"soul_soil"
+],
+"-48,99": [
+70,
+"soul_soil"
+],
+"-48,100": [
+71,
+"soul_soil"
+],
+"-48,101": [
+73,
+"mossy_stone_brick_stairs"
+],
+"-48,102": [
+73,
+"mossy_stone_brick_stairs"
+],
+"-48,103": [
+73,
+"mossy_stone_brick_stairs"
+],
+"-48,104": [
+73,
+"mossy_stone_brick_stairs"
+],
+"-48,105": [
+73,
+"mossy_stone_brick_stairs"
+],
+"-48,106": [
+73,
+"mossy_stone_brick_stairs"
+],
+"-48,107": [
+67,
+"terracotta"
+],
+"-48,108": [
+67,
+"soul_soil"
+],
+"-48,109": [
+67,
+"soul_soil"
+],
+"-48,110": [
+66,
+"soul_soil"
+],
+"-48,111": [
+65,
+"soul_soil"
+],
+"-48,112": [
+65,
+"soul_soil"
+],
+"-47,90": [
+73,
+"water"
+],
+"-47,91": [
+75,
+"white_terracotta"
+],
+"-47,92": [
+75,
+"white_terracotta"
+],
+"-47,93": [
+77,
+"brown_terracotta"
+],
+"-47,94": [
+68,
+"soul_soil"
+],
+"-47,95": [
+68,
+"soul_soil"
+],
+"-47,96": [
+67,
+"soul_soil"
+],
+"-47,97": [
+66,
+"terracotta"
+],
+"-47,98": [
+66,
+"terracotta"
+],
+"-47,99": [
+70,
+"soul_soil"
+],
+"-47,100": [
+71,
+"soul_soil"
+],
+"-47,101": [
+70,
+"soul_soil"
+],
+"-47,102": [
+66,
+"terracotta"
+],
+"-47,103": [
+68,
+"soul_soil"
+],
+"-47,104": [
+65,
+"terracotta"
+],
+"-47,105": [
+67,
+"soul_soil"
+],
+"-47,106": [
+67,
+"soul_soil"
+],
+"-47,107": [
+67,
+"soul_soil"
+],
+"-47,108": [
+67,
+"soul_soil"
+],
+"-47,109": [
+67,
+"soul_soil"
+],
+"-47,110": [
+66,
+"soul_soil"
+],
+"-47,111": [
+65,
+"soul_soil"
+],
+"-47,112": [
+65,
+"soul_soil"
+],
+"-46,90": [
+74,
+"water"
+],
+"-46,91": [
+75,
+"water"
+],
+"-46,92": [
+75,
+"white_terracotta"
+],
+"-46,93": [
+77,
+"brown_terracotta"
+],
+"-46,94": [
+78,
+"orange_terracotta"
+],
+"-46,95": [
+68,
+"soul_soil"
+],
+"-46,96": [
+68,
+"soul_soil"
+],
+"-46,97": [
+66,
+"terracotta"
+],
+"-46,98": [
+67,
+"terracotta"
+],
+"-46,99": [
+71,
+"soul_soil"
+],
+"-46,100": [
+71,
+"soul_soil"
+],
+"-46,101": [
+71,
+"soul_soil"
+],
+"-46,102": [
+68,
+"soul_soil"
+],
+"-46,103": [
+68,
+"soul_soil"
+],
+"-46,104": [
+69,
+"soul_soil"
+],
+"-46,105": [
+67,
+"soul_soil"
+],
+"-46,106": [
+67,
+"soul_soil"
+],
+"-46,107": [
+67,
+"soul_soil"
+],
+"-46,108": [
+67,
+"soul_soil"
+],
+"-46,109": [
+67,
+"soul_soil"
+],
+"-46,110": [
+67,
+"soul_soil"
+],
+"-46,111": [
+66,
+"soul_soil"
+],
+"-46,112": [
+65,
+"soul_soil"
+],
+"-45,90": [
+75,
+"water"
+],
+"-45,91": [
+75,
+"water"
+],
+"-45,92": [
+74,
+"mycelium"
+],
+"-45,93": [
+76,
+"terracotta"
+],
+"-45,94": [
+78,
+"orange_terracotta"
+],
+"-45,95": [
+78,
+"orange_terracotta"
+],
+"-45,96": [
+69,
+"soul_soil"
+],
+"-45,97": [
+67,
+"terracotta"
+],
+"-45,98": [
+66,
+"terracotta"
+],
+"-45,99": [
+70,
+"soul_soil"
+],
+"-45,100": [
+71,
+"soul_soil"
+],
+"-45,101": [
+71,
+"soul_soil"
+],
+"-45,102": [
+70,
+"soul_soil"
+],
+"-45,103": [
+68,
+"soul_soil"
+],
+"-45,104": [
+69,
+"soul_soil"
+],
+"-45,105": [
+67,
+"soul_soil"
+],
+"-45,106": [
+67,
+"soul_soil"
+],
+"-45,107": [
+67,
+"soul_soil"
+],
+"-45,108": [
+67,
+"soul_soil"
+],
+"-45,109": [
+67,
+"soul_soil"
+],
+"-45,110": [
+67,
+"soul_soil"
+],
+"-45,111": [
+66,
+"soul_soil"
+],
+"-45,112": [
+65,
+"soul_soil"
+],
+"-44,90": [
+76,
+"water"
+],
+"-44,91": [
+77,
+"terracotta"
+],
+"-44,92": [
+77,
+"terracotta"
+],
+"-44,93": [
+76,
+"terracotta"
+],
+"-44,94": [
+78,
+"orange_terracotta"
+],
+"-44,95": [
+78,
+"orange_terracotta"
+],
+"-44,96": [
+69,
+"soul_soil"
+],
+"-44,97": [
+70,
+"soul_soil"
+],
+"-44,98": [
+67,
+"terracotta"
+],
+"-44,99": [
+70,
+"soul_soil"
+],
+"-44,100": [
+70,
+"soul_soil"
+],
+"-44,101": [
+78,
+"orange_terracotta"
+],
+"-44,102": [
+78,
+"orange_terracotta"
+],
+"-44,103": [
+70,
+"soul_soil"
+],
+"-44,104": [
+70,
+"soul_soil"
+],
+"-44,105": [
+69,
+"soul_soil"
+],
+"-44,106": [
+67,
+"soul_soil"
+],
+"-44,107": [
+67,
+"soul_soil"
+],
+"-44,108": [
+67,
+"soul_soil"
+],
+"-44,109": [
+67,
+"soul_soil"
+],
+"-44,110": [
+67,
+"soul_soil"
+],
+"-44,111": [
+66,
+"soul_soil"
+],
+"-44,112": [
+65,
+"soul_soil"
+],
+"-43,90": [
+78,
+"terracotta"
+],
+"-43,91": [
+77,
+"terracotta"
+],
+"-43,92": [
+77,
+"terracotta"
+],
+"-43,93": [
+78,
+"terracotta"
+],
+"-43,94": [
+79,
+"light_gray_terracotta"
+],
+"-43,95": [
+79,
+"light_gray_terracotta"
+],
+"-43,96": [
+79,
+"light_gray_terracotta"
+],
+"-43,97": [
+71,
+"soul_soil"
+],
+"-43,98": [
+68,
+"soul_soil"
+],
+"-43,99": [
+70,
+"soul_soil"
+],
+"-43,100": [
+70,
+"soul_soil"
+],
+"-43,101": [
+78,
+"orange_terracotta"
+],
+"-43,102": [
+78,
+"orange_terracotta"
+],
+"-43,103": [
+78,
+"orange_terracotta"
+],
+"-43,104": [
+78,
+"orange_terracotta"
+],
+"-43,105": [
+77,
+"brown_terracotta"
+],
+"-43,106": [
+67,
+"soul_soil"
+],
+"-43,107": [
+67,
+"soul_soil"
+],
+"-43,108": [
+67,
+"soul_soil"
+],
+"-43,109": [
+67,
+"soul_soil"
+],
+"-43,110": [
+67,
+"soul_soil"
+],
+"-43,111": [
+66,
+"soul_soil"
+],
+"-43,112": [
+65,
+"soul_soil"
+],
+"-42,90": [
+79,
+"light_gray_terracotta"
+],
+"-42,91": [
+79,
+"light_gray_terracotta"
+],
+"-42,92": [
+79,
+"light_gray_terracotta"
+],
+"-42,93": [
+80,
+"red_terracotta"
+],
+"-42,94": [
+80,
+"red_terracotta"
+],
+"-42,95": [
+80,
+"red_terracotta"
+],
+"-42,96": [
+79,
+"light_gray_terracotta"
+],
+"-42,97": [
+69,
+"soul_soil"
+],
+"-42,98": [
+69,
+"soul_soil"
+],
+"-42,99": [
+78,
+"orange_terracotta"
+],
+"-42,100": [
+78,
+"orange_terracotta"
+],
+"-42,101": [
+78,
+"orange_terracotta"
+],
+"-42,102": [
+78,
+"orange_terracotta"
+],
+"-42,103": [
+78,
+"orange_terracotta"
+],
+"-42,104": [
+78,
+"orange_terracotta"
+],
+"-42,105": [
+77,
+"brown_terracotta"
+],
+"-42,106": [
+77,
+"brown_terracotta"
+],
+"-42,107": [
+67,
+"soul_soil"
+],
+"-42,108": [
+67,
+"soul_soil"
+],
+"-42,109": [
+69,
+"mycelium"
+],
+"-42,110": [
+69,
+"terracotta"
+],
+"-42,111": [
+68,
+"soul_soil"
+],
+"-42,112": [
+69,
+"soul_soil"
+],
+"-41,90": [
+80,
+"red_terracotta"
+],
+"-41,91": [
+80,
+"red_terracotta"
+],
+"-41,92": [
+80,
+"red_terracotta"
+],
+"-41,93": [
+81,
+"red_terracotta"
+],
+"-41,94": [
+81,
+"red_terracotta"
+],
+"-41,95": [
+81,
+"red_terracotta"
+],
+"-41,96": [
+80,
+"red_terracotta"
+],
+"-41,97": [
+80,
+"red_terracotta"
+],
+"-41,98": [
+70,
+"soul_soil"
+],
+"-41,99": [
+78,
+"terracotta"
+],
+"-41,100": [
+78,
+"orange_terracotta"
+],
+"-41,101": [
+77,
+"brown_terracotta"
+],
+"-41,102": [
+75,
+"mycelium"
+],
+"-41,103": [
+77,
+"brown_terracotta"
+],
+"-41,104": [
+77,
+"brown_terracotta"
+],
+"-41,105": [
+77,
+"brown_terracotta"
+],
+"-41,106": [
+77,
+"brown_terracotta"
+],
+"-41,107": [
+78,
+"orange_terracotta"
+],
+"-41,108": [
+78,
+"orange_terracotta"
+],
+"-41,109": [
+70,
+"mycelium"
+],
+"-41,110": [
+71,
+"soul_soil"
+],
+"-41,111": [
+70,
+"terracotta"
+],
+"-41,112": [
+70,
+"soul_soil"
+],
+"-40,90": [
+82,
+"terracotta"
+],
+"-40,91": [
+82,
+"terracotta"
+],
+"-40,92": [
+81,
+"terracotta"
+],
+"-40,93": [
+82,
+"terracotta"
+],
+"-40,94": [
+82,
+"terracotta"
+],
+"-40,95": [
+82,
+"terracotta"
+],
+"-40,96": [
+81,
+"red_terracotta"
+],
+"-40,97": [
+80,
+"red_terracotta"
+],
+"-40,98": [
+79,
+"light_gray_terracotta"
+],
+"-40,99": [
+79,
+"light_gray_terracotta"
+],
+"-40,100": [
+78,
+"orange_terracotta"
+],
+"-40,101": [
+76,
+"terracotta"
+],
+"-40,102": [
+76,
+"terracotta"
+],
+"-40,103": [
+76,
+"terracotta"
+],
+"-40,104": [
+76,
+"terracotta"
+],
+"-40,105": [
+75,
+"soul_soil"
+],
+"-40,106": [
+77,
+"brown_terracotta"
+],
+"-40,107": [
+78,
+"orange_terracotta"
+],
+"-40,108": [
+78,
+"orange_terracotta"
+],
+"-40,109": [
+78,
+"orange_terracotta"
+],
+"-40,110": [
+78,
+"orange_terracotta"
+],
+"-40,111": [
+78,
+"orange_terracotta"
+],
+"-40,112": [
+78,
+"orange_terracotta"
+],
+"-39,90": [
+84,
+"terracotta"
+],
+"-39,91": [
+83,
+"terracotta"
+],
+"-39,92": [
+83,
+"terracotta"
+],
+"-39,93": [
+84,
+"terracotta"
+],
+"-39,94": [
+83,
+"terracotta"
+],
+"-39,95": [
+83,
+"terracotta"
+],
+"-39,96": [
+82,
+"terracotta"
+],
+"-39,97": [
+80,
+"red_terracotta"
+],
+"-39,98": [
+80,
+"red_terracotta"
+],
+"-39,99": [
+79,
+"light_gray_terracotta"
+],
+"-39,100": [
+77,
+"terracotta"
+],
+"-39,101": [
+76,
+"terracotta"
+],
+"-39,102": [
+76,
+"terracotta"
+],
+"-39,103": [
+76,
+"terracotta"
+],
+"-39,104": [
+76,
+"terracotta"
+],
+"-39,105": [
+75,
+"terracotta"
+],
+"-39,106": [
+75,
+"terracotta"
+],
+"-39,107": [
+78,
+"orange_terracotta"
+],
+"-39,108": [
+78,
+"orange_terracotta"
+],
+"-39,109": [
+78,
+"orange_terracotta"
+],
+"-39,110": [
+78,
+"orange_terracotta"
+],
+"-39,111": [
+78,
+"orange_terracotta"
+],
+"-39,112": [
+78,
+"orange_terracotta"
+],
+"-38,90": [
+84,
+"terracotta"
+],
+"-38,91": [
+84,
+"terracotta"
+],
+"-38,92": [
+84,
+"terracotta"
+],
+"-38,93": [
+84,
+"terracotta"
+],
+"-38,94": [
+84,
+"terracotta"
+],
+"-38,95": [
+84,
+"terracotta"
+],
+"-38,96": [
+83,
+"terracotta"
+],
+"-38,97": [
+81,
+"red_terracotta"
+],
+"-38,98": [
+80,
+"red_terracotta"
+],
+"-38,99": [
+79,
+"light_gray_terracotta"
+],
+"-38,100": [
+76,
+"terracotta"
+],
+"-38,101": [
+76,
+"terracotta"
+],
+"-38,102": [
+76,
+"terracotta"
+],
+"-38,103": [
+76,
+"terracotta"
+],
+"-38,104": [
+76,
+"terracotta"
+],
+"-38,105": [
+75,
+"soul_soil"
+],
+"-38,106": [
+75,
+"terracotta"
+],
+"-38,107": [
+75,
+"terracotta"
+],
+"-38,108": [
+74,
+"terracotta"
+],
+"-38,109": [
+78,
+"orange_terracotta"
+],
+"-38,110": [
+78,
+"orange_terracotta"
+],
+"-38,111": [
+78,
+"orange_terracotta"
+],
+"-38,112": [
+78,
+"orange_terracotta"
+],
+"-37,90": [
+86,
+"terracotta"
+],
+"-37,91": [
+85,
+"terracotta"
+],
+"-37,92": [
+85,
+"terracotta"
+],
+"-37,93": [
+84,
+"terracotta"
+],
+"-37,94": [
+84,
+"terracotta"
+],
+"-37,95": [
+84,
+"terracotta"
+],
+"-37,96": [
+84,
+"terracotta"
+],
+"-37,97": [
+81,
+"red_terracotta"
+],
+"-37,98": [
+79,
+"light_gray_terracotta"
+],
+"-37,99": [
+79,
+"light_gray_terracotta"
+],
+"-37,100": [
+76,
+"terracotta"
+],
+"-37,101": [
+76,
+"terracotta"
+],
+"-37,102": [
+76,
+"soul_soil"
+],
+"-37,103": [
+76,
+"soul_soil"
+],
+"-37,104": [
+75,
+"terracotta"
+],
+"-37,105": [
+75,
+"terracotta"
+],
+"-37,106": [
+75,
+"terracotta"
+],
+"-37,107": [
+75,
+"soul_soil"
+],
+"-37,108": [
+75,
+"mycelium"
+],
+"-37,109": [
+74,
+"soul_soil"
+],
+"-37,110": [
+74,
+"terracotta"
+],
+"-37,111": [
+74,
+"terracotta"
+],
+"-37,112": [
+73,
+"terracotta"
+],
+"-36,90": [
+86,
+"terracotta"
+],
+"-36,91": [
+85,
+"terracotta"
+],
+"-36,92": [
+85,
+"terracotta"
+],
+"-36,93": [
+85,
+"terracotta"
+],
+"-36,94": [
+84,
+"terracotta"
+],
+"-36,95": [
+84,
+"terracotta"
+],
+"-36,96": [
+84,
+"terracotta"
+],
+"-36,97": [
+82,
+"terracotta"
+],
+"-36,98": [
+79,
+"light_gray_terracotta"
+],
+"-36,99": [
+77,
+"terracotta"
+],
+"-36,100": [
+75,
+"terracotta"
+],
+"-36,101": [
+76,
+"terracotta"
+],
+"-36,102": [
+75,
+"terracotta"
+],
+"-36,103": [
+75,
+"terracotta"
+],
+"-36,104": [
+75,
+"mycelium"
+],
+"-36,105": [
+75,
+"mycelium"
+],
+"-36,106": [
+75,
+"terracotta"
+],
+"-36,107": [
+74,
+"mycelium"
+],
+"-36,108": [
+74,
+"mycelium"
+],
+"-36,109": [
+74,
+"soul_soil"
+],
+"-36,110": [
+74,
+"soul_soil"
+],
+"-36,111": [
+74,
+"terracotta"
+],
+"-36,112": [
+73,
+"terracotta"
+],
+"-35,90": [
+86,
+"terracotta"
+],
+"-35,91": [
+86,
+"terracotta"
+],
+"-35,92": [
+86,
+"terracotta"
+],
+"-35,93": [
+86,
+"terracotta"
+],
+"-35,94": [
+84,
+"terracotta"
+],
+"-35,95": [
+84,
+"terracotta"
+],
+"-35,96": [
+84,
+"terracotta"
+],
+"-35,97": [
+82,
+"terracotta"
+],
+"-35,98": [
+79,
+"light_gray_terracotta"
+],
+"-35,99": [
+76,
+"terracotta"
+],
+"-35,100": [
+77,
+"terracotta"
+],
+"-35,101": [
+79,
+"light_gray_terracotta"
+],
+"-35,102": [
+79,
+"light_gray_terracotta"
+],
+"-35,103": [
+77,
+"terracotta"
+],
+"-35,104": [
+76,
+"terracotta"
+],
+"-35,105": [
+75,
+"terracotta"
+],
+"-35,106": [
+75,
+"terracotta"
+],
+"-35,107": [
+75,
+"soul_soil"
+],
+"-35,108": [
+73,
+"terracotta"
+],
+"-35,109": [
+74,
+"terracotta"
+],
+"-35,110": [
+74,
+"terracotta"
+],
+"-35,111": [
+74,
+"terracotta"
+],
+"-35,112": [
+73,
+"terracotta"
+],
+"-34,90": [
+87,
+"terracotta"
+],
+"-34,91": [
+86,
+"terracotta"
+],
+"-34,92": [
+86,
+"terracotta"
+],
+"-34,93": [
+86,
+"terracotta"
+],
+"-34,94": [
+85,
+"terracotta"
+],
+"-34,95": [
+85,
+"terracotta"
+],
+"-34,96": [
+84,
+"terracotta"
+],
+"-34,97": [
+83,
+"terracotta"
+],
+"-34,98": [
+79,
+"light_gray_terracotta"
+],
+"-34,99": [
+79,
+"light_gray_terracotta"
+],
+"-34,100": [
+79,
+"light_gray_terracotta"
+],
+"-34,101": [
+80,
+"red_terracotta"
+],
+"-34,102": [
+80,
+"red_terracotta"
+],
+"-34,103": [
+79,
+"light_gray_terracotta"
+],
+"-34,104": [
+79,
+"light_gray_terracotta"
+],
+"-34,105": [
+77,
+"terracotta"
+],
+"-34,106": [
+76,
+"terracotta"
+],
+"-34,107": [
+75,
+"terracotta"
+],
+"-34,108": [
+73,
+"terracotta"
+],
+"-34,109": [
+73,
+"terracotta"
+],
+"-34,110": [
+75,
+"terracotta"
+],
+"-34,111": [
+74,
+"terracotta"
+],
+"-34,112": [
+75,
+"terracotta"
+],
+"-33,90": [
+87,
+"terracotta"
+],
+"-33,91": [
+87,
+"terracotta"
+],
+"-33,92": [
+87,
+"terracotta"
+],
+"-33,93": [
+85,
+"terracotta"
+],
+"-33,94": [
+85,
+"terracotta"
+],
+"-33,95": [
+85,
+"terracotta"
+],
+"-33,96": [
+87,
+"terracotta"
+],
+"-33,97": [
+84,
+"terracotta"
+],
+"-33,98": [
+83,
+"terracotta"
+],
+"-33,99": [
+81,
+"red_terracotta"
+],
+"-33,100": [
+80,
+"red_terracotta"
+],
+"-33,101": [
+80,
+"red_terracotta"
+],
+"-33,102": [
+80,
+"red_terracotta"
+],
+"-33,103": [
+80,
+"red_terracotta"
+],
+"-33,104": [
+80,
+"red_terracotta"
+],
+"-33,105": [
+79,
+"light_gray_terracotta"
+],
+"-33,106": [
+77,
+"terracotta"
+],
+"-33,107": [
+75,
+"terracotta"
+],
+"-33,108": [
+75,
+"terracotta"
+],
+"-33,109": [
+74,
+"terracotta"
+],
+"-33,110": [
+75,
+"terracotta"
+],
+"-33,111": [
+76,
+"terracotta"
+],
+"-33,112": [
+76,
+"terracotta"
+],
+"-32,90": [
+86,
+"terracotta"
+],
+"-32,91": [
+86,
+"terracotta"
+],
+"-32,92": [
+86,
+"terracotta"
+],
+"-32,93": [
+86,
+"terracotta"
+],
+"-32,94": [
+86,
+"terracotta"
+],
+"-32,95": [
+88,
+"yellow_terracotta"
+],
+"-32,96": [
+89,
+"yellow_terracotta"
+],
+"-32,97": [
+89,
+"yellow_terracotta"
+],
+"-32,98": [
+89,
+"yellow_terracotta"
+],
+"-32,99": [
+86,
+"terracotta"
+],
+"-32,100": [
+84,
+"terracotta"
+],
+"-32,101": [
+83,
+"terracotta"
+],
+"-32,102": [
+81,
+"red_terracotta"
+],
+"-32,103": [
+80,
+"red_terracotta"
+],
+"-32,104": [
+80,
+"red_terracotta"
+],
+"-32,105": [
+80,
+"red_terracotta"
+],
+"-32,106": [
+79,
+"light_gray_terracotta"
+],
+"-32,107": [
+77,
+"terracotta"
+],
+"-32,108": [
+75,
+"terracotta"
+],
+"-32,109": [
+76,
+"terracotta"
+],
+"-32,110": [
+76,
+"terracotta"
+],
+"-32,111": [
+76,
+"terracotta"
+],
+"-32,112": [
+77,
+"terracotta"
+],
+"-31,90": [
+86,
+"terracotta"
+],
+"-31,91": [
+86,
+"terracotta"
+],
+"-31,92": [
+86,
+"terracotta"
+],
+"-31,93": [
+87,
+"terracotta"
+],
+"-31,94": [
+89,
+"yellow_terracotta"
+],
+"-31,95": [
+89,
+"yellow_terracotta"
+],
+"-31,96": [
+90,
+"yellow_terracotta"
+],
+"-31,97": [
+90,
+"yellow_terracotta"
+],
+"-31,98": [
+90,
+"yellow_terracotta"
+],
+"-31,99": [
+89,
+"yellow_terracotta"
+],
+"-31,100": [
+89,
+"yellow_terracotta"
+],
+"-31,101": [
+89,
+"yellow_terracotta"
+],
+"-31,102": [
+85,
+"terracotta"
+],
+"-31,103": [
+82,
+"terracotta"
+],
+"-31,104": [
+82,
+"terracotta"
+],
+"-31,105": [
+81,
+"red_terracotta"
+],
+"-31,106": [
+80,
+"red_terracotta"
+],
+"-31,107": [
+79,
+"light_gray_terracotta"
+],
+"-31,108": [
+79,
+"light_gray_terracotta"
+],
+"-31,109": [
+79,
+"light_gray_terracotta"
+],
+"-31,110": [
+80,
+"red_terracotta"
+],
+"-31,111": [
+81,
+"red_terracotta"
+],
+"-31,112": [
+82,
+"terracotta"
+],
+"-30,90": [
+87,
+"terracotta"
+],
+"-30,91": [
+88,
+"yellow_terracotta"
+],
+"-30,92": [
+88,
+"yellow_terracotta"
+],
+"-30,93": [
+88,
+"yellow_terracotta"
+],
+"-30,94": [
+89,
+"yellow_terracotta"
+],
+"-30,95": [
+89,
+"terracotta"
+],
+"-30,96": [
+90,
+"yellow_terracotta"
+],
+"-30,97": [
+90,
+"yellow_terracotta"
+],
+"-30,98": [
+90,
+"yellow_terracotta"
+],
+"-30,99": [
+90,
+"terracotta"
+],
+"-30,100": [
+91,
+"terracotta"
+],
+"-30,101": [
+91,
+"terracotta"
+],
+"-30,102": [
+89,
+"yellow_terracotta"
+],
+"-30,103": [
+83,
+"terracotta"
+],
+"-30,104": [
+83,
+"terracotta"
+],
+"-30,105": [
+81,
+"terracotta"
+],
+"-30,106": [
+83,
+"terracotta"
+],
+"-30,107": [
+84,
+"terracotta"
+],
+"-30,108": [
+84,
+"terracotta"
+],
+"-30,109": [
+85,
+"terracotta"
+],
+"-30,110": [
+86,
+"terracotta"
+],
+"-30,111": [
+87,
+"terracotta"
+],
+"-30,112": [
+86,
+"terracotta"
+],
+"-29,90": [
+88,
+"yellow_terracotta"
+],
+"-29,91": [
+89,
+"yellow_terracotta"
+],
+"-29,92": [
+89,
+"yellow_terracotta"
+],
+"-29,93": [
+89,
+"yellow_terracotta"
+],
+"-29,94": [
+89,
+"terracotta"
+],
+"-29,95": [
+89,
+"terracotta"
+],
+"-29,96": [
+90,
+"terracotta"
+],
+"-29,97": [
+90,
+"terracotta"
+],
+"-29,98": [
+92,
+"terracotta"
+],
+"-29,99": [
+92,
+"terracotta"
+],
+"-29,100": [
+92,
+"terracotta"
+],
+"-29,101": [
+93,
+"terracotta"
+],
+"-29,102": [
+93,
+"terracotta"
+],
+"-29,103": [
+87,
+"terracotta"
+],
+"-29,104": [
+85,
+"terracotta"
+],
+"-29,105": [
+84,
+"terracotta"
+],
+"-29,106": [
+87,
+"terracotta"
+],
+"-29,107": [
+89,
+"yellow_terracotta"
+],
+"-29,108": [
+90,
+"yellow_terracotta"
+],
+"-29,109": [
+90,
+"yellow_terracotta"
+],
+"-29,110": [
+91,
+"terracotta"
+],
+"-29,111": [
+91,
+"terracotta"
+],
+"-29,112": [
+91,
+"terracotta"
+],
+"-28,90": [
+89,
+"yellow_terracotta"
+],
+"-28,91": [
+89,
+"terracotta"
+],
+"-28,92": [
+89,
+"terracotta"
+],
+"-28,93": [
+89,
+"terracotta"
+],
+"-28,94": [
+89,
+"terracotta"
+],
+"-28,95": [
+90,
+"terracotta"
+],
+"-28,96": [
+90,
+"terracotta"
+],
+"-28,97": [
+91,
+"terracotta"
+],
+"-28,98": [
+92,
+"terracotta"
+],
+"-28,99": [
+93,
+"terracotta"
+],
+"-28,100": [
+93,
+"terracotta"
+],
+"-28,101": [
+93,
+"terracotta"
+],
+"-28,102": [
+93,
+"terracotta"
+],
+"-28,103": [
+93,
+"terracotta"
+],
+"-28,104": [
+91,
+"terracotta"
+],
+"-28,105": [
+89,
+"yellow_terracotta"
+],
+"-28,106": [
+93,
+"terracotta"
+],
+"-28,107": [
+93,
+"terracotta"
+],
+"-28,108": [
+91,
+"terracotta"
+],
+"-28,109": [
+91,
+"terracotta"
+],
+"-28,110": [
+91,
+"terracotta"
+],
+"-28,111": [
+91,
+"terracotta"
+],
+"-28,112": [
+91,
+"terracotta"
+],
+"-27,90": [
+89,
+"terracotta"
+],
+"-27,91": [
+89,
+"terracotta"
+],
+"-27,92": [
+89,
+"terracotta"
+],
+"-27,93": [
+89,
+"terracotta"
+],
+"-27,94": [
+90,
+"terracotta"
+],
+"-27,95": [
+90,
+"terracotta"
+],
+"-27,96": [
+90,
+"terracotta"
+],
+"-27,97": [
+93,
+"terracotta"
+],
+"-27,98": [
+93,
+"terracotta"
+],
+"-27,99": [
+93,
+"terracotta"
+],
+"-27,100": [
+93,
+"terracotta"
+],
+"-27,101": [
+93,
+"terracotta"
+],
+"-27,102": [
+93,
+"terracotta"
+],
+"-27,103": [
+93,
+"grass_block"
+],
+"-27,104": [
+93,
+"terracotta"
+],
+"-27,105": [
+93,
+"terracotta"
+],
+"-27,106": [
+93,
+"terracotta"
+],
+"-27,107": [
+93,
+"terracotta"
+],
+"-27,108": [
+93,
+"terracotta"
+],
+"-27,109": [
+92,
+"terracotta"
+],
+"-27,110": [
+91,
+"terracotta"
+],
+"-27,111": [
+97,
+"waxed_cut_copper_slab"
+],
+"-27,112": [
+97,
+"waxed_cut_copper_slab"
+],
+"-26,90": [
+89,
+"terracotta"
+],
+"-26,91": [
+90,
+"terracotta"
+],
+"-26,92": [
+90,
+"terracotta"
+],
+"-26,93": [
+90,
+"terracotta"
+],
+"-26,94": [
+89,
+"terracotta"
+],
+"-26,95": [
+90,
+"terracotta"
+],
+"-26,96": [
+92,
+"terracotta"
+],
+"-26,97": [
+93,
+"terracotta"
+],
+"-26,98": [
+93,
+"terracotta"
+],
+"-26,99": [
+93,
+"terracotta"
+],
+"-26,100": [
+93,
+"terracotta"
+],
+"-26,101": [
+93,
+"terracotta"
+],
+"-26,102": [
+93,
+"grass_block"
+],
+"-26,103": [
+93,
+"grass_block"
+],
+"-26,104": [
+93,
+"grass_block"
+],
+"-26,105": [
+93,
+"terracotta"
+],
+"-26,106": [
+93,
+"terracotta"
+],
+"-26,107": [
+93,
+"terracotta"
+],
+"-26,108": [
+93,
+"terracotta"
+],
+"-26,109": [
+92,
+"terracotta"
+],
+"-26,110": [
+91,
+"terracotta"
+],
+"-26,111": [
+97,
+"waxed_cut_copper_slab"
+],
+"-26,112": [
+97,
+"waxed_cut_copper_slab"
+],
+"-25,90": [
+90,
+"terracotta"
+],
+"-25,91": [
+90,
+"terracotta"
+],
+"-25,92": [
+90,
+"terracotta"
+],
+"-25,93": [
+90,
+"terracotta"
+],
+"-25,94": [
+90,
+"terracotta"
+],
+"-25,95": [
+90,
+"terracotta"
+],
+"-25,96": [
+92,
+"terracotta"
+],
+"-25,97": [
+93,
+"terracotta"
+],
+"-25,98": [
+93,
+"terracotta"
+],
+"-25,99": [
+93,
+"terracotta"
+],
+"-25,100": [
+93,
+"terracotta"
+],
+"-25,101": [
+93,
+"grass_block"
+],
+"-25,102": [
+93,
+"grass_block"
+],
+"-25,103": [
+93,
+"grass_block"
+],
+"-25,104": [
+93,
+"grass_block"
+],
+"-25,105": [
+93,
+"grass_block"
+],
+"-25,106": [
+93,
+"terracotta"
+],
+"-25,107": [
+93,
+"terracotta"
+],
+"-25,108": [
+93,
+"terracotta"
+],
+"-25,109": [
+93,
+"terracotta"
+],
+"-25,110": [
+91,
+"terracotta"
+],
+"-25,111": [
+97,
+"waxed_cut_copper_slab"
+],
+"-25,112": [
+97,
+"waxed_cut_copper_slab"
+],
+"-24,90": [
+90,
+"terracotta"
+],
+"-24,91": [
+90,
+"terracotta"
+],
+"-24,92": [
+90,
+"terracotta"
+],
+"-24,93": [
+90,
+"terracotta"
+],
+"-24,94": [
+90,
+"terracotta"
+],
+"-24,95": [
+91,
+"terracotta"
+],
+"-24,96": [
+93,
+"terracotta"
+],
+"-24,97": [
+93,
+"terracotta"
+],
+"-24,98": [
+93,
+"terracotta"
+],
+"-24,99": [
+93,
+"terracotta"
+],
+"-24,100": [
+93,
+"terracotta"
+],
+"-24,101": [
+93,
+"grass_block"
+],
+"-24,102": [
+93,
+"grass_block"
+],
+"-24,103": [
+93,
+"grass_block"
+],
+"-24,104": [
+93,
+"grass_block"
+],
+"-24,105": [
+93,
+"terracotta"
+],
+"-24,106": [
+93,
+"terracotta"
+],
+"-24,107": [
+93,
+"terracotta"
+],
+"-24,108": [
+93,
+"terracotta"
+],
+"-24,109": [
+93,
+"terracotta"
+],
+"-24,110": [
+91,
+"terracotta"
+],
+"-24,111": [
+97,
+"waxed_cut_copper_slab"
+],
+"-24,112": [
+97,
+"waxed_cut_copper_slab"
+],
+"-23,90": [
+90,
+"terracotta"
+],
+"-23,91": [
+90,
+"terracotta"
+],
+"-23,92": [
+90,
+"terracotta"
+],
+"-23,93": [
+90,
+"terracotta"
+],
+"-23,94": [
+90,
+"terracotta"
+],
+"-23,95": [
+91,
+"terracotta"
+],
+"-23,96": [
+93,
+"terracotta"
+],
+"-23,97": [
+93,
+"terracotta"
+],
+"-23,98": [
+93,
+"terracotta"
+],
+"-23,99": [
+93,
+"terracotta"
+],
+"-23,100": [
+93,
+"terracotta"
+],
+"-23,101": [
+93,
+"terracotta"
+],
+"-23,102": [
+93,
+"terracotta"
+],
+"-23,103": [
+93,
+"terracotta"
+],
+"-23,104": [
+93,
+"terracotta"
+],
+"-23,105": [
+93,
+"terracotta"
+],
+"-23,106": [
+93,
+"terracotta"
+],
+"-23,107": [
+93,
+"terracotta"
+],
+"-23,108": [
+93,
+"terracotta"
+],
+"-23,109": [
+93,
+"terracotta"
+],
+"-23,110": [
+91,
+"terracotta"
+],
+"-23,111": [
+97,
+"waxed_cut_copper_slab"
+],
+"-23,112": [
+97,
+"waxed_cut_copper_slab"
+],
+"-22,90": [
+89,
+"terracotta"
+],
+"-22,91": [
+90,
+"terracotta"
+],
+"-22,92": [
+90,
+"terracotta"
+],
+"-22,93": [
+90,
+"terracotta"
+],
+"-22,94": [
+89,
+"terracotta"
+],
+"-22,95": [
+91,
+"terracotta"
+],
+"-22,96": [
+93,
+"terracotta"
+],
+"-22,97": [
+93,
+"grass_block"
+],
+"-22,98": [
+92,
+"grass_block"
+],
+"-22,99": [
+92,
+"terracotta"
+],
+"-22,100": [
+92,
+"terracotta"
+],
+"-22,101": [
+92,
+"terracotta"
+],
+"-22,102": [
+92,
+"terracotta"
+],
+"-22,103": [
+92,
+"terracotta"
+],
+"-22,104": [
+92,
+"terracotta"
+],
+"-22,105": [
+92,
+"terracotta"
+],
+"-22,106": [
+92,
+"terracotta"
+],
+"-22,107": [
+92,
+"terracotta"
+],
+"-22,108": [
+93,
+"terracotta"
+],
+"-22,109": [
+92,
+"terracotta"
+],
+"-22,110": [
+91,
+"terracotta"
+],
+"-22,111": [
+97,
+"waxed_cut_copper_slab"
+],
+"-22,112": [
+97,
+"waxed_cut_copper_slab"
+],
+"-21,90": [
+93,
+"diorite_wall"
+],
+"-21,91": [
+93,
+"diorite_wall"
+],
+"-21,92": [
+93,
+"diorite_wall"
+],
+"-21,93": [
+93,
+"diorite_wall"
+],
+"-21,94": [
+93,
+"diorite_wall"
+],
+"-21,95": [
+93,
+"diorite_wall"
+],
+"-21,96": [
+93,
+"diorite_wall"
+],
+"-21,97": [
+93,
+"diorite_wall"
+],
+"-21,98": [
+93,
+"diorite_wall"
+],
+"-21,99": [
+93,
+"diorite_wall"
+],
+"-21,100": [
+93,
+"diorite_wall"
+],
+"-21,101": [
+93,
+"diorite_wall"
+],
+"-21,102": [
+93,
+"diorite_wall"
+],
+"-21,103": [
+93,
+"diorite_wall"
+],
+"-21,104": [
+93,
+"diorite_wall"
+],
+"-21,105": [
+93,
+"diorite_wall"
+],
+"-21,106": [
+93,
+"diorite_wall"
+],
+"-21,107": [
+93,
+"diorite_wall"
+],
+"-21,108": [
+93,
+"diorite_wall"
+],
+"-21,109": [
+93,
+"diorite_wall"
+],
+"-21,110": [
+93,
+"diorite_wall"
+],
+"-21,111": [
+97,
+"waxed_cut_copper_slab"
+],
+"-21,112": [
+97,
+"waxed_cut_copper_slab"
+],
+"-20,90": [
+92,
+"stone_bricks"
+],
+"-20,91": [
+92,
+"stone_bricks"
+],
+"-20,92": [
+92,
+"stone_bricks"
+],
+"-20,93": [
+92,
+"stone_bricks"
+],
+"-20,94": [
+116,
+"spruce_slab"
+],
+"-20,95": [
+92,
+"stone_bricks"
+],
+"-20,96": [
+92,
+"stone_bricks"
+],
+"-20,97": [
+92,
+"stone_bricks"
+],
+"-20,98": [
+92,
+"stone_bricks"
+],
+"-20,99": [
+92,
+"stone_bricks"
+],
+"-20,100": [
+92,
+"stone_bricks"
+],
+"-20,101": [
+92,
+"stone_bricks"
+],
+"-20,102": [
+92,
+"stone_bricks"
+],
+"-20,103": [
+116,
+"spruce_slab"
+],
+"-20,104": [
+92,
+"stone_bricks"
+],
+"-20,105": [
+92,
+"stone_bricks"
+],
+"-20,106": [
+92,
+"stone_bricks"
+],
+"-20,107": [
+92,
+"stone_bricks"
+],
+"-20,108": [
+92,
+"stone_bricks"
+],
+"-20,109": [
+92,
+"stone_bricks"
+],
+"-20,110": [
+92,
+"stone_bricks"
+],
+"-20,111": [
+92,
+"stone_bricks"
+],
+"-20,112": [
+116,
+"spruce_slab"
+]
+}
+}

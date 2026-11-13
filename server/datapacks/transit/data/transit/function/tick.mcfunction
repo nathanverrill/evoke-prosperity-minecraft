@@ -24,7 +24,7 @@ tp @a[x=53,y=148,z=1093,dx=1,dy=2,dz=2] 5 93 96 0 0
 execute as @a[x=-101,y=-32,z=-78,dx=1,dy=1,dz=1] at @s run playsound minecraft:block.piston.extend master @s ~ ~ ~ 1 0.5
 # up only with the Measure (Halyard's gate would turn anyone else back on arrival); staff and creative ride free
 execute as @a[x=-101,y=-32,z=-78,dx=1,dy=1,dz=1] unless entity @s[tag=!halyard_pass,gamemode=!creative,gamemode=!spectator] run tp @s 54.5 93 96.5 180 0
-execute as @a[x=-101,y=-32,z=-78,dx=1,dy=1,dz=1] if items entity @s container.* minecraft:clock[minecraft:custom_data~{measure:1b}] run tp @s 54.5 93 96.5 180 0
+execute as @a[x=-101,y=-32,z=-78,dx=1,dy=1,dz=1] if predicate story:carries_measure run tp @s 54.5 93 96.5 180 0
 execute as @a[x=-101,y=-32,z=-78,dx=1,dy=1,dz=1] at @s run function transit:refused_measure
 execute as @a[x=60,y=93,z=95,dx=1,dy=1,dz=1] at @s run playsound minecraft:block.piston.contract master @s ~ ~ ~ 1 0.5
 tp @a[x=60,y=93,z=95,dx=1,dy=1,dz=1] -97.5 -32 -76.5 -90 0

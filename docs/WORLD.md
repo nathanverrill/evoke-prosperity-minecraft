@@ -317,6 +317,16 @@ gated pad stepped on without its item says one line, once per visit
 (`transit:refused_*`, the `lift_told` latch). The bell without the three
 says what is missing (`story:bell_press`).
 
+## The water gauge (2026-11-13, `adventure/gauge/`)
+
+The Halyard Water Board's gauge sits on Keel's supply main in the hollow
+under Halyard's Keel-side edge (dial face x -31, z 104..112, y 82..90),
+reading full, facing the top of the Fuel Works tank, where Adrian's
+Spyglass waits (story:tank_top). The main is dry: it drops down the basin's
+cliff to an empty trough and cauldron on Keel's floor `(-44,68,108)`. Walk
+down it into Keel, never up. Protected (yawp `gauge`). Halyard itself is
+unchanged.
+
 ## The underground set (2026-11-04)
 
 South of Keel and Freetown, deep in the rock, three caverns on one long

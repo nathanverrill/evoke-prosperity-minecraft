@@ -24,7 +24,10 @@ Adrian's Watch (hold and crouch: back to his room) and one key, for the
 Measure's vault. Adrian's study upstairs gives its gear the first time each
 player walks in (story:study); his spyglass is not there but on top of the
 Fuel Works tank, given the first time each player reaches the summit
-(story:tank_top, 2026-11-13). Bi11bot's third tip names the tank. There is no debt in the simulation. Nothing is
+(story:tank_top, 2026-11-13). Bi11bot's third tip names the tank. From there
+the spyglass shows Halyard's water gauge reading full, and the dry main
+under it that ends in Keel (adventure/gauge); the spyglass is plain
+vanilla, nothing scripted on where it looks. There is no debt in the simulation. Nothing is
 locked and nothing looks different to the first player than to the tenth:
 every door is an archway, rewards meant once per player are vanilla vaults or
 once-per-player gifts, and no line depends on what other players have done.

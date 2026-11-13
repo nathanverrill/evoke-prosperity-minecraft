@@ -518,6 +518,27 @@ summit vault (story:tank_top loot) no longer gives a Foreman's Spyglass
 160 blocks: Halyard's near terrace (~140) is in view, the plaza (~170) is
 not.
 
+The Halyard Water Board's gauge and Keel's dry supply main (2026-11-13,
+cavern:gauge/build_0 from adventure/gauge/generate.py, chunks [-3..-2,
+6..7] force-loaded then released, 29 standing after; region r.-1.0 backed
+up first: oasis-backup-20261113-gauge/): a 9-wide dial (needle in the green,
+lit copper ring) on the pipe in the hollow under Halyard's Keel-side edge,
+face x -31, z 104..112, y 82..90, facing the Fuel Works tank top (136
+blocks; Adrian's Spyglass reads it, plain vanilla zoom, no scripted text).
+The main runs from a sleeve in the bank to the rim and drops down the cliff
+to a dry outlet (-44,71,108) over an empty trough and cauldron (x -47..-43,
+z 106..110). Players may walk down the main into Keel; nobody can climb up
+(highest reachable point from Keel's floor stays y 72). No Halyard blocks
+changed: the 261 cells inside the halyard region were hillside air and
+terracotta, and no walkway sightline to Keel is blocked (adventure/gauge/
+check.py). All 315 cells checked live. yawp region gauge, Cuboid -48 65 104
+-29 92 112: break-blocks, place-blocks, explosions-blocks, place-fluids,
+ignite-explosives.
+
+Measure checks now use story:carries_measure (inventory or offhand): the
+Halyard gate, the service lift, the bell and Bi11bot's return scene used
+to miss a Measure held in the offhand.
+
 The mine opened to the caves (2026-10-16, cavern:build67, chunks [-15..-1,
 13..16] force-loaded): the bedrock wall round the Keel mine (x -231 and -14,
 z 211 and 269, y -41..47, and its floor at y -41) is deepslate below y 0 and
