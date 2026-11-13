@@ -62,32 +62,43 @@ fill -31 84 105 -31 85 105 minecraft:red_concrete
 setblock -31 84 106 minecraft:black_concrete
 fill -31 84 107 -31 85 109 minecraft:white_concrete
 setblock -31 84 110 minecraft:black_concrete
-fill -31 84 111 -31 85 111 minecraft:lime_concrete
+fill -31 84 111 -31 88 111 minecraft:lime_concrete
 fill -31 84 112 -31 88 112 minecraft:waxed_copper_bulb[lit=true]
 fill -30 84 104 -30 88 104 minecraft:polished_deepslate
 fill -30 84 112 -30 88 112 minecraft:polished_deepslate
 fill -31 85 106 -31 87 106 minecraft:white_concrete
-setblock -31 85 110 minecraft:white_concrete
+fill -31 85 110 -31 87 110 minecraft:white_concrete
 fill -29 85 105 -29 89 105 minecraft:terracotta
 fill -32 86 108 -31 86 108 minecraft:black_concrete
-fill -32 86 109 -31 86 111 minecraft:red_concrete
 fill -31 86 105 -31 88 105 minecraft:white_concrete
 fill -31 86 107 -31 89 107 minecraft:white_concrete
+setblock -31 86 109 minecraft:white_concrete
 fill -29 86 104 -29 88 104 minecraft:terracotta
-fill -31 87 108 -31 87 110 minecraft:white_concrete
-fill -31 87 111 -31 88 111 minecraft:lime_concrete
+fill -32 87 109 -31 88 109 minecraft:red_concrete
+setblock -31 87 108 minecraft:white_concrete
 setblock -31 88 106 minecraft:black_concrete
 fill -31 88 108 -31 89 108 minecraft:black_concrete
-fill -31 88 109 -31 89 109 minecraft:white_concrete
-setblock -31 88 110 minecraft:black_concrete
+setblock -31 88 110 minecraft:lime_concrete
 fill -29 88 106 -29 90 106 minecraft:terracotta
+fill -32 89 110 -31 89 110 minecraft:red_concrete
 setblock -31 89 105 minecraft:waxed_copper_bulb[lit=true]
 setblock -31 89 106 minecraft:white_concrete
-setblock -31 89 110 minecraft:white_concrete
+setblock -31 89 109 minecraft:lime_concrete
 setblock -31 89 111 minecraft:waxed_copper_bulb[lit=true]
 fill -31 90 106 -31 90 110 minecraft:waxed_copper_bulb[lit=true]
 setblock -29 90 107 minecraft:terracotta
 fill -44 71 108 -44 78 108 minecraft:air
+fill -32 82 106 -32 85 110 minecraft:air
+fill -32 83 105 -32 89 105 minecraft:air
+fill -32 83 111 -32 89 111 minecraft:air
+fill -32 84 104 -32 88 104 minecraft:air
+fill -32 84 112 -32 88 112 minecraft:air
+fill -32 86 106 -32 90 107 minecraft:air
+fill -32 86 109 -32 86 110 minecraft:air
+fill -32 87 108 -32 90 108 minecraft:air
+fill -32 87 110 -32 88 110 minecraft:air
+fill -32 89 109 -32 90 109 minecraft:air
+fill -32 90 110 -32 90 110 minecraft:air
 setblock -48 66 111 minecraft:dead_bush
 setblock -44 68 108 minecraft:cauldron
 setblock -47 69 108 minecraft:dark_oak_sign[rotation=4]{front_text:{messages:["","KEEL","SUPPLY",""]}}

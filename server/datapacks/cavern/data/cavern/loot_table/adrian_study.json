@@ -126,41 +126,6 @@
       ]
     },
     {
-      "rolls": 3,
-      "entries": [
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:potion",
-          "functions": [
-            {
-              "function": "minecraft:set_name",
-              "entity": "this",
-              "name": {
-                "text": "Night Eyes",
-                "italic": false
-              }
-            },
-            {
-              "function": "minecraft:set_lore",
-              "mode": "replace_all",
-              "entity": "this",
-              "lore": [
-                {
-                  "text": "For Freetown, where the lamps are out.",
-                  "color": "gray",
-                  "italic": false
-                }
-              ]
-            },
-            {
-              "function": "minecraft:set_potion",
-              "id": "minecraft:long_night_vision"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "rolls": 1,
       "entries": [
         {

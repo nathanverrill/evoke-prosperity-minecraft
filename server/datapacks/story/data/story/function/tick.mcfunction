@@ -47,6 +47,15 @@ execute if block -90 -7 -54 #minecraft:buttons[powered=true] positioned -90 -7 -
 execute if block -90 -7 -54 #minecraft:buttons[powered=true] positioned -90 -7 -54 run tag @p[distance=..5] add pr_trace
 execute unless block -90 -7 -54 #minecraft:buttons[powered=true] run tag @a remove pr_trace
 
+# --- trader bodies from before 2026-11-13 get the new lantern prices and lose the Lift Pass, once each, when loaded
+execute as @e[tag=npc_body_ethan,tag=!trades_20261113] run function story:migrate/trades_20261113
+execute as @e[tag=npc_body_fredster,tag=!trades_20261113] run function story:migrate/trades_20261113
+execute as @e[tag=npc_body_saltmar,tag=!trades_20261113] run function story:migrate/trades_20261113
+
+# --- the safeguards (adventure/safeguards): the Seal's benches and housing, the Covenant's plinths
+# and housing, the old mine key, the Measure read at Keel's dry outlet
+function story:safeguards/tick
+
 # --- START MAIN PUMP: the lever starts the show if it is resting ---
 execute if block -95 -31 -75 minecraft:lever[powered=true] if score #pump story_state matches 0 run function story:pump_start
 execute if score #pump story_state matches 1.. run function story:pump_run

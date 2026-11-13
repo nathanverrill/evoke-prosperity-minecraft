@@ -155,6 +155,8 @@ for name, (x, y, z, state) in BUTTONS.items():
         # and takes the Measure from whoever carries it
         say.append("execute if entity @s[tag=!story_bb] run return run function story:activate")
         say.append("execute if entity @s[tag=!story_measure] if predicate story:carries_measure run return run function story:measure_return")
+        # a player who had the kit but has lost the watch gets another (the Seal and the Covenant need it)
+        say.append("execute if entity @s[tag=story_gift] unless predicate story:carries_watch run return run function story:watch_spare")
     else:
         g = tellraw(name, d["greeting"]).replace("tellraw @s ", "")
         say.append(f'execute if entity @s[tag=!met_{name}] run tag @s add met_{name}')

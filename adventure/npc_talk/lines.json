@@ -6,7 +6,7 @@
    "Look around Keel before you go deep. Adrian liked high places: the Fuel Works tank is the highest. The people at the market know things too.",
    "When you're ready to go deep: the way down is in the back room of Vinnie's Last Chance, across the lane. Down the hole in the floor, through the tunnel. Jump at the end. The water catches you.",
    "Freetown first. Everything else is off it: the Salt Works, the Hall, Site 6, and the three halls where the ore is.",
-   "The Measure is in the deepest hall, inside the crystal. The key I gave you opens it. Carry it and Halyard will let you up. Show me first, if you like."
+   "The Measure is in the deepest hall, inside the crystal. Its key hangs in the Site 6 pump room, off the Hall. Carry the Measure and Halyard will let you up. Show me first, if you like."
   ],
   "sign": "Adrian's helper",
   "display": "Bi11bot"
@@ -93,13 +93,13 @@
    ],
    [
     "emerald",
-    1,
+    8,
     "lantern",
-    2
+    1
    ],
    [
     "emerald",
-    1,
+    8,
     "soul_lantern",
     1
    ],
@@ -203,9 +203,9 @@
    ],
    [
     "emerald",
-    1,
+    8,
     "lantern",
-    2
+    1
    ]
   ],
   "sign": "buys logs & ore"
@@ -435,30 +435,15 @@
  },
  "saltmar": {
   "display": "Odalys Mar",
-  "sign": "lift passes & stone",
+  "sign": "glass & stone",
   "greeting": "Came up the pipe, did you? Everyone does now. I sell what Freetown builds with. Bring copper, I pay for copper.",
   "lines": [
-   "The lifts up to the summit take a pass now, thirty-two emeralds. Halyard decides who goes up. Halyard also sells the passes. Funny how that works.",
+   "The lifts up to the summit want the Maker's Seal: proof of who made the work. Halyard would rather it were for sale.",
    "The pipe runs where the old water main ran. They never filled it in. They never fill anything in.",
    "Glass, copper, tuff. Build something down there that outlasts the company.",
    "The canals in Freetown fill when the pumps run. Watch where you put a floor."
   ],
   "trades": [
-   {
-    "buy": [
-     "emerald",
-     32
-    ],
-    "sell": [
-     "paper",
-     1
-    ],
-    "name": "Lift Pass",
-    "lore": "One pass up. Halyard decides who goes.",
-    "components": {
-     "minecraft:custom_data": "{liftpass:1b}"
-    }
-   },
    [
     "emerald",
     1,
@@ -479,9 +464,9 @@
    ],
    [
     "emerald",
-    1,
+    8,
     "lantern",
-    2
+    1
    ],
    [
     "emerald",

@@ -4,7 +4,7 @@ tellraw @s ["",{"text":"Bi11bot: ","color":"gold","bold":true},{"text":"Welcome 
 tellraw @s ["",{"text":"Bi11bot: ","color":"gold","bold":true},{"text":"Your quest: the Measure, hidden deep under Keel. Not yet, though.","color":"white"}]
 tellraw @s ["",{"text":"Bi11bot: ","color":"gold","bold":true},{"text":"Get ready first. Adrian's gear is in his study, up the stairs. Lanterns and food at the market.","color":"white"}]
 tellraw @s ["",{"text":"Bi11bot: ","color":"gold","bold":true},{"text":"Look around Keel. Talk to people. There's more up here than it seems.","color":"white"}]
-tellraw @s ["",{"text":"Bi11bot: ","color":"gold","bold":true},{"text":"Here: emeralds for the market, Adrian's Watch to find your way back to me, and a key for the Measure.","color":"white"}]
+tellraw @s ["",{"text":"Bi11bot: ","color":"gold","bold":true},{"text":"Here: emeralds for the market, and Adrian's Watch. It finds your way back to me, and you will need it again.","color":"white"}]
 tellraw @s ["",{"text":"Bi11bot: ","color":"gold","bold":true},{"text":"And remember, there's no such thing as a free ride.","color":"white"}]
 tellraw @s ["",{"text":"[quest] ","color":"aqua","bold":true},{"text":"Get ready in Keel: Adrian's gear in his study upstairs, a lantern from the market. Explore the town and talk to people.","color":"aqua"}]
 tellraw @s ["",{"text":"[tip] ","color":"aqua","bold":true},{"text":"Stuck anywhere? Hold Adrian's Watch and crouch for three seconds to come back here.","color":"aqua"}]

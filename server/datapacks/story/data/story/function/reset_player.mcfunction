@@ -79,6 +79,16 @@ tag @s remove pr_sense
 tag @s remove pr_compare
 tag @s remove pr_trace
 tag @s remove pr_bell
+tag @s remove pr_part_filter
+tag @s remove pr_part_notes
+tag @s remove pr_part_core
+tag @s remove pr_part_coupling
+tag @s remove pr_seal
+tag @s remove pr_band_copper
+tag @s remove pr_band_silver
+tag @s remove pr_band_steel
+tag @s remove pr_covenant
+tag @s remove pr_mine_key
 effect give @s minecraft:instant_health 1 10 true
 effect give @s minecraft:saturation 1 10 true
 # spawnset and story_journal are gone: story:tick sends them to spawn and gives the kit again

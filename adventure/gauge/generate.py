@@ -6,8 +6,10 @@ rim, bedded into the lip, and drops down the rim face to an open mouth over
 a stone trough on Keel's floor. Where it leaves the bank it carries the
 official gauge: a 9-wide dial standing on the pipe, facing Keel and the
 Fuel Works tank. The dial has a lit copper ring, a white face, black ticks,
-a red low band and a green high band. A red needle with a black hub lies
-level in the green: Keel supply adequate. The pipe is dry. Its underside is
+a red low band and a green band over the upper part of the scale. A red
+needle with a black hub points up into the green at 62%, the figure the
+Water Board reports for Keel (2026-11-13; the Measure reads 18% delivered at
+the mouth, story:measure_read). The pipe is dry. Its underside is
 green where water once ran and its mouth is green with old seepage. The
 trough holds dried mud, a white crust and an empty cauldron. The gauge says
 Keel is fine; the pipe says otherwise.
@@ -70,11 +72,13 @@ XP, XF, XB = -32, -31, -30                 # proud parts, face, case back
 ZC, YC = 108, 86                           # dial centre (u = z - ZC, v = y - YC)
 R_DISC = 4.5                               # 9 across: all the room between the tank's view and the walkway's
 LOW_BAND = (190, 225)                      # red, the empty end; kept below the needle's line
-HIGH_BAND = (-45, 45)                      # green, the full quarter of the scale
-TICKS = (225, 135, 90, 45, -45)            # five large ticks; none on the needle's line
+HIGH_BAND = (-45, 76)                      # green, "adequate": 55% of the scale and up
+TICKS = (225, 135, 90, -45)                # 0, 33, 50 and 100%; none on the needle's line
 BAND_R = (2.5, 3.7)
 TICK_R = (1.9, 3.7)
-NEEDLE = [(1, 0), (2, 0), (3, 0)]          # level, to the viewer's right, its tip in the green
+READING = 0.62                             # the reported figure; the scale runs 225 deg (0%) clockwise to -45 deg (100%)
+_A = math.radians(225 - READING * 270)
+NEEDLE = [(round(r * math.cos(_A)), round(r * math.sin(_A))) for r in (1, 2, 3)]   # (1,1) (1,2) (2,3): up and to the viewer's right
 HUB_R = 0.5                                # one black block
 BACKFILL_X = (-29, -29)                    # bank behind the case, filled to the dial's top
 
@@ -150,6 +154,7 @@ def build():
         put(XF, y, z, PAL[role])
         put(XB, y, z, PAL["board"])
         if role in ("hub", "needle"): put(XP, y, z, PAL[role])
+        else: AIR.add((XP, y, z))            # clears an earlier needle (it read full before 2026-11-13)
         dtop[z] = max(dtop.get(z, 0), y)
     for z, t in dtop.items():
         for x in range(BACKFILL_X[0], BACKFILL_X[1] + 1):

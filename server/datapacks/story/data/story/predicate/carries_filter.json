@@ -1,0 +1,33 @@
+{
+  "condition": "minecraft:any_of",
+  "terms": [
+    {
+      "condition": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+        "slots": {
+          "container.*": {
+            "items": "minecraft:waxed_copper_grate",
+            "predicates": {
+              "minecraft:custom_data": "{seal_part:\"filter\"}"
+            }
+          }
+        }
+      }
+    },
+    {
+      "condition": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+        "slots": {
+          "weapon.offhand": {
+            "items": "minecraft:waxed_copper_grate",
+            "predicates": {
+              "minecraft:custom_data": "{seal_part:\"filter\"}"
+            }
+          }
+        }
+      }
+    }
+  ]
+}

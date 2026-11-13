@@ -9,9 +9,9 @@
 # service lift from the pump room.
 
 # Halyard lift -> the Oasis summit (the old Name Tag lift)
-execute as @a[x=35,y=88,z=57,dx=3,dy=3,dz=3] if items entity @s container.* minecraft:written_book[minecraft:custom_data~{schematic:1b}] if items entity @s container.* minecraft:paper[minecraft:custom_data~{liftpass:1b}] run tp @s 57 149 1095 0 0
-execute as @a[x=35,y=88,z=57,dx=3,dy=3,dz=3] unless items entity @s container.* minecraft:written_book[minecraft:custom_data~{schematic:1b}] at @s run function transit:refused_schematic
-execute as @a[x=35,y=88,z=57,dx=3,dy=3,dz=3] if items entity @s container.* minecraft:written_book[minecraft:custom_data~{schematic:1b}] unless items entity @s container.* minecraft:paper[minecraft:custom_data~{liftpass:1b}] at @s run function transit:refused_pass
+# (the Maker's Seal since 2026-11-13; the Schematic it replaced still counts, story:carries_seal; no pass)
+execute as @a[x=35,y=88,z=57,dx=3,dy=3,dz=3] if predicate story:carries_seal run tp @s 57 149 1095 0 0
+execute as @a[x=35,y=88,z=57,dx=3,dy=3,dz=3] at @s run function transit:refused_seal
 
 # Oasis, beside the arrival point -> back to Halyard plaza
 tp @a[x=53,y=148,z=1093,dx=1,dy=2,dz=2] 5 93 96 0 0
@@ -32,15 +32,15 @@ tp @a[x=60,y=93,z=95,dx=1,dy=1,dz=1] -97.5 -32 -76.5 -90 0
 # Freetown <-> Oasis lift: the booth by the Freetown ruin, the booth by the
 # Oasis tower; each arrival lands clear of the other pad.
 execute as @a[x=63,y=-45,z=52,dx=1,dy=1,dz=1] at @s run playsound minecraft:block.piston.extend master @s ~ ~ ~ 1 0.5
-execute as @a[x=63,y=-45,z=52,dx=1,dy=1,dz=1] if items entity @s container.* minecraft:written_book[minecraft:custom_data~{schematic:1b}] if items entity @s container.* minecraft:paper[minecraft:custom_data~{liftpass:1b}] run tp @s 81.5 136 1013.5 -90 0
-execute as @a[x=63,y=-45,z=52,dx=1,dy=1,dz=1] unless items entity @s container.* minecraft:written_book[minecraft:custom_data~{schematic:1b}] at @s run function transit:refused_schematic
-execute as @a[x=63,y=-45,z=52,dx=1,dy=1,dz=1] if items entity @s container.* minecraft:written_book[minecraft:custom_data~{schematic:1b}] unless items entity @s container.* minecraft:paper[minecraft:custom_data~{liftpass:1b}] at @s run function transit:refused_pass
+execute as @a[x=63,y=-45,z=52,dx=1,dy=1,dz=1] if predicate story:carries_seal run tp @s 81.5 136 1013.5 -90 0
+execute as @a[x=63,y=-45,z=52,dx=1,dy=1,dz=1] at @s run function transit:refused_seal
 execute as @a[x=78,y=136,z=1018,dx=1,dy=1,dz=1] at @s run playsound minecraft:block.piston.contract master @s ~ ~ ~ 1 0.5
 tp @a[x=78,y=136,z=1018,dx=1,dy=1,dz=1] 64.5 -45 48.5 -90 0
 
 # CONDUIT LIFT: Oasis, beside the riser <-> the start of the water main.
-execute as @a[x=88,y=136,z=1012,dx=1,dy=1,dz=1] if items entity @s container.* minecraft:conduit[minecraft:custom_data~{conduit:1b}] run tp @s 85.5 24 1008.5 180 0
-execute as @a[x=88,y=136,z=1012,dx=1,dy=1,dz=1] unless items entity @s container.* minecraft:conduit[minecraft:custom_data~{conduit:1b}] at @s run function transit:refused_conduit
+# (the Covenant since 2026-11-13; the Conduit it replaced still counts, story:carries_covenant)
+execute as @a[x=88,y=136,z=1012,dx=1,dy=1,dz=1] if predicate story:carries_covenant run tp @s 85.5 24 1008.5 180 0
+execute as @a[x=88,y=136,z=1012,dx=1,dy=1,dz=1] at @s run function transit:refused_covenant
 tp @a[x=82,y=25,z=1006,dx=0,dy=1,dz=0] 90.5 136 1015.5 90 0
 
 # KEEL LIFT: Wellspring, by the well house -> home, Bi11bot's room in Adrian's apartment (the spawn).

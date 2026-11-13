@@ -539,6 +539,39 @@ Measure checks now use story:carries_measure (inventory or offhand): the
 Halyard gate, the service lift, the bell and Bi11bot's return scene used
 to miss a Measure held in the offhand.
 
+The book's safeguards as things (2026-11-13, cavern:build70 from
+adventure/safeguards/generate.py; region, entities and poi of r.0.0, r.0.1,
+r.-1.-1 and r.-1.0 backed up first: oasis-backup-20261113-safeguards/, each
+checked with cmp). The world shows what was there, not the book's people.
+Halyard: four benches on the Assembly Plant's north wall (x 60..67, z 78,
+nameplates L. VEY, S. ANIK, J. ORR, R. OKAFOR) give the Seal's parts; the
+housing where the Schematic's vault stood (54,95,85) takes them with
+Adrian's Watch and gives the Maker's Seal. Oasis: three plinths (x 73,
+z 1011/1013/1015; A. PHANTUM copper, L. VEYRA silver, M. VALE steel) give
+the bands; the housing where the Conduit's vault stood (76,136,1013) gives
+the Covenant. The old mine key (a trial key) is on the Site 6 pump room
+wall (-101,-32,-72); Bi11bot's kit no longer has one, and his button gives
+a spare watch to anyone who lost theirs. The Oasis lifts want the Seal, the
+Conduit Lift the Covenant, the bell all three (old Schematic and Conduit
+still count). The Lift Pass is gone. All three places are in the 29
+standing chunks; build70 ran with no forceload. 47 of 47 cells checked live.
+
+The gauge reads 62% (the needle points up into the green; the old level
+needle's cells are air); cavern:gauge/build_0 re-run with [-3..-2, 6..7]
+force-loaded, then released; check.py passes; 7 of 7 needle cells checked
+live. Holding the Measure at Keel's dry outlet shows "reported 62%,
+delivered 18%"; the Site 6 readouts say 62% and 18%.
+
+Lanterns cost 8 emeralds each (Lucia, Fredster, Odalys; soul lanterns
+too), and Adrian's Night Eyes moved from the study to the Fuel Works tank
+top beside the spyglass. Trader bodies already in the world are updated by
+story:migrate/trades_20261113, once each (tag trades_20261113) the first
+time story:tick sees them loaded, matching trades by what they sell.
+Odalys was updated at deploy (9 trades, no pass); Lucia and Fredster
+update when someone next loads the Keel market: with nobody online the
+server pauses (pause-when-empty-seconds=60) and force-loaded chunks there
+never finished loading. Odalys's sign reads "glass & stone".
+
 The mine opened to the caves (2026-10-16, cavern:build67, chunks [-15..-1,
 13..16] force-loaded): the bedrock wall round the Keel mine (x -231 and -14,
 z 211 and 269, y -41..47, and its floor at y -41) is deepslate below y 0 and

@@ -306,22 +306,36 @@ Keel; the finale's title says WELLSPRING).
 
 | Stage | Where | The Thing | Key | Opens |
 |---|---|---|---|---|
-| Keel | the Glitter Drop's geode `(211,-47,249)` | The Measure (clock) | Bi11bot's trial key | Halyard (story tick gate) |
-| Halyard | inside the Assembly Plant behind its copper doors `(54,95,85)` | The Schematic (a three-page book, `cavern:the_schematic`) | a copper ingot | the Oasis lifts, with a Lift Pass |
-| Oasis | beside the Great Valve `(76,136,1013)` | The Conduit (`cavern:the_conduit`) | a bucket of water | the Conduit Lift |
+| Keel | the Glitter Drop's geode `(211,-47,249)` | The Measure (clock) | the old mine key (a trial key) from the Site 6 pump room wall `(-101,-32,-72)` | Halyard (story tick gate) |
+| Halyard | the housing behind the Assembly Plant's copper doors `(54,95,85)` | The Maker's Seal (a heavy core, `{seal:1b}`) | four parts from the benches on the plant's north wall (x 60..67, z 78) and Adrian's Watch | the Oasis lifts |
+| Oasis | the housing beside the Great Valve `(76,136,1013)` | The Covenant (an iron chain, `{covenant:1b}`) | three bands from the plinths at x 73, z 1011/1013/1015, and Adrian's Watch | the Conduit Lift |
 | Wellspring | the bell `(549,66,285)` | Prosperity (a nether star, `cavern:prosperity`) | ring it carrying all three | the win: PROSPERITY title, `story_won` |
 
-The Lift Pass: paper with custom data `liftpass`, 32 emeralds from Odalys
-on the Halyard plaza; the two Oasis pads want it beside the Schematic. A
-gated pad stepped on without its item says one line, once per visit
-(`transit:refused_*`, the `lift_told` latch). The bell without the three
-says what is missing (`story:bell_press`).
+**The safeguards (2026-11-13, `adventure/safeguards/`, cavern:build70).**
+The book's three safeguards, as things that were there; nobody from the
+book stands anywhere. In the Assembly Plant four benches carry nameplates
+(L. VEY water filters, S. ANIK research, J. ORR compute, R. OKAFOR
+engineer, Astra) and each button gives one part (Filter Cartridge, Field
+Notes, Logic Core, Drive Coupling). The Seal's housing, where the
+Schematic's vault stood, takes the four and the watch (the fifth socket)
+and gives the Maker's Seal. On the summit the founders' bench is three
+plinths (A. PHANTUM copper, L. VEYRA silver, M. VALE steel); the Covenant's
+housing, where the Conduit's vault stood, takes the three bands and the
+watch. Benches, plinths and the key hook give again to whoever does not
+carry what they give, so nothing is lost for good; the housings say what is
+missing. Bi11bot's button gives a spare watch to anyone who had the kit and
+lost it. The old Schematic and Conduit still count (story:carries_seal,
+story:carries_covenant) for players who already hold them. The Lift Pass is
+gone: Odalys no longer sells it and nothing asks for it. Holding the Measure
+at Keel's dry outlet reads "reported 62%, delivered 18%"; the Site 6 record
+board says 62% and the pipe 18%. Gates: transit:tick (refused_seal,
+refused_covenant), story:bell_press. Predicates: story:carries_*.
 
 ## The water gauge (2026-11-13, `adventure/gauge/`)
 
 The Halyard Water Board's gauge sits on Keel's supply main in the hollow
 under Halyard's Keel-side edge (dial face x -31, z 104..112, y 82..90),
-reading full, facing the top of the Fuel Works tank, where Adrian's
+reading 62% (the Water Board's figure; since 2026-11-13, before that full), facing the top of the Fuel Works tank, where Adrian's
 Spyglass waits (story:tank_top). The main is dry: it drops down the basin's
 cliff to an empty trough and cauldron on Keel's floor `(-44,68,108)`. Walk
 down it into Keel, never up. Protected (yawp `gauge`). Halyard itself is
