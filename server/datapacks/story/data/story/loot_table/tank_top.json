@@ -5,35 +5,6 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "minecraft:spyglass",
-          "functions": [
-            {
-              "function": "minecraft:set_name",
-              "target": "item_name",
-              "name": {
-                "text": "Foreman's Spyglass"
-              }
-            },
-            {
-              "function": "minecraft:set_lore",
-              "mode": "replace_all",
-              "lore": [
-                {
-                  "text": "Keel Fuel Works. Highest point in town.",
-                  "color": "gray",
-                  "italic": false
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "rolls": 1,
-      "entries": [
-        {
-          "type": "minecraft:item",
           "name": "minecraft:firework_rocket",
           "functions": [
             {
@@ -57,8 +28,8 @@
             {
               "function": "minecraft:set_count",
               "count": {
-                "min": 3,
-                "max": 6
+                "min": 6,
+                "max": 10
               }
             }
           ]

@@ -68,6 +68,7 @@ tag @s remove spawnset4
 tag @s remove story_bb
 tag @s remove story_gift
 tag @s remove story_study
+tag @s remove story_tank
 tag @s remove story_journal
 tag @s remove story_kit
 tag @s remove story_measure

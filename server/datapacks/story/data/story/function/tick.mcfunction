@@ -21,6 +21,9 @@ execute as @a[tag=!story_journal] run function story:give_journal
 # --- Adrian's study, upstairs in the apartment: its gear once per player, on walking in ---
 execute as @a[tag=!story_study,x=-107,y=70,z=224,dx=14,dy=3,dz=11] run function story:study
 
+# --- the top of the Fuel Works tank: Adrian's Spyglass, once per player, on arriving ---
+execute as @a[tag=!story_tank,x=-170,y=108,z=101,dx=10,dy=2,dz=10] run function story:tank_top
+
 # --- Bi11bot greets a player who walks up to him, once per player ---
 execute as @a[tag=!story_bb,x=-105.5,y=66,z=232.5,distance=..4] run function story:activate
 
@@ -105,8 +108,6 @@ execute if block 66 -45 90 #minecraft:buttons[powered=true] positioned 66 -45 90
 execute if block 66 -45 90 #minecraft:buttons[powered=true] positioned 66 -45 90 run tag @p[distance=..5] add pr_lamp_pool
 execute unless block 66 -45 90 #minecraft:buttons[powered=true] run tag @a remove pr_lamp_pool
 
-# --- lecterns keep their books: a reader may take a copy, the next finds one ---
-execute if block -106 65 229 minecraft:lectern[has_book=false] run function story:book/watch
 # --- the station books: one lectern per switch; a copy comes back when the book is taken ---
 execute if block -92 38 187 minecraft:lectern[has_book=false] run function story:book/funnel
 execute if block 61 -45 54 minecraft:lectern[has_book=false] run function story:book/freetown_booth

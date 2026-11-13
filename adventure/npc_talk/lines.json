@@ -1,11 +1,12 @@
 {
  "billbot": {
   "lines": [
-   "Spend the emeralds at the market in town: a lantern and food from Lucia, a pickaxe from Mateo.",
-   "The way down is in the back room of Vinnie's Last Chance, across the lane. Down the hole in the floor, through the tunnel. Jump at the end. The water catches you.",
+   "Adrian's study is up the stairs. Go and look.",
+   "Spend the emeralds at the market in town: a lantern and food from Lucia. Adrian's own pickaxe is at Vinnie's Last Chance: tap or right-click Vinnie.",
+   "Look around Keel before you go deep. Adrian liked high places: the Fuel Works tank is the highest. The people at the market know things too.",
+   "When you're ready to go deep: the way down is in the back room of Vinnie's Last Chance, across the lane. Down the hole in the floor, through the tunnel. Jump at the end. The water catches you.",
    "Freetown first. Everything else is off it: the Salt Works, the Hall, Site 6, and the three halls where the ore is.",
-   "The Measure is in the deepest hall, inside the crystal. The key I gave you opens it. Bring it to me, and Halyard will let you up.",
-   "Adrian's study is up the stairs. Go and look."
+   "The Measure is in the deepest hall, inside the crystal. The key I gave you opens it. Carry it and Halyard will let you up. Show me first, if you like."
   ],
   "sign": "Adrian's helper",
   "display": "Bi11bot"

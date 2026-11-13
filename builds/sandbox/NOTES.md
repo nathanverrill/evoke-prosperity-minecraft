@@ -501,6 +501,23 @@ cavern:adrian_study once per player on entry (story:study). Players who had
 already met Bi11bot were tagged story_gift by hand so a watch restart does
 not pay the kit twice.
 
+The watch lectern went too (2026-11-13, cavern:build69, run by hand over
+RCON): its book (story:book/watch, placed by cavern:build65) still sent
+players to the lockbox build66 removed. The story tick no longer restocks
+it. The two calcite blocks a player placed at (-107, 65..66, 229), in the
+lockbox's old cell, were left as they are.
+
+Keel before the way down (2026-11-13, text and one tick check): Bi11bot's
+greeting no longer points to Vinnie's back room (get ready, look around
+Keel; the way down is his fourth button tip), the Explorer's Guide page 2
+says the same. Adrian's Spyglass moved from the study to the top of the
+Fuel Works tank: story:tank_top gives it once per player on reaching the
+summit (box x -170..-160, y 108..110, z 101..111; floor at y 107), and the
+summit vault (story:tank_top loot) no longer gives a Foreman's Spyglass
+(emeralds 6-10 instead). From the summit, view distance 10 reaches about
+160 blocks: Halyard's near terrace (~140) is in view, the plaza (~170) is
+not.
+
 The mine opened to the caves (2026-10-16, cavern:build67, chunks [-15..-1,
 13..16] force-loaded): the bedrock wall round the Keel mine (x -231 and -14,
 z 211 and 269, y -41..47, and its floor at y -41) is deepslate below y 0 and

@@ -5,37 +5,6 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "minecraft:spyglass",
-          "functions": [
-            {
-              "function": "minecraft:set_name",
-              "entity": "this",
-              "name": {
-                "text": "Adrian's Spyglass",
-                "italic": false
-              }
-            },
-            {
-              "function": "minecraft:set_lore",
-              "mode": "replace_all",
-              "entity": "this",
-              "lore": [
-                {
-                  "text": "For reading the gauges on Oasis from down here.",
-                  "color": "gray",
-                  "italic": false
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "rolls": 1,
-      "entries": [
-        {
-          "type": "minecraft:item",
           "name": "minecraft:compass",
           "functions": [
             {
