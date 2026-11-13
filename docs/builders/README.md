@@ -21,8 +21,9 @@ techniques apply here.
 | `sausage` | Mythical Sausage (@TheMythicalSausage) | survival-friendly timber-frame houses, furniture from blocks, hidden lighting, room dressing | build, facades, interiors, lighting, landscape | [sausage.md](sausage.md) |
 | `zaypixel` | Zaypixel (@Zaypixel) | cozy cottages, Japanese houses (plaster and red pillars, banner screens, kicked eaves), paths and gardens | build, japanese, cottage, garden | [zaypixel.md](zaypixel.md) |
 | `cortez` | Cortezerino (@Cortezerino) | larger Japanese builds: estates and compounds, castles, pagodas, shrines, layered roofs, gardens and bridges | build, japanese, roofs, gardens, compounds | [cortez.md](cortez.md) |
+| `rage` | RagePlaysGames (@rageplaysgames) | working industry: factories, production lines, power, rigs, smokestacks, Create villages and trains, vehicles that fly or walk; the same look from vanilla blocks where Create is absent | build, factories, vehicles, vanilla | [rage.md](rage.md) |
 
-Captions were the source for all but Zaypixel, whose tutorials are
+Captions were the source for all but Zaypixel (RagePlaysGames from auto-captions, so his look is thinner than his mechanisms), whose tutorials are
 music-only and were read from video frames (on-screen material lists
 and step text). From captions, a technique shown on screen but never
 said aloud is missing, and caption-mangled block names are marked [?].

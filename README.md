@@ -38,7 +38,7 @@ chat-disabled, free-build survival server with no minigames — see
 | `server/datapacks/` + `datapack-sets/` + `datapack-overlays/` | all world datapacks and the per-world selection mechanism | [docs/DATAPACKS.md](docs/DATAPACKS.md) |
 | `tools/` | `whitelist.py` (RCON whitelist admin) and `world-tools/` (NBT/region scanners) | [docs/WORLD.md](docs/WORLD.md) |
 | `docs/` | the documentation above, plus the world guide with every known coordinate | [docs/WORLD.md](docs/WORLD.md) |
-| `.claude/agents/`, `.claude/skills/` | builder agents, one per creator (synn0, Scar, Grian, PearlescentMoon, Keralis, BdoubleO100, Rizzial, Mythical Sausage, Zaypixel, Cortezerino), usable for any build, plus `world-check` | [docs/builders/README.md](docs/builders/README.md) |
+| `.claude/agents/`, `.claude/skills/` | builder agents, one per creator (synn0, Scar, Grian, PearlescentMoon, Keralis, BdoubleO100, Rizzial, Mythical Sausage, Zaypixel, Cortezerino, RagePlaysGames), usable for any build, plus `world-check` | [docs/builders/README.md](docs/builders/README.md) |
 | `docs/architects/`, `docs/designers/` | architect agents (17) and film look-designer agents (8): they brief and review, and know nothing about Minecraft | [docs/architects/README.md](docs/architects/README.md), [docs/designers/README.md](docs/designers/README.md) |
 | `WORLD_CONFIG.md` | the Basin's rules, conventions and story references, applied to every build by `world-check` | [WORLD_CONFIG.md](WORLD_CONFIG.md) |
 | `BUILDING.md` | how the builder agents and `world-check` work together on a Basin build | [BUILDING.md](BUILDING.md) |
