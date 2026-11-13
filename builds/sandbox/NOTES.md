@@ -572,6 +572,12 @@ update when someone next loads the Keel market: with nobody online the
 server pauses (pause-when-empty-seconds=60) and force-loaded chunks there
 never finished loading. Odalys's sign reads "glass & stone".
 
+The two giant dice in front of Vinnie's Last Chance removed (2026-11-13,
+cavern:build71: x -80..-78 and -58..-56, y 65..67, z 231..233 to air;
+chunks [-5..-4, 14] force-loaded then released, 29 standing; region r.-1.0
+backed up first: oasis-backup-20261113-dice/). The casino generator no
+longer places them.
+
 The mine opened to the caves (2026-10-16, cavern:build67, chunks [-15..-1,
 13..16] force-loaded): the bedrock wall round the Keel mine (x -231 and -14,
 z 211 and 269, y -41..47, and its floor at y -41) is deepslate below y 0 and

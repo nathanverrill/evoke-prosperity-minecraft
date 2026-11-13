@@ -156,7 +156,7 @@ word("THE", 101, "ochre_froglight", "yellow_terracotta")
 word("LAST", 94, "ochre_froglight", "yellow_terracotta")
 word("CHANCE", 87, "pearlescent_froglight", "pink_terracotta")
 
-# two giant dice flanking the forecourt
+# two giant dice flanking the forecourt (removed 2026-11-13, see below)
 DIE = {1: [(1, 1)], 2: [(0, 0), (2, 2)], 3: [(0, 0), (1, 1), (2, 2)], 4: [(0, 0), (0, 2), (2, 0), (2, 2)],
        5: [(0, 0), (0, 2), (1, 1), (2, 0), (2, 2)], 6: [(0, 0), (1, 0), (2, 0), (0, 2), (1, 2), (2, 2)]}
 def die(x0, z0, front, top, side, side_x):
@@ -164,8 +164,9 @@ def die(x0, z0, front, top, side, side_x):
     for a, b in DIE[front]: setb(x0 + a, 65 + b, z0, "black_concrete")
     for a, b in DIE[top]:   setb(x0 + a, 67, z0 + b, "black_concrete")
     for a, b in DIE[side]:  setb(side_x, 65 + b, z0 + a, "black_concrete")
-die(-80, 231, 5, 1, 3, -80)
-die(-58, 231, 6, 2, 4, -56)
+# The dice were removed on 2026-11-13 (cavern:build71); build24 as deployed still has them.
+# die(-80, 231, 5, 1, 3, -80)
+# die(-58, 231, 6, 2, 4, -56)
 
 # a few bulbs that blink (story:casino/flicker), only while someone is near
 random.shuffle(marquee)
