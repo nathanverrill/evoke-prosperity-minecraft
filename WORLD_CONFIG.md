@@ -33,8 +33,9 @@ funnel, the pool), Freetown (the hub, a cave town under Halyard, its
 canals), Halyard (the mid-tier city, the Assembly Plant), the Oasis (the summit, the
 Great Valve), and Wellspring (the mirror town at +648x, the end of the
 win path, with the doline cavern under it). The win path: the Measure
-(Keel), the Schematic (Halyard), the Conduit (Oasis), then ring the bell
-in Wellspring. Water, who owns it, and who pays for it, is the theme;
+(Keel), the Maker's Seal (Halyard), the Covenant (Oasis), then ring the
+bell in Wellspring. The world shows the places and things the book's
+people left, never the people themselves. Water, who owns it, and who pays for it, is the theme;
 every new build should say something about it.
 
 ## Rules that override any technique
