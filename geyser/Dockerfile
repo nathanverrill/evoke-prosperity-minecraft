@@ -8,7 +8,7 @@
 # identities still reach the server through Floodgate, which runs there; this
 # container holds the same key.pem.
 #
-# Ports (host network on the VM): TCP 19132 for NetherNet signaling, UDP 19132
+# Ports (host network on the server host): TCP 19132 for NetherNet signaling, UDP 19132
 # for the game. Upgrading is a deliberate diff: bump both pins together and
 # check the extension's "for Bedrock x.y" line in the log.
 FROM eclipse-temurin:25-jre

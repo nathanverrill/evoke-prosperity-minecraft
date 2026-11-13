@@ -28,7 +28,7 @@ scripts are committed beside them (`adventure/keel_loot/`,
 
 | Script | What it does |
 |---|---|
-| `runcmds.py` | Run a file of commands over RCON: `python3 runcmds.py HOST PORT PASSWORD cmds.txt` (`@file` reads the password from a file, as on the VM: `@/home/nathan/.mc-sandbox-rcon`). A line `SLEEP` waits 10 s (chunks loading). Prints the replies of the commands whose prefixes it lists near the bottom; edit that tuple to see more. |
+| `runcmds.py` | Run a file of commands over RCON: `python3 runcmds.py HOST PORT PASSWORD cmds.txt` (`@file` reads the password from a file on the host, e.g. `@/path/to/rcon-password`). A line `SLEEP` waits 10 s (chunks loading). Prints the replies of the commands whose prefixes it lists near the bottom; edit that tuple to see more. |
 | `boxview.py` | `block(x, y, z)` -> (name, properties) from the region files; `side()` / `top()` print ASCII slices. Everything else builds on it. |
 | `keeltraps.py` | The movement model: block kinds (solid / pass / climb / tall), walking, stepping, jumping, climbing, swimming, falling (24+ blocks counts as death, i.e. a way out). Other checks `exec` its first half to reuse it. |
 | `basincheck_poi2.py` | From spawn: can anyone leave Keel's basin on foot (rim check), are the town's landmarks reachable, can anyone get stuck in the quarry. Uses `rimplan.pkl` from `rim.py`. |
@@ -45,7 +45,7 @@ Most of the rest are earlier iterations of these (`basincheck*.py`,
 `keelwide*.py`, `undercomp*.py`, `place_search*.py`, `bq.py`): kept for
 reference, superseded by the ones above.
 
-## Deploying to the VM (how every change went live)
+## Deploying to the live host (how every change went live)
 
 1. Change the generator in `adventure/...`, run it, copy the changed packs
    into the local test server, `reload`, run the load functions, run the
@@ -54,10 +54,10 @@ reference, superseded by the ones above.
    (synced on boot) and `/server/world-data/oasis/datapacks/<pack>`.
 2. Tar the packs plus a command file, copy them to the live host (how: the deploy repo),
    `docker cp` them into `evoke-mc-sandbox` (both paths), `chown -R
-   minecraft`, run the command file with `runcmds.py` on the VM against
+   minecraft`, run the command file with `runcmds.py` on the host against
    `127.0.0.1:25576`. No restart needed.
 3. Commit, push, rebuild the image (`server/`), snapshot a release (see
-   the worlds repo README), load the image on the VM (`docker save | gzip`
+   the worlds repo README), load the image on the host (`docker save | gzip`
    -> scp -> `docker load`).
 
 ## Traps that cost time
@@ -71,7 +71,7 @@ reference, superseded by the ones above.
 - `ride <target> dismount` takes one entity: `execute as ... run ride @s dismount`.
 - Clearing blocks knocks attached signs and doors loose as dropped items:
   `kill @e[type=item, ...]` after.
-- The VM pauses ticking 60 s after the last player leaves
+- The server pauses ticking 60 s after the last player leaves
   (`pause-when-empty-seconds`), so tick functions do not run with nobody
   online. The test server runs at 0.
 - `grep -c` exits 1 on zero matches: under `set -e` it ends a command

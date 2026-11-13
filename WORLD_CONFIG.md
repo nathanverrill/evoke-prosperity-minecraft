@@ -76,7 +76,7 @@ every new build should say something about it.
   copy. Back up the region files a build touches
   (`oasis-backup-YYYYMMDD-<what>/`, compare with `cmp`), never overwrite
   a world, report byte counts.
-- **Deploys.** Nothing goes to the VM without the user's explicit go.
+- **Deploys.** Nothing goes to the live server without the user's explicit go.
 
 ## Conventions
 
