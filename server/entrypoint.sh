@@ -130,10 +130,19 @@ sed \
 # evoke-reporter loads only when it has somewhere to report to. Without both
 # settings the jar is never on the classpath, so the server makes no network
 # connection to any platform.
-EXTRA_MODS=()
+OPTIONAL=()
 if [ -n "${EVOKE_API_URL:-}" ] && [ -n "${EVOKE_MONITOR_KEY:-}" ]; then
-  EXTRA_MODS=(-Dfabric.addMods=/server/mods-optional/evoke-reporter-1.0.0.jar)
+  OPTIONAL+=(/server/mods-optional/evoke-reporter-1.0.0.jar)
   echo "evoke-reporter on: reporting to ${EVOKE_API_URL}"
+fi
+# evoke-worldapi (the signed world API) loads only when it has a key.
+if [ -n "${WORLDAPI_KEY:-}" ]; then
+  OPTIONAL+=(/server/mods-optional/evoke-worldapi-1.0.0.jar)
+  echo "evoke-worldapi on: ${WORLDAPI_BIND:-127.0.0.1}:${WORLDAPI_PORT:-8765}"
+fi
+EXTRA_MODS=()
+if [ ${#OPTIONAL[@]} -gt 0 ]; then
+  EXTRA_MODS=(-Dfabric.addMods=$(IFS=:; echo "${OPTIONAL[*]}"))
 fi
 
 exec java -Xmx${JAVA_MAX_MEMORY:-4G} "${EXTRA_MODS[@]}" -jar /server/fabric-server-launch.jar nogui

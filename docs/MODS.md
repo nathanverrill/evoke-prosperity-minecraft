@@ -21,6 +21,12 @@ canned lines, all tellraw from functions). Authoring source is
 The old `evoke-dialog` mod is retired; its source is in this repo's
 history (`6d8d7d0`).
 
+## The optional world API
+
+`evoke-worldapi` (built from `worldapi/`) is a signed HTTP API for reading
+and writing the world, with an MCP server in `tools/worldapi-mcp/`. It loads
+only when `WORLDAPI_KEY` is set. See [WORLDAPI.md](WORLDAPI.md).
+
 ## The optional reporter
 
 `evoke-reporter` (built from `reporter/`, single Java file) reports raw

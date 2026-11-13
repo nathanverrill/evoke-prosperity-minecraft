@@ -77,7 +77,8 @@ WORKDIR /server
 COPY --from=downloader /downloads/fabric-server-launch.jar /server/fabric-server-launch.jar
 COPY --from=downloader /downloads/mods/ /server/mods/
 COPY mods/evoke-monitor-1.0.0.jar /server/mods/evoke-monitor-1.0.0.jar
-# Loaded by entrypoint.sh only when EVOKE_API_URL and EVOKE_MONITOR_KEY are set.
+# Loaded by entrypoint.sh only when configured: evoke-reporter when EVOKE_API_URL
+# and EVOKE_MONITOR_KEY are set, evoke-worldapi when WORLDAPI_KEY is set.
 COPY mods-optional/ /server/mods-optional/
 COPY config/ /server/config/
 COPY datapacks/ /server/world-datapacks/

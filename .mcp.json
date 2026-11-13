@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "minecraft-world": {
+      "command": "uv",
+      "args": ["run", "-q", "tools/worldapi-mcp/server.py"],
+      "env": {
+        "WORLDAPI_URL": "${WORLDAPI_URL:-http://127.0.0.1:8765}",
+        "WORLDAPI_KEY": "${WORLDAPI_KEY:-}"
+      }
+    }
+  }
+}

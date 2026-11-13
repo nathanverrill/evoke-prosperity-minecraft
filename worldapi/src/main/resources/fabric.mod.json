@@ -1,0 +1,19 @@
+{
+	"schemaVersion": 1,
+	"id": "evoke-worldapi",
+	"version": "${version}",
+	"name": "EVOKE World API",
+	"description": "A small signed HTTP API for reading and writing the world: status, read a box of blocks, set blocks with an undo journal, undo, place a structure, and run allow-listed commands. Inert unless WORLDAPI_KEY is set.",
+	"authors": ["Nathan Verrill, EVOKE Network"],
+	"contact": {},
+	"license": "MIT",
+	"environment": "server",
+	"entrypoints": {
+		"main": ["com.evoke.worldapi.WorldApi"]
+	},
+	"depends": {
+		"fabricloader": ">=0.16.0",
+		"minecraft": ">=26.1",
+		"fabric-api": "*"
+	}
+}

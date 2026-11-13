@@ -31,9 +31,16 @@ services:
       # A platform on this machine is http://host.docker.internal:<its port>.
       EVOKE_API_URL: ${EVOKE_API_URL:-}
       EVOKE_MONITOR_KEY: ${EVOKE_MONITOR_KEY:-}
+      # The signed world API (worldapi/, tools/worldapi-mcp/). Unset: not
+      # loaded. Inside the container it listens on all interfaces; the port
+      # below publishes it on this machine's loopback only.
+      WORLDAPI_KEY: ${WORLDAPI_KEY:-}
+      WORLDAPI_BIND: 0.0.0.0
+      WORLDAPI_PORT: 8765
     ports:
       - "${JAVA_PORT:-25565}:25565"
       - "127.0.0.1:${RCON_PORT:-25575}:25575"
+      - "127.0.0.1:${WORLDAPI_HOST_PORT:-8765}:8765"
     volumes:
       - ${WORLD_DATA:-basin-world}:/server/world-data
     healthcheck:
